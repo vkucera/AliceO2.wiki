@@ -2,35 +2,51 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
-| `arrayIndexOutOfBounds` |           2 |
-| `bufferAccessOutOfBounds` |         4 |
-| `comparePointers` |                 4 |
-| `containerOutOfBounds` |            35 |
-| `danglingLifetime` |                2 |
-| `danglingTempReference` |           3 |
-| `deallocuse` |                      1 |
-| `doubleFree` |                      1 |
-| `internalAstError` |                11 |
-| `invalidContainer` |                2 |
-| `leakReturnValNotUsed` |            5 |
-| `legacyUninitvar` |                 11 |
-| `memleak` |                         1 |
-| `memleakOnRealloc` |                3 |
-| `mismatchAllocDealloc` |            1 |
-| `mismatchingContainerExpression` |  4 |
-| `missingReturn` |                   1 |
-| `negativeIndex` |                   1 |
-| `nullPointer` |                     4 |
-| `preprocessorErrorDirective` |      4 |
-| `resourceLeak` |                    1 |
-| `sameIteratorExpression` |          1 |
-| `throwInNoexceptFunction` |         4 |
-| `toomanyconfigs` |                  1 |
-| `uninitvar` |                       26 |
-| `wrongPrintfScanfArgNum` |          3 |
-| total |                             136 |
+| `arrayIndexOutOfBounds`          | 2 |
+| `bufferAccessOutOfBounds`        | 4 |
+| `comparePointers`                | 4 |
+| `containerOutOfBounds`           | 35 |
+| `ctunullpointer`                 | 1 |
+| `danglingLifetime`               | 2 |
+| `danglingTempReference`          | 3 |
+| `deallocuse`                     | 1 |
+| `doubleFree`                     | 1 |
+| `internalAstError`               | 11 |
+| `invalidContainer`               | 2 |
+| `leakReturnValNotUsed`           | 5 |
+| `legacyUninitvar`                | 11 |
+| `memleak`                        | 1 |
+| `memleakOnRealloc`               | 3 |
+| `mismatchAllocDealloc`           | 1 |
+| `mismatchingContainerExpression` | 4 |
+| `missingReturn`                  | 1 |
+| `negativeIndex`                  | 1 |
+| `nullPointer`                    | 9 |
+| `preprocessorErrorDirective`     | 4 |
+| `resourceLeak`                   | 1 |
+| `sameIteratorExpression`         | 1 |
+| `throwInNoexceptFunction`        | 4 |
+| `uninitvar`                      | 26 |
+| `wrongPrintfScanfArgNum`         | 3 |
+| total                            | 141 |
+
+### Per directory, per line
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `Common`             | 5 | 0.226 |
+| `DataFormats`        | 9 | 0.179 |
+| `Detectors`          | 80 | 0.139 |
+| `EventVisualisation` | 4 | 0.534 |
+| `Framework`          | 26 | 0.253 |
+| `GPU`                | 7 | 0.0832 |
+| `Utilities`          | 9 | 0.401 |
+| `macro`              | 1 | 0.244 |
+| total                | 141 | 0.157 |
 
 ## Issues
 
@@ -135,7 +151,7 @@ Detectors/GlobalTracking/src/MatchTOF.cxx:1405:58: error: Out of bounds access i
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:676:20: warning: Uninitialized variable: svID [uninitvar]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:683:20: warning: Uninitialized variable: svID [uninitvar]
 ```
 
 #### `Detectors/HMPID/workflow/src/ReadRawFileSpec.cxx`
@@ -372,7 +388,7 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:130:13: error: Uninitialized v
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:2281:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:2283:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/WSDriverClient.cxx`
@@ -405,6 +421,17 @@ Framework/Core/test/test_TimePipeline.cxx:60:68: error: Syntax error. Unexpected
 ```text
 Framework/Core/test/test_WorkflowHelpers.cxx:73:59: error: Out of bounds access in expression 'edges0[0]' because 'edges0' is empty. [containerOutOfBounds]
 Framework/Core/test/test_WorkflowHelpers.cxx:74:59: error: Out of bounds access in expression 'edges0[0]' because 'edges0' is empty. [containerOutOfBounds]
+```
+
+#### `Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx`
+
+```text
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:42: error: Null pointer dereference: bazelShardIndex [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:42: error: Null pointer dereference: bazelShardTotal [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:789:41: error: Null pointer dereference: bazelOutputFile [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:42: error: Null pointer dereference [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:42: error: Null pointer dereference [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4621:30: error: Null pointer dereference: input [ctunullpointer]
 ```
 
 #### `Framework/Foundation/include/Framework/Pack.h`
@@ -449,7 +476,7 @@ GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:269
 #### `GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h`
 
 ```text
-GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h:26:4: error: #error You are using the CA GPU tracking without defining the build type (O2/Standalone). If you are running an O2 ROOT macro, please include GPUO2Interface.h first! [preprocessorErrorDirective]
+GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h:26:4: error: #error You are using the CA GPU tracking without defining the build type (O2/Standalone). If you are running an O2 ROOT macro, please include GPUO2ExternalUser.h first! [preprocessorErrorDirective]
 ```
 
 #### `GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C`
@@ -533,12 +560,4 @@ Utilities/rANS/test/test_ransSerialize.cxx:157:7: error: Exception thrown in fun
 
 ```text
 macro/readITSDigits.C:71:5: warning: Possible null pointer dereference: labelROOTbuffer [nullPointer]
-```
-
-### nofile
-
-#### `nofile`
-
-```text
-nofile:0:0: information: Too many #ifdef configurations - cppcheck only checks 12 configurations. Use --force to check all configurations. For more details, use --enable=information. [toomanyconfigs]
 ```

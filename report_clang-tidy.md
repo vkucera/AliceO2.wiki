@@ -2,64 +2,86 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
-| `clang-analyzer-core.BitwiseShift` |                          3 |
-| `clang-analyzer-core.CallAndMessage` |                        37 |
-| `clang-analyzer-core.DivideZero` |                            1 |
-| `clang-analyzer-core.NonNullParamChecker` |                   34 |
-| `clang-analyzer-core.NullDereference` |                       4 |
-| `clang-analyzer-core.UndefinedBinaryOperatorResult` |         18 |
-| `clang-analyzer-core.VLASize` |                               18 |
-| `clang-analyzer-core.uninitialized.Assign` |                  8 |
-| `clang-analyzer-core.uninitialized.Branch` |                  2 |
-| `clang-analyzer-core.uninitialized.UndefReturn` |             3 |
-| `clang-analyzer-cplusplus.Move` |                             15 |
-| `clang-analyzer-cplusplus.NewDelete` |                        5 |
-| `clang-analyzer-cplusplus.NewDeleteLeaks` |                   49 |
-| `clang-analyzer-cplusplus.StringChecker` |                    35 |
-| `clang-analyzer-deadcode.DeadStores` |                        1185 |
-| `clang-analyzer-optin.core.EnumCastOutOfRange` |              31 |
-| `clang-analyzer-optin.cplusplus.UninitializedObject` |        3 |
-| `clang-analyzer-optin.cplusplus.VirtualCall` |                34 |
-| `clang-analyzer-optin.performance.Padding` |                  3 |
-| `clang-analyzer-security.FloatLoopCounter` |                  68 |
-| `clang-analyzer-security.insecureAPI.bcopy` |                 1 |
-| `clang-analyzer-security.insecureAPI.strcpy` |                14 |
-| `clang-analyzer-unix.Malloc` |                                14 |
-| `clang-analyzer-unix.MallocSizeof` |                          1 |
-| `clang-diagnostic-absolute-value` |                           49 |
-| `clang-diagnostic-bitwise-instead-of-logical` |               2 |
-| `clang-diagnostic-bitwise-op-parentheses` |                   1 |
-| `clang-diagnostic-cast-function-type-strict` |                3 |
-| `clang-diagnostic-char-subscripts` |                          12 |
-| `clang-diagnostic-constant-logical-operand` |                 8 |
-| `clang-diagnostic-delete-non-abstract-non-virtual-dtor` |     3 |
-| `clang-diagnostic-deprecated-copy` |                          12 |
-| `clang-diagnostic-deprecated-copy-with-user-provided-copy` |  2 |
-| `clang-diagnostic-error` |                                    1203 |
-| `clang-diagnostic-final-dtor-non-final-class` |               69 |
-| `clang-diagnostic-ignored-qualifiers` |                       65 |
-| `clang-diagnostic-implicit-fallthrough` |                     17 |
-| `clang-diagnostic-logical-op-parentheses` |                   9 |
-| `clang-diagnostic-macro-redefined` |                          10 |
-| `clang-diagnostic-missing-field-initializers` |               154 |
-| `clang-diagnostic-overloaded-virtual` |                       4 |
-| `clang-diagnostic-pessimizing-move` |                         179 |
-| `clang-diagnostic-reorder-ctor` |                             174 |
-| `clang-diagnostic-sign-compare` |                             1369 |
-| `clang-diagnostic-sometimes-uninitialized` |                  26 |
-| `clang-diagnostic-tautological-overlap-compare` |             9 |
-| `clang-diagnostic-tautological-type-limit-compare` |          2 |
-| `clang-diagnostic-tautological-unsigned-enum-zero-compare` |  9 |
-| `clang-diagnostic-tautological-unsigned-zero-compare` |       31 |
-| `clang-diagnostic-uninitialized` |                            9 |
-| `clang-diagnostic-unused-but-set-variable` |                  125 |
-| `clang-diagnostic-unused-const-variable` |                    30 |
-| `clang-diagnostic-unused-value` |                             1 |
-| `clang-diagnostic-unused-variable` |                          1653 |
-| `clang-diagnostic-vla-cxx-extension` |                        296 |
-| total |                                                       7122 |
+| `clang-analyzer-core.BitwiseShift`                         | 3 |
+| `clang-analyzer-core.CallAndMessage`                       | 37 |
+| `clang-analyzer-core.DivideZero`                           | 1 |
+| `clang-analyzer-core.NonNullParamChecker`                  | 34 |
+| `clang-analyzer-core.NullDereference`                      | 4 |
+| `clang-analyzer-core.UndefinedBinaryOperatorResult`        | 18 |
+| `clang-analyzer-core.VLASize`                              | 18 |
+| `clang-analyzer-core.uninitialized.Assign`                 | 8 |
+| `clang-analyzer-core.uninitialized.Branch`                 | 2 |
+| `clang-analyzer-core.uninitialized.UndefReturn`            | 3 |
+| `clang-analyzer-cplusplus.Move`                            | 17 |
+| `clang-analyzer-cplusplus.NewDelete`                       | 5 |
+| `clang-analyzer-cplusplus.NewDeleteLeaks`                  | 49 |
+| `clang-analyzer-cplusplus.StringChecker`                   | 35 |
+| `clang-analyzer-deadcode.DeadStores`                       | 1188 |
+| `clang-analyzer-optin.core.EnumCastOutOfRange`             | 31 |
+| `clang-analyzer-optin.cplusplus.UninitializedObject`       | 3 |
+| `clang-analyzer-optin.cplusplus.VirtualCall`               | 34 |
+| `clang-analyzer-optin.performance.Padding`                 | 3 |
+| `clang-analyzer-security.FloatLoopCounter`                 | 68 |
+| `clang-analyzer-security.insecureAPI.bcopy`                | 1 |
+| `clang-analyzer-security.insecureAPI.strcpy`               | 14 |
+| `clang-analyzer-unix.Malloc`                               | 14 |
+| `clang-analyzer-unix.MallocSizeof`                         | 1 |
+| `clang-diagnostic-absolute-value`                          | 49 |
+| `clang-diagnostic-bitwise-instead-of-logical`              | 2 |
+| `clang-diagnostic-bitwise-op-parentheses`                  | 1 |
+| `clang-diagnostic-cast-function-type-strict`               | 3 |
+| `clang-diagnostic-char-subscripts`                         | 12 |
+| `clang-diagnostic-constant-logical-operand`                | 8 |
+| `clang-diagnostic-delete-non-abstract-non-virtual-dtor`    | 3 |
+| `clang-diagnostic-deprecated-copy`                         | 12 |
+| `clang-diagnostic-deprecated-copy-with-user-provided-copy` | 2 |
+| `clang-diagnostic-error`                                   | 1178 |
+| `clang-diagnostic-final-dtor-non-final-class`              | 70 |
+| `clang-diagnostic-ignored-qualifiers`                      | 65 |
+| `clang-diagnostic-implicit-fallthrough`                    | 17 |
+| `clang-diagnostic-logical-op-parentheses`                  | 9 |
+| `clang-diagnostic-macro-redefined`                         | 10 |
+| `clang-diagnostic-missing-field-initializers`              | 154 |
+| `clang-diagnostic-overloaded-virtual`                      | 4 |
+| `clang-diagnostic-pessimizing-move`                        | 182 |
+| `clang-diagnostic-reorder-ctor`                            | 175 |
+| `clang-diagnostic-sign-compare`                            | 1374 |
+| `clang-diagnostic-sometimes-uninitialized`                 | 26 |
+| `clang-diagnostic-tautological-overlap-compare`            | 9 |
+| `clang-diagnostic-tautological-type-limit-compare`         | 2 |
+| `clang-diagnostic-tautological-unsigned-enum-zero-compare` | 9 |
+| `clang-diagnostic-tautological-unsigned-zero-compare`      | 31 |
+| `clang-diagnostic-uninitialized`                           | 9 |
+| `clang-diagnostic-unused-but-set-variable`                 | 127 |
+| `clang-diagnostic-unused-const-variable`                   | 30 |
+| `clang-diagnostic-unused-value`                            | 1 |
+| `clang-diagnostic-unused-variable`                         | 1661 |
+| `clang-diagnostic-vla-cxx-extension`                       | 290 |
+| total                                                      | 7116 |
+
+### Per directory, per line
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `Algorithm`          | 47 | 18.7 |
+| `CCDB`               | 31 | 5.34 |
+| `Common`             | 86 | 3.88 |
+| `DataFormats`        | 262 | 5.21 |
+| `Detectors`          | 5004 | 8.69 |
+| `EventVisualisation` | 36 | 4.81 |
+| `Framework`          | 758 | 7.38 |
+| `GPU`                | 478 | 5.68 |
+| `Generators`         | 85 | 12.3 |
+| `Steer`              | 85 | 11.4 |
+| `Utilities`          | 128 | 5.7 |
+| `cmake`              | 1 | 15.4 |
+| `macro`              | 64 | 15.6 |
+| `run`                | 51 | 13.6 |
+| total                | 7116 | 7.94 |
 
 ## Issues
 
@@ -324,7 +346,7 @@ Common/MathUtils/src/Chebyshev3DCalc.cxx:503:8: warning: Although the value stor
 ```text
 Common/SimConfig/src/SimConfig.cxx:92:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Common/SimConfig/src/SimConfig.cxx:108:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Common/SimConfig/src/SimConfig.cxx:482:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Common/SimConfig/src/SimConfig.cxx:486:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 ```
 
 #### `Common/SimConfig/test/TestConfigurableParam.cxx`
@@ -461,8 +483,8 @@ DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/AlignParam.h:145
 #### `DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h`
 
 ```text
-DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:671:15: warning: unused variable 'meta' [clang-diagnostic-unused-variable]
-DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1474:14: warning: unused variable 'alphabetRangeBits' [clang-diagnostic-unused-variable]
+DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:674:15: warning: unused variable 'meta' [clang-diagnostic-unused-variable]
+DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1477:14: warning: unused variable 'alphabetRangeBits' [clang-diagnostic-unused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:237:12: warning: unused variable 'sz' [clang-diagnostic-unused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:255:12: warning: unused variable 'sz' [clang-diagnostic-unused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:273:12: warning: unused variable 'sz' [clang-diagnostic-unused-variable]
@@ -804,30 +826,6 @@ DataFormats/Detectors/TPC/src/DCS.cxx:484:39: warning: '&&' within '||' [clang-d
 DataFormats/Detectors/TPC/src/LaserTrack.cxx:35:21: warning: The parameter must not be null [clang-analyzer-cplusplus.StringChecker]
 ```
 
-#### `DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx`
-
-```text
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:12:7: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:14:29: error: unknown type name 'TBuffer' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:16:3: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:16:15: error: use of undeclared identifier 'o2' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:16:35: error: use of undeclared identifier 'obj' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:16:53: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:16:65: error: use of undeclared identifier 'o2' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:18:5: error: use of undeclared identifier 'std' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:18:20: error: expected '(' for function-style cast or type construction [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:18:22: error: use of undeclared identifier 'R__stl' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:19:5: error: use of undeclared identifier 'R__stl' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:22:5: error: use of undeclared identifier 'R__stl' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:24:7: error: unknown type name 'Int_t' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:26:7: error: use of undeclared identifier 'R__stl' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:28:51: error: use of undeclared identifier 'R__stl' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:30:7: error: use of undeclared identifier 'obj'; did you mean 'objp'? [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:30:10: error: member reference base type 'void' is not a structure or union [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:30:34: error: use of undeclared identifier 'o2' [clang-diagnostic-error]
-DataFormats/Detectors/TPC/src/VectorPadflagsCustomStreamer.cxx:34:18: error: use of undeclared identifier 'obj' [clang-diagnostic-error]
-```
-
 #### `DataFormats/Detectors/TPC/test/testClusterHardware.cxx`
 
 ```text
@@ -1152,7 +1150,7 @@ DataFormats/simulation/src/DigitizationContext.cxx:441:23: warning: comparison o
 DataFormats/simulation/src/DigitizationContext.cxx:512:43: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 DataFormats/simulation/src/DigitizationContext.cxx:603:37: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 DataFormats/simulation/src/DigitizationContext.cxx:650:7: warning: variable 'collcount' set but not used [clang-diagnostic-unused-but-set-variable]
-DataFormats/simulation/src/DigitizationContext.cxx:714:37: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+DataFormats/simulation/src/DigitizationContext.cxx:715:37: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
 ```
 
 #### `DataFormats/simulation/src/InteractionSampler.cxx`
@@ -1725,14 +1723,12 @@ Detectors/CTP/macro/PlotOrbit.C:97:3: error: use of undeclared identifier 'gr1' 
 #### `Detectors/CTP/macro/PlotPbLumi.C`
 
 ```text
-Detectors/CTP/macro/PlotPbLumi.C:47:12: error: unknown type name 'string'; did you mean 'std::string'? [clang-diagnostic-error]
-Detectors/CTP/macro/PlotPbLumi.C:47:20: error: unknown type name 'string'; did you mean 'std::string'? [clang-diagnostic-error]
-Detectors/CTP/macro/PlotPbLumi.C:123:14: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/CTP/macro/PlotPbLumi.C:123:22: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/CTP/macro/PlotPbLumi.C:123:32: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/CTP/macro/PlotPbLumi.C:124:24: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/CTP/macro/PlotPbLumi.C:124:37: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/CTP/macro/PlotPbLumi.C:124:50: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+Detectors/CTP/macro/PlotPbLumi.C:66:12: error: unknown type name 'string'; did you mean 'std::string'? [clang-diagnostic-error]
+Detectors/CTP/macro/PlotPbLumi.C:66:20: error: unknown type name 'string'; did you mean 'std::string'? [clang-diagnostic-error]
+Detectors/CTP/macro/PlotPbLumi.C:198:14: warning: unused variable 'mutce' [clang-diagnostic-unused-variable]
+Detectors/CTP/macro/PlotPbLumi.C:207:14: warning: unused variable 'muvch' [clang-diagnostic-unused-variable]
+Detectors/CTP/macro/PlotPbLumi.C:242:3: error: unknown type name 'TMultiGraph' [clang-diagnostic-error]
+Detectors/CTP/macro/PlotPbLumi.C:242:26: error: unknown type name 'TMultiGraph' [clang-diagnostic-error]
 ```
 
 #### `Detectors/CTP/macro/SaveInputsConfig.C`
@@ -3850,22 +3846,23 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:205:29: warning: co
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:87:45: warning: field 'mTracksSrc' will be initialized after field 'mCheckSV' [clang-diagnostic-reorder-ctor]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:93:19: warning: class with destructor marked 'final' cannot be inherited from [clang-diagnostic-final-dtor-non-final-class]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:168:23: warning: comparison of integers of different signs: 'int' and 'unsigned long' [clang-diagnostic-sign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:254:8: warning: Value stored to 'prop' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:254:8: warning: unused variable 'prop' [clang-diagnostic-unused-variable]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:256:9: warning: Value stored to 'vdriftTB' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:256:9: warning: unused variable 'vdriftTB' [clang-diagnostic-unused-variable]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:257:9: warning: Value stored to 'itsBias' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:257:9: warning: unused variable 'itsBias' [clang-diagnostic-unused-variable]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:348:62: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:412:29: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:434:47: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:676:20: warning: variable 'svID' is uninitialized when used here [clang-diagnostic-uninitialized]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:915:66: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:994:3: warning: Value stored to 'refReached' is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1257:70: warning: unused variable 'ninteg' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:90:45: warning: field 'mTracksSrc' will be initialized after field 'mCheckSV' [clang-diagnostic-reorder-ctor]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:96:19: warning: class with destructor marked 'final' cannot be inherited from [clang-diagnostic-final-dtor-non-final-class]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:175:23: warning: comparison of integers of different signs: 'int' and 'unsigned long' [clang-diagnostic-sign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:261:8: warning: Value stored to 'prop' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:261:8: warning: unused variable 'prop' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:263:9: warning: Value stored to 'vdriftTB' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:263:9: warning: unused variable 'vdriftTB' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:264:9: warning: Value stored to 'itsBias' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:264:9: warning: unused variable 'itsBias' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:355:62: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:419:29: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:441:47: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:683:20: warning: variable 'svID' is uninitialized when used here [clang-diagnostic-uninitialized]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:926:66: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1005:3: warning: Value stored to 'refReached' is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1273:70: warning: unused variable 'ninteg' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1347:9: warning: unused variable 'ilrc' [clang-diagnostic-unused-variable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx`
@@ -4806,7 +4803,7 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:65:30: warni
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:698:29: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:688:29: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h`
@@ -7008,10 +7005,10 @@ Detectors/MUON/MCH/Mapping/Impl4/src/PadGroupType.cxx:62:27: warning: comparison
 
 ```text
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:208:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
+Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:192:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:216:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:224:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:232:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
-Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:192:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.inl:200:10: warning: Called C++ object pointer is null [clang-analyzer-core.CallAndMessage]
 ```
 
@@ -10905,8 +10902,8 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:483:10: warning: unuse
 ```text
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:71:9: warning: unused variable 'thicknessVD' [clang-diagnostic-unused-variable]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:83:9: warning: unused variable 'dOptTRK' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:402:20: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:402:29: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:395:20: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:395:29: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
@@ -11006,12 +11003,6 @@ Detectors/Upgrades/ITS3/macros/test/CheckClusterSize.C:262:9: warning: Value sto
 ```text
 Detectors/Upgrades/ITS3/macros/test/CheckClustersITS3.C:25:9: warning: 'ENABLE_UPGRADES' macro redefined [clang-diagnostic-macro-redefined]
 Detectors/Upgrades/ITS3/macros/test/CheckClustersITS3.C:33:10: error: 'ITSMFTSimulation/Hit.h' file not found [clang-diagnostic-error]
-```
-
-#### `Detectors/Upgrades/ITS3/macros/test/CheckDCA.C`
-
-```text
-Detectors/Upgrades/ITS3/macros/test/CheckDCA.C:44:10: error: 'Steer/MCKinematicsReader.h' file not found [clang-diagnostic-error]
 ```
 
 #### `Detectors/Upgrades/ITS3/macros/test/CheckDigitsDensity.C`
@@ -11142,6 +11133,40 @@ Detectors/Upgrades/ITS3/simulation/src/ChipDigitsContainer.cxx:29:19: warning: u
 ```text
 Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:350:20: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
 Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:350:29: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+```
+
+#### `Detectors/Upgrades/ITS3/study/macros/PlotDCA.C`
+
+```text
+Detectors/Upgrades/ITS3/study/macros/PlotDCA.C:123:10: warning: unused variable 'phiReco' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ITS3/study/macros/PlotDCA.C:144:28: error: capturing a structured binding is not yet supported in OpenMP [clang-diagnostic-error]
+```
+
+#### `Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx`
+
+```text
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:62:45: warning: field 'mTracksSrc' will be initialized after field 'mUseMC' [clang-diagnostic-reorder-ctor]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:63:24: warning: class with destructor marked 'final' cannot be inherited from [clang-diagnostic-final-dtor-non-final-class]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:165:10: warning: Value stored to 'grp' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:165:10: warning: unused variable 'grp' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:215:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:292:12: warning: unused variable 'pvl' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:329:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:359:46: warning: Value stored to 'rof' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:359:46: warning: unused variable 'rof' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:362:14: warning: Value stored to 'propagator' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:362:14: warning: unused variable 'propagator' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:385:9: warning: variable 'chi2' set but not used [clang-diagnostic-unused-but-set-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:416:23: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:561:27: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:719:28: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:737:35: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+```
+
+#### `Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx`
+
+```text
+Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:72:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/TrackerSpec.cxx`
@@ -11716,9 +11741,9 @@ EventVisualisation/Base/include/EventVisualisationBase/DataReader.h:19:10: error
 #### `EventVisualisation/Base/src/DirectoryLoader.cxx`
 
 ```text
-EventVisualisation/Base/src/DirectoryLoader.cxx:80:25: warning: comparison of integers of different signs: 'unsigned long' and 'long' [clang-diagnostic-sign-compare]
-EventVisualisation/Base/src/DirectoryLoader.cxx:118:21: warning: comparison of integers of different signs: 'std::size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
-EventVisualisation/Base/src/DirectoryLoader.cxx:122:21: warning: comparison of integers of different signs: 'int' and 'const unsigned long' [clang-diagnostic-sign-compare]
+EventVisualisation/Base/src/DirectoryLoader.cxx:86:25: warning: comparison of integers of different signs: 'unsigned long' and 'long' [clang-diagnostic-sign-compare]
+EventVisualisation/Base/src/DirectoryLoader.cxx:129:21: warning: comparison of integers of different signs: 'std::size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+EventVisualisation/Base/src/DirectoryLoader.cxx:133:21: warning: comparison of integers of different signs: 'int' and 'const unsigned long' [clang-diagnostic-sign-compare]
 ```
 
 #### `EventVisualisation/DataConverter/src/Location.cxx`
@@ -11738,7 +11763,7 @@ EventVisualisation/DataConverter/src/VisualisationEventOpenGLSerializer.cxx:353:
 
 ```text
 EventVisualisation/DataConverter/src/VisualisationEventROOTSerializer.cxx:31:15: warning: unused variable 'ROOT_FILE_VERSION' [clang-diagnostic-unused-const-variable]
-EventVisualisation/DataConverter/src/VisualisationEventROOTSerializer.cxx:319:28: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+EventVisualisation/DataConverter/src/VisualisationEventROOTSerializer.cxx:323:28: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
 ```
 
 #### `EventVisualisation/DataConverter/src/VisualisationEventSerializer.cxx`
@@ -12067,6 +12092,12 @@ Framework/Core/include/Framework/VariantPropertyTreeHelpers.h:100:8: warning: va
 Framework/Core/include/Framework/VariantPropertyTreeHelpers.h:106:10: warning: variable 'icol' set but not used [clang-diagnostic-unused-but-set-variable]
 ```
 
+#### `Framework/Core/src/ArrowSupport.cxx`
+
+```text
+Framework/Core/src/ArrowSupport.cxx:280:32: warning: variable 'totalTimeframesExpired' set but not used [clang-diagnostic-unused-but-set-variable]
+```
+
 #### `Framework/Core/src/Base64.cxx`
 
 ```text
@@ -12099,7 +12130,7 @@ Framework/Core/src/CommandInfo.cxx:28:26: warning: comparison of integers of dif
 #### `Framework/Core/src/CommonDataProcessors.cxx`
 
 ```text
-Framework/Core/src/CommonDataProcessors.cxx:158:17: warning: variable 'lastTimeslice' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/CommonDataProcessors.cxx:159:17: warning: variable 'lastTimeslice' set but not used [clang-diagnostic-unused-but-set-variable]
 ```
 
 #### `Framework/Core/src/CommonServices.cxx`
@@ -12116,7 +12147,7 @@ Framework/Core/src/CommonServices.cxx:699:48: warning: comparison of integers of
 Framework/Core/src/CommonServices.cxx:703:48: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int64_t' (aka 'long') [clang-diagnostic-sign-compare]
 Framework/Core/src/CommonServices.cxx:709:19: warning: unused variable 'state' [clang-diagnostic-unused-variable]
 Framework/Core/src/CommonServices.cxx:766:9: warning: unused variable 'spec' [clang-diagnostic-unused-variable]
-Framework/Core/src/CommonServices.cxx:1222:19: warning: variable 'ci' is used uninitialized whenever lambda expression is called [clang-diagnostic-sometimes-uninitialized]
+Framework/Core/src/CommonServices.cxx:1238:19: warning: variable 'ci' is used uninitialized whenever lambda expression is called [clang-diagnostic-sometimes-uninitialized]
 ```
 
 #### `Framework/Core/src/CompletionPolicyHelpers.cxx`
@@ -12195,16 +12226,16 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:445:10: warning: moving a temp
 
 ```text
 Framework/Core/src/DataProcessingDevice.cxx:110:15: warning: unused variable 'DEFAULT_MAX_CHANNEL_AHEAD' [clang-diagnostic-unused-const-variable]
-Framework/Core/src/DataProcessingDevice.cxx:632:39: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int64_t' (aka 'long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:636:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:723:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:755:72: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Framework/Core/src/DataProcessingDevice.cxx:1658:29: warning: result of comparison of unsigned expression >= 0 is always true [clang-diagnostic-tautological-unsigned-zero-compare]
-Framework/Core/src/DataProcessingDevice.cxx:1830:31: warning: unused variable 'cid' [clang-diagnostic-unused-variable]
-Framework/Core/src/DataProcessingDevice.cxx:1939:10: warning: variable 'hasData' set but not used [clang-diagnostic-unused-but-set-variable]
-Framework/Core/src/DataProcessingDevice.cxx:2281:21: warning: variable 'pi' is uninitialized when used within its own initialization [clang-diagnostic-uninitialized]
-Framework/Core/src/DataProcessingDevice.cxx:2281:24: warning: The left operand of '+' is a garbage value [clang-analyzer-core.UndefinedBinaryOperatorResult]
-Framework/Core/src/DataProcessingDevice.cxx:2319:16: warning: variable 'count' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/DataProcessingDevice.cxx:634:39: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int64_t' (aka 'long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:638:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:725:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:757:72: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/DataProcessingDevice.cxx:1660:29: warning: result of comparison of unsigned expression >= 0 is always true [clang-diagnostic-tautological-unsigned-zero-compare]
+Framework/Core/src/DataProcessingDevice.cxx:1832:31: warning: unused variable 'cid' [clang-diagnostic-unused-variable]
+Framework/Core/src/DataProcessingDevice.cxx:1941:10: warning: variable 'hasData' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/DataProcessingDevice.cxx:2283:21: warning: variable 'pi' is uninitialized when used within its own initialization [clang-diagnostic-uninitialized]
+Framework/Core/src/DataProcessingDevice.cxx:2283:24: warning: The left operand of '+' is a garbage value [clang-analyzer-core.UndefinedBinaryOperatorResult]
+Framework/Core/src/DataProcessingDevice.cxx:2321:16: warning: variable 'count' set but not used [clang-diagnostic-unused-but-set-variable]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
@@ -12226,11 +12257,11 @@ Framework/Core/src/DataProcessingStates.cxx:170:71: warning: comparison of integ
 
 ```text
 Framework/Core/src/DataProcessingStats.cxx:25:5: warning: initializer order does not match the declaration order [clang-diagnostic-reorder-ctor]
-Framework/Core/src/DataProcessingStats.cxx:51:11: warning: comparison of integers of different signs: '__int_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingStats.cxx:66:18: warning: comparison of integers of different signs: '__int_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingStats.cxx:70:7: warning: Value stored to 'idx' is never read [clang-analyzer-deadcode.DeadStores]
-Framework/Core/src/DataProcessingStats.cxx:209:69: warning: comparison of integers of different signs: 'long' and 'uint64_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingStats.cxx:257:21: warning: comparison of integers of different signs: 'const int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingStats.cxx:61:11: warning: comparison of integers of different signs: '__int_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingStats.cxx:76:18: warning: comparison of integers of different signs: '__int_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingStats.cxx:80:7: warning: Value stored to 'idx' is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DataProcessingStats.cxx:219:69: warning: comparison of integers of different signs: 'long' and 'uint64_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingStats.cxx:267:21: warning: comparison of integers of different signs: 'const int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 ```
 
 #### `Framework/Core/src/DataProcessor.cxx`
@@ -12488,10 +12519,10 @@ Framework/Core/src/WorkflowHelpers.cxx:156:68: warning: The parameter must not b
 Framework/Core/src/WorkflowHelpers.cxx:189:3: warning: missing field 'algorithm' initializer [clang-diagnostic-missing-field-initializers]
 Framework/Core/src/WorkflowHelpers.cxx:251:8: warning: variable 'internalRateLimiting' set but not used [clang-diagnostic-unused-but-set-variable]
 Framework/Core/src/WorkflowHelpers.cxx:260:5: warning: Value stored to 'internalRateLimiting' is never read [clang-analyzer-deadcode.DeadStores]
-Framework/Core/src/WorkflowHelpers.cxx:894:126: warning: missing field 'kind' initializer [clang-diagnostic-missing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:918:93: warning: missing field 'isForward' initializer [clang-diagnostic-missing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:937:93: warning: missing field 'isForward' initializer [clang-diagnostic-missing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:1164:110: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/WorkflowHelpers.cxx:895:126: warning: missing field 'kind' initializer [clang-diagnostic-missing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:919:93: warning: missing field 'isForward' initializer [clang-diagnostic-missing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:938:93: warning: missing field 'isForward' initializer [clang-diagnostic-missing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:1165:110: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
 ```
 
 #### `Framework/Core/src/WorkflowSerializationHelpers.cxx`
@@ -12965,6 +12996,13 @@ Framework/Core/test/test_Mermaid.cxx:73:43: warning: missing field 'algorithm' i
 Framework/Core/test/test_Mermaid.cxx:77:43: warning: missing field 'algorithm' initializer [clang-diagnostic-missing-field-initializers]
 ```
 
+#### `Framework/Core/test/test_MessageSet.cxx`
+
+```text
+Framework/Core/test/test_MessageSet.cxx:107:16: warning: Moved-from object 'msg' is moved [clang-analyzer-cplusplus.Move]
+Framework/Core/test/test_MessageSet.cxx:107:32: warning: Moved-from object 'msg2' is moved [clang-analyzer-cplusplus.Move]
+```
+
 #### `Framework/Core/test/test_OverrideLabels.cxx`
 
 ```text
@@ -13173,7 +13211,8 @@ Framework/Foundation/include/Framework/VariantHelpers.h:14:10: error: 'Framework
 #### `Framework/Foundation/src/RuntimeError.cxx`
 
 ```text
-Framework/Foundation/src/RuntimeError.cxx:66:11: warning: comparison of integers of different signs: 'int' and 'const unsigned int' [clang-diagnostic-sign-compare]
+Framework/Foundation/src/RuntimeError.cxx:69:11: warning: comparison of integers of different signs: 'int' and 'const unsigned int' [clang-diagnostic-sign-compare]
+Framework/Foundation/src/RuntimeError.cxx:90:11: warning: comparison of integers of different signs: 'int' and 'const unsigned int' [clang-diagnostic-sign-compare]
 ```
 
 #### `Framework/Foundation/src/o2Log.cxx`
@@ -13540,19 +13579,6 @@ GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1373:129: warning: missing fie
 GPU/GPUTracking/Base/GPUReconstructionDeviceBase.cxx:85:3: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionIO.h`
-
-```text
-GPU/GPUTracking/Base/GPUReconstructionIO.h:44:9: error: use of undeclared identifier 'GPUError' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:72:5: error: use of undeclared identifier 'GPUInfo' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:106:5: error: use of undeclared identifier 'GPUInfo' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:136:5: error: use of undeclared identifier 'GPUError' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:146:5: error: use of undeclared identifier 'GPUInfo' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:178:5: error: use of undeclared identifier 'GPUError' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:185:5: error: use of undeclared identifier 'GPUInfo' [clang-diagnostic-error]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:206:5: error: use of undeclared identifier 'GPUInfo' [clang-diagnostic-error]
-```
-
 #### `GPU/GPUTracking/Base/GPUReconstructionIncludesDeviceAll.template.h`
 
 ```text
@@ -13795,8 +13821,8 @@ GPU/GPUTracking/HLTHeaders/AliHLTTPCRawCluster.h:90:3: error: unknown type name 
 #### `GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx`
 
 ```text
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:119:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:128:40: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'unsigned long' [clang-diagnostic-sign-compare]
+GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:120:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:129:40: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'unsigned long' [clang-diagnostic-sign-compare]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMBorderTrack.h`
@@ -14895,8 +14921,8 @@ Steer/src/CollisionContextTool.cxx:389:23: warning: comparison of integers of di
 Steer/src/CollisionContextTool.cxx:477:33: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Steer/src/CollisionContextTool.cxx:512:17: warning: unused variable 'index' [clang-diagnostic-unused-variable]
 Steer/src/CollisionContextTool.cxx:550:21: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/src/CollisionContextTool.cxx:674:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/src/CollisionContextTool.cxx:682:47: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/src/CollisionContextTool.cxx:684:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/src/CollisionContextTool.cxx:692:47: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 ```
 
 #### `Steer/src/HitProcessingManager.cxx`
@@ -15541,27 +15567,20 @@ run/../macro/build_geometry.C:17:10: error: 'DetectorsPassive/Cave.h' file not f
 #### `run/O2HitMerger.h`
 
 ```text
-run/O2HitMerger.h:373:18: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-run/O2HitMerger.h:437:27: warning: unused variable 'mcTracksPerSubEvent' [clang-diagnostic-unused-variable]
-run/O2HitMerger.h:557:33: warning: comparison of integers of different signs: 'int' and 'const size_type' (aka 'const unsigned long') [clang-diagnostic-sign-compare]
-run/O2HitMerger.h:783:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-run/O2HitMerger.h:814:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-run/O2HitMerger.h:917:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:921:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:925:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:929:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:933:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:937:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:941:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:945:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:949:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:953:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:957:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:961:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:965:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:969:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:973:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:977:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:406:18: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+run/O2HitMerger.h:466:27: warning: unused variable 'mcTracksPerSubEvent' [clang-diagnostic-unused-variable]
+run/O2HitMerger.h:586:33: warning: comparison of integers of different signs: 'int' and 'const size_type' (aka 'const unsigned long') [clang-diagnostic-sign-compare]
+run/O2HitMerger.h:812:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+run/O2HitMerger.h:843:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+run/O2HitMerger.h:946:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:950:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:954:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:958:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:962:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:966:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:970:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:974:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:978:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 run/O2HitMerger.h:982:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 run/O2HitMerger.h:986:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 run/O2HitMerger.h:990:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
@@ -15569,8 +15588,15 @@ run/O2HitMerger.h:994:31: warning: moving a temporary object prevents copy elisi
 run/O2HitMerger.h:998:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 run/O2HitMerger.h:1002:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 run/O2HitMerger.h:1006:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:1010:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2HitMerger.h:1014:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1011:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1015:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1019:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1023:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1027:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1031:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1035:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1039:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2HitMerger.h:1043:31: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 ```
 
 #### `run/O2PrimaryServerDevice.h`
@@ -15583,9 +15609,9 @@ run/O2PrimaryServerDevice.h:64:25: warning: Null pointer passed to 1st parameter
 #### `run/O2SimDevice.h`
 
 ```text
-run/O2SimDevice.h:142:14: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-run/O2SimDevice.h:271:77: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
-run/O2SimDevice.h:283:62: warning: comparison of integers of different signs: 'int' and 'uint32_t' (aka 'unsigned int') [clang-diagnostic-sign-compare]
+run/O2SimDevice.h:139:14: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+run/O2SimDevice.h:268:77: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+run/O2SimDevice.h:280:62: warning: comparison of integers of different signs: 'int' and 'uint32_t' (aka 'unsigned int') [clang-diagnostic-sign-compare]
 ```
 
 #### `run/SimPublishChannelHelper.h`

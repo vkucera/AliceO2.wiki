@@ -2,37 +2,57 @@
 
 ## Summary
 
+### Per category
+
 | category | issues |
 |---|---|
-| `-Waddress` |                     1 |
-| `-Warray-bounds=` |               2 |
-| `-Wcatch-value=` |                22 |
-| `-Wchar-subscripts` |             1 |
-| `-Wcomment` |                     10 |
-| `-Wdelete-non-virtual-dtor` |     3 |
-| `-Wdeprecated-copy` |             6 |
-| `-Wformat-overflow=` |            1 |
-| `-Wignored-qualifiers` |          84 |
-| `-Wimplicit-fallthrough=` |       11 |
-| `-Wint-in-bool-context` |         4 |
-| `-Wmaybe-uninitialized` |         96 |
-| `-Wmissing-field-initializers` |  671 |
-| `-Wnonnull` |                     1 |
-| `-Woverloaded-virtual=` |         1 |
-| `-Wparentheses` |                 15 |
-| `-Wpessimizing-move` |            131 |
-| `-Wredundant-move` |              2 |
-| `-Wreorder` |                     1132 |
-| `-Wsequence-point` |              5 |
-| `-Wsign-compare` |                1517 |
-| `-Wsizeof-pointer-div` |          1 |
-| `-Wstrict-aliasing` |             9 |
-| `-Wstringop-truncation` |         8 |
-| `-Wtype-limits` |                 30 |
-| `-Wuninitialized` |               2 |
-| `-Wunused-but-set-variable` |     130 |
-| `-Wunused-variable` |             1477 |
-| total |                           5373 |
+| `-Waddress`                    | 1 |
+| `-Warray-bounds=`              | 2 |
+| `-Wcatch-value=`               | 22 |
+| `-Wchar-subscripts`            | 1 |
+| `-Wcomment`                    | 10 |
+| `-Wdelete-non-virtual-dtor`    | 3 |
+| `-Wdeprecated-copy`            | 6 |
+| `-Wformat-overflow=`           | 1 |
+| `-Wignored-qualifiers`         | 84 |
+| `-Wimplicit-fallthrough=`      | 11 |
+| `-Wint-in-bool-context`        | 4 |
+| `-Wmaybe-uninitialized`        | 97 |
+| `-Wmissing-field-initializers` | 671 |
+| `-Wnonnull`                    | 1 |
+| `-Woverloaded-virtual=`        | 1 |
+| `-Wparentheses`                | 15 |
+| `-Wpessimizing-move`           | 134 |
+| `-Wredundant-move`             | 2 |
+| `-Wreorder`                    | 1135 |
+| `-Wsequence-point`             | 5 |
+| `-Wsign-compare`               | 1522 |
+| `-Wsizeof-pointer-div`         | 1 |
+| `-Wstrict-aliasing`            | 9 |
+| `-Wstringop-truncation`        | 8 |
+| `-Wtype-limits`                | 30 |
+| `-Wuninitialized`              | 2 |
+| `-Wunused-but-set-variable`    | 130 |
+| `-Wunused-variable`            | 1481 |
+| total                          | 5389 |
+
+### Per directory, per line
+
+| directory | issues | issues per 1000 lines |
+|---|---|---|
+| `Algorithm`          | 1 | 0.398 |
+| `CCDB`               | 22 | 3.79 |
+| `Common`             | 62 | 2.8 |
+| `DataFormats`        | 215 | 4.28 |
+| `Detectors`          | 3776 | 6.56 |
+| `EventVisualisation` | 27 | 3.6 |
+| `Framework`          | 1072 | 10.4 |
+| `GPU`                | 59 | 0.701 |
+| `Generators`         | 23 | 3.32 |
+| `Steer`              | 63 | 8.44 |
+| `Utilities`          | 49 | 2.18 |
+| `run`                | 20 | 5.35 |
+| total                | 5389 | 6.02 |
 
 ## Issues
 
@@ -154,14 +174,14 @@ Common/MathUtils/include/MathUtils/fit.h:726:13: warning: unused variable 'mid' 
 ```text
 Common/SimConfig/src/SimConfig.cxx:92:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::__cxx11::basic_string<char> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Common/SimConfig/src/SimConfig.cxx:108:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::__cxx11::basic_string<char> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Common/SimConfig/src/SimConfig.cxx:482:34: warning: comparison of integer expressions of different signedness: 'int' and 'std::unordered_map<int, int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Common/SimConfig/src/SimConfig.cxx:486:34: warning: comparison of integer expressions of different signedness: 'int' and 'std::unordered_map<int, int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Common/Utils/include/CommonUtils/BoostHistogramUtils.h`
 
 ```text
-Common/Utils/include/CommonUtils/BoostHistogramUtils.h:338:10: warning: variable 'chi2' set but not used [-Wunused-but-set-variable]
 Common/Utils/include/CommonUtils/BoostHistogramUtils.h:601:21: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+Common/Utils/include/CommonUtils/BoostHistogramUtils.h:338:10: warning: variable 'chi2' set but not used [-Wunused-but-set-variable]
 ```
 
 #### `Common/Utils/include/CommonUtils/CompStream.h`
@@ -271,11 +291,11 @@ DataFormats/Detectors/CTP/src/Scalers.cxx:898:25: warning: comparison of integer
 #### `DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h`
 
 ```text
-DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:671:15: warning: unused variable 'meta' [-Wunused-variable]
+DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:674:15: warning: unused variable 'meta' [-Wunused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:296:12: warning: unused variable 'sz' [-Wunused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:237:12: warning: unused variable 'sz' [-Wunused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:273:12: warning: unused variable 'sz' [-Wunused-variable]
-DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1474:14: warning: unused variable 'alphabetRangeBits' [-Wunused-variable]
+DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1477:14: warning: unused variable 'alphabetRangeBits' [-Wunused-variable]
 DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:255:12: warning: unused variable 'sz' [-Wunused-variable]
 ```
 
@@ -770,8 +790,8 @@ DataFormats/simulation/src/DigitizationContext.cxx:417:16: warning: comparison o
 DataFormats/simulation/src/DigitizationContext.cxx:441:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<int, int> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 DataFormats/simulation/src/DigitizationContext.cxx:512:43: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::tuple<int, int, int> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 DataFormats/simulation/src/DigitizationContext.cxx:603:37: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<o2::steer::EventPart> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-DataFormats/simulation/src/DigitizationContext.cxx:714:37: warning: comparison of integer expressions of different signedness: 'std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-DataFormats/simulation/src/DigitizationContext.cxx:743:17: warning: catching polymorphic type 'class std::exception' by value [-Wcatch-value=]
+DataFormats/simulation/src/DigitizationContext.cxx:715:37: warning: comparison of integer expressions of different signedness: 'std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+DataFormats/simulation/src/DigitizationContext.cxx:744:17: warning: catching polymorphic type 'class std::exception' by value [-Wcatch-value=]
 ```
 
 #### `DataFormats/simulation/src/InteractionSampler.cxx`
@@ -957,21 +977,21 @@ Detectors/Base/include/DetectorsBase/CTFCoderBase.h:62:3: warning:   when initia
 ```text
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::fdd::Hit>, std::default_delete<std::vector<o2::fdd::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fdd::Hit>, std::default_delete<std::vector<o2::fdd::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::fdd::Hit>, std::default_delete<std::vector<o2::fdd::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fdd::Hit>, std::default_delete<std::vector<o2::fdd::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:441:34: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::focal::Hit>, std::default_delete<std::vector<o2::focal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > >, std::allocator<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > >, std::allocator<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
@@ -2698,18 +2718,20 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:205:29: warning: co
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:136:20: warning: 'o2::trackstudy::TrackMCStudy::mTracksSrc' will be initialized after [-Wreorder]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:125:8: warning:   'bool o2::trackstudy::TrackMCStudy::mCheckSV' [-Wreorder]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:86:3: warning:   when initialized here [-Wreorder]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:168:23: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:348:62: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:412:29: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::MCTrackT<float> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:434:47: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::trackstudy::MCVertex>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:254:8: warning: unused variable 'prop' [-Wunused-variable]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:256:9: warning: unused variable 'vdriftTB' [-Wunused-variable]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:257:9: warning: unused variable 'itsBias' [-Wunused-variable]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:915:66: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1257:70: warning: unused variable 'ninteg' [-Wunused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:143:20: warning: 'o2::trackstudy::TrackMCStudy::mTracksSrc' will be initialized after [-Wreorder]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:132:8: warning:   'bool o2::trackstudy::TrackMCStudy::mCheckSV' [-Wreorder]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:89:3: warning:   when initialized here [-Wreorder]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:175:23: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:355:62: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:419:29: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::MCTrackT<float> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:441:47: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::trackstudy::MCVertex>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:261:8: warning: unused variable 'prop' [-Wunused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:263:9: warning: unused variable 'vdriftTB' [-Wunused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:264:9: warning: unused variable 'itsBias' [-Wunused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:926:66: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1273:70: warning: unused variable 'ninteg' [-Wunused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1347:9: warning: unused variable 'ilrc' [-Wunused-variable]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:683:25: warning: 'svID' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx`
@@ -3289,7 +3311,7 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:65:30: warni
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:698:29: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<int, std::pmr::polymorphic_allocator<int> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:688:29: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<int, std::pmr::polymorphic_allocator<int> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx`
@@ -5062,8 +5084,8 @@ Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoder.h:96:7: warning:   'int 
 #### `Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h`
 
 ```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h:27:22: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<o2::mch::raw::ElinkEncoder<o2::mch::raw::BareFormat, o2::mch::raw::SampleMode, 0>, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h:27:22: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<o2::mch::raw::ElinkEncoder<o2::mch::raw::BareFormat, o2::mch::raw::ChargeSumMode, 0>, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h:27:22: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<o2::mch::raw::ElinkEncoder<o2::mch::raw::BareFormat, o2::mch::raw::SampleMode, 0>, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/MUON/MCH/Raw/Encoder/Payload/BitSet.cxx`
@@ -8167,6 +8189,29 @@ Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:375:5: warning: 'row' may b
 Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:375:24: warning: 'col' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
+#### `Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx`
+
+```text
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:133:20: warning: 'o2::its3::study::TrackingStudySpec::mTracksSrc' will be initialized after [-Wreorder]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:132:8: warning:   'bool o2::its3::study::TrackingStudySpec::mUseMC' [-Wreorder]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:61:3: warning:   when initialized here [-Wreorder]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:165:10: warning: unused variable 'grp' [-Wunused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:215:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:329:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:359:46: warning: unused variable 'rof' [-Wunused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:362:14: warning: unused variable 'propagator' [-Wunused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:416:23: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:561:27: warning: comparison of integer expressions of different signedness: 'std::vector<o2::dataformats::GlobalTrackID>::size_type' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:719:28: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::MCTrackT<float> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:737:35: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::itsmft::CompClusterExt, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+```
+
+#### `Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx`
+
+```text
+Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:72:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+```
+
 #### `Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/TrackerSpec.h`
 
 ```text
@@ -8255,9 +8300,9 @@ Detectors/Vertexing/src/PVertexerHelpers.cxx:26:24: warning: unused variable 'rm
 #### `Detectors/Vertexing/src/SVertexer.cxx`
 
 ```text
-Detectors/Vertexing/src/SVertexer.cxx:718:102: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
-Detectors/Vertexing/src/SVertexer.cxx:864:7: warning: unused variable 'nCascIni' [-Wunused-variable]
-Detectors/Vertexing/src/SVertexer.cxx:1079:93: warning: unused variable 'dzc' [-Wunused-variable]
+Detectors/Vertexing/src/SVertexer.cxx:720:102: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+Detectors/Vertexing/src/SVertexer.cxx:866:7: warning: unused variable 'nCascIni' [-Wunused-variable]
+Detectors/Vertexing/src/SVertexer.cxx:1081:93: warning: unused variable 'dzc' [-Wunused-variable]
 ```
 
 #### `Detectors/Vertexing/src/VertexTrackMatcher.cxx`
@@ -8597,9 +8642,9 @@ Detectors/ZDC/workflow/src/zdc-reco-workflow.cxx:78:19: warning: moving a local 
 #### `EventVisualisation/Base/src/DirectoryLoader.cxx`
 
 ```text
-EventVisualisation/Base/src/DirectoryLoader.cxx:80:25: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'long int' [-Wsign-compare]
-EventVisualisation/Base/src/DirectoryLoader.cxx:118:21: warning: comparison of integer expressions of different signedness: 'std::size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-EventVisualisation/Base/src/DirectoryLoader.cxx:122:21: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
+EventVisualisation/Base/src/DirectoryLoader.cxx:86:25: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'long int' [-Wsign-compare]
+EventVisualisation/Base/src/DirectoryLoader.cxx:129:21: warning: comparison of integer expressions of different signedness: 'std::size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+EventVisualisation/Base/src/DirectoryLoader.cxx:133:21: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
 ```
 
 #### `EventVisualisation/DataConverter/src/Location.cxx`
@@ -8617,7 +8662,7 @@ EventVisualisation/DataConverter/src/VisualisationEventOpenGLSerializer.cxx:353:
 #### `EventVisualisation/DataConverter/src/VisualisationEventROOTSerializer.cxx`
 
 ```text
-EventVisualisation/DataConverter/src/VisualisationEventROOTSerializer.cxx:319:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+EventVisualisation/DataConverter/src/VisualisationEventROOTSerializer.cxx:323:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
 ```
 
 #### `EventVisualisation/DataConverter/src/VisualisationEventSerializer.cxx`
@@ -8810,18 +8855,6 @@ Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::ao
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, test2::Blob>::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::aod::test::Rsq, o2::aod::test::Sin> >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::aod::test::Rsq, o2::aod::test::Sin> >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<91033682>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> > >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<91033682>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> > >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3863230323>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> > >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3863230323>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> > >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:609:30: warning: 'o2::soa::ColumnIterator<bool, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:606:30: warning:   'o2::soa::unwrap_t<bool>* o2::soa::ColumnIterator<bool, o2::soa::Chunked>::mCurrent' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1401132142>, o2::aod::Hash<1768211460> >::mEnd' will be initialized after [-Wreorder]
@@ -8842,6 +8875,18 @@ Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::ao
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<3244558768>, o2::aod::Hash<4151260458>, o2::aod::Hash<1907309722> >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<3632216305>, o2::aod::Hash<4138557213>, o2::aod::Hash<1907309722> >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<3632216305>, o2::aod::Hash<4138557213>, o2::aod::Hash<1907309722> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::aod::test::Rsq, o2::aod::test::Sin> >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::aod::test::Rsq, o2::aod::test::Sin> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<91033682>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> > >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<91033682>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<2020429902>, o2::aod::Hash<91033682>, o2::aod::Hash<1926198916> > >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3863230323>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> > >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3863230323>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1825469881>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<187607344>, o2::aod::Hash<3863230323>, o2::aod::Hash<2286545062> > >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::aod::test::X>::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::aod::test::X>::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::aod::test::X, o2::aod::test::Y>::mEnd' will be initialized after [-Wreorder]
@@ -8972,18 +9017,6 @@ Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::ao
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4101687421>, o2::aod::Hash<2633723716>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4101687421>, o2::aod::Hash<2633723716>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<226348753>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, o2::aod::test::X, o2::aod::test::Y>::mEnd' will be initialized after [-Wreorder]
@@ -9008,12 +9041,24 @@ Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::ao
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<724064009>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<4158194446>, o2::aod::Hash<2649084067>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<2591332481>, o2::aod::Hash<724064009>, o2::aod::Hash<1926198916> > >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1251614718>, o2::aod::Hash<1248253826>, o2::aod::Hash<1907309722> >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1251614718>, o2::aod::Hash<1248253826>, o2::aod::Hash<1907309722> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1376555155>, o2::aod::Hash<3749642927>, o2::aod::Hash<1376555155>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mOffset' [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3313470560>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<3827758336>, o2::aod::Hash<4186066504>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3988646457>, o2::aod::Hash<3313470560>, o2::aod::Hash<1926198916> > >::mEnd' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3313470560>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<3827758336>, o2::aod::Hash<4186066504>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3988646457>, o2::aod::Hash<3313470560>, o2::aod::Hash<1926198916> > >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1401132142>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<538348319>, o2::aod::Hash<1401132142>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::soa::JoinFull<o2::aod::Hash<1837103245>, o2::soa::JoinFull<o2::aod::Hash<3324719623>, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3243953376>, o2::aod::Hash<3324719623>, o2::aod::Hash<1926198916> > >, o2::soa::JoinFull<o2::aod::Hash<1274903626>, o2::soa::Table<o2::aod::Hash<184273500>, o2::aod::Hash<1996537442>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<518516411>, o2::aod::Hash<1274903626>, o2::aod::Hash<1926198916> > > >, o2::soa::JoinFull<o2::aod::Hash<2292716069>, o2::soa::Table<o2::aod::Hash<987001162>, o2::aod::Hash<2051686589>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3429737694>, o2::aod::Hash<2292716069>, o2::aod::Hash<1926198916> > > >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<1837103245>, o2::aod::Hash<519320931>, o2::soa::JoinFull<o2::aod::Hash<1837103245>, o2::soa::JoinFull<o2::aod::Hash<3324719623>, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3243953376>, o2::aod::Hash<3324719623>, o2::aod::Hash<1926198916> > >, o2::soa::JoinFull<o2::aod::Hash<1274903626>, o2::soa::Table<o2::aod::Hash<184273500>, o2::aod::Hash<1996537442>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<518516411>, o2::aod::Hash<1274903626>, o2::aod::Hash<1926198916> > > >, o2::soa::JoinFull<o2::aod::Hash<2292716069>, o2::soa::Table<o2::aod::Hash<987001162>, o2::aod::Hash<2051686589>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3429737694>, o2::aod::Hash<2292716069>, o2::aod::Hash<1926198916> > > >::mOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3313470560>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<3827758336>, o2::aod::Hash<4186066504>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3988646457>, o2::aod::Hash<3313470560>, o2::aod::Hash<1926198916> > >::mEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<519320931>, o2::aod::Hash<3313470560>, o2::aod::Hash<519320931>, o2::soa::Table<o2::aod::Hash<3827758336>, o2::aod::Hash<4186066504>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3988646457>, o2::aod::Hash<3313470560>, o2::aod::Hash<1926198916> > >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<1896032776>, o2::aod::Hash<1046184056>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2195:12: warning:   'uint64_t o2::soa::Table<o2::aod::Hash<1896032776>, o2::aod::Hash<1046184056>, o2::aod::Hash<2286545062> >::mOffset' [-Wreorder]
 Framework/Core/include/Framework/ASoA.h:2198:19: warning: 'o2::soa::Table<o2::aod::Hash<3804514532>, o2::aod::Hash<1162882896>, o2::aod::Hash<2286545062> >::mEnd' will be initialized after [-Wreorder]
@@ -9344,10 +9389,10 @@ Framework/Core/include/Framework/DataProcessingStates.h:183:55: warning:   'std:
 #### `Framework/Core/include/Framework/DataProcessingStats.h`
 
 ```text
-Framework/Core/include/Framework/DataProcessingStats.h:210:56: warning: 'o2::framework::DataProcessingStats::getTimestamp' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStats.h:208:55: warning:   'std::function<void(long int&, long int&)> o2::framework::DataProcessingStats::getRealtimeBase' [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStats.h:208:55: warning: 'o2::framework::DataProcessingStats::getRealtimeBase' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStats.h:80:17: warning:   'o2::framework::DataProcessingStats::DefaultConfig o2::framework::DataProcessingStats::config' [-Wreorder]
+Framework/Core/include/Framework/DataProcessingStats.h:214:56: warning: 'o2::framework::DataProcessingStats::getTimestamp' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/DataProcessingStats.h:212:55: warning:   'std::function<void(long int&, long int&)> o2::framework::DataProcessingStats::getRealtimeBase' [-Wreorder]
+Framework/Core/include/Framework/DataProcessingStats.h:212:55: warning: 'o2::framework::DataProcessingStats::getRealtimeBase' will be initialized after [-Wreorder]
+Framework/Core/include/Framework/DataProcessingStats.h:82:17: warning:   'o2::framework::DataProcessingStats::DefaultConfig o2::framework::DataProcessingStats::config' [-Wreorder]
 ```
 
 #### `Framework/Core/include/Framework/DataRefUtils.h`
@@ -9417,7 +9462,7 @@ Framework/Core/src/CommandInfo.cxx:28:26: warning: comparison of integer express
 #### `Framework/Core/src/CommonDataProcessors.cxx`
 
 ```text
-Framework/Core/src/CommonDataProcessors.cxx:158:17: warning: variable 'lastTimeslice' set but not used [-Wunused-but-set-variable]
+Framework/Core/src/CommonDataProcessors.cxx:159:17: warning: variable 'lastTimeslice' set but not used [-Wunused-but-set-variable]
 ```
 
 #### `Framework/Core/src/CommonServices.cxx`
@@ -9434,7 +9479,7 @@ Framework/Core/src/CommonServices.cxx:699:48: warning: comparison of integer exp
 Framework/Core/src/CommonServices.cxx:703:48: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
 Framework/Core/src/CommonServices.cxx:709:19: warning: unused variable 'state' [-Wunused-variable]
 Framework/Core/src/CommonServices.cxx:766:9: warning: unused variable 'spec' [-Wunused-variable]
-Framework/Core/src/CommonServices.cxx:1222:26: warning: 'ci' may be used uninitialized [-Wmaybe-uninitialized]
+Framework/Core/src/CommonServices.cxx:1238:26: warning: 'ci' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
 #### `Framework/Core/src/CompletionPolicyHelpers.cxx`
@@ -9499,13 +9544,13 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:445:19: warning: moving a temp
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:632:39: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:636:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:723:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:1658:29: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
-Framework/Core/src/DataProcessingDevice.cxx:1939:10: warning: variable 'hasData' set but not used [-Wunused-but-set-variable]
-Framework/Core/src/DataProcessingDevice.cxx:1830:31: warning: variable 'cid' set but not used [-Wunused-but-set-variable]
-Framework/Core/src/DataProcessingDevice.cxx:786:25: warning: 'channelInfo' may be used uninitialized [-Wmaybe-uninitialized]
+Framework/Core/src/DataProcessingDevice.cxx:634:39: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:638:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:725:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:1660:29: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
+Framework/Core/src/DataProcessingDevice.cxx:1941:10: warning: variable 'hasData' set but not used [-Wunused-but-set-variable]
+Framework/Core/src/DataProcessingDevice.cxx:1832:31: warning: variable 'cid' set but not used [-Wunused-but-set-variable]
+Framework/Core/src/DataProcessingDevice.cxx:788:25: warning: 'channelInfo' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
@@ -9527,10 +9572,10 @@ Framework/Core/src/DataProcessingStates.cxx:170:71: warning: comparison of integ
 
 ```text
 Framework/Core/src/DataProcessingStats.cxx:22:1: warning:   when initialized here [-Wreorder]
-Framework/Core/src/DataProcessingStats.cxx:51:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::DataProcessingStats::Command, 64>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingStats.cxx:66:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::DataProcessingStats::Command, 64>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingStats.cxx:209:69: warning: comparison of integer expressions of different signedness: 'long int' and 'uint64_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingStats.cxx:257:21: warning: comparison of integer expressions of different signedness: 'const int' and 'std::array<o2::framework::DataProcessingStats::MetricSpec, 32768>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingStats.cxx:61:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::DataProcessingStats::Command, 64>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingStats.cxx:76:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::DataProcessingStats::Command, 64>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingStats.cxx:219:69: warning: comparison of integer expressions of different signedness: 'long int' and 'uint64_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingStats.cxx:267:21: warning: comparison of integer expressions of different signedness: 'const int' and 'std::array<o2::framework::DataProcessingStats::MetricSpec, 32768>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Framework/Core/src/DataProcessor.cxx`
@@ -9750,11 +9795,11 @@ Framework/Core/src/Variant.cxx:160:45: warning: the address of 'o2::framework::V
 ```text
 Framework/Core/src/WorkflowHelpers.cxx:189:3: warning: missing initializer for member 'o2::framework::DataProcessorSpec::algorithm' [-Wmissing-field-initializers]
 Framework/Core/src/WorkflowHelpers.cxx:251:8: warning: variable 'internalRateLimiting' set but not used [-Wunused-but-set-variable]
-Framework/Core/src/WorkflowHelpers.cxx:894:126: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:918:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::isForward' [-Wmissing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:918:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:937:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::isForward' [-Wmissing-field-initializers]
-Framework/Core/src/WorkflowHelpers.cxx:937:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:895:126: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:919:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::isForward' [-Wmissing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:919:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:938:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::isForward' [-Wmissing-field-initializers]
+Framework/Core/src/WorkflowHelpers.cxx:938:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
 ```
 
 #### `Framework/Core/src/WorkflowSerializationHelpers.cxx`
@@ -10238,7 +10283,8 @@ Framework/Foundation/include/Framework/Signpost.h:442:9: warning: comparison of 
 #### `Framework/Foundation/src/RuntimeError.cxx`
 
 ```text
-Framework/Foundation/src/RuntimeError.cxx:66:11: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
+Framework/Foundation/src/RuntimeError.cxx:69:11: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
+Framework/Foundation/src/RuntimeError.cxx:90:11: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
 ```
 
 #### `Framework/Foundation/src/o2Log.cxx`
@@ -10468,19 +10514,19 @@ GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1167:40: warning: comparison o
 GPU/GPUTracking/DataTypes/CalibdEdxContainer.cxx:222:25: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'uint32_t' {aka 'unsigned int'} [-Wsign-compare]
 ```
 
-#### `GPU/GPUTracking/Interface/GPUO2InterfaceConfigurableParam.cxx`
+#### `GPU/GPUTracking/DataTypes/GPUO2ConfigurableParam.cxx`
 
 ```text
-GPU/GPUTracking/Interface/GPUO2InterfaceConfigurableParam.cxx:76:17: warning: unused variable 'src' [-Wunused-variable]
-GPU/GPUTracking/Interface/GPUO2InterfaceConfigurableParam.cxx:77:11: warning: unused variable 'dst' [-Wunused-variable]
+GPU/GPUTracking/DataTypes/GPUO2ConfigurableParam.cxx:76:17: warning: unused variable 'src' [-Wunused-variable]
+GPU/GPUTracking/DataTypes/GPUO2ConfigurableParam.cxx:77:11: warning: unused variable 'dst' [-Wunused-variable]
 ```
 
 #### `GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx`
 
 ```text
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:73:24: warning: comparison of integer expressions of different signedness: 'std::vector<std::function<void(std::vector<o2::tpc::Digit>&, const void*, unsigned int, unsigned int)> >::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:128:40: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'long unsigned int' [-Wsign-compare]
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:128:83: warning: comparison of integer expressions of different signedness: 'const uint32_t' {aka 'const unsigned int'} and 'int' [-Wsign-compare]
+GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:74:24: warning: comparison of integer expressions of different signedness: 'std::vector<std::function<void(std::vector<o2::tpc::Digit>&, const void*, unsigned int, unsigned int)> >::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:129:40: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'long unsigned int' [-Wsign-compare]
+GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:129:83: warning: comparison of integer expressions of different signedness: 'const uint32_t' {aka 'const unsigned int'} and 'int' [-Wsign-compare]
 ```
 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.cxx`
@@ -10757,8 +10803,8 @@ Steer/src/CollisionContextTool.cxx:389:23: warning: comparison of integer expres
 Steer/src/CollisionContextTool.cxx:477:33: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<o2::InteractionTimeRecord, std::vector<o2::steer::EventPart> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Steer/src/CollisionContextTool.cxx:512:17: warning: unused variable 'index' [-Wunused-variable]
 Steer/src/CollisionContextTool.cxx:550:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::BunchFilling>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Steer/src/CollisionContextTool.cxx:674:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::__cxx11::basic_string<char> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Steer/src/CollisionContextTool.cxx:682:47: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+Steer/src/CollisionContextTool.cxx:684:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::__cxx11::basic_string<char> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Steer/src/CollisionContextTool.cxx:692:47: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
 ```
 
 #### `Steer/src/HitProcessingManager.cxx`
@@ -10957,25 +11003,25 @@ run/../macro/build_geometry.C:98:9: warning: unused variable 'confref' [-Wunused
 #### `run/O2HitMerger.h`
 
 ```text
-run/O2HitMerger.h:201:29: warning: catching polymorphic type 'class std::exception' by value [-Wcatch-value=]
-run/O2HitMerger.h:373:18: warning: comparison of integer expressions of different signedness: 'int' and 'fair::mq::Parts::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-run/O2HitMerger.h:437:27: warning: unused variable 'mcTracksPerSubEvent' [-Wunused-variable]
-run/O2HitMerger.h:783:27: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::unique_ptr<o2::base::Detector> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-run/O2HitMerger.h:814:27: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::unique_ptr<o2::base::Detector> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-run/O2HitMerger.h:557:33: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
+run/O2HitMerger.h:227:29: warning: catching polymorphic type 'class std::exception' by value [-Wcatch-value=]
+run/O2HitMerger.h:406:18: warning: comparison of integer expressions of different signedness: 'int' and 'fair::mq::Parts::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+run/O2HitMerger.h:466:27: warning: unused variable 'mcTracksPerSubEvent' [-Wunused-variable]
+run/O2HitMerger.h:812:27: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::unique_ptr<o2::base::Detector> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+run/O2HitMerger.h:843:27: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::unique_ptr<o2::base::Detector> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+run/O2HitMerger.h:586:33: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
 ```
 
 #### `run/O2PrimaryServerDevice.h`
 
 ```text
-run/O2PrimaryServerDevice.h:671:31: warning: catching polymorphic type 'class std::exception' by value [-Wcatch-value=]
+run/O2PrimaryServerDevice.h:694:31: warning: catching polymorphic type 'class std::exception' by value [-Wcatch-value=]
 ```
 
 #### `run/O2SimDevice.h`
 
 ```text
-run/O2SimDevice.h:271:77: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
-run/O2SimDevice.h:283:62: warning: comparison of integer expressions of different signedness: 'int' and 'uint32_t' {aka 'unsigned int'} [-Wsign-compare]
+run/O2SimDevice.h:268:77: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
+run/O2SimDevice.h:280:62: warning: comparison of integer expressions of different signedness: 'int' and 'uint32_t' {aka 'unsigned int'} [-Wsign-compare]
 ```
 
 #### `run/checkStack.cxx`
