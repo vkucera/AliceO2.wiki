@@ -40,19 +40,19 @@
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| `Algorithm`          | 1 | 0.398 |
-| `CCDB`               | 22 | 3.79 |
-| `Common`             | 62 | 2.8 |
-| `DataFormats`        | 215 | 4.28 |
-| `Detectors`          | 3776 | 6.56 |
-| `EventVisualisation` | 27 | 3.6 |
-| `Framework`          | 1072 | 10.4 |
-| `GPU`                | 59 | 0.701 |
-| `Generators`         | 23 | 3.32 |
-| `Steer`              | 63 | 8.44 |
-| `Utilities`          | 49 | 2.18 |
-| `run`                | 20 | 5.35 |
-| total                | 5389 | 6.02 |
+| [`Algorithm`](#algorithm)                   | 1 | 0.398 |
+| [`CCDB`](#ccdb)                             | 22 | 3.79 |
+| [`Common`](#common)                         | 62 | 2.8 |
+| [`DataFormats`](#dataformats)               | 215 | 4.28 |
+| [`Detectors`](#detectors)                   | 3776 | 6.56 |
+| [`EventVisualisation`](#eventvisualisation) | 27 | 3.6 |
+| [`Framework`](#framework)                   | 1072 | 10.4 |
+| [`GPU`](#gpu)                               | 59 | 0.701 |
+| [`Generators`](#generators)                 | 23 | 3.32 |
+| [`Steer`](#steer)                           | 63 | 8.44 |
+| [`Utilities`](#utilities)                   | 49 | 2.18 |
+| [`run`](#run)                               | 20 | 5.35 |
+| total                                       | 5389 | 6.02 |
 
 ## Issues
 

@@ -38,15 +38,15 @@
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| `Common`             | 5 | 0.226 |
-| `DataFormats`        | 9 | 0.179 |
-| `Detectors`          | 80 | 0.139 |
-| `EventVisualisation` | 4 | 0.534 |
-| `Framework`          | 26 | 0.253 |
-| `GPU`                | 7 | 0.0832 |
-| `Utilities`          | 9 | 0.401 |
-| `macro`              | 1 | 0.244 |
-| total                | 141 | 0.157 |
+| [`Common`](#common)                         | 5 | 0.226 |
+| [`DataFormats`](#dataformats)               | 9 | 0.179 |
+| [`Detectors`](#detectors)                   | 80 | 0.139 |
+| [`EventVisualisation`](#eventvisualisation) | 4 | 0.534 |
+| [`Framework`](#framework)                   | 26 | 0.253 |
+| [`GPU`](#gpu)                               | 7 | 0.0832 |
+| [`Utilities`](#utilities)                   | 9 | 0.401 |
+| [`macro`](#macro)                           | 1 | 0.244 |
+| total                                       | 141 | 0.157 |
 
 ## Issues
 

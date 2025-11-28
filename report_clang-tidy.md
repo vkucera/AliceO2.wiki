@@ -67,21 +67,21 @@
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| `Algorithm`          | 47 | 18.7 |
-| `CCDB`               | 31 | 5.34 |
-| `Common`             | 86 | 3.88 |
-| `DataFormats`        | 262 | 5.21 |
-| `Detectors`          | 5004 | 8.69 |
-| `EventVisualisation` | 36 | 4.81 |
-| `Framework`          | 758 | 7.38 |
-| `GPU`                | 478 | 5.68 |
-| `Generators`         | 85 | 12.3 |
-| `Steer`              | 85 | 11.4 |
-| `Utilities`          | 128 | 5.7 |
-| `cmake`              | 1 | 15.4 |
-| `macro`              | 64 | 15.6 |
-| `run`                | 51 | 13.6 |
-| total                | 7116 | 7.94 |
+| [`Algorithm`](#algorithm)                   | 47 | 18.7 |
+| [`CCDB`](#ccdb)                             | 31 | 5.34 |
+| [`Common`](#common)                         | 86 | 3.88 |
+| [`DataFormats`](#dataformats)               | 262 | 5.21 |
+| [`Detectors`](#detectors)                   | 5004 | 8.69 |
+| [`EventVisualisation`](#eventvisualisation) | 36 | 4.81 |
+| [`Framework`](#framework)                   | 758 | 7.38 |
+| [`GPU`](#gpu)                               | 478 | 5.68 |
+| [`Generators`](#generators)                 | 85 | 12.3 |
+| [`Steer`](#steer)                           | 85 | 11.4 |
+| [`Utilities`](#utilities)                   | 128 | 5.7 |
+| [`cmake`](#cmake)                           | 1 | 15.4 |
+| [`macro`](#macro)                           | 64 | 15.6 |
+| [`run`](#run)                               | 51 | 13.6 |
+| total                                       | 7116 | 7.94 |
 
 ## Issues
 

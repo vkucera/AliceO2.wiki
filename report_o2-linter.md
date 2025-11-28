@@ -22,21 +22,21 @@
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| `Algorithm`          | 27 | 10.8 |
-| `CCDB`               | 97 | 16.7 |
-| `Common`             | 375 | 16.9 |
-| `DataFormats`        | 838 | 16.7 |
-| `Detectors`          | 7589 | 13.2 |
-| `EventVisualisation` | 31 | 4.14 |
-| `Examples`           | 20 | 86.2 |
-| `Framework`          | 1672 | 16.3 |
-| `GPU`                | 1506 | 17.9 |
-| `Generators`         | 66 | 9.51 |
-| `Steer`              | 72 | 9.65 |
-| `Utilities`          | 147 | 6.54 |
-| `macro`              | 13 | 3.18 |
-| `run`                | 24 | 6.42 |
-| total                | 12477 | 13.9 |
+| [`Algorithm`](#algorithm)                   | 27 | 10.8 |
+| [`CCDB`](#ccdb)                             | 97 | 16.7 |
+| [`Common`](#common)                         | 375 | 16.9 |
+| [`DataFormats`](#dataformats)               | 838 | 16.7 |
+| [`Detectors`](#detectors)                   | 7589 | 13.2 |
+| [`EventVisualisation`](#eventvisualisation) | 31 | 4.14 |
+| [`Examples`](#examples)                     | 20 | 86.2 |
+| [`Framework`](#framework)                   | 1672 | 16.3 |
+| [`GPU`](#gpu)                               | 1506 | 17.9 |
+| [`Generators`](#generators)                 | 66 | 9.51 |
+| [`Steer`](#steer)                           | 72 | 9.65 |
+| [`Utilities`](#utilities)                   | 147 | 6.54 |
+| [`macro`](#macro)                           | 13 | 3.18 |
+| [`run`](#run)                               | 24 | 6.42 |
+| total                                       | 12477 | 13.9 |
 
 ## Issues
 
