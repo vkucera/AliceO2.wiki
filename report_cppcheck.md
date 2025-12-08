@@ -39,13 +39,13 @@
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Common`](#common)                         | 5 | 0.226 |
-| [`DataFormats`](#dataformats)               | 9 | 0.179 |
+| [`DataFormats`](#dataformats)               | 9 | 0.177 |
 | [`Detectors`](#detectors)                   | 80 | 0.139 |
 | [`EventVisualisation`](#eventvisualisation) | 4 | 0.534 |
-| [`Framework`](#framework)                   | 26 | 0.253 |
-| [`GPU`](#gpu)                               | 7 | 0.0832 |
+| [`Framework`](#framework)                   | 26 | 0.252 |
+| [`GPU`](#gpu)                               | 7 | 0.0833 |
 | [`Utilities`](#utilities)                   | 9 | 0.401 |
-| [`macro`](#macro)                           | 1 | 0.244 |
+| [`macro`](#macro)                           | 1 | 0.235 |
 | total                                       | 141 | 0.157 |
 
 ## Issues
@@ -369,7 +369,7 @@ Framework/AnalysisSupport/src/RNTuplePlugin.cxx:747:63: error: Out of bounds acc
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
-Framework/Core/include/Framework/ASoA.h:1702:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Core/include/Framework/ASoA.h:1729:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 ```
 
 #### `Framework/Core/src/DPLWebSocket.cxx`
@@ -388,7 +388,7 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:130:13: error: Uninitialized v
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:2283:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:2282:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/WSDriverClient.cxx`
