@@ -1,5 +1,7 @@
 # Report from Cppcheck
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
@@ -42,7 +44,7 @@
 | [`DataFormats`](#dataformats)               | 9 | 0.177 |
 | [`Detectors`](#detectors)                   | 80 | 0.139 |
 | [`EventVisualisation`](#eventvisualisation) | 4 | 0.534 |
-| [`Framework`](#framework)                   | 26 | 0.252 |
+| [`Framework`](#framework)                   | 26 | 0.25 |
 | [`GPU`](#gpu)                               | 7 | 0.0833 |
 | [`Utilities`](#utilities)                   | 9 | 0.401 |
 | [`macro`](#macro)                           | 1 | 0.235 |

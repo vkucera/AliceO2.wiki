@@ -1,5 +1,7 @@
 # Report from cpplint
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
@@ -49,13 +51,13 @@
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 20 | 7.97 |
-| [`CCDB`](#ccdb)                             | 284 | 49 |
+| [`CCDB`](#ccdb)                             | 284 | 48.8 |
 | [`Common`](#common)                         | 378 | 17.1 |
 | [`DataFormats`](#dataformats)               | 1202 | 23.7 |
 | [`Detectors`](#detectors)                   | 18259 | 31.7 |
 | [`EventVisualisation`](#eventvisualisation) | 234 | 31.2 |
 | [`Examples`](#examples)                     | 1 | 4.31 |
-| [`Framework`](#framework)                   | 4314 | 41.8 |
+| [`Framework`](#framework)                   | 4314 | 41.5 |
 | [`GPU`](#gpu)                               | 1523 | 18.1 |
 | [`Generators`](#generators)                 | 234 | 33.7 |
 | [`Steer`](#steer)                           | 128 | 17.1 |

@@ -1,5 +1,7 @@
 # Report from Clang-Tidy
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
@@ -86,13 +88,13 @@
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 218 | 86.9 |
-| [`CCDB`](#ccdb)                             | 538 | 92.7 |
+| [`CCDB`](#ccdb)                             | 538 | 92.4 |
 | [`Common`](#common)                         | 1400 | 63.2 |
-| [`DataFormats`](#dataformats)               | 4530 | 89.3 |
-| [`Detectors`](#detectors)                   | 53261 | 92.5 |
+| [`DataFormats`](#dataformats)               | 4530 | 89.2 |
+| [`Detectors`](#detectors)                   | 53261 | 92.4 |
 | [`EventVisualisation`](#eventvisualisation) | 869 | 116 |
 | [`Examples`](#examples)                     | 26 | 112 |
-| [`Framework`](#framework)                   | 8100 | 78.4 |
+| [`Framework`](#framework)                   | 8100 | 78 |
 | [`GPU`](#gpu)                               | 8160 | 97.1 |
 | [`Generators`](#generators)                 | 710 | 102 |
 | [`Steer`](#steer)                           | 763 | 102 |
@@ -101,7 +103,7 @@
 | [`cmake`](#cmake)                           | 2 | 30.8 |
 | [`macro`](#macro)                           | 295 | 69.4 |
 | [`run`](#run)                               | 376 | 101 |
-| total                                       | 81387 | 90.7 |
+| total                                       | 81387 | 90.6 |
 
 ## Issues
 

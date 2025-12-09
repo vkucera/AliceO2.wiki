@@ -1,5 +1,7 @@
 # Report from O2 linter
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
@@ -29,7 +31,7 @@
 | [`Detectors`](#detectors)                   | 7590 | 13.2 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.14 |
 | [`Examples`](#examples)                     | 20 | 86.2 |
-| [`Framework`](#framework)                   | 1673 | 16.2 |
+| [`Framework`](#framework)                   | 1673 | 16.1 |
 | [`GPU`](#gpu)                               | 1505 | 17.9 |
 | [`Generators`](#generators)                 | 66 | 9.52 |
 | [`Steer`](#steer)                           | 73 | 9.78 |

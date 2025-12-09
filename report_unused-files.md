@@ -1,5 +1,7 @@
 # Report from Unused files
 
+To access the full raw file, add `.md` in the URL.
+
 ## Summary
 
 ### Per category
@@ -16,7 +18,7 @@
 | [`Algorithm`](#algorithm)     | 1 | 0.398 |
 | [`DataFormats`](#dataformats) | 2 | 0.0394 |
 | [`Detectors`](#detectors)     | 79 | 0.137 |
-| [`Framework`](#framework)     | 52 | 0.503 |
+| [`Framework`](#framework)     | 52 | 0.501 |
 | [`GPU`](#gpu)                 | 12 | 0.143 |
 | [`Utilities`](#utilities)     | 3 | 0.134 |
 | [`build`](#build)             | 1 | 62.5 |
