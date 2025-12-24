@@ -8,32 +8,32 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `incomplete-path`      | 1506 |
+| `incomplete-path`      | 1513 |
 | `relative-path`        | 108 |
 | `unused`               | 67 |
-| `wrong-style-external` | 2212 |
-| `wrong-style-local`    | 621 |
-| total                  | 4514 |
+| `wrong-style-external` | 2214 |
+| `wrong-style-local`    | 620 |
+| total                  | 4522 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 20 | 7.97 |
-| [`CCDB`](#ccdb)                             | 19 | 3.26 |
-| [`Common`](#common)                         | 127 | 5.73 |
-| [`DataFormats`](#dataformats)               | 291 | 5.73 |
-| [`Detectors`](#detectors)                   | 2142 | 3.71 |
+| [`CCDB`](#ccdb)                             | 19 | 3.27 |
+| [`Common`](#common)                         | 127 | 5.66 |
+| [`DataFormats`](#dataformats)               | 293 | 5.75 |
+| [`Detectors`](#detectors)                   | 2139 | 3.71 |
 | [`EventVisualisation`](#eventvisualisation) | 44 | 5.87 |
 | [`Examples`](#examples)                     | 9 | 38.8 |
 | [`Framework`](#framework)                   | 237 | 2.28 |
-| [`GPU`](#gpu)                               | 1239 | 14.7 |
+| [`GPU`](#gpu)                               | 1248 | 14.8 |
 | [`Generators`](#generators)                 | 110 | 15.9 |
-| [`Steer`](#steer)                           | 98 | 13.1 |
+| [`Steer`](#steer)                           | 98 | 13 |
 | [`Utilities`](#utilities)                   | 60 | 2.67 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`run`](#run)                               | 117 | 31.3 |
-| total                                       | 4514 | 5.02 |
+| total                                       | 4522 | 5.03 |
 
 ## Issues
 
@@ -1347,7 +1347,7 @@ DataFormats/Detectors/TRD/include/DataFormatsTRD/RawDataStats.h:19: Wrong includ
 #### `DataFormats/Detectors/TRD/include/DataFormatsTRD/RecoInputContainer.h`
 
 ```text
-DataFormats/Detectors/TRD/include/DataFormatsTRD/RecoInputContainer.h:30: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+DataFormats/Detectors/TRD/include/DataFormatsTRD/RecoInputContainer.h:30: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `DataFormats/Detectors/TRD/include/DataFormatsTRD/T0FitHistos.h`
@@ -1818,6 +1818,13 @@ DataFormats/simulation/test/MCTrack.cxx:20: Wrong include style for external hea
 ```text
 DataFormats/simulation/test/testBasicHits.cxx:16: Wrong include style for external header Math/GenVector/Transform3D.h [wrong-style-external]
 DataFormats/simulation/test/testBasicHits.cxx:18: Wrong include style for external header TFile.h [wrong-style-external]
+```
+
+#### `DataFormats/simulation/test/testInteractionSampler.cxx`
+
+```text
+DataFormats/simulation/test/testInteractionSampler.cxx:21: Wrong include style for external header TFile.h [wrong-style-external]
+DataFormats/simulation/test/testInteractionSampler.cxx:22: Wrong include style for external header TGrid.h [wrong-style-external]
 ```
 
 #### `DataFormats/simulation/test/testMCGenStatus.cxx`
@@ -4134,7 +4141,7 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Road.h:22: Incomplete path GPU
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:27: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:27: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:28: Incomplete path GPUO2ExternalUser.h to GPU/GPUTracking/DataTypes/GPUO2ExternalUser.h [incomplete-path]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:29: Incomplete path GPUChainITS.h to GPU/GPUTracking/Global/GPUChainITS.h [incomplete-path]
 ```
@@ -4189,7 +4196,7 @@ Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/DCSParserSpec.h:56: Wrong incl
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/RecoWorkflow.h`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/RecoWorkflow.h:19: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/RecoWorkflow.h:19: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/ThresholdAggregatorSpec.h`
@@ -4218,7 +4225,7 @@ Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:18: Wrong in
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:26: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:26: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:29: Wrong include style for external header TStopwatch.h [wrong-style-external]
 ```
 
@@ -7551,7 +7558,7 @@ Detectors/TPC/workflow/src/TrackAndClusterFilterSpec.cxx:14: Wrong include style
 #### `Detectors/TPC/workflow/src/ZSSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/ZSSpec.cxx:25: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/TPC/workflow/src/ZSSpec.cxx:25: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 Detectors/TPC/workflow/src/ZSSpec.cxx:26: Incomplete path GPUHostDataTypes.h to GPU/GPUTracking/DataTypes/GPUHostDataTypes.h [incomplete-path]
 Detectors/TPC/workflow/src/ZSSpec.cxx:27: Incomplete path GPUO2InterfaceConfiguration.h to GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h [incomplete-path]
 Detectors/TPC/workflow/src/ZSSpec.cxx:38: Incomplete path GPUO2InterfaceUtils.h to GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h [incomplete-path]
@@ -7989,7 +7996,7 @@ Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:45: Incomplete path GPUChai
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:46: Incomplete path GPUO2InterfaceConfiguration.h to GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h [incomplete-path]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:47: Incomplete path GPUO2InterfaceUtils.h to GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h [incomplete-path]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:48: Incomplete path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-path]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:49: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:49: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:50: Incomplete path GPUTRDDef.h to GPU/GPUTracking/DataTypes/GPUTRDDef.h [incomplete-path]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:51: Incomplete path GPUTRDTrack.h to GPU/GPUTracking/DataTypes/GPUTRDTrack.h [incomplete-path]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:52: Incomplete path GPUTRDTrackletWord.h to GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h [incomplete-path]
@@ -8386,12 +8393,6 @@ Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/GeometryTGeo.h:16: Wrong incl
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:12: Wrong include style for project header TRKBase/GeometryTGeo.h [wrong-style-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/DigiParams.h`
-
-```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/DigiParams.h:19: Wrong include style for project header ITSMFTSimulation/AlpideSignalTrapezoid.h [wrong-style-local]
-```
-
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h`
 
 ```text
@@ -8444,13 +8445,13 @@ Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:16:
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/RecoWorkflow.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/RecoWorkflow.h:16: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/RecoWorkflow.h:16: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:23: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:23: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:27: Wrong include style for external header TStopwatch.h [wrong-style-external]
 ```
 
@@ -8565,15 +8566,13 @@ Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/DigitReaderSpec.h:18: Wron
 #### `Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/RecoWorkflow.h`
 
 ```text
-Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/RecoWorkflow.h:19: Incomplete path GPUO2Interface.h to GPU/GPUTracking/Interface/GPUO2Interface.h [incomplete-path]
-Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/RecoWorkflow.h:20: Incomplete path GPUReconstruction.h to GPU/GPUTracking/Base/GPUReconstruction.h [incomplete-path]
-Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/RecoWorkflow.h:21: Incomplete path GPUChainITS.h to GPU/GPUTracking/Global/GPUChainITS.h [incomplete-path]
+Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/RecoWorkflow.h:19: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/TrackerSpec.h`
 
 ```text
-Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/TrackerSpec.h:26: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/TrackerSpec.h:26: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/TrackerSpec.h:29: Wrong include style for external header TStopwatch.h [wrong-style-external]
 ```
 
@@ -9688,7 +9687,7 @@ GPU/Common/test/testSMatrixImp.cu:26: Wrong include style for project header Mat
 
 ```text
 GPU/GPUTracking/Base/GPUConstantMem.h:18: Incomplete path GPUTPCTracker.h to GPU/GPUTracking/SectorTracker/GPUTPCTracker.h [incomplete-path]
-GPU/GPUTracking/Base/GPUConstantMem.h:20: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUConstantMem.h:20: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Base/GPUConstantMem.h:21: Incomplete path GPUErrors.h to GPU/GPUTracking/Global/GPUErrors.h [incomplete-path]
 GPU/GPUTracking/Base/GPUConstantMem.h:23: Incomplete path GPUTPCGMMerger.h to GPU/GPUTracking/Merger/GPUTPCGMMerger.h [incomplete-path]
 GPU/GPUTracking/Base/GPUConstantMem.h:24: Incomplete path GPUTRDTracker.h to GPU/GPUTracking/TRDTracking/GPUTRDTracker.h [incomplete-path]
@@ -9703,7 +9702,8 @@ GPU/GPUTracking/Base/GPUConstantMem.h:36: Incomplete path GPUTPCNNClusterizer.h 
 
 ```text
 GPU/GPUTracking/Base/GPUGeneralKernels.h:18: Incomplete path GPUDef.h to GPU/GPUTracking/Definitions/GPUDef.h [incomplete-path]
-GPU/GPUTracking/Base/GPUGeneralKernels.h:19: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUGeneralKernels.h:19: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
+GPU/GPUTracking/Base/GPUGeneralKernels.h:20: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/Base/GPUKernelDebugOutput.h`
@@ -9725,7 +9725,7 @@ GPU/GPUTracking/Base/GPUParam.cxx:17: Incomplete path GPUDef.h to GPU/GPUTrackin
 GPU/GPUTracking/Base/GPUParam.cxx:18: Incomplete path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-path]
 GPU/GPUTracking/Base/GPUParam.cxx:19: Incomplete path GPUCommonConstants.h to GPU/Common/GPUCommonConstants.h [incomplete-path]
 GPU/GPUTracking/Base/GPUParam.cxx:20: Incomplete path GPUTPCGMPolynomialFieldManager.h to GPU/GPUTracking/Merger/GPUTPCGMPolynomialFieldManager.h [incomplete-path]
-GPU/GPUTracking/Base/GPUParam.cxx:21: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUParam.cxx:21: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Base/GPUParam.cxx:24: Incomplete path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-path]
 GPU/GPUTracking/Base/GPUParam.cxx:31: Incomplete path utils/qconfigrtc.h to GPU/GPUTracking/utils/qconfigrtc.h [incomplete-path]
 ```
@@ -9778,7 +9778,7 @@ GPU/GPUTracking/Base/GPUReconstruction.cxx:46: Incomplete path GPUO2InterfaceCon
 #### `GPU/GPUTracking/Base/GPUReconstruction.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstruction.h:30: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUReconstruction.h:30: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstruction.h:32: Incomplete path GPUOutputControl.h to GPU/GPUTracking/DataTypes/GPUOutputControl.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstruction.h:35: Incomplete path GPUDef.h to GPU/GPUTracking/Definitions/GPUDef.h [incomplete-path]
 ```
@@ -9823,7 +9823,7 @@ GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h:20: Incomplete path GPULoggin
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:23: Incomplete path TPCFastTransform.h to GPU/TPCFastTransformation/TPCFastTransform.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:24: Incomplete path GPUTPCClusterData.h to GPU/GPUTracking/SectorTracker/GPUTPCClusterData.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:25: Incomplete path GPUO2DataTypes.h to GPU/GPUTracking/DataTypes/GPUO2DataTypes.h [incomplete-path]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:26: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:26: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:27: Incomplete path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:28: Incomplete path AliHLTTPCRawCluster.h to GPU/GPUTracking/HLTHeaders/AliHLTTPCRawCluster.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:30: Incomplete path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-path]
@@ -9868,7 +9868,7 @@ GPU/GPUTracking/Base/GPUReconstructionIO.h:19: Incomplete path GPUSettings.h to 
 ```text
 GPU/GPUTracking/Base/GPUReconstructionIncludes.h:25: Incomplete path GPUDef.h to GPU/GPUTracking/Definitions/GPUDef.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionIncludes.h:26: Incomplete path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-path]
-GPU/GPUTracking/Base/GPUReconstructionIncludes.h:27: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUReconstructionIncludes.h:27: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionIncludesDeviceAll.template.h`
@@ -9951,7 +9951,7 @@ GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:28: Incomplete path GPUSetti
 
 ```text
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.h:18: Incomplete path GPUChainTracking.h to GPU/GPUTracking/Global/GPUChainTracking.h [incomplete-path]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.h:19: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.h:19: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.h:20: Incomplete path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-path]
 ```
 
@@ -10263,11 +10263,23 @@ GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:32: Incomplete path utils/qconfig.h 
 GPU/GPUTracking/DataTypes/GPUConfigDump.h:18: Incomplete path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-path]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUDataTypes.h`
+#### `GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUDataTypes.h:18: Incomplete path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-path]
-GPU/GPUTracking/DataTypes/GPUDataTypes.h:99: Incomplete path utils/bitfield.h to GPU/GPUTracking/utils/bitfield.h [incomplete-path]
+GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h:18: Incomplete path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-path]
+GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h:29: Incomplete path utils/bitfield.h to GPU/GPUTracking/utils/bitfield.h [incomplete-path]
+```
+
+#### `GPU/GPUTracking/DataTypes/GPUDataTypesIO.h`
+
+```text
+GPU/GPUTracking/DataTypes/GPUDataTypesIO.h:18: Incomplete path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-path]
+```
+
+#### `GPU/GPUTracking/DataTypes/GPUDataTypesQA.h`
+
+```text
+GPU/GPUTracking/DataTypes/GPUDataTypesQA.h:18: Incomplete path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUHostDataTypes.h`
@@ -10508,7 +10520,7 @@ GPU/GPUTracking/GPUTrackingLinkDef_Standalone.h:0: Unused header [unused]
 GPU/GPUTracking/Global/GPUChain.h:18: Incomplete path GPUReconstructionCPU.h to GPU/GPUTracking/Base/GPUReconstructionCPU.h [incomplete-path]
 GPU/GPUTracking/Global/GPUChain.h:19: Incomplete path GPUReconstructionCPUKernels.h to GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h [incomplete-path]
 GPU/GPUTracking/Global/GPUChain.h:20: Incomplete path GPUKernelClassesFwd.h to GPU/GPUTracking/DataTypes/GPUKernelClassesFwd.h [incomplete-path]
-GPU/GPUTracking/Global/GPUChain.h:258: Wrong include style for external header GPUReconstructionKernelList.h [wrong-style-external]
+GPU/GPUTracking/Global/GPUChain.h:256: Wrong include style for external header GPUReconstructionKernelList.h [wrong-style-external]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainITS.cxx`
@@ -10558,7 +10570,8 @@ GPU/GPUTracking/Global/GPUChainTracking.cxx:59: Incomplete path GPUO2DataTypes.h
 #### `GPU/GPUTracking/Global/GPUChainTracking.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.h:19: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Global/GPUChainTracking.h:19: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
+GPU/GPUTracking/Global/GPUChainTracking.h:20: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
@@ -10724,7 +10737,7 @@ GPU/GPUTracking/Global/GPUChainTrackingTransformation.cxx:28: Incomplete path ut
 #### `GPU/GPUTracking/Global/GPUErrors.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUErrors.cxx:16: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Global/GPUErrors.cxx:16: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Global/GPUErrors.cxx:17: Incomplete path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-path]
 GPU/GPUTracking/Global/GPUErrors.cxx:18: Incomplete path GPUDefMacros.h to GPU/GPUTracking/Definitions/GPUDefMacros.h [incomplete-path]
 GPU/GPUTracking/Global/GPUErrors.cxx:19: Incomplete path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-path]
@@ -10739,7 +10752,7 @@ GPU/GPUTracking/Global/GPUErrors.h:18: Incomplete path GPUCommonDef.h to GPU/Com
 #### `GPU/GPUTracking/Global/GPUTrackingInputProvider.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUTrackingInputProvider.cxx:16: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Global/GPUTrackingInputProvider.cxx:16: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Global/GPUTrackingInputProvider.cxx:17: Incomplete path GPUTRDTrackletWord.h to GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h [incomplete-path]
 GPU/GPUTracking/Global/GPUTrackingInputProvider.cxx:18: Incomplete path GPUReconstruction.h to GPU/GPUTracking/Base/GPUReconstruction.h [incomplete-path]
 GPU/GPUTracking/Global/GPUTrackingInputProvider.cxx:19: Incomplete path GPUTPCClusterOccupancyMap.h to GPU/GPUTracking/DataTypes/GPUTPCClusterOccupancyMap.h [incomplete-path]
@@ -10774,13 +10787,14 @@ GPU/GPUTracking/Interface/GPUO2Interface.cxx:26: Incomplete path GPUOutputContro
 ```text
 GPU/GPUTracking/Interface/GPUO2Interface.h:18: Incomplete path GPUO2ExternalUser.h to GPU/GPUTracking/DataTypes/GPUO2ExternalUser.h [incomplete-path]
 GPU/GPUTracking/Interface/GPUO2Interface.h:19: Incomplete path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-path]
-GPU/GPUTracking/Interface/GPUO2Interface.h:20: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Interface/GPUO2Interface.h:20: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
+GPU/GPUTracking/Interface/GPUO2Interface.h:21: Incomplete path GPUDataTypesConfig.h to GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.cxx`
 
 ```text
-GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.cxx:16: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.cxx:16: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h`
@@ -10788,7 +10802,7 @@ GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.cxx:16: Incomplete path GP
 ```text
 GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h:18: Incomplete path GPUO2ExternalUser.h to GPU/GPUTracking/DataTypes/GPUO2ExternalUser.h [incomplete-path]
 GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h:19: Incomplete path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-path]
-GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h:20: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h:20: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h:21: Incomplete path GPUHostDataTypes.h to GPU/GPUTracking/DataTypes/GPUHostDataTypes.h [incomplete-path]
 GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h:22: Incomplete path GPUOutputControl.h to GPU/GPUTracking/DataTypes/GPUOutputControl.h [incomplete-path]
 ```
@@ -10805,7 +10819,7 @@ GPU/GPUTracking/Interface/GPUO2InterfaceDisplay.cxx:17: Incomplete path GPUQA.h 
 
 ```text
 GPU/GPUTracking/Interface/GPUO2InterfaceDisplay.h:18: Incomplete path GPUO2ExternalUser.h to GPU/GPUTracking/DataTypes/GPUO2ExternalUser.h [incomplete-path]
-GPU/GPUTracking/Interface/GPUO2InterfaceDisplay.h:21: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/Interface/GPUO2InterfaceDisplay.h:21: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/Interface/GPUO2InterfaceQA.cxx`
@@ -11391,7 +11405,7 @@ GPU/GPUTracking/TPCClusterFinder/ClusterAccumulator.h:18: Incomplete path cluste
 
 ```text
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFChainContext.h:18: Incomplete path clusterFinderDefs.h to GPU/GPUTracking/Definitions/clusterFinderDefs.h [incomplete-path]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFChainContext.h:19: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFChainContext.h:19: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFChargeMapFiller.cxx`
@@ -11543,7 +11557,7 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:20: Wrong include style
 ```text
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.h:18: Incomplete path GPUDef.h to GPU/GPUTracking/Definitions/GPUDef.h [incomplete-path]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.h:19: Incomplete path GPUProcessor.h to GPU/GPUTracking/Base/GPUProcessor.h [incomplete-path]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.h:20: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.h:20: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx`
@@ -11720,6 +11734,7 @@ GPU/GPUTracking/dEdx/GPUdEdx.h:21: Incomplete path GPUdEdxInfo.h to GPU/GPUTrack
 GPU/GPUTracking/dEdx/GPUdEdx.h:23: Incomplete path CalibdEdxContainer.h to GPU/GPUTracking/DataTypes/CalibdEdxContainer.h [incomplete-path]
 GPU/GPUTracking/dEdx/GPUdEdx.h:24: Incomplete path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-path]
 GPU/GPUTracking/dEdx/GPUdEdx.h:25: Incomplete path GPUDebugStreamer.h to GPU/Common/GPUDebugStreamer.h [incomplete-path]
+GPU/GPUTracking/dEdx/GPUdEdx.h:26: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/display/3rdparty/GL/gl3w.h`
@@ -12079,7 +12094,9 @@ GPU/GPUTracking/qa/GPUQA.cxx:79: Incomplete path utils/timer.h to GPU/GPUTrackin
 
 ```text
 GPU/GPUTracking/qa/GPUQA.h:18: Incomplete path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-path]
-GPU/GPUTracking/qa/GPUQA.h:64: Incomplete path GPUTPCDef.h to GPU/GPUTracking/SectorTracker/GPUTPCDef.h [incomplete-path]
+GPU/GPUTracking/qa/GPUQA.h:19: Incomplete path GPUDataTypesQA.h to GPU/GPUTracking/DataTypes/GPUDataTypesQA.h [incomplete-path]
+GPU/GPUTracking/qa/GPUQA.h:65: Incomplete path GPUTPCDef.h to GPU/GPUTracking/SectorTracker/GPUTPCDef.h [incomplete-path]
+GPU/GPUTracking/qa/GPUQA.h:66: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/GPUTracking/qa/GPUQAHelper.h`
@@ -12603,7 +12620,7 @@ GPU/Utils/GPUCommonBitSet.h:26: Incomplete path GPUCommonMath.h to GPU/Common/GP
 #### `GPU/Workflow/helper/include/GPUWorkflowHelper/GPUWorkflowHelper.h`
 
 ```text
-GPU/Workflow/helper/include/GPUWorkflowHelper/GPUWorkflowHelper.h:17: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/Workflow/helper/include/GPUWorkflowHelper/GPUWorkflowHelper.h:17: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowITS.cxx`
@@ -12615,7 +12632,7 @@ GPU/Workflow/src/GPUWorkflowITS.cxx:16: Incomplete path GPUO2Interface.h to GPU/
 #### `GPU/Workflow/src/GPUWorkflowInternal.h`
 
 ```text
-GPU/Workflow/src/GPUWorkflowInternal.h:18: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/Workflow/src/GPUWorkflowInternal.h:18: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowPipeline.cxx`
@@ -12623,7 +12640,7 @@ GPU/Workflow/src/GPUWorkflowInternal.h:18: Incomplete path GPUDataTypes.h to GPU
 ```text
 GPU/Workflow/src/GPUWorkflowPipeline.cxx:16: Incomplete path GPUO2InterfaceConfiguration.h to GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h [incomplete-path]
 GPU/Workflow/src/GPUWorkflowPipeline.cxx:17: Incomplete path GPUO2Interface.h to GPU/GPUTracking/Interface/GPUO2Interface.h [incomplete-path]
-GPU/Workflow/src/GPUWorkflowPipeline.cxx:18: Incomplete path GPUDataTypes.h to GPU/GPUTracking/DataTypes/GPUDataTypes.h [incomplete-path]
+GPU/Workflow/src/GPUWorkflowPipeline.cxx:18: Incomplete path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-path]
 GPU/Workflow/src/GPUWorkflowPipeline.cxx:19: Incomplete path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-path]
 ```
 
@@ -12643,6 +12660,7 @@ GPU/Workflow/src/GPUWorkflowSpec.cxx:60: Incomplete path TPCZSLinkMapping.h to G
 GPU/Workflow/src/GPUWorkflowSpec.cxx:61: Incomplete path display/GPUDisplayInterface.h to GPU/GPUTracking/display/GPUDisplayInterface.h [incomplete-path]
 GPU/Workflow/src/GPUWorkflowSpec.cxx:66: Incomplete path CorrectionMapsHelper.h to GPU/TPCFastTransformation/CorrectionMapsHelper.h [incomplete-path]
 GPU/Workflow/src/GPUWorkflowSpec.cxx:78: Incomplete path GPUReconstructionConvert.h to GPU/GPUTracking/Base/GPUReconstructionConvert.h [incomplete-path]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:82: Incomplete path GPUDataTypesQA.h to GPU/GPUTracking/DataTypes/GPUDataTypesQA.h [incomplete-path]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
