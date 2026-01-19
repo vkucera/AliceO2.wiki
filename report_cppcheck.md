@@ -18,7 +18,7 @@ To access the full raw file, add `.md` in the URL.
 | `constStatement`                      | 4 |
 | `containerOutOfBounds`                | 39 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 309 |
+| `dangerousTypeCast`                   | 308 |
 | `danglingLifetime`                    | 2 |
 | `danglingTempReference`               | 3 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
@@ -70,7 +70,7 @@ To access the full raw file, add `.md` in the URL.
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 2008 |
+| total                                 | 2007 |
 
 ### Per directory, per line
 
@@ -80,16 +80,16 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 23 | 3.95 |
 | [`Common`](#common)                         | 36 | 1.6 |
 | [`DataFormats`](#dataformats)               | 175 | 3.44 |
-| [`Detectors`](#detectors)                   | 1214 | 2.1 |
+| [`Detectors`](#detectors)                   | 1213 | 2.11 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
-| [`Framework`](#framework)                   | 263 | 2.54 |
+| [`Framework`](#framework)                   | 263 | 2.53 |
 | [`GPU`](#gpu)                               | 214 | 2.54 |
 | [`Generators`](#generators)                 | 2 | 0.288 |
-| [`Steer`](#steer)                           | 4 | 0.529 |
+| [`Steer`](#steer)                           | 4 | 0.528 |
 | [`Utilities`](#utilities)                   | 33 | 1.47 |
-| [`macro`](#macro)                           | 6 | 1.41 |
+| [`macro`](#macro)                           | 6 | 1.49 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 2008 | 2.23 |
+| total                                       | 2007 | 2.23 |
 
 ## Issues
 
@@ -1665,12 +1665,6 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Me
 Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::aa' is not initialized in the constructor. [uninitMemberVar]
 ```
 
-#### `Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/ClustererTask.h`
-
-```text
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/ClustererTask.h:56:55: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-```
-
 #### `Detectors/ITSMFT/ITS/simulation/src/Detector.cxx`
 
 ```text
@@ -2124,10 +2118,10 @@ Detectors/MUON/MCH/Mapping/cli/export-to-tree.cxx:121:27: error: Unhandled excep
 #### `Detectors/MUON/MCH/Mapping/test/src/InputDocument.h`
 
 ```text
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `Detectors/MUON/MCH/Mapping/test/src/TestParameters.cxx`
@@ -3447,34 +3441,34 @@ Framework/AnalysisSupport/src/TTreePlugin.cxx:381:3: warning: Member variable 'S
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
-Framework/Core/include/Framework/ASoA.h:1722:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mCurrent' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mCurrentPos' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mLast' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mColumn' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:521:3: warning: Member variable 'ColumnIterator::mOffset' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:3935:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3940:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4041:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4048:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4056:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4061:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4066:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4072:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4078:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3373:31: warning: The struct 'JoinFull' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3374:31: warning: The struct 'JoinFull' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3384:12: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3389:18: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3394:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3399:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3405:8: warning: The struct 'JoinFull' defines member function with name 'sliceBy' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3410:12: warning: The struct 'JoinFull' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3417:12: warning: The struct 'JoinFull' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3422:8: warning: The struct 'JoinFull' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3427:8: warning: The struct 'JoinFull' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:1767:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrent' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrentPos' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mLast' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mColumn' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mOffset' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:3980:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3985:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4086:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4093:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4101:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4106:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4111:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4117:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4123:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3418:31: warning: The struct 'JoinFull' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3419:31: warning: The struct 'JoinFull' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3429:12: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3434:18: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3439:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3444:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3450:8: warning: The struct 'JoinFull' defines member function with name 'sliceBy' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3455:12: warning: The struct 'JoinFull' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3462:12: warning: The struct 'JoinFull' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3467:8: warning: The struct 'JoinFull' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3472:8: warning: The struct 'JoinFull' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
 ```
 
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
@@ -3600,23 +3594,23 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:130:13: error: Uninitialized v
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:698:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:699:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:700:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:701:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:702:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:703:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:704:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:705:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:706:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:707:7: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:753:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:754:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:707:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:708:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:709:7: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:755:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:756:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:757:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:758:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:759:9: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:2147:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:759:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:760:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:761:9: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:2150:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/DeviceConfigInfo.cxx`
@@ -3679,7 +3673,7 @@ Framework/Core/src/HTTPParser.cxx:254:42: error: Out of bounds access in express
 #### `Framework/Core/src/IndexJSONHelpers.cxx`
 
 ```text
-Framework/Core/src/IndexJSONHelpers.cxx:47:3: warning: Member variable 'IndexRecordsReader::pos' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/src/IndexJSONHelpers.cxx:48:3: warning: Member variable 'IndexRecordsReader::pos' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Framework/Core/src/LifetimeHelpers.cxx`

@@ -18,13 +18,13 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)     | 1 | 0.398 |
 | [`DataFormats`](#dataformats) | 2 | 0.0393 |
 | [`Detectors`](#detectors)     | 79 | 0.137 |
-| [`Framework`](#framework)     | 52 | 0.501 |
+| [`Framework`](#framework)     | 52 | 0.5 |
 | [`GPU`](#gpu)                 | 12 | 0.143 |
 | [`Utilities`](#utilities)     | 3 | 0.134 |
 | [`build`](#build)             | 1 | 62.5 |
 | [`cmake`](#cmake)             | 5 | 76.9 |
 | [`run`](#run)                 | 1 | 0.267 |
-| total                         | 156 | 0.173 |
+| total                         | 156 | 0.174 |
 
 ## Issues
 
