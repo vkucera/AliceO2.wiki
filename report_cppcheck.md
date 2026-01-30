@@ -38,7 +38,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 10 |
 | `invalidscanf`                        | 2 |
 | `leakReturnValNotUsed`                | 5 |
-| `legacyUninitvar`                     | 10 |
+| `legacyUninitvar`                     | 8 |
 | `memleak`                             | 1 |
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
@@ -63,14 +63,14 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `throwInEntryPoint`                   | 15 |
 | `throwInNoexceptFunction`             | 5 |
-| `uninitMemberVar`                     | 1113 |
+| `uninitMemberVar`                     | 1112 |
 | `uninitMemberVarPrivate`              | 2 |
 | `uninitvar`                           | 34 |
 | `unknownEvaluationOrder`              | 4 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 2007 |
+| total                                 | 2004 |
 
 ### Per directory, per line
 
@@ -80,16 +80,16 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 23 | 3.95 |
 | [`Common`](#common)                         | 36 | 1.6 |
 | [`DataFormats`](#dataformats)               | 175 | 3.44 |
-| [`Detectors`](#detectors)                   | 1213 | 2.11 |
+| [`Detectors`](#detectors)                   | 1210 | 2.1 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
 | [`Framework`](#framework)                   | 263 | 2.53 |
 | [`GPU`](#gpu)                               | 214 | 2.54 |
-| [`Generators`](#generators)                 | 2 | 0.288 |
-| [`Steer`](#steer)                           | 4 | 0.528 |
+| [`Generators`](#generators)                 | 2 | 0.261 |
+| [`Steer`](#steer)                           | 4 | 0.524 |
 | [`Utilities`](#utilities)                   | 33 | 1.47 |
 | [`macro`](#macro)                           | 6 | 1.49 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 2007 | 2.23 |
+| total                                       | 2004 | 2.23 |
 
 ## Issues
 
@@ -1886,7 +1886,6 @@ Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/AlpideSimResponse.h:
 #### `Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/Digitizer.h`
 
 ```text
-Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/Digitizer.h:51:3: warning: Member variable 'Digitizer::mCollisionTimeWrtROF' is not initialized in the constructor. [uninitMemberVar]
 Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/Digitizer.h:51:3: warning: Member variable 'Digitizer::mAlpSimResp' is not initialized in the constructor. [uninitMemberVar]
 ```
 
@@ -2118,10 +2117,10 @@ Detectors/MUON/MCH/Mapping/cli/export-to-tree.cxx:121:27: error: Unhandled excep
 #### `Detectors/MUON/MCH/Mapping/test/src/InputDocument.h`
 
 ```text
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
 
 #### `Detectors/MUON/MCH/Mapping/test/src/TestParameters.cxx`
@@ -2561,17 +2560,17 @@ Detectors/TPC/base/src/Utils.cxx:61:12: warning: Potentially invalid type conver
 
 ```text
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:42:3: warning: Member variable 'ResidualsContainer::timeMS' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:104:3: warning: Member variable 'ResidualAggregator::mOrbitResetTime' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:105:3: warning: Member variable 'ResidualAggregator::mOrbitResetTime' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:106:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:106:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:106:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:169:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:169:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:155:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:155:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:155:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:242:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:242:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/TPC/calibration/macro/drawPulser.C`
@@ -3044,13 +3043,6 @@ Detectors/Upgrades/ALICE3/FD3/simulation/include/FD3Simulation/Detector.h:50:3: 
 Detectors/Upgrades/ALICE3/FD3/simulation/include/FD3Simulation/Detector.h:50:3: warning: Member variable 'Detector::mTrackData' is not initialized in the constructor. [uninitMemberVar]
 ```
 
-#### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx`
-
-```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:49:30: error: Uninitialized variable: gGeoManager [legacyUninitvar]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:86:30: error: Uninitialized variable: gGeoManager [legacyUninitvar]
-```
-
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h`
 
 ```text
@@ -3441,7 +3433,7 @@ Framework/AnalysisSupport/src/TTreePlugin.cxx:381:3: warning: Member variable 'S
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
-Framework/Core/include/Framework/ASoA.h:1767:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Core/include/Framework/ASoA.h:1771:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrent' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrentPos' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mLast' is not initialized in the constructor. [uninitMemberVar]
@@ -3449,26 +3441,26 @@ Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnI
 Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mOffset' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:3980:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3985:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4086:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4093:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4101:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4106:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4111:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4117:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4123:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3418:31: warning: The struct 'JoinFull' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3419:31: warning: The struct 'JoinFull' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3429:12: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3434:18: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3439:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3444:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3450:8: warning: The struct 'JoinFull' defines member function with name 'sliceBy' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3455:12: warning: The struct 'JoinFull' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3462:12: warning: The struct 'JoinFull' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3467:8: warning: The struct 'JoinFull' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3472:8: warning: The struct 'JoinFull' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3963:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3968:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4069:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4076:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4084:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4089:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4094:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4100:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4106:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3401:31: warning: The struct 'JoinFull' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3402:31: warning: The struct 'JoinFull' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3412:12: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3417:18: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3422:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3427:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3433:8: warning: The struct 'JoinFull' defines member function with name 'sliceBy' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3438:12: warning: The struct 'JoinFull' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3445:12: warning: The struct 'JoinFull' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3450:8: warning: The struct 'JoinFull' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3455:8: warning: The struct 'JoinFull' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
 ```
 
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
@@ -3594,23 +3586,23 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:130:13: error: Uninitialized v
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:700:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:701:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:702:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:703:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:704:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:706:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:707:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:708:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:709:7: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:755:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:756:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:757:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:758:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:759:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:760:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:761:9: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:2150:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:717:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:718:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:719:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:720:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:721:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:723:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:724:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:725:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:726:7: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:772:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:773:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:774:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:775:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:776:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:777:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:778:9: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
+Framework/Core/src/DataProcessingDevice.cxx:2252:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/DeviceConfigInfo.cxx`
@@ -4144,7 +4136,7 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.h:44:25: warning: Member
 #### `GPU/GPUTracking/Standalone/Benchmark/standalone.cxx`
 
 ```text
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:767:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:770:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
 ```
 
 #### `GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h`
@@ -4291,8 +4283,8 @@ GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.h:52:12: warning: The cla
 #### `GPU/GPUTracking/qa/GPUQA.cxx`
 
 ```text
-GPU/GPUTracking/qa/GPUQA.cxx:2758:27: warning: Comparison of a boolean expression with an integer. [compareBoolExpressionWithInt]
-GPU/GPUTracking/qa/GPUQA.cxx:2014:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+GPU/GPUTracking/qa/GPUQA.cxx:2759:27: warning: Comparison of a boolean expression with an integer. [compareBoolExpressionWithInt]
+GPU/GPUTracking/qa/GPUQA.cxx:2015:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
 ```
 
 #### `GPU/GPUTracking/utils/makefile_opencl_compiler.cxx`
@@ -4314,7 +4306,7 @@ GPU/GPUTracking/utils/opencl_obtain_program.h:48:44: warning: Potentially invali
 #### `GPU/GPUTracking/utils/strtag.h`
 
 ```text
-GPU/GPUTracking/utils/strtag.h:40:22: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/utils/strtag.h:41:22: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/utils/threadserver.h`

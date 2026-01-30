@@ -24,7 +24,7 @@ To access the full raw file, add `.md` in the URL.
 | [`build`](#build)             | 1 | 62.5 |
 | [`cmake`](#cmake)             | 5 | 76.9 |
 | [`run`](#run)                 | 1 | 0.267 |
-| total                         | 156 | 0.174 |
+| total                         | 156 | 0.173 |
 
 ## Issues
 
