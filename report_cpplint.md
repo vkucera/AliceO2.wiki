@@ -8,75 +8,68 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `build/c++17`                   | 115 |
+| `build/c++17`                   | 116 |
 | `build/explicit_make_pair`      | 6 |
-| `build/include`                 | 347 |
-| `build/include_subdir`          | 61 |
-| `build/include_what_you_use`    | 5945 |
+| `build/include`                 | 345 |
+| `build/include_subdir`          | 56 |
+| `build/include_what_you_use`    | 6007 |
 | `build/printf_format`           | 8 |
 | `build/storage_class`           | 79 |
 | `legal/copyright`               | 106 |
 | `readability/alt_tokens`        | 177 |
-| `readability/braces`            | 1254 |
-| `readability/casting`           | 4102 |
+| `readability/braces`            | 1252 |
+| `readability/casting`           | 4090 |
 | `readability/check`             | 91 |
 | `readability/inheritance`       | 16 |
 | `readability/multiline_comment` | 6 |
 | `readability/multiline_string`  | 4 |
-| `readability/namespace`         | 60 |
+| `readability/namespace`         | 61 |
 | `readability/nolint`            | 2 |
-| `runtime/arrays`                | 187 |
+| `runtime/arrays`                | 186 |
 | `runtime/casting`               | 1 |
-| `runtime/explicit`              | 835 |
-| `runtime/int`                   | 3496 |
+| `runtime/explicit`              | 830 |
+| `runtime/int`                   | 3495 |
 | `runtime/invalid_increment`     | 2 |
 | `runtime/operator`              | 3 |
 | `runtime/printf`                | 171 |
 | `runtime/string`                | 138 |
 | `runtime/threadsafe_fn`         | 40 |
-| `whitespace/comma`              | 6229 |
+| `whitespace/comma`              | 6228 |
 | `whitespace/empty_if_body`      | 4 |
-| `whitespace/end_of_line`        | 1175 |
-| `whitespace/ending_newline`     | 361 |
+| `whitespace/end_of_line`        | 3 |
+| `whitespace/ending_newline`     | 366 |
 | `whitespace/forcolon`           | 3 |
-| `whitespace/indent`             | 56 |
+| `whitespace/indent`             | 44 |
 | `whitespace/newline`            | 176 |
-| `whitespace/operators`          | 22 |
-| `whitespace/parens`             | 2074 |
+| `whitespace/operators`          | 21 |
+| `whitespace/parens`             | 2070 |
 | `whitespace/tab`                | 61 |
-| total                           | 27413 |
+| total                           | 26264 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Algorithm`](#algorithm)                   | 20 | 7.97 |
+| [`Algorithm`](#algorithm)                   | 17 | 7.62 |
 | [`CCDB`](#ccdb)                             | 284 | 48.8 |
 | [`Common`](#common)                         | 380 | 16.9 |
-| [`DataFormats`](#dataformats)               | 1205 | 23.7 |
-| [`Detectors`](#detectors)                   | 18258 | 31.7 |
+| [`DataFormats`](#dataformats)               | 1202 | 23.7 |
+| [`Detectors`](#detectors)                   | 17167 | 29.8 |
 | [`EventVisualisation`](#eventvisualisation) | 234 | 31.2 |
 | [`Examples`](#examples)                     | 1 | 4.31 |
-| [`Framework`](#framework)                   | 4320 | 41.5 |
-| [`GPU`](#gpu)                               | 1520 | 18.1 |
-| [`Generators`](#generators)                 | 248 | 32.4 |
-| [`Steer`](#steer)                           | 131 | 17.2 |
-| [`Utilities`](#utilities)                   | 555 | 24.7 |
+| [`Framework`](#framework)                   | 4312 | 41.5 |
+| [`GPU`](#gpu)                               | 1503 | 18 |
+| [`Generators`](#generators)                 | 246 | 32.1 |
+| [`Steer`](#steer)                           | 132 | 17.2 |
+| [`Utilities`](#utilities)                   | 529 | 24.4 |
 | [`build`](#build)                           | 1 | 62.5 |
-| [`macro`](#macro)                           | 138 | 34.2 |
+| [`macro`](#macro)                           | 138 | 34.1 |
 | [`run`](#run)                               | 118 | 31.6 |
-| total                                       | 27413 | 30.5 |
+| total                                       | 26264 | 29.3 |
 
 ## Issues
 
 ### Algorithm
-
-#### `Algorithm/include/Algorithm/BitstreamReader.h`
-
-```text
-Algorithm/include/Algorithm/BitstreamReader.h:237:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Algorithm/include/Algorithm/BitstreamReader.h:249:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
 
 #### `Algorithm/include/Algorithm/FlattenRestore.h`
 
@@ -118,12 +111,6 @@ Algorithm/test/pageparser.cxx:147:  Add #include <utility> for move  [build/incl
 ```text
 Algorithm/test/parser.cxx:32:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Algorithm/test/parser.cxx:40:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `Algorithm/test/test_BitstreamReader.cxx`
-
-```text
-Algorithm/test/test_BitstreamReader.cxx:117:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Algorithm/test/test_FlattenRestore.cxx`
@@ -842,7 +829,7 @@ Common/MathUtils/test/testCartesian.cxx:81:  Add #include <vector> for vector<> 
 #### `Common/SimConfig/include/SimConfig/G4Params.h`
 
 ```text
-Common/SimConfig/include/SimConfig/G4Params.h:43:  Add #include <string> for string  [build/include_what_you_use] [4]
+Common/SimConfig/include/SimConfig/G4Params.h:52:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Common/SimConfig/include/SimConfig/SimConfig.h`
@@ -1947,6 +1934,12 @@ DataFormats/Detectors/FIT/FT0/include/DataFormatsFT0/Digit.h:110:  Single-parame
 DataFormats/Detectors/FIT/FT0/include/DataFormatsFT0/DigitFilterParam.h:103:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
+#### `DataFormats/Detectors/FIT/FT0/include/DataFormatsFT0/EventsPerBc.h`
+
+```text
+DataFormats/Detectors/FIT/FT0/include/DataFormatsFT0/EventsPerBc.h:25:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
 #### `DataFormats/Detectors/FIT/FT0/include/DataFormatsFT0/FT0CalibrationInfoObject.h`
 
 ```text
@@ -2539,12 +2532,6 @@ DataFormats/Detectors/MUON/MCH/include/DataFormatsMCH/TrackMCH.h:163:  Add #incl
 
 ```text
 DataFormats/Detectors/MUON/MCH/src/Digit.cxx:30:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-```
-
-#### `DataFormats/Detectors/MUON/MCH/src/DsChannelGroup.cxx`
-
-```text
-DataFormats/Detectors/MUON/MCH/src/DsChannelGroup.cxx:14:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Detectors/MUON/MCH/src/DsChannelId.cxx`
@@ -3461,13 +3448,6 @@ DataFormats/Headers/include/Headers/Stack.h:172:  Add #include <utility> for for
 DataFormats/Headers/include/Headers/Stack.h:180:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
 ```
 
-#### `DataFormats/Headers/include/Headers/SubframeMetadata.h`
-
-```text
-DataFormats/Headers/include/Headers/SubframeMetadata.h:26:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-DataFormats/Headers/include/Headers/SubframeMetadata.h:27:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-```
-
 #### `DataFormats/Headers/include/Headers/TimeStamp.h`
 
 ```text
@@ -3505,12 +3485,6 @@ DataFormats/Headers/test/testDataHeader.cxx:138:  Add #include <string> for stri
 DataFormats/Headers/test/testDataHeader.cxx:183:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 DataFormats/Headers/test/testDataHeader.cxx:197:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 DataFormats/Headers/test/testDataHeader.cxx:198:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-```
-
-#### `DataFormats/Legacy/HLT/include/AliceHLT/TPCRawCluster.h`
-
-```text
-DataFormats/Legacy/HLT/include/AliceHLT/TPCRawCluster.h:108:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
 #### `DataFormats/MemoryResources/include/MemoryResources/MemoryResources.h`
@@ -4276,13 +4250,13 @@ Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:107:  For C+
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:155:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:162:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:234:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:639:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:641:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:110:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:173:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:252:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:293:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:340:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:674:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:254:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:295:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:342:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:676:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/AOD/src/AODMcProducerHelpers.cxx`
@@ -4354,24 +4328,24 @@ Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1221:  Use operator && instead of 
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1223:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1268:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1680:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1973:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1976:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2299:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2584:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2585:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2631:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2668:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2669:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2871:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2872:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3064:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3066:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3342:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3351:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1838:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2375:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3256:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3342:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1975:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1978:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2301:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2586:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2587:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2633:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2676:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2677:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2879:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2880:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3072:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3074:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3350:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3361:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1840:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2377:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3264:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3350:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/AOD/src/StandaloneAODProducer.cxx`
@@ -4620,10 +4594,10 @@ Detectors/Align/src/AlignableDetectorTPC.cxx:214:  Using C-style cast.  Use rein
 #### `Detectors/Align/src/AlignableDetectorTRD.cxx`
 
 ```text
-Detectors/Align/src/AlignableDetectorTRD.cxx:152:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/Align/src/AlignableDetectorTRD.cxx:197:  Using C-style cast.  Use reinterpret_cast<AlignableSensorTRD*>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignableDetectorTRD.cxx:224:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignableDetectorTRD.cxx:132:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignableDetectorTRD.cxx:153:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/Align/src/AlignableDetectorTRD.cxx:200:  Using C-style cast.  Use reinterpret_cast<AlignableSensorTRD*>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignableDetectorTRD.cxx:227:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignableDetectorTRD.cxx:133:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/src/AlignableSensor.cxx`
@@ -4736,11 +4710,11 @@ Detectors/Base/include/DetectorsBase/CTFCoderBase.h:33:  <filesystem> is an unap
 Detectors/Base/include/DetectorsBase/CTFCoderBase.h:144:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/Base/include/DetectorsBase/CTFCoderBase.h:147:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/Base/include/DetectorsBase/CTFCoderBase.h:169:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Base/include/DetectorsBase/CTFCoderBase.h:205:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Base/include/DetectorsBase/CTFCoderBase.h:270:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
-Detectors/Base/include/DetectorsBase/CTFCoderBase.h:272:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
-Detectors/Base/include/DetectorsBase/CTFCoderBase.h:314:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Base/include/DetectorsBase/CTFCoderBase.h:328:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Base/include/DetectorsBase/CTFCoderBase.h:206:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Base/include/DetectorsBase/CTFCoderBase.h:271:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
+Detectors/Base/include/DetectorsBase/CTFCoderBase.h:273:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
+Detectors/Base/include/DetectorsBase/CTFCoderBase.h:315:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Base/include/DetectorsBase/CTFCoderBase.h:322:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/Base/include/DetectorsBase/CTFCoderBase.h:363:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
@@ -4810,6 +4784,16 @@ Detectors/Base/include/DetectorsBase/MaterialManager.h:251:  Add #include <strin
 
 ```text
 Detectors/Base/include/DetectorsBase/MaterialManagerParam.h:23:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Base/include/DetectorsBase/O2Tessellated.h`
+
+```text
+Detectors/Base/include/DetectorsBase/O2Tessellated.h:44:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Base/include/DetectorsBase/O2Tessellated.h:58:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/Base/include/DetectorsBase/O2Tessellated.h:61:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/Base/include/DetectorsBase/O2Tessellated.h:44:  Add #include <map> for multimap<>  [build/include_what_you_use] [4]
+Detectors/Base/include/DetectorsBase/O2Tessellated.h:59:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Base/include/DetectorsBase/Propagator.h`
@@ -4934,10 +4918,30 @@ Detectors/Base/src/Stack.cxx:621:  Add #include <iostream> for cout  [build/incl
 Detectors/Base/src/Stack.cxx:874:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/Base/src/TGeoGeometryUtils.cxx`
+
+```text
+Detectors/Base/src/TGeoGeometryUtils.cxx:36:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Base/src/TGeoGeometryUtils.cxx:92:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Base/src/VMCSeederService.cxx`
 
 ```text
 Detectors/Base/src/VMCSeederService.cxx:26:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Base/src/bvh2_extra_kernels.h`
+
+```text
+Detectors/Base/src/bvh2_extra_kernels.h:56:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/Base/src/bvh2_extra_kernels.h:79:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
+#### `Detectors/Base/src/bvh2_third_party.h`
+
+```text
+Detectors/Base/src/bvh2_third_party.h:49:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Base/test/buildMatBudLUT.C`
@@ -5510,13 +5514,15 @@ Detectors/CPV/workflow/include/CPVWorkflow/DigitReaderSpec.h:59:  Add #include <
 #### `Detectors/CPV/workflow/include/CPVWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/CPV/workflow/include/CPVWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/CPV/workflow/include/CPVWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/CPV/workflow/include/CPVWorkflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CPV/workflow/include/CPVWorkflow/EntropyEncoderSpec.h`
 
 ```text
 Detectors/CPV/workflow/include/CPVWorkflow/EntropyEncoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/CPV/workflow/include/CPVWorkflow/EntropyEncoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CPV/workflow/include/CPVWorkflow/RawToDigitConverterSpec.h`
@@ -5550,6 +5556,18 @@ Detectors/CPV/workflow/src/ClusterizerSpec.cxx:87:  Add #include <vector> for ve
 ```text
 Detectors/CPV/workflow/src/DigitReaderSpec.cxx:64:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Detectors/CPV/workflow/src/DigitReaderSpec.cxx:59:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/CPV/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/CPV/workflow/src/EntropyDecoderSpec.cxx:77:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/CPV/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/CPV/workflow/src/EntropyEncoderSpec.cxx:73:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CPV/workflow/src/RawToDigitConverterSpec.cxx`
@@ -5607,8 +5625,8 @@ Detectors/CPV/workflow/src/digit-reader-workflow.cxx:47:  Add #include <string> 
 
 ```text
 Detectors/CPV/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/CPV/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/CPV/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/CPV/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/CPV/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CTF/test/test_ctf_io_cpv.cxx`
@@ -5792,7 +5810,7 @@ Detectors/CTF/utils/extractCTF.C:104:  Add #include <memory> for unique_ptr<>  [
 #### `Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h`
 
 ```text
-Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:35:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:36:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CTF/workflow/include/CTFWorkflow/CTFWriterSpec.h`
@@ -5853,10 +5871,10 @@ Detectors/CTF/workflow/src/CTFWriterSpec.cxx:791:  Add #include <string> for str
 #### `Detectors/CTF/workflow/src/ctf-reader-workflow.cxx`
 
 ```text
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:117:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:122:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:152:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:264:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:118:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:123:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:154:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:266:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CTF/workflow/src/ctf-writer-workflow.cxx`
@@ -6079,7 +6097,26 @@ Detectors/CTP/simulation/src/digi2raw.cxx:74:  Add #include <iostream> for cerr 
 #### `Detectors/CTP/workflow/include/CTPWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/CTP/workflow/include/CTPWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/CTP/workflow/include/CTPWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/CTP/workflow/include/CTPWorkflow/EntropyDecoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/CTP/workflow/include/CTPWorkflow/EntropyEncoderSpec.h`
+
+```text
+Detectors/CTP/workflow/include/CTPWorkflow/EntropyEncoderSpec.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/CTP/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/CTP/workflow/src/EntropyDecoderSpec.cxx:92:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/CTP/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/CTP/workflow/src/EntropyEncoderSpec.cxx:79:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CTP/workflow/src/RawDecoderSpec.cxx`
@@ -6103,8 +6140,8 @@ Detectors/CTP/workflow/src/ctp-raw-decoder.cxx:34:  Add #include <utility> for s
 
 ```text
 Detectors/CTP/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/CTP/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/CTP/workflow/src/entropy-encoder-workflow.cxx:40:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/CTP/workflow/src/entropy-encoder-workflow.cxx:30:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/CTP/workflow/src/entropy-encoder-workflow.cxx:42:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/CTP/workflowIO/include/CTPWorkflowIO/DigitReaderSpec.h`
@@ -6541,8 +6578,9 @@ Detectors/DCS/src/DataPointCompositeObject.cxx:89:  Add #include <string> for st
 #### `Detectors/DCS/src/DataPointCreator.cxx`
 
 ```text
-Detectors/DCS/src/DataPointCreator.cxx:61:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/DCS/src/DataPointCreator.cxx:81:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/DCS/src/DataPointCreator.cxx:60:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/DCS/src/DataPointCreator.cxx:86:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+Detectors/DCS/src/DataPointCreator.cxx:82:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/DCS/src/DataPointGenerator.cxx`
@@ -6744,22 +6782,22 @@ Detectors/EMCAL/base/src/ClusterFactory.cxx:229:  Using deprecated casting style
 Detectors/EMCAL/base/src/ClusterFactory.cxx:302:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:503:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:504:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:579:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:580:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:666:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:692:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:699:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:581:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:667:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:693:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:700:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:719:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:701:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:720:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:763:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:721:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:764:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:765:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:766:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:844:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:767:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:845:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/base/src/ClusterFactory.cxx:505:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:635:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:812:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:636:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:813:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/EMCAL/base/src/Geometry.cxx`
@@ -8345,10 +8383,17 @@ Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDCSDataProcessorSpec.h:183: 
 Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDCSDataProcessorSpec.h:236:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyDecoderSpec.h`
+
+```text
+Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyDecoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyEncoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyEncoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyEncoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/EMCAL/workflow/include/EMCALWorkflow/OfflineCalibSpec.h`
@@ -8447,6 +8492,18 @@ Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:479:  Add #include <vector> 
 Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:483:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/EMCAL/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/EMCAL/workflow/src/EntropyDecoderSpec.cxx:76:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/EMCAL/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/EMCAL/workflow/src/EntropyEncoderSpec.cxx:73:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/EMCAL/workflow/src/OfflineCalibSpec.cxx`
 
 ```text
@@ -8532,8 +8589,8 @@ Detectors/EMCAL/workflow/src/emc-reco-workflow.cxx:96:  Add #include <utility> f
 
 ```text
 Detectors/EMCAL/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/EMCAL/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/EMCAL/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/EMCAL/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/EMCAL/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/EMCAL/workflow/src/standalone-aod-producer-workflow.cxx`
@@ -8609,9 +8666,9 @@ Detectors/FIT/FDD/reconstruction/src/CTFCoder.cxx:50:  Add #include <vector> for
 #### `Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx`
 
 ```text
-Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:40:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:41:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:54:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:45:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:46:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:59:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:26:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
@@ -8704,13 +8761,15 @@ Detectors/FIT/FDD/workflow/include/FDDWorkflow/DigitWriterSpec.h:87:  Add #inclu
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyEncoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyEncoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FDD/workflow/include/FDDWorkflow/EntropyEncoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataProcessSpec.h`
@@ -8744,8 +8803,7 @@ Detectors/FIT/FDD/workflow/include/FDDWorkflow/RecPointReaderSpec.h:54:  Add #in
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h`
 
 ```text
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h:32:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h:40:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h:45:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx`
@@ -8754,6 +8812,18 @@ Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h:40:  Add #inc
 Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:25:  "vector" already included at ./Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:14  [build/include] [4]
 Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:50:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:43:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:75:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FDD/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/FIT/FDD/workflow/src/EntropyEncoderSpec.cxx:71:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FDD/workflow/src/RawDataProcessSpec.cxx`
@@ -8805,8 +8875,8 @@ Detectors/FIT/FDD/workflow/src/digits-writer-workflow.cxx:43:  Add #include <uti
 
 ```text
 Detectors/FIT/FDD/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FDD/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/FIT/FDD/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FDD/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/FIT/FDD/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FDD/workflow/src/fdd-flp-workflow.cxx`
@@ -8820,8 +8890,8 @@ Detectors/FIT/FDD/workflow/src/fdd-flp-workflow.cxx:108:  Add #include <utility>
 
 ```text
 Detectors/FIT/FDD/workflow/src/fdd-reco-workflow.cxx:37:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FDD/workflow/src/fdd-reco-workflow.cxx:53:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/FIT/FDD/workflow/src/fdd-reco-workflow.cxx:66:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/FIT/FDD/workflow/src/fdd-reco-workflow.cxx:54:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FDD/workflow/src/fdd-reco-workflow.cxx:68:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FDD/workflow/src/recpoints-reader-workflow.cxx`
@@ -8844,11 +8914,27 @@ Detectors/FIT/FT0/base/include/FT0Base/FT0DigParam.h:45:  Use int16_t/int64_t/et
 Detectors/FIT/FT0/base/include/FT0Base/FT0DigParam.h:47:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
+#### `Detectors/FIT/FT0/calibration/include/FT0Calibration/EventsPerBcCalibrator.h`
+
+```text
+Detectors/FIT/FT0/calibration/include/FT0Calibration/EventsPerBcCalibrator.h:46:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/FIT/FT0/calibration/include/FT0Calibration/EventsPerBcCalibrator.h:47:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/FIT/FT0/calibration/include/FT0Calibration/EventsPerBcCalibrator.h:75:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/FIT/FT0/calibration/include/FT0Calibration/FT0TimeOffsetSlotContainer.h`
 
 ```text
 Detectors/FIT/FT0/calibration/include/FT0Calibration/FT0TimeOffsetSlotContainer.h:46:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/FIT/FT0/calibration/include/FT0Calibration/FT0TimeOffsetSlotContainer.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FT0/calibration/src/EventsPerBcCalibrator.cxx`
+
+```text
+Detectors/FIT/FT0/calibration/src/EventsPerBcCalibrator.cxx:69:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/calibration/src/EventsPerBcCalibrator.cxx:69:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/calibration/src/EventsPerBcCalibrator.cxx:81:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/FIT/FT0/calibration/src/FT0TimeOffsetSlotContainer.cxx`
@@ -8859,6 +8945,21 @@ Detectors/FIT/FT0/calibration/src/FT0TimeOffsetSlotContainer.cxx:155:  Using C-s
 Detectors/FIT/FT0/calibration/src/FT0TimeOffsetSlotContainer.cxx:157:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/FIT/FT0/calibration/src/FT0TimeOffsetSlotContainer.cxx:169:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/FIT/FT0/calibration/src/FT0TimeOffsetSlotContainer.cxx:188:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcProcessor-Workflow.cxx`
+
+```text
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcProcessor-Workflow.cxx:22:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcProcessor-Workflow.cxx:29:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcProcessor-Workflow.cxx:47:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
+#### `Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h`
+
+```text
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:116:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:124:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/FIT/FT0/calibration/workflow/FT0TimeOffsetCalibration-Workflow.cxx`
@@ -8918,6 +9019,16 @@ Detectors/FIT/FT0/macros/FT0Misaligner.C:58:  Add #include <string> for string  
 Detectors/FIT/FT0/macros/FT0Misaligner.C:81:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/FIT/FT0/macros/FT0readEventsPerBc.C`
+
+```text
+Detectors/FIT/FT0/macros/FT0readEventsPerBc.C:27:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/FIT/FT0/macros/FT0readEventsPerBc.C:32:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/macros/FT0readEventsPerBc.C:32:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/macros/FT0readEventsPerBc.C:49:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/macros/FT0readEventsPerBc.C:52:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
 #### `Detectors/FIT/FT0/raw/src/DigitBlockFT0.cxx`
 
 ```text
@@ -8935,7 +9046,7 @@ Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:238:  Add 
 #### `Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CollisionTimeRecoTask.h`
 
 ```text
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CollisionTimeRecoTask.h:54:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CollisionTimeRecoTask.h:55:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `Detectors/FIT/FT0/reconstruction/src/CTFCoder.cxx`
@@ -8949,10 +9060,10 @@ Detectors/FIT/FT0/reconstruction/src/CTFCoder.cxx:88:  Could not find a newline 
 #### `Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx`
 
 ```text
-Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:72:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:94:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:76:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:98:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:49:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:103:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/reconstruction/src/CollisionTimeRecoTask.cxx:107:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/reconstruction/src/test-raw-conversion.cxx`
@@ -9017,13 +9128,15 @@ Detectors/FIT/FT0/workflow/include/FT0Workflow/DigitReaderSpec.h:37:  Add #inclu
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyEncoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyEncoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyEncoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataDecoderDPLSpec.h`
@@ -9075,8 +9188,8 @@ Detectors/FIT/FT0/workflow/include/FT0Workflow/RecoWorkflow.h:23:  Add #include 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/ReconstructionSpec.h`
 
 ```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/ReconstructionSpec.h:51:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FT0/workflow/include/FT0Workflow/ReconstructionSpec.h:58:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/workflow/include/FT0Workflow/ReconstructionSpec.h:53:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/workflow/include/FT0Workflow/ReconstructionSpec.h:60:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/DigitReaderSpec.cxx`
@@ -9084,6 +9197,18 @@ Detectors/FIT/FT0/workflow/include/FT0Workflow/ReconstructionSpec.h:58:  Add #in
 ```text
 Detectors/FIT/FT0/workflow/src/DigitReaderSpec.cxx:42:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Detectors/FIT/FT0/workflow/src/DigitReaderSpec.cxx:36:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:75:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FT0/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/FIT/FT0/workflow/src/EntropyEncoderSpec.cxx:72:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/FT0DataDecoderDPLSpec.cxx`
@@ -9136,7 +9261,7 @@ Detectors/FIT/FT0/workflow/src/RecoWorkflow.cxx:25:  Add #include <string> for s
 
 ```text
 Detectors/FIT/FT0/workflow/src/ReconstructionSpec.cxx:26:  "Framework/CCDBParamSpec.h" already included at ./Detectors/FIT/FT0/workflow/src/ReconstructionSpec.cxx:18  [build/include] [4]
-Detectors/FIT/FT0/workflow/src/ReconstructionSpec.cxx:102:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/workflow/src/ReconstructionSpec.cxx:114:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/cluster-integrator.cxx`
@@ -9175,8 +9300,8 @@ Detectors/FIT/FT0/workflow/src/digits-writer-workflow.cxx:43:  Add #include <uti
 
 ```text
 Detectors/FIT/FT0/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FT0/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/FIT/FT0/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/ft0-flp-workflow.cxx`
@@ -9190,7 +9315,7 @@ Detectors/FIT/FT0/workflow/src/ft0-flp-workflow.cxx:130:  Add #include <utility>
 
 ```text
 Detectors/FIT/FT0/workflow/src/ft0-reco-workflow.cxx:38:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FT0/workflow/src/ft0-reco-workflow.cxx:74:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/FIT/FT0/workflow/src/ft0-reco-workflow.cxx:76:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/reco-qc.cxx`
@@ -9334,7 +9459,8 @@ Detectors/FIT/FV0/raw/src/DigitBlockFV0.cxx:15:  Could not find a newline charac
 #### `Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/BaseRecoTask.h`
 
 ```text
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/BaseRecoTask.h:38:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/BaseRecoTask.h:39:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/BaseRecoTask.h:37:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h`
@@ -9342,16 +9468,18 @@ Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/BaseRecoTask.h:38:  Y
 ```text
 Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:103:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:131:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:36:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:226:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx`
 
 ```text
-Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:47:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:50:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:69:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:55:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:51:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:54:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:74:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:30:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:60:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/reconstruction/src/CTFCoder.cxx`
@@ -9436,13 +9564,15 @@ Detectors/FIT/FV0/workflow/include/FV0Workflow/DigitReaderSpec.h:37:  Add #inclu
 #### `Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyEncoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyEncoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyEncoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/include/FV0Workflow/RecPointReaderSpec.h`
@@ -9457,8 +9587,8 @@ Detectors/FIT/FV0/workflow/include/FV0Workflow/RecPointReaderSpec.h:55:  Add #in
 #### `Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h`
 
 ```text
-Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h:49:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h:56:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h:51:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h:58:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/DigitReaderSpec.cxx`
@@ -9466,6 +9596,18 @@ Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h:56:  Add #in
 ```text
 Detectors/FIT/FV0/workflow/src/DigitReaderSpec.cxx:42:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Detectors/FIT/FV0/workflow/src/DigitReaderSpec.cxx:36:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:75:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/FIT/FV0/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/FIT/FV0/workflow/src/EntropyEncoderSpec.cxx:73:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/FV0DigitWriterSpec.cxx`
@@ -9484,8 +9626,8 @@ Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx:61:  Add #include <string>
 #### `Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx`
 
 ```text
-Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx:24:  "Framework/CCDBParamSpec.h" already included at ./Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx:18  [build/include] [4]
-Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx:91:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx:25:  "Framework/CCDBParamSpec.h" already included at ./Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx:18  [build/include] [4]
+Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx:96:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/cluster-integrator.cxx`
@@ -9524,8 +9666,8 @@ Detectors/FIT/FV0/workflow/src/digits-writer-workflow.cxx:43:  Add #include <uti
 
 ```text
 Detectors/FIT/FV0/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FV0/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/FIT/FV0/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/fv0-flp-workflow.cxx`
@@ -9539,7 +9681,7 @@ Detectors/FIT/FV0/workflow/src/fv0-flp-workflow.cxx:108:  Add #include <utility>
 
 ```text
 Detectors/FIT/FV0/workflow/src/fv0-reco-workflow.cxx:38:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/FIT/FV0/workflow/src/fv0-reco-workflow.cxx:69:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/FIT/FV0/workflow/src/fv0-reco-workflow.cxx:71:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/recpoints-reader-workflow.cxx`
@@ -11009,8 +11151,8 @@ Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:274:  Add #inclu
 #### `Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:149:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:160:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:147:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:158:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingWriterSpec.cxx`
@@ -11404,12 +11546,6 @@ Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:91:  Add #i
 Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:40:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:83:  Add #include <utility> for move  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/tofworkflow/src/RecoWorkflowSpec.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/tofworkflow/src/RecoWorkflowSpec.cxx:88:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/tofworkflow/src/tof-calibinfo-reader.cxx`
@@ -11877,6 +12013,18 @@ Detectors/HMPID/workflow/include/HMPIDWorkflow/DumpDigitsSpec.h:50:  Use int16_t
 Detectors/HMPID/workflow/include/HMPIDWorkflow/DumpDigitsSpec.h:55:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/HMPID/workflow/include/HMPIDWorkflow/EntropyDecoderSpec.h`
+
+```text
+Detectors/HMPID/workflow/include/HMPIDWorkflow/EntropyDecoderSpec.h:27:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/HMPID/workflow/include/HMPIDWorkflow/EntropyEncoderSpec.h`
+
+```text
+Detectors/HMPID/workflow/include/HMPIDWorkflow/EntropyEncoderSpec.h:27:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/HMPID/workflow/include/HMPIDWorkflow/HMPMatchedReaderSpec.h`
 
 ```text
@@ -11999,13 +12147,15 @@ Detectors/HMPID/workflow/src/DumpDigitsSpec.cxx:133:  Add #include <string> for 
 #### `Detectors/HMPID/workflow/src/EntropyDecoderSpec.cxx`
 
 ```text
-Detectors/HMPID/workflow/src/EntropyDecoderSpec.cxx:33:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/HMPID/workflow/src/EntropyDecoderSpec.cxx:32:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/HMPID/workflow/src/EntropyDecoderSpec.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/HMPID/workflow/src/EntropyEncoderSpec.cxx`
 
 ```text
-Detectors/HMPID/workflow/src/EntropyEncoderSpec.cxx:34:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/HMPID/workflow/src/EntropyEncoderSpec.cxx:33:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/HMPID/workflow/src/EntropyEncoderSpec.cxx:91:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/HMPID/workflow/src/HMPMatchedReaderSpec.cxx`
@@ -12121,8 +12271,8 @@ Detectors/HMPID/workflow/src/dump-digits-stream-workflow.cxx:52:  Add #include <
 
 ```text
 Detectors/HMPID/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/HMPID/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/HMPID/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/HMPID/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/HMPID/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/HMPID/workflow/src/raw-to-digits-stream-workflow.cxx`
@@ -13253,12 +13403,6 @@ Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:814:  Add #include <vector>
 Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx:130:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/ClustererSpec.h`
-
-```text
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/ClustererSpec.h:55:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-```
-
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/DCSAdaposParserSpec.h`
 
 ```text
@@ -13391,20 +13535,6 @@ Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:61:  Add #includ
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/VertexReaderSpec.h:44:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/VertexReaderSpec.h:49:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/VertexReaderSpec.h:53:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/ITSMFT/ITS/workflow/src/ClusterWriterSpec.cxx`
-
-```text
-Detectors/ITSMFT/ITS/workflow/src/ClusterWriterSpec.cxx:43:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/ITSMFT/ITS/workflow/src/ClustererSpec.cxx`
-
-```text
-Detectors/ITSMFT/ITS/workflow/src/ClustererSpec.cxx:137:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/workflow/src/ClustererSpec.cxx:48:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/workflow/src/ClustererSpec.cxx:181:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/DCSAdaposParserSpec.cxx`
@@ -14078,21 +14208,6 @@ Detectors/ITSMFT/MFT/calibration/include/MFTCalibration/NoiseCalibratorSpec.h:63
 Detectors/ITSMFT/MFT/calibration/include/MFTCalibration/NoiseCalibratorSpec.h:68:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/ITSMFT/MFT/calibration/include/MFTCalibration/NoiseSlotCalibrator.h`
-
-```text
-Detectors/ITSMFT/MFT/calibration/include/MFTCalibration/NoiseSlotCalibrator.h:64:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/MFT/calibration/include/MFTCalibration/NoiseSlotCalibrator.h:73:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/MFT/calibration/include/MFTCalibration/NoiseSlotCalibrator.h:93:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-```
-
-#### `Detectors/ITSMFT/MFT/calibration/src/MchAlignment.cxx`
-
-```text
-Detectors/ITSMFT/MFT/calibration/src/MchAlignment.cxx:242:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/ITSMFT/MFT/calibration/src/MchAlignment.cxx:1660:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
-```
-
 #### `Detectors/ITSMFT/MFT/calibration/src/NoiseCalibratorSpec.cxx`
 
 ```text
@@ -14405,12 +14520,6 @@ Detectors/ITSMFT/MFT/tracking/src/Tracker.cxx:1033:  Add #include <algorithm> fo
 Detectors/ITSMFT/MFT/tracking/src/TrackerConfig.cxx:54:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/ClustererSpec.h`
-
-```text
-Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/ClustererSpec.h:48:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-```
-
 #### `Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/MFTAssessmentSpec.h`
 
 ```text
@@ -14446,20 +14555,6 @@ Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/TrackerSpec.h:64:  Add #includ
 Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/TracksToRecordsSpec.h:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/TracksToRecordsSpec.h:35:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/TracksToRecordsSpec.h:45:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/ITSMFT/MFT/workflow/src/ClusterWriterSpec.cxx`
-
-```text
-Detectors/ITSMFT/MFT/workflow/src/ClusterWriterSpec.cxx:43:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/ITSMFT/MFT/workflow/src/ClustererSpec.cxx`
-
-```text
-Detectors/ITSMFT/MFT/workflow/src/ClustererSpec.cxx:137:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/MFT/workflow/src/ClustererSpec.cxx:50:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/ITSMFT/MFT/workflow/src/ClustererSpec.cxx:181:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/MFTAssessmentSpec.cxx`
@@ -14618,7 +14713,7 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingM
 ```text
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:85:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:186:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:235:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:237:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/DecodingStat.h`
@@ -14634,7 +14729,6 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/DecodingStat
 
 ```text
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/DigitPixelReader.h:92:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/DigitPixelReader.h:155:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTLink.h`
@@ -14811,12 +14905,12 @@ Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1739:  Add #includ
 #### `Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:97:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:176:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:292:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:294:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:88:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:289:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:92:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:171:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:287:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:289:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:83:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:284:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/src/DecodingStat.cxx`
@@ -15016,11 +15110,19 @@ Detectors/ITSMFT/common/simulation/test/testAlpideSimResponse.cxx:26:  Add #incl
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:77:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:87:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:57:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:71:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:44:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:82:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:89:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:62:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:76:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h`
+
+```text
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:50:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DeadMapBuilderSpec.h`
@@ -15051,7 +15153,13 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:104:  
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:58:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:63:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h`
+
+```text
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:51:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h`
@@ -15063,9 +15171,26 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:88:  Us
 #### `Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:85:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:41:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:80:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:90:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:38:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:124:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx`
+
+```text
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:64:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx`
+
+```text
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:134:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:222:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:229:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:134:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:285:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:286:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/DeadMapBuilderSpec.cxx`
@@ -15109,13 +15234,13 @@ Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:59:  Add #include <memo
 #### `Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:145:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:146:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:126:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:127:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx`
@@ -15164,8 +15289,8 @@ Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:49:  Add #include
 
 ```text
 Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:40:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:30:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx`
@@ -15322,6 +15447,12 @@ Detectors/MUON/MCH/CTF/include/MCHCTF/CTFHelper.h:61:  Constructors callable wit
 Detectors/MUON/MCH/CTF/include/MCHCTF/CTFHelper.h:116:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
+#### `Detectors/MUON/MCH/CTF/include/MCHCTF/EntropyDecoderSpec.h`
+
+```text
+Detectors/MUON/MCH/CTF/include/MCHCTF/EntropyDecoderSpec.h:25:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/MUON/MCH/CTF/src/CTFCoder.cxx`
 
 ```text
@@ -15332,7 +15463,8 @@ Detectors/MUON/MCH/CTF/src/CTFCoder.cxx:40:  Add #include <vector> for vector<> 
 #### `Detectors/MUON/MCH/CTF/src/EntropyDecoderSpec.cxx`
 
 ```text
-Detectors/MUON/MCH/CTF/src/EntropyDecoderSpec.cxx:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MCH/CTF/src/EntropyDecoderSpec.cxx:33:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MCH/CTF/src/EntropyDecoderSpec.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MCH/Calibration/include/MCHCalibration/BadChannelCalibrator.h`
@@ -16610,13 +16742,6 @@ Detectors/MUON/MCH/Mapping/SegContour/src/SVGSegmentation.cxx:87:  Add #include 
 Detectors/MUON/MCH/Mapping/SegContour/src/SegmentationContours.cxx:33:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/MUON/MCH/Mapping/SegContour/src/SegmentationSVGWriter.cxx`
-
-```text
-Detectors/MUON/MCH/Mapping/SegContour/src/SegmentationSVGWriter.cxx:30:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/MUON/MCH/Mapping/SegContour/src/SegmentationSVGWriter.cxx:68:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `Detectors/MUON/MCH/Mapping/cli/cli.cxx`
 
 ```text
@@ -17317,1198 +17442,6 @@ Detectors/MUON/MCH/Raw/Encoder/Payload/PayloadPaginator.cxx:125:  Add #include <
 Detectors/MUON/MCH/Raw/Encoder/Payload/PayloadPaginator.cxx:151:  Add #include <set> for set<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:24:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:25:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:26:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:27:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:28:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:29:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:30:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:31:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:32:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:33:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:34:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:35:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:36:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:37:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:38:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:39:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:40:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:41:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:42:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:43:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:44:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:45:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:46:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:47:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:48:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:49:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:50:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:51:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:52:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:53:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:54:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:55:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:56:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:57:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:58:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:59:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:60:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:61:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:62:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:63:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:64:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:65:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:66:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:67:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:68:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:69:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:70:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:71:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:72:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:73:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:74:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:75:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:76:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:77:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:78:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:79:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:80:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:81:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:82:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:83:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:84:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:85:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:86:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:87:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:88:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:89:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:90:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:91:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:92:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:93:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:94:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:95:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:96:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:97:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:98:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:99:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:100:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:101:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:102:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:103:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:104:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:105:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:106:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:107:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:108:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:109:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:110:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:111:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:112:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:113:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:114:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:115:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:116:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:117:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:118:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:119:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:120:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:121:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:122:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:123:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:124:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:125:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:126:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:127:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:128:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:129:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:130:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:131:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:132:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:133:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:134:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:135:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:136:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:137:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:138:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:139:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:140:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:141:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:142:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:143:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:144:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:145:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:146:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:147:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:148:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:149:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:150:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:151:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:152:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:153:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:154:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:155:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:156:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:157:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:158:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:159:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:160:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:161:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:162:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:163:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:164:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:165:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:166:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:167:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:168:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:169:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:170:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:171:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:172:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:173:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:174:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:175:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:176:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:177:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:178:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:179:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:180:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:181:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:182:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:183:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:184:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:185:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:186:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:187:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:188:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:189:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:190:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:191:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:192:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:193:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:194:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:195:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:196:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:197:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:198:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:199:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:200:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:201:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:202:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:203:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:204:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:205:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:206:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:207:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:208:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:209:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:210:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:211:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:212:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:213:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:214:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:215:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:216:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:217:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:218:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:219:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:220:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:221:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:222:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:223:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:224:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:225:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:226:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:227:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:228:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:229:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:230:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:231:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:232:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:233:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:234:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:235:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:236:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:237:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:238:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:239:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:240:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:241:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:242:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:243:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:244:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:245:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:246:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:247:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:248:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:249:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:250:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:251:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:252:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:253:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:254:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:255:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:256:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:257:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:258:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:259:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:260:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:261:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:262:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:263:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:264:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:265:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:266:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:267:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:268:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:269:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:270:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:271:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:272:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:273:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:274:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:275:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:276:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:277:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:278:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:279:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:280:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:281:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:282:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:283:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:284:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:285:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:286:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:287:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:288:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:289:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:290:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:291:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:292:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:293:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:294:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:295:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:296:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:297:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:298:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:299:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:300:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:301:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:302:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:303:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:304:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:305:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:306:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:307:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:308:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:309:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:310:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:311:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:312:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:313:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:314:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:315:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:316:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:317:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:318:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:319:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:320:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:321:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:322:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:323:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:324:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:325:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:326:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:327:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:328:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:329:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:330:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:331:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:332:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:333:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:334:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:335:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:336:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:337:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:338:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:339:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:340:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:341:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:342:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:343:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:344:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:345:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:346:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:347:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:348:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:349:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:350:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:351:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:352:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:353:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:354:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:355:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:356:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:357:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:358:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:359:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:360:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:361:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:362:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:363:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:364:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:365:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:366:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:367:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:368:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:369:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:370:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:371:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:372:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:373:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:374:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:375:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:376:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:377:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:378:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:379:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:380:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:381:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:382:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:383:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:384:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:385:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:386:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:387:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:388:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:389:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:390:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:391:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:392:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:393:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:394:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:395:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:396:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:397:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:398:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:399:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:400:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:401:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:402:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:403:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:404:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:405:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:406:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:407:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:408:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:409:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:410:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:411:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:412:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:413:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:414:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:415:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:416:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:417:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:418:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:419:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:420:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:421:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:422:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:423:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:424:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:425:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:426:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:427:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:428:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:429:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:430:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:431:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:432:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:433:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:434:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:435:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:436:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:437:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:438:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:439:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:440:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:441:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:442:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:443:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:444:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:445:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:446:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:447:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:448:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:449:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:450:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:451:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:452:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:453:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:454:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:455:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:456:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:457:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:458:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:459:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:460:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:461:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:462:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:463:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:464:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:465:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:466:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:467:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:468:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:469:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:470:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:471:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:472:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:473:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:474:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:475:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:476:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:477:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:478:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:479:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:480:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:481:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:482:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:483:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:484:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:485:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:486:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:487:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:488:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:489:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:490:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:491:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:492:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:493:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:494:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:495:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:496:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:497:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:498:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:499:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:500:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:501:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:502:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:503:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:504:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:505:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:506:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:507:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:508:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:509:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:510:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:511:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:512:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:513:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:514:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:515:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:516:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:517:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:518:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:519:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:520:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:521:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:522:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:523:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:524:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:525:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:526:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:527:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:528:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:529:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:530:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:531:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:532:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:533:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:534:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:535:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:536:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:537:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:538:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:539:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:540:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:541:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:542:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:543:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:544:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:545:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:546:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:547:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:548:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:549:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:550:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:551:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:552:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:553:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:554:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:555:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:556:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:557:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:558:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:559:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:560:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:561:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:562:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:563:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:564:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:565:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:566:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:567:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:568:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:569:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:570:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:571:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:572:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:573:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:574:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:575:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:576:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:577:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:578:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:579:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:580:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:581:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:582:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:583:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:584:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:585:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:586:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:587:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:588:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:589:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:590:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:591:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:592:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:593:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:594:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:595:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:596:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:597:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:598:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:599:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:600:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:601:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:602:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:603:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:604:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:605:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:606:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:607:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:608:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:609:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:610:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:611:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:612:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:613:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:614:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:615:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:616:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:617:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:618:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:619:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:620:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:621:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:622:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:623:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:624:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:625:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:626:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:627:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:628:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:629:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:630:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:631:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:632:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:633:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:634:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:635:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:636:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:637:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:638:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:639:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:640:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:641:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:642:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:643:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:644:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:645:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:646:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:647:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:648:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:649:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:650:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:651:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:652:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:653:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:654:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:655:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:656:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:657:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:658:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:659:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:660:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:661:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:662:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:663:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:664:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:665:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:666:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:667:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:668:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:669:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:670:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:671:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:672:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:673:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:674:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:675:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:676:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:677:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:678:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:679:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:680:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:681:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:682:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:683:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:684:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:685:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:686:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:687:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:688:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:689:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:690:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:691:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:692:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:693:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:694:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:695:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:696:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:697:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:698:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:699:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:700:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:701:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:702:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:703:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:704:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:705:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:706:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:707:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:708:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:709:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:710:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:711:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:712:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:713:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:714:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:715:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:716:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:717:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:718:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:719:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:720:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:721:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:722:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:723:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:724:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:725:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:726:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:727:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:728:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:729:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:730:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:731:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:732:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:733:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:734:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:735:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:736:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:737:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:738:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:739:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:740:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:741:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:742:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:743:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:744:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:745:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:746:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:747:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:748:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:749:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:750:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:751:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:752:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:753:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:754:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:755:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:756:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:757:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:758:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:759:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:760:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:761:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:762:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:763:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:764:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:765:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:766:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:767:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:768:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:769:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:770:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:771:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:772:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:773:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:774:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:775:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:776:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:777:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:778:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:779:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:780:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:781:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:782:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:783:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:784:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:785:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:786:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:787:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:788:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:789:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:790:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:791:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:792:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:793:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:794:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:795:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:796:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:797:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:798:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:799:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:800:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:801:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:802:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:803:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:804:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:805:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:806:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:807:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:808:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:809:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:810:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:811:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:812:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:813:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:814:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:815:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:816:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:817:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:818:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:819:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:820:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:821:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:822:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:823:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:824:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:825:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:826:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:827:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:828:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:829:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:830:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:831:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:832:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:833:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:834:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:835:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:836:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:837:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:838:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:839:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:840:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:841:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:842:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:843:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:844:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:845:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:846:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:847:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:848:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:849:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:850:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:851:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:852:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:853:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:854:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:855:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:856:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:857:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:858:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:859:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:860:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:861:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:862:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:863:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:864:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:865:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:866:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:867:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:868:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:869:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:870:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:871:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:872:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:873:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:874:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:875:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:876:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:877:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:878:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:879:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:880:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:881:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:882:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:883:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:884:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:885:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:886:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:887:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:888:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:889:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:890:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:891:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:892:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:893:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:894:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:895:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:896:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:897:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:898:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:899:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:900:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:901:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:902:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:903:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:904:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:905:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:906:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:907:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:908:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:909:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:910:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:911:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:912:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:913:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:914:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:915:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:916:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:917:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:918:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:919:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:920:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:921:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:922:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:923:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:924:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:925:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:926:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:927:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:928:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:929:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:930:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:931:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:932:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:933:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx:934:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:24:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:25:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:26:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:27:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:28:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:29:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:30:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:31:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:32:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:33:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:34:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:35:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:36:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:37:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:38:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:39:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:40:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:41:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:42:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:43:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:44:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:45:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:46:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:47:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:48:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:49:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:50:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:51:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:52:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:53:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:54:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:55:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:56:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:57:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:58:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:59:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:60:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:61:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:62:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:63:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx:64:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:24:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:25:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:26:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:27:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:28:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:29:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:30:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:31:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:32:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:33:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:34:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:35:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:36:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:37:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:38:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:39:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:40:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:41:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:42:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:43:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:44:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:45:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:46:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:47:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:48:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:49:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:50:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:51:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:52:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:53:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:54:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:55:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:56:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:57:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:58:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:59:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:60:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:61:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:62:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:63:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:64:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:65:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:66:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:67:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:68:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:69:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:70:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:71:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:72:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:73:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:74:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:75:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:76:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:77:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:78:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:79:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:80:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:81:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:82:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:83:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:84:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:85:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:86:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:87:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:88:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:89:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:90:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:91:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:92:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:93:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:94:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:95:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:96:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:97:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:98:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:99:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:100:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:101:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:102:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:103:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:104:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:105:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:106:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:107:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:108:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:109:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:110:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:111:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:112:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:113:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:114:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:115:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:116:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:117:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:118:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:119:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:120:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:121:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:122:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:123:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:124:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:125:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:126:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:127:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:128:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:129:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:130:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:131:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:132:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:133:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:134:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:135:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:136:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:137:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:138:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:139:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:140:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:141:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:142:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:143:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:144:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:145:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:146:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:147:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:148:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:149:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:150:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:151:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:152:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:153:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:154:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:155:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:156:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:157:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:158:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:159:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:160:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:161:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:162:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:163:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:164:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:165:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:166:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:167:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:168:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:169:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:170:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:171:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:172:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:173:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:174:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:175:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:176:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:177:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:178:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:179:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:180:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:181:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:182:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:183:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:184:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:185:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:186:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:187:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:188:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:189:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:190:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:191:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:192:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:193:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:194:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:195:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:196:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:197:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:198:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:199:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:200:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:201:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:202:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:203:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:204:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:205:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:206:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:207:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:208:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:209:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:210:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:211:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:212:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:213:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:214:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:215:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:216:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:217:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:218:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:219:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:220:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:221:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:222:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:223:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:224:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:225:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:226:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:227:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:228:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:229:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:230:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:231:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:232:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:233:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:234:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:235:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx:236:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:24:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:25:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:26:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:27:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:28:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:29:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx:30:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
-```
-
 #### `Detectors/MUON/MCH/Raw/Encoder/Payload/UserLogicElinkEncoderMerger.h`
 
 ```text
@@ -18939,9 +17872,9 @@ Detectors/MUON/MCH/Workflow/src/dump-pages-workflow.cxx:100:  Add #include <stri
 #### `Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx`
 
 ```text
-Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:123:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:134:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:33:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:124:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:137:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MCH/Workflow/src/event-finder-workflow.cxx`
@@ -19242,12 +18175,6 @@ Detectors/MUON/MID/Filtering/src/FiltererBC.cxx:76:  Add #include <vector> for v
 
 ```text
 Detectors/MUON/MID/Filtering/src/MaskMaker.cxx:119:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/MUON/MID/Filtering/test/bench_Filter.cxx`
-
-```text
-Detectors/MUON/MID/Filtering/test/bench_Filter.cxx:74:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MID/GlobalMapping/exe/global-mapper.cxx`
@@ -19709,13 +18636,15 @@ Detectors/MUON/MID/Tracking/test/testTracker.cxx:142:  Using C-style cast.  Use 
 #### `Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyEncoderSpec.h:32:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyEncoderSpec.h:32:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MID/Workflow/include/MIDWorkflow/EntropyEncoderSpec.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MID/Workflow/include/MIDWorkflow/RawCheckerSpec.h`
@@ -19766,13 +18695,6 @@ Detectors/MUON/MID/Workflow/src/ColumnDataSpecsUtils.cxx:157:  Add #include <mem
 Detectors/MUON/MID/Workflow/src/DecodedDataAggregatorSpec.cxx:81:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/MUON/MID/Workflow/src/DecodedDataDumpSpec.cxx`
-
-```text
-Detectors/MUON/MID/Workflow/src/DecodedDataDumpSpec.cxx:38:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/MUON/MID/Workflow/src/DecodedDataDumpSpec.cxx:71:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `Detectors/MUON/MID/Workflow/src/DigitReaderSpec.cxx`
 
 ```text
@@ -19780,10 +18702,16 @@ Detectors/MUON/MID/Workflow/src/DigitReaderSpec.cxx:53:  Single-parameter constr
 Detectors/MUON/MID/Workflow/src/DigitReaderSpec.cxx:195:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/MUON/MID/Workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/MUON/MID/Workflow/src/EntropyDecoderSpec.cxx:86:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/MUON/MID/Workflow/src/EntropyEncoderSpec.cxx`
 
 ```text
-Detectors/MUON/MID/Workflow/src/EntropyEncoderSpec.cxx:69:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/MUON/MID/Workflow/src/EntropyEncoderSpec.cxx:102:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MID/Workflow/src/FilteringBCSpec.cxx`
@@ -19896,8 +18824,8 @@ Detectors/MUON/MID/Workflow/src/digits-reader-workflow.cxx:43:  Add #include <ut
 
 ```text
 Detectors/MUON/MID/Workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/MUON/MID/Workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/MUON/MID/Workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/MUON/MID/Workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/MUON/MID/Workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MID/Workflow/src/tracks-reader-workflow.cxx`
@@ -20723,13 +19651,15 @@ Detectors/PHOS/workflow/include/PHOSWorkflow/DigitReaderSpec.h:58:  Add #include
 #### `Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyEncoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyEncoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/PHOS/workflow/include/PHOSWorkflow/EntropyEncoderSpec.h:45:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/PHOS/workflow/include/PHOSWorkflow/RawToCellConverterSpec.h`
@@ -20785,6 +19715,18 @@ Detectors/PHOS/workflow/src/ClusterizerSpec.cxx:167:  Add #include <vector> for 
 ```text
 Detectors/PHOS/workflow/src/DigitReaderSpec.cxx:64:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Detectors/PHOS/workflow/src/DigitReaderSpec.cxx:59:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/PHOS/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/PHOS/workflow/src/EntropyDecoderSpec.cxx:76:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/PHOS/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/PHOS/workflow/src/EntropyEncoderSpec.cxx:72:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/PHOS/workflow/src/EventBuilderSpec.cxx`
@@ -20846,8 +19788,8 @@ Detectors/PHOS/workflow/src/WriterSpec.cxx:100:  Could not find a newline charac
 
 ```text
 Detectors/PHOS/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/PHOS/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/PHOS/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/PHOS/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/PHOS/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/PHOS/workflow/src/event-builder-workflow.cxx`
@@ -20893,6 +19835,12 @@ Detectors/Passive/include/DetectorsPassive/Compensator.h:26:  Constructors calla
 
 ```text
 Detectors/Passive/include/DetectorsPassive/Dipole.h:25:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+```
+
+#### `Detectors/Passive/include/DetectorsPassive/ExternalModule.h`
+
+```text
+Detectors/Passive/include/DetectorsPassive/ExternalModule.h:30:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Passive/include/DetectorsPassive/FrameStructure.h`
@@ -20955,6 +19903,14 @@ Detectors/Passive/src/Compensator.cxx:337:  Using C-style cast.  Use reinterpret
 Detectors/Passive/src/Dipole.cxx:281:  If you can, use sizeof(name) instead of 16 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Detectors/Passive/src/Dipole.cxx:419:  If you can, use sizeof(nameR) instead of 16 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Detectors/Passive/src/Dipole.cxx:419:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Passive/src/ExternalModule.cxx`
+
+```text
+Detectors/Passive/src/ExternalModule.cxx:16:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
+Detectors/Passive/src/ExternalModule.cxx:68:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Passive/src/ExternalModule.cxx:175:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Passive/src/FrameStructure.cxx`
@@ -22058,13 +21014,15 @@ Detectors/TOF/workflow/include/TOFWorkflowUtils/CompressedInspectorTask.h:64:  A
 #### `Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyDecoderSpec.h`
 
 ```text
-Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyDecoderSpec.h:32:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyDecoderSpec.h:32:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyDecoderSpec.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyEncoderSpec.h`
 
 ```text
-Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyEncoderSpec.h:32:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyEncoderSpec.h:32:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyEncoderSpec.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TOF/workflow/include/TOFWorkflowUtils/TOFClusterizerSpec.h`
@@ -22091,6 +21049,18 @@ Detectors/TOF/workflow/src/CompressedDecodingTask.cxx:463:  Add #include <vector
 
 ```text
 Detectors/TOF/workflow/src/CompressedInspectorTask.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/TOF/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/TOF/workflow/src/EntropyDecoderSpec.cxx:95:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/TOF/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/TOF/workflow/src/EntropyEncoderSpec.cxx:73:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TOF/workflow/src/TOFClusterizerSpec.cxx`
@@ -22155,8 +21125,8 @@ Detectors/TOF/workflow/src/cluster-merge-integrator.cxx:39:  Add #include <strin
 
 ```text
 Detectors/TOF/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TOF/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/TOF/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TOF/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/TOF/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TOF/workflow/src/file-proxy.cxx`
@@ -22797,23 +21767,23 @@ Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:374:  Add #incl
 
 ```text
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:99:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:228:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:485:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:500:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:620:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:662:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:740:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:824:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:944:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:945:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:948:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:984:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1081:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1097:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1172:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:923:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1198:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1544:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:230:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:487:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:502:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:622:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:664:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:742:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:826:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:946:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:947:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:950:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:986:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1083:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1099:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1174:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:925:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1200:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1546:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
@@ -22927,7 +21897,7 @@ Detectors/TPC/calibration/include/TPCCalibration/CalibTreeDump.h:126:  Add #incl
 Detectors/TPC/calibration/include/TPCCalibration/CalibdEdx.h:79:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 Detectors/TPC/calibration/include/TPCCalibration/CalibdEdx.h:63:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 Detectors/TPC/calibration/include/TPCCalibration/CalibdEdx.h:122:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/include/TPCCalibration/CalibdEdx.h:210:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/include/TPCCalibration/CalibdEdx.h:212:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/include/TPCCalibration/CalibratorPadGainTracks.h`
@@ -23317,9 +22287,9 @@ Detectors/TPC/calibration/src/CalibTreeDump.cxx:237:  Add #include <vector> for 
 Detectors/TPC/calibration/src/CalibdEdx.cxx:288:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:302:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:513:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/TPC/calibration/src/CalibdEdx.cxx:661:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
+Detectors/TPC/calibration/src/CalibdEdx.cxx:666:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:215:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/src/CalibdEdx.cxx:757:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/src/CalibdEdx.cxx:762:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/src/CalibratorPadGainTracks.cxx`
@@ -24875,13 +23845,15 @@ Detectors/TPC/workflow/include/TPCWorkflow/ClusterSharingMapSpec.h:39:  Add #inc
 #### `Detectors/TPC/workflow/include/TPCWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/TPC/workflow/include/TPCWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/TPC/workflow/include/TPCWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/TPC/workflow/include/TPCWorkflow/EntropyDecoderSpec.h:50:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/EntropyEncoderSpec.h`
 
 ```text
 Detectors/TPC/workflow/include/TPCWorkflow/EntropyEncoderSpec.h:48:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/TPC/workflow/include/TPCWorkflow/EntropyEncoderSpec.h:74:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/FileWriterSpec.h`
@@ -25194,14 +24166,21 @@ Detectors/TPC/workflow/src/ClustererSpec.cxx:47:  Add #include <string> for stri
 Detectors/TPC/workflow/src/ClustererSpec.cxx:200:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/TPC/workflow/src/EntropyDecoderSpec.cxx`
+
+```text
+Detectors/TPC/workflow/src/EntropyDecoderSpec.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:131:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:72:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:238:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:310:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:319:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:130:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:71:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:237:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:307:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:309:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:321:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/src/FileReaderWorkflow.cxx`
@@ -25483,8 +24462,8 @@ Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:295:  Add #include <string> 
 
 ```text
 Detectors/TPC/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/entropy-encoder-workflow.cxx:40:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/entropy-encoder-workflow.cxx:30:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/entropy-encoder-workflow.cxx:42:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/src/time-series-merge-integrator.cxx`
@@ -25692,9 +24671,9 @@ Detectors/TPC/workflow/src/tpc-raw-to-digits-workflow.cxx:76:  Add #include <alg
 #### `Detectors/TPC/workflow/src/tpc-reco-workflow.cxx`
 
 ```text
-Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:170:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:143:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:193:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:171:  Use operator ! instead of not  [readability/alt_tokens] [2]
+Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:144:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:195:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/src/tpc-refitter-workflow.cxx`
@@ -26000,12 +24979,6 @@ Detectors/TRD/base/src/CalOnlineGainTables.cxx:141:  Use int16_t/int64_t/etc, ra
 Detectors/TRD/base/src/CalOnlineGainTables.cxx:146:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TRD/base/src/CalOnlineGainTables.cxx:153:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TRD/base/src/CalOnlineGainTables.cxx:158:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-```
-
-#### `Detectors/TRD/base/src/CalSingleChamberStatus.cxx`
-
-```text
-Detectors/TRD/base/src/CalSingleChamberStatus.cxx:92:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `Detectors/TRD/base/src/Calibrations.cxx`
@@ -26852,6 +25825,18 @@ Detectors/TRD/simulation/test/testPileupTool.cxx:33:  Add #include <vector> for 
 Detectors/TRD/simulation/test/testPileupTool.cxx:35:  Add #include <deque> for deque<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/TRD/workflow/include/TRDWorkflow/EntropyDecoderSpec.h`
+
+```text
+Detectors/TRD/workflow/include/TRDWorkflow/EntropyDecoderSpec.h:27:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/TRD/workflow/include/TRDWorkflow/EntropyEncoderSpec.h`
+
+```text
+Detectors/TRD/workflow/include/TRDWorkflow/EntropyEncoderSpec.h:27:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/TRD/workflow/include/TRDWorkflow/GainCalibSpec.h`
 
 ```text
@@ -27066,13 +26051,15 @@ Detectors/TRD/workflow/io/src/trd-track-reader-workflow.cxx:58:  Add #include <s
 #### `Detectors/TRD/workflow/src/EntropyDecoderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/src/EntropyDecoderSpec.cxx:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/TRD/workflow/src/EntropyDecoderSpec.cxx:33:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/TRD/workflow/src/EntropyDecoderSpec.cxx:111:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/src/EntropyEncoderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/src/EntropyEncoderSpec.cxx:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/TRD/workflow/src/EntropyEncoderSpec.cxx:33:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/TRD/workflow/src/EntropyEncoderSpec.cxx:94:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx`
@@ -27103,13 +26090,13 @@ Detectors/TRD/workflow/src/TRDEventDisplayFeedWorkflow.cxx:35:  Add #include <st
 #### `Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:434:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:435:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:129:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:215:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:857:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:882:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:947:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:436:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:437:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:132:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:217:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:859:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:884:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:949:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/src/TRDTrackletTransformerSpec.cxx`
@@ -27150,8 +26137,8 @@ Detectors/TRD/workflow/src/TrackBasedCalibSpec.cxx:162:  Add #include <memory> f
 
 ```text
 Detectors/TRD/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/entropy-encoder-workflow.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/src/trd-calib-workflow.cxx`
@@ -27358,7 +26345,7 @@ Detectors/Upgrades/ALICE3/FT3/base/src/GeometryTGeo.cxx:56:  Add #include <strin
 
 ```text
 Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/Detector.h:64:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/Detector.h:119:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/Detector.h:120:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Layer.h`
@@ -27370,8 +26357,8 @@ Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Layer.h:82:  A
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:359:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:740:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:418:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:799:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx`
@@ -27398,7 +26385,8 @@ Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:108:  Coul
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h:35:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h:28:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h:36:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx`
@@ -27431,6 +26419,7 @@ Detectors/Upgrades/ALICE3/IOTOF/base/src/IOTOFBaseParam.cxx:14:  Could not find 
 
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:33:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:63:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:80:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:107:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
@@ -27450,8 +26439,9 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:81:  
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:71:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:289:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:66:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:106:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:324:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx`
@@ -27650,8 +26640,8 @@ Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/GeometryTGeo.h:223:  Add #inc
 #### `Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h:35:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h:53:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h:42:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h:62:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx`
@@ -27700,6 +26690,19 @@ Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:39:  Add #include <strin
 Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:94:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:159:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:201:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckTracksCA.C`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckTracksCA.C:79:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:48:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:137:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/ChipSimResponse.h`
@@ -27763,7 +26766,7 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:80:
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/VDGeometryBuilder.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/VDGeometryBuilder.h:35:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/VDGeometryBuilder.h:37:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/ChipSimResponse.cxx`
@@ -27776,10 +26779,10 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/ChipSimResponse.cxx:21:  Could not 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:477:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:496:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:497:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:516:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:168:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:290:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:310:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx`
@@ -27808,10 +26811,10 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/Hit.cxx:18:  "iostream" already inc
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:362:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:395:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:266:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:431:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:364:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:398:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:267:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:434:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx`
@@ -27831,28 +26834,27 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:391:  Using C-style
 Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:392:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:406:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:462:  Using C-style cast.  Use reinterpret_cast<TGeoTube*>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:504:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:128:  Using C-style cast.  Use reinterpret_cast<TGeoNode*>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:506:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:565:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:687:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:712:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:737:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:134:  Using C-style cast.  Use reinterpret_cast<TGeoNode*>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:543:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:602:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:829:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:856:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:883:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:34:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:612:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:641:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:649:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:678:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:136:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:314:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:360:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:554:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h`
@@ -27865,6 +26867,20 @@ Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:53:
 Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:82:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/RecoWorkflow.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/RecoWorkflow.h:31:  Namespace should be terminated with "// namespace reco_workflow"  [readability/namespace] [5]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:58:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:63:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/src/DigitReaderSpec.cxx`
 
 ```text
@@ -27873,17 +26889,24 @@ Detectors/Upgrades/ALICE3/TRK/workflow/src/DigitReaderSpec.cxx:48:  Add #include
 Detectors/Upgrades/ALICE3/TRK/workflow/src/DigitReaderSpec.cxx:116:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackWriterSpec.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackWriterSpec.cxx:36:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:80:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:370:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:375:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/src/trk-reco-workflow.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/src/trk-reco-workflow.cxx:59:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/trk-reco-workflow.cxx:74:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/trk-reco-workflow.cxx:60:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/trk-reco-workflow.cxx:76:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/macros/ALICE3Field.C`
@@ -27997,7 +27020,7 @@ Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:65:  Add #include <vector
 #### `Detectors/Upgrades/ITS3/macros/test/CheckChipResponseFile.C`
 
 ```text
-Detectors/Upgrades/ITS3/macros/test/CheckChipResponseFile.C:152:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/macros/test/CheckChipResponseFile.C:149:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/macros/test/CheckClusterSize.C`
@@ -28297,6 +27320,13 @@ Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:305:  Add #include <utility
 Detectors/Upgrades/ITS3/simulation/src/ITS3DPLDigitizerParam.cxx:14:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
+#### `Detectors/Upgrades/ITS3/simulation/src/ITS3Layer.cxx`
+
+```text
+Detectors/Upgrades/ITS3/simulation/src/ITS3Layer.cxx:230:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/simulation/src/ITS3Layer.cxx:269:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+```
+
 #### `Detectors/Upgrades/ITS3/study/macros/PlotDCA.C`
 
 ```text
@@ -28444,18 +27474,6 @@ Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:463:  An else
 Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:463:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:122:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:352:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h`
-
-```text
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:38:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:116:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:147:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:714:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:1280:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:1284:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:365:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h`
@@ -35815,13 +34833,15 @@ Detectors/ZDC/workflow/include/ZDCWorkflow/DigitReaderSpec.h:38:  Add #include <
 #### `Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyDecoderSpec.h`
 
 ```text
-Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyDecoderSpec.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyDecoderSpec.h:31:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyDecoderSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyEncoderSpec.h:32:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyEncoderSpec.h:32:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ZDC/workflow/include/ZDCWorkflow/EntropyEncoderSpec.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ZDC/workflow/include/ZDCWorkflow/RecEventReaderSpec.h`
@@ -35872,7 +34892,14 @@ Detectors/ZDC/workflow/src/DigitRecoSpec.cxx:251:  Add #include <cstdio> for pri
 #### `Detectors/ZDC/workflow/src/EntropyDecoderSpec.cxx`
 
 ```text
-Detectors/ZDC/workflow/src/EntropyDecoderSpec.cxx:42:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ZDC/workflow/src/EntropyDecoderSpec.cxx:41:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ZDC/workflow/src/EntropyDecoderSpec.cxx:83:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/ZDC/workflow/src/EntropyEncoderSpec.cxx`
+
+```text
+Detectors/ZDC/workflow/src/EntropyEncoderSpec.cxx:76:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx`
@@ -35928,8 +34955,8 @@ Detectors/ZDC/workflow/src/digits-writer-workflow.cxx:48:  Add #include <utility
 
 ```text
 Detectors/ZDC/workflow/src/entropy-encoder-workflow.cxx:24:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ZDC/workflow/src/entropy-encoder-workflow.cxx:28:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/ZDC/workflow/src/entropy-encoder-workflow.cxx:39:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ZDC/workflow/src/entropy-encoder-workflow.cxx:29:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/ZDC/workflow/src/entropy-encoder-workflow.cxx:42:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ZDC/workflow/src/o2-zdc-raw2digits.cxx`
@@ -35989,6 +35016,7 @@ Detectors/gconfig/g3Config.C:19:  Do not include .C files from other packages  [
 
 ```text
 Detectors/gconfig/g4Config.C:60:  Do not include .C files from other packages  [build/include] [4]
+Detectors/gconfig/g4Config.C:103:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/gconfig/src/FlukaConfig.cxx`
@@ -36105,12 +35133,12 @@ EventVisualisation/Base/src/DataSourceOnline.cxx:91:  Add #include <vector> for 
 #### `EventVisualisation/Base/src/DirectoryLoader.cxx`
 
 ```text
-EventVisualisation/Base/src/DirectoryLoader.cxx:17:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-EventVisualisation/Base/src/DirectoryLoader.cxx:51:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-EventVisualisation/Base/src/DirectoryLoader.cxx:74:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-EventVisualisation/Base/src/DirectoryLoader.cxx:127:  Add #include <deque> for deque<>  [build/include_what_you_use] [4]
-EventVisualisation/Base/src/DirectoryLoader.cxx:176:  Add #include <string> for string  [build/include_what_you_use] [4]
-EventVisualisation/Base/src/DirectoryLoader.cxx:176:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+EventVisualisation/Base/src/DirectoryLoader.cxx:19:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
+EventVisualisation/Base/src/DirectoryLoader.cxx:52:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+EventVisualisation/Base/src/DirectoryLoader.cxx:77:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+EventVisualisation/Base/src/DirectoryLoader.cxx:133:  Add #include <deque> for deque<>  [build/include_what_you_use] [4]
+EventVisualisation/Base/src/DirectoryLoader.cxx:182:  Add #include <string> for string  [build/include_what_you_use] [4]
+EventVisualisation/Base/src/DirectoryLoader.cxx:182:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `EventVisualisation/Base/src/FileWatcher.cxx`
@@ -36856,18 +35884,18 @@ Framework/Core/include/Framework/AlgorithmSpec.h:94:  Single-parameter construct
 ```text
 Framework/Core/include/Framework/AnalysisDataModel.h:137:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/include/Framework/AnalysisDataModel.h:326:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:780:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:1844:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:1853:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:1855:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:1857:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:1910:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/include/Framework/AnalysisDataModel.h:1912:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/include/Framework/AnalysisDataModel.h:1914:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/include/Framework/AnalysisDataModel.h:2076:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:2095:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:2118:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:2052:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:790:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:1854:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:1863:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:1865:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:1867:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:1920:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Framework/Core/include/Framework/AnalysisDataModel.h:1922:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Framework/Core/include/Framework/AnalysisDataModel.h:1924:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Framework/Core/include/Framework/AnalysisDataModel.h:2086:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:2105:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:2128:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/include/Framework/AnalysisDataModel.h:2062:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/AnalysisDataModelHelpers.h`
@@ -36909,10 +35937,10 @@ Framework/Core/include/Framework/AnalysisSupportHelpers.h:53:  Add #include <mem
 #### `Framework/Core/include/Framework/AnalysisTask.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisTask.h:242:  You don't need a ; after a }  [readability/braces] [4]
-Framework/Core/include/Framework/AnalysisTask.h:433:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Framework/Core/include/Framework/AnalysisTask.h:514:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/include/Framework/AnalysisTask.h:525:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/AnalysisTask.h:245:  You don't need a ; after a }  [readability/braces] [4]
+Framework/Core/include/Framework/AnalysisTask.h:436:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Framework/Core/include/Framework/AnalysisTask.h:517:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/AnalysisTask.h:528:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/Array2D.h`
@@ -37177,13 +36205,6 @@ Framework/Core/include/Framework/DataProcessingHeader.h:57:  Using C-style cast.
 Framework/Core/include/Framework/DataProcessingHeader.h:89:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `Framework/Core/include/Framework/DataProcessingStateManager.h`
-
-```text
-Framework/Core/include/Framework/DataProcessingStateManager.h:21:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/DataProcessingStateManager.h:22:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-```
-
 #### `Framework/Core/include/Framework/DataProcessingStates.h`
 
 ```text
@@ -37229,8 +36250,8 @@ Framework/Core/include/Framework/DataRefUtils.h:186:  Add #include <string> for 
 #### `Framework/Core/include/Framework/DataRelayer.h`
 
 ```text
-Framework/Core/include/Framework/DataRelayer.h:192:  You don't need a ; after a }  [readability/braces] [4]
-Framework/Core/include/Framework/DataRelayer.h:137:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/DataRelayer.h:193:  You don't need a ; after a }  [readability/braces] [4]
+Framework/Core/include/Framework/DataRelayer.h:138:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/DataSender.h`
@@ -37925,85 +36946,85 @@ Framework/Core/src/CommonServices.cxx:184:  Using C-style cast.  Use reinterpret
 Framework/Core/src/CommonServices.cxx:223:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
 Framework/Core/src/CommonServices.cxx:240:  Using C-style cast.  Use reinterpret_cast<StreamContext*>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:288:  Consider using gmtime_r(...) instead of gmtime(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
-Framework/Core/src/CommonServices.cxx:579:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:654:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:684:  Using C-style cast.  Use reinterpret_cast<DecongestionService*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:729:  Missing space after ,  [whitespace/comma] [3]
-Framework/Core/src/CommonServices.cxx:778:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:789:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:802:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:803:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:581:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:656:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:686:  Using C-style cast.  Use reinterpret_cast<DecongestionService*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:731:  Missing space after ,  [whitespace/comma] [3]
+Framework/Core/src/CommonServices.cxx:780:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:791:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:804:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:805:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:806:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:846:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:848:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:851:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:807:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:808:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:848:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:850:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:853:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:856:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:858:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:923:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:929:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:934:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:938:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:942:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:946:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:950:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:954:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:958:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:963:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:967:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:973:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:978:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:982:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:989:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:996:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1004:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1011:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1018:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1025:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1032:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1038:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1039:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:855:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:858:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:860:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:925:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:931:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:936:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:940:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:944:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:948:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:952:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:956:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:960:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:965:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:969:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:975:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:980:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:984:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:991:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:998:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1006:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1013:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1020:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1027:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1034:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:1040:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:1041:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1044:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1052:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1060:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1068:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1076:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1084:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1092:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1100:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1108:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1116:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1124:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1132:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1140:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1148:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1156:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1170:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1171:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1173:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1177:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1181:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1185:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1203:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1208:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1211:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1214:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1217:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1233:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1234:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1042:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1043:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1046:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1054:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1062:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1070:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1078:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1086:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1094:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1102:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1110:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1118:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1126:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1134:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1142:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1150:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1158:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1172:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1173:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1175:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1179:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1183:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1187:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1205:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1210:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1213:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1216:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1219:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:1235:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:1236:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1246:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1250:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1275:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1237:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1238:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1248:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1252:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1277:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:103:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:654:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:864:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:1329:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:1359:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:656:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:866:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:1331:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:1361:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/CompletionPolicy.cxx`
@@ -38017,10 +37038,10 @@ Framework/Core/src/CompletionPolicy.cxx:29:  Add #include <string> for string  [
 #### `Framework/Core/src/CompletionPolicyHelpers.cxx`
 
 ```text
-Framework/Core/src/CompletionPolicyHelpers.cxx:184:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/CompletionPolicyHelpers.cxx:38:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Framework/Core/src/CompletionPolicyHelpers.cxx:348:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/CompletionPolicyHelpers.cxx:358:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/CompletionPolicyHelpers.cxx:185:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/CompletionPolicyHelpers.cxx:39:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Framework/Core/src/CompletionPolicyHelpers.cxx:375:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/CompletionPolicyHelpers.cxx:385:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/ComputingQuotaEvaluator.cxx`
@@ -38249,39 +37270,39 @@ Framework/Core/src/DataProcessingDevice.cxx:1362:  Use int16_t/int64_t/etc, rath
 Framework/Core/src/DataProcessingDevice.cxx:1363:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/DataProcessingDevice.cxx:1364:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/DataProcessingDevice.cxx:1495:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1809:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1900:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2036:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2040:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2059:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1808:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1899:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2035:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2039:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2058:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2086:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2087:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2088:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2268:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataProcessingDevice.cxx:2274:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2274:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2269:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Framework/Core/src/DataProcessingDevice.cxx:2275:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2280:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2282:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2284:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2285:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2275:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2276:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2281:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2283:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2285:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2286:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2288:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2287:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2289:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2291:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2299:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataProcessingDevice.cxx:2305:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2305:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2320:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2290:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2292:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2300:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataProcessingDevice.cxx:2306:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2306:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2321:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2427:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2464:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2470:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2478:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2543:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2322:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2428:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2465:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2471:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2479:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2544:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:1002:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2071:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2299:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2555:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2070:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2300:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2556:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
@@ -38357,51 +37378,51 @@ Framework/Core/src/DataRefUtils.cxx:143:  Add #include <string> for string  [bui
 #### `Framework/Core/src/DataRelayer.cxx`
 
 ```text
-Framework/Core/src/DataRelayer.cxx:94:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:103:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:105:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:287:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:287:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:288:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:539:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:539:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:542:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:542:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:543:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:543:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:546:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:546:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:549:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:549:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:550:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:550:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:615:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:615:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:638:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:638:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:639:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:639:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:648:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:648:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:649:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:649:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:682:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:682:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:683:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:683:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:763:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1008:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:1018:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:1065:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1065:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataRelayer.cxx:1079:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1080:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1080:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:435:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:457:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:921:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:955:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:1065:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:107:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:116:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:118:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:300:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:300:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:301:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:552:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:552:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:555:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:555:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:556:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:556:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:559:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:559:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:562:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:562:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:563:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:563:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:628:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:628:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:651:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:651:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:652:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:652:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:661:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:661:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:662:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:662:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:695:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:695:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:696:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:696:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:776:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1021:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:1031:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:1078:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1078:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataRelayer.cxx:1092:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1093:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1093:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:448:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:470:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:934:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:968:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:1078:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataRelayerHelpers.cxx`
@@ -38429,6 +37450,13 @@ Framework/Core/src/DataSpecUtils.cxx:564:  Add #include <memory> for make_unique
 Framework/Core/src/DataSpecUtils.cxx:693:  Add #include <string> for string  [build/include_what_you_use] [4]
 Framework/Core/src/DataSpecUtils.cxx:826:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 Framework/Core/src/DataSpecUtils.cxx:831:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
+#### `Framework/Core/src/DefaultsHelpers.cxx`
+
+```text
+Framework/Core/src/DefaultsHelpers.cxx:49:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Framework/Core/src/DefaultsHelpers.cxx:49:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DeviceConfigInfo.cxx`
@@ -39173,35 +38201,35 @@ Framework/Core/src/runDataProcessing.cxx:656:  If you can, use sizeof(buffer) in
 Framework/Core/src/runDataProcessing.cxx:730:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:811:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/runDataProcessing.cxx:816:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:823:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:832:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:1182:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1200:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1255:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1323:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1331:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1344:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1352:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1379:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1419:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1473:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1536:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1539:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2106:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2326:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:824:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:833:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:1183:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1201:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1256:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1324:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1332:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1345:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1353:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1380:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1420:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1474:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1537:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1540:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2107:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2327:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2606:  Use operator || instead of or  [readability/alt_tokens] [2]
-Framework/Core/src/runDataProcessing.cxx:2714:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2784:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2792:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2911:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:2328:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2607:  Use operator || instead of or  [readability/alt_tokens] [2]
+Framework/Core/src/runDataProcessing.cxx:2715:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2785:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2793:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2912:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:2930:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:2932:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:3201:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:3203:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:2913:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:2931:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:2933:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:3202:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:3204:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/runDataProcessing.cxx:730:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Framework/Core/src/runDataProcessing.cxx:3068:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/runDataProcessing.cxx:3069:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/Mocking.h`
@@ -42395,8 +41423,7 @@ Framework/Foundation/include/Framework/StructToTuple.h:372:  Missing space after
 #### `Framework/Foundation/include/Framework/TypeIdHelpers.h`
 
 ```text
-Framework/Foundation/include/Framework/TypeIdHelpers.h:43:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/TypeIdHelpers.h:86:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Foundation/include/Framework/TypeIdHelpers.h:42:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
 ```
 
 #### `Framework/Foundation/src/BacktraceHelpers.cxx`
@@ -42697,9 +41724,10 @@ Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:39:  Consider using ran
 #### `Framework/TestWorkflows/src/o2ParallelWorkflow.cxx`
 
 ```text
-Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:40:  "vector" already included at ./Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:16  [build/include] [4]
-Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:62:  Consider using rand_r(...) instead of rand(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
-Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:27:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:48:  "vector" already included at ./Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:21  [build/include] [4]
+Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:72:  Consider using rand_r(...) instead of rand(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
+Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:124:  Using C-style cast.  Use reinterpret_cast<int*>(...) instead  [readability/casting] [4]
+Framework/TestWorkflows/src/o2ParallelWorkflow.cxx:32:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/TestWorkflows/src/o2SimpleFairMQSink.cxx`
@@ -42750,24 +41778,10 @@ Framework/TestWorkflows/src/o2TestHistograms.cxx:166:  Add #include <vector> for
 Framework/TestWorkflows/src/o2TestHistograms.cxx:171:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `Framework/TestWorkflows/src/o2_sim_tpc.cxx`
-
-```text
-Framework/TestWorkflows/src/o2_sim_tpc.cxx:30:  "DetectorsPassive/Cave.h" already included at ./Framework/TestWorkflows/src/o2_sim_tpc.cxx:27  [build/include] [4]
-Framework/TestWorkflows/src/o2_sim_tpc.cxx:113:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/TestWorkflows/src/o2_sim_tpc.cxx:11:  Framework/TestWorkflows/src/o2_sim_tpc.cxx should include its header file Framework/TestWorkflows/src/o2_sim_tpc.h  [build/include] [5]
-```
-
 #### `Framework/TestWorkflows/src/test_CompletionPolicies.cxx`
 
 ```text
 Framework/TestWorkflows/src/test_CompletionPolicies.cxx:38:  "vector" already included at ./Framework/TestWorkflows/src/test_CompletionPolicies.cxx:19  [build/include] [4]
-```
-
-#### `Framework/TestWorkflows/src/test_o2TPCSimulation.cxx`
-
-```text
-Framework/TestWorkflows/src/test_o2TPCSimulation.cxx:19:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
 #### `Framework/TestWorkflows/src/tof-dummy-ccdb.cxx`
@@ -42886,15 +41900,6 @@ Framework/Utils/src/raw-parser.cxx:67:  Add #include <string> for string  [build
 ```text
 Framework/Utils/src/raw-proxy.cxx:65:  Add #include <string> for string  [build/include_what_you_use] [4]
 Framework/Utils/src/raw-proxy.cxx:77:  Add #include <utility> for move  [build/include_what_you_use] [4]
-```
-
-#### `Framework/Utils/test/DPLBroadcasterMerger.cxx`
-
-```text
-Framework/Utils/test/DPLBroadcasterMerger.cxx:68:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Framework/Utils/test/DPLBroadcasterMerger.cxx:77:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Utils/test/DPLBroadcasterMerger.cxx:82:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Framework/Utils/test/DPLBroadcasterMerger.cxx:144:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Utils/test/RawPageTestData.cxx`
@@ -43033,7 +42038,7 @@ GPU/Common/GPUCommonTransform3D.h:26:  Single-parameter constructors should be m
 #### `GPU/GPUTracking/Base/GPUConstantMem.h`
 
 ```text
-GPU/GPUTracking/Base/GPUConstantMem.h:83:  Using C-style cast.  Use reinterpret_cast<int32_t*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Base/GPUConstantMem.h:82:  Using C-style cast.  Use reinterpret_cast<int32_t*>(...) instead  [readability/casting] [4]
 ```
 
 #### `GPU/GPUTracking/Base/GPUGeneralKernels.cxx`
@@ -43366,14 +42371,6 @@ GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:249:  Add #include <ve
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:269:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/hip/test/testGPUsortHIP.hip.cxx`
-
-```text
-GPU/GPUTracking/Base/hip/test/testGPUsortHIP.hip.cxx:31:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Base/hip/test/testGPUsortHIP.hip.cxx:60:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-GPU/GPUTracking/Base/hip/test/testGPUsortHIP.hip.cxx:70:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-```
-
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
 
 ```text
@@ -43580,7 +42577,7 @@ GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:38:  Using C-style cast.  Use
 #### `GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.h:89:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.h:91:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUOutputControl.h`
@@ -43664,12 +42661,6 @@ GPU/GPUTracking/Debug/GPUTPCClusterFilter.cxx:29:  Add #include <memory> for mak
 GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h:26:  Extra space before ( in function call  [whitespace/parens] [4]
 ```
 
-#### `GPU/GPUTracking/Definitions/GPUDefParametersDefaults.h`
-
-```text
-GPU/GPUTracking/Definitions/GPUDefParametersDefaults.h:200:  Missing space after ,  [whitespace/comma] [3]
-```
-
 #### `GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h`
 
 ```text
@@ -43729,64 +42720,65 @@ GPU/GPUTracking/Global/GPUChainITS.h:56:  Add #include <memory> for unique_ptr<>
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.cxx:124:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:137:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:260:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:264:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:125:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:138:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:261:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:265:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:286:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:315:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:315:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:323:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:323:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:334:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:379:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:394:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:266:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:287:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:316:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:316:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:324:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:324:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:335:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:380:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:395:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:401:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:396:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:402:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:408:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:403:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:409:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:415:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:421:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:410:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:416:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:422:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:428:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:423:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:429:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:435:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:439:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:442:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:445:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:450:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:455:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:500:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:516:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:544:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:551:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:556:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:637:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:658:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:659:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:661:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:698:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:698:  Consider using rand_r(...) instead of rand(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:756:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:820:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:944:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:971:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:981:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:264:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:343:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:384:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:601:  Add #include <utility> for move  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:613:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:898:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:430:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:436:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:440:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:443:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:446:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:449:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:454:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:459:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:504:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:520:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:551:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:558:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:563:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:650:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:671:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:672:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:674:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:711:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:711:  Consider using rand_r(...) instead of rand(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:769:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:833:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:957:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:984:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:994:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:265:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:344:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:385:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:614:  Add #include <utility> for move  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:626:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:911:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTracking.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.h:229:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Global/GPUChainTracking.h:319:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTracking.h:233:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUTracking/Global/GPUChainTracking.h:324:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
@@ -43900,19 +42892,19 @@ GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:389:  Add #include 
 #### `GPU/GPUTracking/Global/GPUChainTrackingIO.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:136:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:272:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:273:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:278:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:279:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:282:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:283:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:114:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:194:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:206:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:263:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:344:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:137:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:181:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:273:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:274:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:279:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:280:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:283:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:284:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:115:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:195:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:207:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:264:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:350:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx`
@@ -44508,10 +43500,10 @@ GPU/GPUTracking/TRDTracking/GPUTRDInterfaces.h:48:  You don't need a ; after a }
 #### `GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx`
 
 ```text
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:945:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:954:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:42:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:881:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:909:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:918:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:43:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:845:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h`
@@ -44535,9 +43527,9 @@ GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1801:  Add #include <cstdio>
 #### `GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C`
 
 ```text
-GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:47:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:124:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:168:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:48:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:126:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:170:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/cmake/GPUNoFastMathKernels.template.h`
@@ -45046,30 +44038,6 @@ GPU/GPUTracking/qa/genEvents.h:48:  Add #include <string> for string  [build/inc
 ```text
 GPU/GPUTracking/utils/bitfield.h:22:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 GPU/GPUTracking/utils/bitfield.h:23:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `GPU/GPUTracking/utils/makefile_opencl_compiler.cxx`
-
-```text
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:24:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:126:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:133:  Using C-style cast.  Use reinterpret_cast<char**>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:149:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:190:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:209:  Using C-style cast.  Use reinterpret_cast<size_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:214:  Using C-style cast.  Use reinterpret_cast<char**>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:219:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:220:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/utils/opencl_obtain_program.h`
-
-```text
-GPU/GPUTracking/utils/opencl_obtain_program.h:20:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/opencl_obtain_program.h:30:  Using C-style cast.  Use reinterpret_cast<_makefiles_opencl_platform_info*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/opencl_obtain_program.h:48:  Using C-style cast.  Use reinterpret_cast<_makefiles_opencl_device_info*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/opencl_obtain_program.h:64:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-GPU/GPUTracking/utils/opencl_obtain_program.h:83:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/utils/pthread_mutex_win32_wrapper.h`
@@ -45663,8 +44631,8 @@ GPU/Workflow/helper/src/GPUWorkflowHelper.cxx:32:  Add #include <memory> for mak
 #### `GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h`
 
 ```text
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:238:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:241:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:240:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:243:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowITS.cxx`
@@ -45703,17 +44671,17 @@ GPU/Workflow/src/GPUWorkflowPipeline.cxx:395:  Add #include <utility> for move  
 #### `GPU/Workflow/src/GPUWorkflowSpec.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowSpec.cxx:92:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:323:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:750:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:771:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:811:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:922:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:935:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:699:  Add #include <utility> for move  [build/include_what_you_use] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:855:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1269:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1269:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:93:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:327:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:754:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:775:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:815:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:926:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:939:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:703:  Add #include <utility> for move  [build/include_what_you_use] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:859:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1280:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1280:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
@@ -45782,22 +44750,21 @@ Generators/include/Generators/FlowMapper.h:64:  Add #include <memory> for unique
 #### `Generators/include/Generators/Generator.h`
 
 ```text
-Generators/include/Generators/Generator.h:61:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Generators/include/Generators/Generator.h:81:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:59:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Generators/include/Generators/Generator.h:79:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:83:  You don't need a ; after a }  [readability/braces] [4]
 Generators/include/Generators/Generator.h:85:  You don't need a ; after a }  [readability/braces] [4]
 Generators/include/Generators/Generator.h:87:  You don't need a ; after a }  [readability/braces] [4]
 Generators/include/Generators/Generator.h:89:  You don't need a ; after a }  [readability/braces] [4]
 Generators/include/Generators/Generator.h:91:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:92:  You don't need a ; after a }  [readability/braces] [4]
 Generators/include/Generators/Generator.h:93:  You don't need a ; after a }  [readability/braces] [4]
 Generators/include/Generators/Generator.h:94:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:95:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:96:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:101:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:102:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:105:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:108:  You don't need a ; after a }  [readability/braces] [4]
-Generators/include/Generators/Generator.h:165:  Add #include <string> for string  [build/include_what_you_use] [4]
-Generators/include/Generators/Generator.h:174:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Generators/include/Generators/Generator.h:99:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:100:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:103:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:106:  You don't need a ; after a }  [readability/braces] [4]
+Generators/include/Generators/Generator.h:163:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Generators/include/Generators/GeneratorExternalParam.h`
@@ -45908,9 +44875,9 @@ Generators/include/Generators/PrimaryGeneratorParam.h:30:  Add #include <string>
 #### `Generators/include/Generators/TPCLoopers.h`
 
 ```text
-Generators/include/Generators/TPCLoopers.h:108:  Add #include <string> for string  [build/include_what_you_use] [4]
-Generators/include/Generators/TPCLoopers.h:118:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Generators/include/Generators/TPCLoopers.h:148:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Generators/include/Generators/TPCLoopers.h:106:  Add #include <string> for string  [build/include_what_you_use] [4]
+Generators/include/Generators/TPCLoopers.h:116:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Generators/include/Generators/TPCLoopers.h:146:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Generators/include/Generators/TPCLoopersParam.h`
@@ -46037,11 +45004,10 @@ Generators/src/FlowMapper.cxx:63:  Add #include <memory> for make_unique<>  [bui
 
 ```text
 Generators/src/Generator.cxx:29:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-Generators/src/Generator.cxx:132:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Generators/src/Generator.cxx:147:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Generators/src/Generator.cxx:161:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Generators/src/Generator.cxx:174:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Generators/src/Generator.cxx:432:  Add #include <string> for string  [build/include_what_you_use] [4]
+Generators/src/Generator.cxx:149:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Generators/src/Generator.cxx:164:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Generators/src/Generator.cxx:178:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Generators/src/Generator.cxx:451:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Generators/src/GeneratorFactory.cxx`
@@ -46122,8 +45088,8 @@ Generators/src/GeneratorHybrid.cxx:68:  Controlled statements inside brackets of
 Generators/src/GeneratorHybrid.cxx:233:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Generators/src/GeneratorHybrid.cxx:146:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 Generators/src/GeneratorHybrid.cxx:379:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Generators/src/GeneratorHybrid.cxx:538:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Generators/src/GeneratorHybrid.cxx:616:  Add #include <string> for string  [build/include_what_you_use] [4]
+Generators/src/GeneratorHybrid.cxx:543:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Generators/src/GeneratorHybrid.cxx:621:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Generators/src/GeneratorHybridParam.cxx`
@@ -46478,9 +45444,9 @@ Steer/include/Steer/MCKinematicsReader.h:59:  Single-parameter constructors shou
 #### `Steer/include/Steer/O2MCApplicationBase.h`
 
 ```text
-Steer/include/Steer/O2MCApplicationBase.h:63:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Steer/include/Steer/O2MCApplicationBase.h:65:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Steer/include/Steer/O2MCApplicationBase.h:65:  Add #include <string> for string  [build/include_what_you_use] [4]
+Steer/include/Steer/O2MCApplicationBase.h:65:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Steer/include/Steer/O2MCApplicationBase.h:67:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Steer/include/Steer/O2MCApplicationBase.h:67:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Steer/src/CollisionContextTool.cxx`
@@ -46529,12 +45495,13 @@ Steer/src/MaterialBudgetMap.cxx:152:  Add #include <cstdio> for printf  [build/i
 
 ```text
 Steer/src/O2MCApplication.cxx:35:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-Steer/src/O2MCApplication.cxx:52:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-Steer/src/O2MCApplication.cxx:73:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Steer/src/O2MCApplication.cxx:50:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Steer/src/O2MCApplication.cxx:57:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Steer/src/O2MCApplication.cxx:73:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Steer/src/O2MCApplication.cxx:1603:  Add #include <string> for string  [build/include_what_you_use] [4]
+Steer/src/O2MCApplication.cxx:58:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+Steer/src/O2MCApplication.cxx:79:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Steer/src/O2MCApplication.cxx:56:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Steer/src/O2MCApplication.cxx:63:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Steer/src/O2MCApplication.cxx:79:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Steer/src/O2MCApplication.cxx:261:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Steer/src/O2MCApplication.cxx:1669:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Steer/src/O2MCApplicationEvalMat.cxx`
@@ -46554,16 +45521,6 @@ Steer/test/testInteractionSampler.cxx:73:  Add #include <cstdio> for printf  [bu
 
 ### Utilities
 
-#### `Utilities/DataCompression/include/DataCompression/CodingModelDispatcher.h`
-
-```text
-Utilities/DataCompression/include/DataCompression/CodingModelDispatcher.h:24:  Include the directory when naming header files  [build/include_subdir] [4]
-Utilities/DataCompression/include/DataCompression/CodingModelDispatcher.h:25:  Include the directory when naming header files  [build/include_subdir] [4]
-Utilities/DataCompression/include/DataCompression/CodingModelDispatcher.h:122:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Utilities/DataCompression/include/DataCompression/CodingModelDispatcher.h:155:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Utilities/DataCompression/include/DataCompression/CodingModelDispatcher.h:333:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
 #### `Utilities/DataCompression/include/DataCompression/HuffmanCodec.h`
 
 ```text
@@ -46580,32 +45537,6 @@ Utilities/DataCompression/include/DataCompression/HuffmanCodec.h:513:  Add #incl
 ```text
 Utilities/DataCompression/include/DataCompression/dc_primitives.h:304:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Utilities/DataCompression/include/DataCompression/dc_primitives.h:287:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
-```
-
-#### `Utilities/DataCompression/include/DataCompression/runtime_container.h`
-
-```text
-Utilities/DataCompression/include/DataCompression/runtime_container.h:80:  public: should be indented +1 space inside class DefaultInterface  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:111:  Missing spaces around =  [whitespace/operators] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:156:  public: should be indented +1 space inside class set_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:160:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:166:  private: should be indented +1 space inside class set_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:176:  public: should be indented +1 space inside class add_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:180:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:186:  private: should be indented +1 space inside class add_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:199:  public: should be indented +1 space inside class get_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:203:  private: should be indented +1 space inside class get_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:228:  public: should be indented +1 space inside class get_value  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:254:  Extra space after ( in function call  [whitespace/parens] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:273:  Extra space after ( in function call  [whitespace/parens] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:273:  Extra space before )  [whitespace/parens] [2]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:295:  Extra space after ( in function call  [whitespace/parens] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:402:  public: should be indented +1 space inside class rc_mixin  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:443:  public: should be indented +1 space inside class member_apply_at  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:444:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:450:  private: should be indented +1 space inside class member_apply_at  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:505:  private: should be indented +1 space inside class rc_mixin  [whitespace/indent] [3]
-Utilities/DataCompression/include/DataCompression/runtime_container.h:378:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Utilities/DataCompression/test/DataGenerator.h`
@@ -47919,8 +46850,8 @@ macro/analyzeOriginHits.C:137:  Add #include <utility> for forward  [build/inclu
 
 ```text
 macro/build_geometry.C:41:  "DetectorsPassive/Cave.h" already included at ./macro/build_geometry.C:17  [build/include] [4]
-macro/build_geometry.C:81:  Add #include <string> for string  [build/include_what_you_use] [4]
-macro/build_geometry.C:201:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+macro/build_geometry.C:83:  Add #include <string> for string  [build/include_what_you_use] [4]
+macro/build_geometry.C:215:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `macro/checkGeomOverlaps.C`
@@ -48314,11 +47245,11 @@ run/o2sim_hepmc_publisher.cxx:50:  Add #include <string> for string  [build/incl
 #### `run/o2sim_kine_publisher.cxx`
 
 ```text
-run/o2sim_kine_publisher.cxx:44:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-run/o2sim_kine_publisher.cxx:53:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-run/o2sim_kine_publisher.cxx:31:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-run/o2sim_kine_publisher.cxx:38:  Add #include <string> for string  [build/include_what_you_use] [4]
-run/o2sim_kine_publisher.cxx:44:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+run/o2sim_kine_publisher.cxx:43:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+run/o2sim_kine_publisher.cxx:52:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+run/o2sim_kine_publisher.cxx:30:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+run/o2sim_kine_publisher.cxx:37:  Add #include <string> for string  [build/include_what_you_use] [4]
+run/o2sim_kine_publisher.cxx:43:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
 #### `run/o2sim_mbudget.cxx`

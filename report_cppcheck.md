@@ -16,9 +16,9 @@ To access the full raw file, add `.md` in the URL.
 | `compareBoolExpressionWithInt`        | 1 |
 | `comparePointers`                     | 4 |
 | `constStatement`                      | 4 |
-| `containerOutOfBounds`                | 39 |
+| `containerOutOfBounds`                | 40 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 308 |
+| `dangerousTypeCast`                   | 307 |
 | `danglingLifetime`                    | 2 |
 | `danglingTempReference`               | 3 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
@@ -34,7 +34,7 @@ To access the full raw file, add `.md` in the URL.
 | `internalAstError`                    | 10 |
 | `invalidContainer`                    | 2 |
 | `invalidPrintfArgType_float`          | 1 |
-| `invalidPrintfArgType_sint`           | 22 |
+| `invalidPrintfArgType_sint`           | 18 |
 | `invalidPrintfArgType_uint`           | 10 |
 | `invalidscanf`                        | 2 |
 | `leakReturnValNotUsed`                | 5 |
@@ -63,33 +63,33 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `throwInEntryPoint`                   | 15 |
 | `throwInNoexceptFunction`             | 5 |
-| `uninitMemberVar`                     | 1112 |
+| `uninitMemberVar`                     | 1109 |
 | `uninitMemberVarPrivate`              | 2 |
-| `uninitvar`                           | 34 |
+| `uninitvar`                           | 31 |
 | `unknownEvaluationOrder`              | 4 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 2004 |
+| total                                 | 1994 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Algorithm`](#algorithm)                   | 3 | 1.2 |
+| [`Algorithm`](#algorithm)                   | 3 | 1.34 |
 | [`CCDB`](#ccdb)                             | 23 | 3.95 |
 | [`Common`](#common)                         | 36 | 1.6 |
-| [`DataFormats`](#dataformats)               | 175 | 3.44 |
-| [`Detectors`](#detectors)                   | 1210 | 2.1 |
+| [`DataFormats`](#dataformats)               | 175 | 3.45 |
+| [`Detectors`](#detectors)                   | 1202 | 2.09 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
-| [`Framework`](#framework)                   | 263 | 2.53 |
-| [`GPU`](#gpu)                               | 214 | 2.54 |
+| [`Framework`](#framework)                   | 264 | 2.54 |
+| [`GPU`](#gpu)                               | 211 | 2.53 |
 | [`Generators`](#generators)                 | 2 | 0.261 |
-| [`Steer`](#steer)                           | 4 | 0.524 |
-| [`Utilities`](#utilities)                   | 33 | 1.47 |
-| [`macro`](#macro)                           | 6 | 1.49 |
+| [`Steer`](#steer)                           | 4 | 0.521 |
+| [`Utilities`](#utilities)                   | 33 | 1.52 |
+| [`macro`](#macro)                           | 6 | 1.48 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 2004 | 2.23 |
+| total                                       | 1994 | 2.22 |
 
 ## Issues
 
@@ -671,7 +671,7 @@ Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:218:3: warni
 #### `Detectors/AOD/src/AODProducerWorkflowSpec.cxx`
 
 ```text
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1965:33: warning: Possible null pointer dereference: mcReader [nullPointer]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1967:33: warning: Possible null pointer dereference: mcReader [nullPointer]
 ```
 
 #### `Detectors/Align/include/Align/AlignableSensorTOF.h`
@@ -901,6 +901,12 @@ Detectors/DCS/include/DetectorsDCS/DataPointValue.h:419:22: warning: Potentially
 Detectors/DCS/include/DetectorsDCS/DataPointValue.h:419:43: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Detectors/DCS/include/DetectorsDCS/DataPointValue.h:420:22: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Detectors/DCS/include/DetectorsDCS/DataPointValue.h:420:43: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
+#### `Detectors/DCS/src/DataPointCreator.cxx`
+
+```text
+Detectors/DCS/src/DataPointCreator.cxx:86:11: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `Detectors/DCS/testWorkflow/src/DCSDataReplaySpec.cxx`
@@ -1147,6 +1153,22 @@ Detectors/EMCAL/workflow/include/EMCALWorkflow/OfflineCalibSpec.h:50:3: warning:
 
 ```text
 Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawReaderFDD.h:45:3: warning: Member variable 'RawReaderFDD::mDumpData' is not initialized in the constructor. [uninitMemberVar]
+```
+
+#### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h`
+
+```text
+Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h:34:3: warning: Member variable 'FDDReconstructorDPL::mDeadChannelMap' is not initialized in the constructor. [uninitMemberVar]
+```
+
+#### `Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h`
+
+```text
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mOneObjectPerRun' is not initialized in the constructor. [uninitMemberVar]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mSlotLenSec' is not initialized in the constructor. [uninitMemberVar]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinNumberOfEntries' is not initialized in the constructor. [uninitMemberVar]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinAmplitudeSideA' is not initialized in the constructor. [uninitMemberVar]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinAmplitudeSideC' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/FIT/FT0/simulation/include/FT0Simulation/Detector.h`
@@ -3143,7 +3165,7 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:48:
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:260:10: error: Uninitialized variable: halfStaveVol [legacyUninitvar]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:259:3: error: Uninitialized variable: halfStaveVol [legacyUninitvar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/macros/plotHits.C`
@@ -3217,26 +3239,6 @@ Detectors/Upgrades/ITS3/macros/test/CompareClustersAndDigitsOnChip.C:208:21: war
 ```text
 Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:137:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:161:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-```
-
-#### `Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h`
-
-```text
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:39:3: warning: Member variable 'FwdTrackCovI::sxx' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:39:3: warning: Member variable 'FwdTrackCovI::syy' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:39:3: warning: Member variable 'FwdTrackCovI::sxy' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:39:3: warning: Member variable 'FwdTrackCovI::szz' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:60:3: warning: Member variable 'FwdTrackDeriv::dxdz' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:60:3: warning: Member variable 'FwdTrackDeriv::dydz' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:60:3: warning: Member variable 'FwdTrackDeriv::d2xdz2' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:60:3: warning: Member variable 'FwdTrackDeriv::d2ydz2' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:104:3: warning: Member variable 'FwdDCAFitterN::mNIters' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:104:3: warning: Member variable 'FwdDCAFitterN::mTrPropDone' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:105:3: warning: Member variable 'FwdDCAFitterN::mNIters' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:105:3: warning: Member variable 'FwdDCAFitterN::mTrPropDone' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:841:22: warning: Uninitialized variable: finalZ [uninitvar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:986:9: warning: Uninitialized variable: posX [uninitvar]
-Detectors/Vertexing/include/DetectorsVertexing/FwdDCAFitterN.h:994:9: warning: Uninitialized variable: posY [uninitvar]
 ```
 
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexerHelpers.h`
@@ -3543,6 +3545,12 @@ Framework/Core/include/Framework/TableBuilder.h:661:3: warning: Member variable 
 Framework/Core/include/Framework/Variant.h:261:30: warning: Redundant code: Found unused cast of expression 'store'. [constStatement]
 ```
 
+#### `Framework/Core/src/AnalysisTask.cxx`
+
+```text
+Framework/Core/src/AnalysisTask.cxx:62:19: error: Out of bounds access in expression 'consolidated[0]' because 'consolidated' is empty. [containerOutOfBounds]
+```
+
 #### `Framework/Core/src/DPLWebSocket.cxx`
 
 ```text
@@ -3602,7 +3610,7 @@ Framework/Core/src/DataProcessingDevice.cxx:775:9: warning: If memory allocation
 Framework/Core/src/DataProcessingDevice.cxx:776:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:777:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:778:9: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:2252:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:2251:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/DeviceConfigInfo.cxx`
@@ -3692,7 +3700,7 @@ Framework/Core/src/WSDriverClient.cxx:265:38: warning: Potentially invalid type 
 
 ```text
 Framework/Core/src/runDataProcessing.cxx:613:5: warning: If memory allocation fails, then there is a possible null pointer dereference: req [nullPointerOutOfMemory]
-Framework/Core/src/runDataProcessing.cxx:1537:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
+Framework/Core/src/runDataProcessing.cxx:1538:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
 Framework/Core/src/runDataProcessing.cxx:473:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:483:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:519:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
@@ -4002,6 +4010,14 @@ GPU/GPUTracking/DataTypes/GPUOutputControl.h:79:40: warning: Potentially invalid
 GPU/GPUTracking/DataTypes/GPUOutputControl.h:80:60: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
+#### `GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h`
+
+```text
+GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h:32:3: warning: Member variable 'GPUTRDRecoParam::mAngleToDyA' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h:32:3: warning: Member variable 'GPUTRDRecoParam::mAngleToDyB' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h:32:3: warning: Member variable 'GPUTRDRecoParam::mAngleToDyC' is not initialized in the constructor. [uninitMemberVar]
+```
+
 #### `GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h`
 
 ```text
@@ -4017,10 +4033,10 @@ GPU/GPUTracking/Global/GPUChain.h:80:43: warning: Potentially invalid type conve
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.cxx:379:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:455:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:756:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:971:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:380:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:459:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:769:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:984:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
@@ -4076,9 +4092,9 @@ GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:110:10: warning: If
 #### `GPU/GPUTracking/Global/GPUChainTrackingIO.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:241:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:102:20: warning: Uninitialized variable: ptrs [uninitvar]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:102:26: warning: Uninitialized variable: sizes [uninitvar]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:242:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:103:20: warning: Uninitialized variable: ptrs [uninitvar]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:103:26: warning: Uninitialized variable: sizes [uninitvar]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx`
@@ -4285,22 +4301,6 @@ GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.h:52:12: warning: The cla
 ```text
 GPU/GPUTracking/qa/GPUQA.cxx:2759:27: warning: Comparison of a boolean expression with an integer. [compareBoolExpressionWithInt]
 GPU/GPUTracking/qa/GPUQA.cxx:2015:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
-```
-
-#### `GPU/GPUTracking/utils/makefile_opencl_compiler.cxx`
-
-```text
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:195:9: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx:219:5: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
-```
-
-#### `GPU/GPUTracking/utils/opencl_obtain_program.h`
-
-```text
-GPU/GPUTracking/utils/opencl_obtain_program.h:50:7: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
-GPU/GPUTracking/utils/opencl_obtain_program.h:75:7: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
-GPU/GPUTracking/utils/opencl_obtain_program.h:30:44: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/utils/opencl_obtain_program.h:48:44: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/utils/strtag.h`

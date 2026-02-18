@@ -8,33 +8,24 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 156 |
-| total  | 156 |
+| `none` | 131 |
+| total  | 131 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Algorithm`](#algorithm)     | 1 | 0.398 |
-| [`DataFormats`](#dataformats) | 2 | 0.0393 |
-| [`Detectors`](#detectors)     | 79 | 0.137 |
-| [`Framework`](#framework)     | 52 | 0.5 |
-| [`GPU`](#gpu)                 | 12 | 0.143 |
-| [`Utilities`](#utilities)     | 3 | 0.134 |
+| [`DataFormats`](#dataformats) | 1 | 0.0197 |
+| [`Detectors`](#detectors)     | 66 | 0.115 |
+| [`Framework`](#framework)     | 44 | 0.423 |
+| [`GPU`](#gpu)                 | 10 | 0.12 |
+| [`Utilities`](#utilities)     | 3 | 0.138 |
 | [`build`](#build)             | 1 | 62.5 |
 | [`cmake`](#cmake)             | 5 | 76.9 |
-| [`run`](#run)                 | 1 | 0.267 |
-| total                         | 156 | 0.173 |
+| [`run`](#run)                 | 1 | 0.268 |
+| total                         | 131 | 0.146 |
 
 ## Issues
-
-### Algorithm
-
-#### `Algorithm/test/test_BitstreamReader.cxx`
-
-```text
-Algorithm/test/test_BitstreamReader.cxx
-```
 
 ### DataFormats
 
@@ -42,12 +33,6 @@ Algorithm/test/test_BitstreamReader.cxx
 
 ```text
 DataFormats/Detectors/EMCAL/src/EMCALChannelData.cxx
-```
-
-#### `DataFormats/Detectors/MUON/MCH/src/DsChannelGroup.cxx`
-
-```text
-DataFormats/Detectors/MUON/MCH/src/DsChannelGroup.cxx
 ```
 
 ### Detectors
@@ -106,12 +91,6 @@ Detectors/FIT/FT0/workflow/src/FT0Workflow.cxx
 Detectors/FIT/FT0/workflow/src/RawReaderFT0.cxx
 ```
 
-#### `Detectors/GlobalTrackingWorkflow/tofworkflow/src/RecoWorkflowSpec.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/tofworkflow/src/RecoWorkflowSpec.cxx
-```
-
 #### `Detectors/HMPID/reconstruction/src/HmpidDecodeRawFile.cxx`
 
 ```text
@@ -140,18 +119,6 @@ Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx
 
 ```text
 Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx
-```
-
-#### `Detectors/ITSMFT/MFT/calibration/src/MchAlignment.cxx`
-
-```text
-Detectors/ITSMFT/MFT/calibration/src/MchAlignment.cxx
-```
-
-#### `Detectors/ITSMFT/MFT/calibration/src/NoiseSlotCalibrator.cxx`
-
-```text
-Detectors/ITSMFT/MFT/calibration/src/NoiseSlotCalibrator.cxx
 ```
 
 #### `Detectors/MUON/Common/src/mch-dcs-sim-workflow.cxx`
@@ -418,58 +385,10 @@ Detectors/MUON/MCH/Mapping/Impl4/src/GenCathodeSegmentationCreatorForSegType8.cx
 Detectors/MUON/MCH/Mapping/Impl4/src/GenCathodeSegmentationCreatorForSegType9.cxx
 ```
 
-#### `Detectors/MUON/MCH/Mapping/SegContour/src/SegmentationSVGWriter.cxx`
-
-```text
-Detectors/MUON/MCH/Mapping/SegContour/src/SegmentationSVGWriter.cxx
-```
-
 #### `Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx`
 
 ```text
 Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUBare.cxx
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferCRUUserLogic.cxx
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTBare.cxx
-```
-
-#### `Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/RefBufferGBTUserLogic.cxx
-```
-
-#### `Detectors/MUON/MID/Filtering/test/bench_Filter.cxx`
-
-```text
-Detectors/MUON/MID/Filtering/test/bench_Filter.cxx
-```
-
-#### `Detectors/MUON/MID/Workflow/src/DecodedDataDumpSpec.cxx`
-
-```text
-Detectors/MUON/MID/Workflow/src/DecodedDataDumpSpec.cxx
-```
-
-#### `Detectors/MUON/MID/Workflow/src/decoded-data-dump-workflow.cxx`
-
-```text
-Detectors/MUON/MID/Workflow/src/decoded-data-dump-workflow.cxx
 ```
 
 #### `Detectors/TPC/qc/test/test_DCSPTemperature.cxx`
@@ -490,12 +409,6 @@ Detectors/TPC/workflow/src/time-series-merge-integrator.cxx
 Detectors/TPC/workflow/src/time-series-reader.cxx
 ```
 
-#### `Detectors/TRD/base/src/CalSingleChamberStatus.cxx`
-
-```text
-Detectors/TRD/base/src/CalSingleChamberStatus.cxx
-```
-
 #### `Detectors/Upgrades/ITS3/workflow/src/digit-reader-workflow.cxx`
 
 ```text
@@ -506,12 +419,6 @@ Detectors/Upgrades/ITS3/workflow/src/digit-reader-workflow.cxx
 
 ```text
 Detectors/Upgrades/ITS3/workflow/src/digit-writer-workflow.cxx
-```
-
-#### `Detectors/Vertexing/src/FwdDCAFitterN.cxx`
-
-```text
-Detectors/Vertexing/src/FwdDCAFitterN.cxx
 ```
 
 #### `Detectors/ZDC/calib/testWorkflow/data-generator-workflow.cxx`
@@ -762,12 +669,6 @@ Framework/Core/test/test_TimePipeline.cxx
 Framework/Core/test/test_VariablePayloadSequenceWorkflow.cxx
 ```
 
-#### `Framework/Foundation/src/Traits.cxx`
-
-```text
-Framework/Foundation/src/Traits.cxx
-```
-
 #### `Framework/GUISupport/test/test_CustomGUIGL.cxx`
 
 ```text
@@ -786,36 +687,6 @@ Framework/GUISupport/test/test_CustomGUISokol.cxx
 Framework/GUISupport/test/test_SimpleTracksED.cxx
 ```
 
-#### `Framework/TestWorkflows/src/dummy.cxx`
-
-```text
-Framework/TestWorkflows/src/dummy.cxx
-```
-
-#### `Framework/TestWorkflows/src/o2_sim_tpc.cxx`
-
-```text
-Framework/TestWorkflows/src/o2_sim_tpc.cxx
-```
-
-#### `Framework/TestWorkflows/src/test_o2ITSCluserizer.cxx`
-
-```text
-Framework/TestWorkflows/src/test_o2ITSCluserizer.cxx
-```
-
-#### `Framework/TestWorkflows/src/test_o2TPCSimulation.cxx`
-
-```text
-Framework/TestWorkflows/src/test_o2TPCSimulation.cxx
-```
-
-#### `Framework/Utils/test/DPLBroadcasterMerger.cxx`
-
-```text
-Framework/Utils/test/DPLBroadcasterMerger.cxx
-```
-
 #### `Framework/Utils/test/benchmark_DPLRawPageSequencer.cxx`
 
 ```text
@@ -828,30 +699,12 @@ Framework/Utils/test/benchmark_DPLRawPageSequencer.cxx
 Framework/Utils/test/benchmark_RawParser.cxx
 ```
 
-#### `Framework/Utils/test/test_DPLBroadcasterMerger.cxx`
-
-```text
-Framework/Utils/test/test_DPLBroadcasterMerger.cxx
-```
-
-#### `Framework/Utils/test/test_DPLOutputTest.cxx`
-
-```text
-Framework/Utils/test/test_DPLOutputTest.cxx
-```
-
 ### GPU
 
 #### `GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx`
 
 ```text
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx
-```
-
-#### `GPU/GPUTracking/Base/hip/test/testGPUsortHIP.hip.cxx`
-
-```text
-GPU/GPUTracking/Base/hip/test/testGPUsortHIP.hip.cxx
 ```
 
 #### `GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx`
@@ -876,12 +729,6 @@ GPU/GPUTracking/qa/genEvents.cxx
 
 ```text
 GPU/GPUTracking/utils/EmptyFile.cxx
-```
-
-#### `GPU/GPUTracking/utils/makefile_opencl_compiler.cxx`
-
-```text
-GPU/GPUTracking/utils/makefile_opencl_compiler.cxx
 ```
 
 #### `GPU/GPUTracking/utils/qconfig.cxx`
