@@ -8,38 +8,38 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `include-iostream`    | 684 |
-| `logging`             | 3337 |
-| `magic-number`        | 7207 |
+| `include-iostream`    | 676 |
+| `logging`             | 3321 |
+| `magic-number`        | 7186 |
 | `name/o2-column`      | 162 |
 | `name/o2-task`        | 6 |
 | `pdg/explicit-code`   | 33 |
 | `pdg/explicit-mass`   | 106 |
 | `pdg/known-mass`      | 2 |
 | `root/lorentz-vector` | 107 |
-| `std-prefix`          | 609 |
-| `using-directive`     | 210 |
-| total                 | 12463 |
+| `std-prefix`          | 608 |
+| `using-directive`     | 205 |
+| total                 | 12412 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 26 | 11.6 |
-| [`CCDB`](#ccdb)                             | 98 | 16.9 |
+| [`CCDB`](#ccdb)                             | 98 | 16.8 |
 | [`Common`](#common)                         | 381 | 17 |
-| [`DataFormats`](#dataformats)               | 837 | 16.5 |
-| [`Detectors`](#detectors)                   | 7573 | 13.1 |
+| [`DataFormats`](#dataformats)               | 840 | 16.6 |
+| [`Detectors`](#detectors)                   | 7521 | 13.1 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.14 |
 | [`Examples`](#examples)                     | 20 | 86.2 |
 | [`Framework`](#framework)                   | 1691 | 16.3 |
-| [`GPU`](#gpu)                               | 1485 | 17.8 |
+| [`GPU`](#gpu)                               | 1483 | 17.8 |
 | [`Generators`](#generators)                 | 71 | 9.25 |
 | [`Steer`](#steer)                           | 74 | 9.63 |
 | [`Utilities`](#utilities)                   | 139 | 6.42 |
 | [`macro`](#macro)                           | 13 | 3.21 |
 | [`run`](#run)                               | 24 | 6.42 |
-| total                                       | 12463 | 13.9 |
+| total                                       | 12412 | 13.9 |
 
 ## Issues
 
@@ -997,6 +997,7 @@ DataFormats/Detectors/CTP/src/Configuration.cxx:1055: error: Use O2 logging (LOG
 DataFormats/Detectors/CTP/src/Configuration.cxx:1058: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 DataFormats/Detectors/CTP/src/Configuration.cxx:1060: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 DataFormats/Detectors/CTP/src/Configuration.cxx:1065: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/Detectors/CTP/src/Configuration.cxx:1232: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 DataFormats/Detectors/CTP/src/Configuration.cxx:64: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DataFormats/Detectors/CTP/src/Configuration.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DataFormats/Detectors/CTP/src/Configuration.cxx:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -1012,6 +1013,8 @@ DataFormats/Detectors/CTP/src/Configuration.cxx:1084: error: Avoid magic numbers
 DataFormats/Detectors/CTP/src/Configuration.cxx:1141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DataFormats/Detectors/CTP/src/Configuration.cxx:1147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 DataFormats/Detectors/CTP/src/Configuration.cxx:1206: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/Configuration.cxx:1234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/Configuration.cxx:1239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `DataFormats/Detectors/CTP/src/Digits.cxx`
@@ -4523,20 +4526,6 @@ Detectors/EMCAL/reconstruction/run/rawReaderFile.cxx:112: error: Use O2 logging 
 Detectors/EMCAL/reconstruction/run/rawReaderFile.cxx:98: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx`
-
-```text
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:15: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:54: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:109: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:133: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:138: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:153: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:162: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:122: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx:145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `Detectors/EMCAL/reconstruction/src/AltroDecoder.cxx`
 
 ```text
@@ -4904,12 +4893,6 @@ Detectors/EMCAL/workflow/src/emc-channel-data-producer.cxx:107: error: Avoid mag
 Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/ReadRaw.h`
-
-```text
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/ReadRaw.h:21: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-```
-
 #### `Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx`
 
 ```text
@@ -4939,12 +4922,6 @@ Detectors/FIT/FDD/reconstruction/src/test-raw2digit.cxx:113: error: Use O2 loggi
 Detectors/FIT/FDD/reconstruction/src/test-raw2digit.cxx:115: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/FIT/FDD/reconstruction/src/test-raw2digit.cxx:119: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/FIT/FDD/reconstruction/src/test-raw2digit.cxx:122: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-```
-
-#### `Detectors/FIT/FDD/simulation/include/FDDSimulation/Digits2Raw.h`
-
-```text
-Detectors/FIT/FDD/simulation/include/FDDSimulation/Digits2Raw.h:30: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `Detectors/FIT/FDD/simulation/src/Detector.cxx`
@@ -4980,20 +4957,6 @@ Detectors/FIT/FDD/simulation/src/digit2raw.cxx:41: error: Use O2 logging (LOG, L
 
 ```text
 Detectors/FIT/FDD/workflow/include/FDDWorkflow/DigitReaderSpec.h:26: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
-#### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataProcessSpec.h`
-
-```text
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataProcessSpec.h:31: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataProcessSpec.h:35: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
-#### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataReaderSpec.h`
-
-```text
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataReaderSpec.h:30: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawDataReaderSpec.h:33: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/RawReaderFDD.h`
@@ -5108,30 +5071,10 @@ Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataDecoderDPLSpec.h:42: error
 Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataDecoderDPLSpec.h:93: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataProcessDPLSpec.h`
-
-```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataProcessDPLSpec.h:31: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataProcessDPLSpec.h:35: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
-#### `Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataReaderDPLSpec.h`
-
-```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataReaderDPLSpec.h:28: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DataReaderDPLSpec.h:33: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DigitWriterSpec.h`
 
 ```text
 Detectors/FIT/FT0/workflow/include/FT0Workflow/FT0DigitWriterSpec.h:26: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
-#### `Detectors/FIT/FT0/workflow/include/FT0Workflow/RawReaderFT0.h`
-
-```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/RawReaderFT0.h:21: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/RecPointReaderSpec.h`
@@ -6317,12 +6260,6 @@ Detectors/HMPID/calibration/testWorkflow/hmpid-dcs-sim-workflow.cxx:41: error: A
 Detectors/HMPID/calibration/testWorkflow/hmpid-dcs-sim-workflow.cxx:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/HMPID/reconstruction/include/HMPIDReconstruction/HmpidDecodeRawMem.h`
-
-```text
-Detectors/HMPID/reconstruction/include/HMPIDReconstruction/HmpidDecodeRawMem.h:33: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
 #### `Detectors/HMPID/reconstruction/include/HMPIDReconstruction/HmpidDecoder.h`
 
 ```text
@@ -6349,48 +6286,6 @@ Detectors/HMPID/reconstruction/include/HMPIDReconstruction/HmpidEquipment.h:24: 
 Detectors/HMPID/reconstruction/src/Clusterer.cxx:213: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/HMPID/reconstruction/src/Clusterer.cxx:214: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/HMPID/reconstruction/src/Clusterer.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/HMPID/reconstruction/src/HmpidDecodeRawMem.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/HmpidDecodeRawMem.cxx:77: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:714: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:997: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:999: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1001: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1018: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1023: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1026: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1029: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1033: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1035: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1058: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:204: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:252: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:256: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:316: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:536: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:619: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:624: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:667: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:668: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:713: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:714: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1016: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1017: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:1019: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/HMPID/reconstruction/src/HmpidDecoder2.cxx`
@@ -6985,7 +6880,7 @@ Detectors/ITSMFT/ITS/simulation/include/ITSSimulation/Detector.h:240: error: Do 
 #### `Detectors/ITSMFT/ITS/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:388: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:389: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/src/ITSDataSimulator.cxx`
@@ -7233,7 +7128,7 @@ Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:227: error: Avoid magic numb
 ```text
 Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:185: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:418: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:419: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx`
@@ -15553,13 +15448,13 @@ Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/Detector.h:137: e
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:608: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:141: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:715: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:730: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:756: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:789: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:609: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:142: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:731: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:757: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:790: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx`
@@ -15604,7 +15499,13 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:75
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:293: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:307: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+```
+
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx:72: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/MID/simulation/include/MI3Simulation/Detector.h`
@@ -15650,7 +15551,7 @@ Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/SegmentationChip.h:142: error
 #### `Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:105: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1102: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1103: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1104: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1105: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
@@ -15660,28 +15561,27 @@ Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1108: error: Use O2 logg
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1109: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1110: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1111: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1112: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1122: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1154: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1156: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1158: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1121: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1153: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1155: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1157: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1160: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1161: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1162: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1164: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1166: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1169: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:274: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:358: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:409: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1053: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1057: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1163: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1165: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1168: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:381: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1052: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1056: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C`
@@ -16006,6 +15906,12 @@ Detectors/Upgrades/ITS3/reconstruction/src/TopologyDictionary.cxx:20: error: Do 
 
 ```text
 Detectors/Upgrades/ITS3/simulation/src/ChipSimResponse.cxx:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `Detectors/Upgrades/ITS3/simulation/src/DescriptorInnerBarrelITS3.cxx`
+
+```text
+Detectors/Upgrades/ITS3/simulation/src/DescriptorInnerBarrelITS3.cxx:38: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/simulation/src/DigiParams.cxx`
@@ -17656,13 +17562,13 @@ Framework/Core/src/WorkflowSerializationHelpers.cxx:410: error: Avoid magic numb
 
 ```text
 Framework/Core/src/runDataProcessing.cxx:113: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Framework/Core/src/runDataProcessing.cxx:2368: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Framework/Core/src/runDataProcessing.cxx:2370: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Framework/Core/src/runDataProcessing.cxx:1175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/src/runDataProcessing.cxx:1200: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/src/runDataProcessing.cxx:1212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/runDataProcessing.cxx:1305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/runDataProcessing.cxx:1321: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/runDataProcessing.cxx:1342: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/runDataProcessing.cxx:1306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/runDataProcessing.cxx:1322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/runDataProcessing.cxx:1343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Framework/Core/test/Mocking.h`
@@ -20308,57 +20214,56 @@ GPU/GPUTracking/Merger/GPUTPCGMBorderTrack.h:105: error: Avoid magic numbers in 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx`
 
 ```text
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:955: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:952: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:248: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:844: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1984: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:841: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1981: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2114: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2115: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2116: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2117: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2118: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2119: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2120: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2121: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2123: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2125: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2127: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2129: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2122: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2124: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2126: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:571: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:721: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:771: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:772: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:776: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:795: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:768: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:769: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:773: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:797: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:800: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:814: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:811: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:813: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:816: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:819: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:914: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:915: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:921: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:925: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:939: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:940: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:986: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1027: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1210: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1339: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1350: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1555: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1616: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1952: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1961: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2025: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2046: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2076: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2095: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:911: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:912: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:918: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:922: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:936: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:937: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1024: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1226: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1336: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1351: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1552: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1949: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1958: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2022: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2043: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2073: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2092: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMerger.h`
@@ -20370,18 +20275,17 @@ GPU/GPUTracking/Merger/GPUTPCGMMerger.h:30: error: Do not include iostream. Use 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx`
 
 ```text
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:326: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:328: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:331: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:334: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:330: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:333: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:336: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:50: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:180: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:246: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:263: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx`

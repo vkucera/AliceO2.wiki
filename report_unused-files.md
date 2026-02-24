@@ -8,32 +8,23 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 131 |
-| total  | 131 |
+| `none` | 117 |
+| total  | 117 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`DataFormats`](#dataformats) | 1 | 0.0197 |
-| [`Detectors`](#detectors)     | 66 | 0.115 |
-| [`Framework`](#framework)     | 44 | 0.423 |
-| [`GPU`](#gpu)                 | 10 | 0.12 |
-| [`Utilities`](#utilities)     | 3 | 0.138 |
-| [`build`](#build)             | 1 | 62.5 |
-| [`cmake`](#cmake)             | 5 | 76.9 |
-| [`run`](#run)                 | 1 | 0.268 |
-| total                         | 131 | 0.146 |
+| [`Detectors`](#detectors) | 53 | 0.0923 |
+| [`Framework`](#framework) | 44 | 0.423 |
+| [`GPU`](#gpu)             | 10 | 0.12 |
+| [`Utilities`](#utilities) | 3 | 0.138 |
+| [`build`](#build)         | 1 | 62.5 |
+| [`cmake`](#cmake)         | 5 | 76.9 |
+| [`run`](#run)             | 1 | 0.268 |
+| total                     | 117 | 0.131 |
 
 ## Issues
-
-### DataFormats
-
-#### `DataFormats/Detectors/EMCAL/src/EMCALChannelData.cxx`
-
-```text
-DataFormats/Detectors/EMCAL/src/EMCALChannelData.cxx
-```
 
 ### Detectors
 
@@ -41,72 +32,6 @@ DataFormats/Detectors/EMCAL/src/EMCALChannelData.cxx
 
 ```text
 Detectors/EMCAL/calib/test/testBadChannelScaleFactors.cxx
-```
-
-#### `Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx`
-
-```text
-Detectors/EMCAL/reconstruction/run/rawReaderTRUDigits.cxx
-```
-
-#### `Detectors/FIT/FDD/workflow/src/RawDataProcessSpec.cxx`
-
-```text
-Detectors/FIT/FDD/workflow/src/RawDataProcessSpec.cxx
-```
-
-#### `Detectors/FIT/FDD/workflow/src/RawDataReaderSpec.cxx`
-
-```text
-Detectors/FIT/FDD/workflow/src/RawDataReaderSpec.cxx
-```
-
-#### `Detectors/FIT/FDD/workflow/src/RawWorkflow.cxx`
-
-```text
-Detectors/FIT/FDD/workflow/src/RawWorkflow.cxx
-```
-
-#### `Detectors/FIT/FT0/workflow/src/FT0DataProcessDPLSpec.cxx`
-
-```text
-Detectors/FIT/FT0/workflow/src/FT0DataProcessDPLSpec.cxx
-```
-
-#### `Detectors/FIT/FT0/workflow/src/FT0DataReaderDPLSpec.cxx`
-
-```text
-Detectors/FIT/FT0/workflow/src/FT0DataReaderDPLSpec.cxx
-```
-
-#### `Detectors/FIT/FT0/workflow/src/FT0Workflow.cxx`
-
-```text
-Detectors/FIT/FT0/workflow/src/FT0Workflow.cxx
-```
-
-#### `Detectors/FIT/FT0/workflow/src/RawReaderFT0.cxx`
-
-```text
-Detectors/FIT/FT0/workflow/src/RawReaderFT0.cxx
-```
-
-#### `Detectors/HMPID/reconstruction/src/HmpidDecodeRawFile.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/HmpidDecodeRawFile.cxx
-```
-
-#### `Detectors/HMPID/reconstruction/src/HmpidDecodeRawMem.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/HmpidDecodeRawMem.cxx
-```
-
-#### `Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx
 ```
 
 #### `Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx`
@@ -395,18 +320,6 @@ Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx
 
 ```text
 Detectors/TPC/qc/test/test_DCSPTemperature.cxx
-```
-
-#### `Detectors/TPC/workflow/src/time-series-merge-integrator.cxx`
-
-```text
-Detectors/TPC/workflow/src/time-series-merge-integrator.cxx
-```
-
-#### `Detectors/TPC/workflow/src/time-series-reader.cxx`
-
-```text
-Detectors/TPC/workflow/src/time-series-reader.cxx
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/digit-reader-workflow.cxx`

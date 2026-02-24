@@ -13,21 +13,21 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-relative-path` | 118 |
 | `not-found`                | 3 |
 | `suspicious-suffix`        | 9 |
-| `unused`                   | 14 |
-| `wrong-format-external`    | 2950 |
+| `unused`                   | 10 |
+| `wrong-format-external`    | 2944 |
 | `wrong-format-local`       | 706 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5221 |
+| total                      | 5211 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 9 | 4.03 |
-| [`CCDB`](#ccdb)                             | 19 | 3.27 |
+| [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 129 | 5.74 |
-| [`DataFormats`](#dataformats)               | 275 | 5.42 |
-| [`Detectors`](#detectors)                   | 2670 | 4.64 |
+| [`DataFormats`](#dataformats)               | 274 | 5.41 |
+| [`Detectors`](#detectors)                   | 2661 | 4.63 |
 | [`EventVisualisation`](#eventvisualisation) | 44 | 5.87 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 185 | 1.78 |
@@ -38,7 +38,7 @@ To access the full raw file, add `.md` in the URL.
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 105 | 25.9 |
 | [`run`](#run)                               | 116 | 31 |
-| total                                       | 5221 | 5.82 |
+| total                                       | 5211 | 5.82 |
 
 ## Issues
 
@@ -653,12 +653,6 @@ DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ClusterLabel.h:18: Wrong in
 
 ```text
 DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/Digit.h:17: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
-#### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EMCALChannelData.h`
-
-```text
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EMCALChannelData.h:24: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ErrorTypeFEE.h`
@@ -3080,25 +3074,11 @@ Detectors/FIT/FDD/raw/include/FDDRaw/DataBlockFDD.h:20: Wrong include format for
 Detectors/FIT/FDD/raw/include/FDDRaw/DataBlockFDD.h:21: Wrong include format for project header FITRaw/DataBlockFIT.h [wrong-format-local]
 ```
 
-#### `Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/ReadRaw.h`
-
-```text
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/ReadRaw.h:27: Wrong include format for external header TBranch.h [wrong-format-external]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/ReadRaw.h:28: Wrong include format for external header TTree.h [wrong-format-external]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/ReadRaw.h:0: Unused header [unused]
-```
-
 #### `Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx`
 
 ```text
 Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:18: Wrong include format for project header DataFormatsFDD/ChannelData.h [wrong-format-local]
 Detectors/FIT/FDD/reconstruction/src/Reconstructor.cxx:19: Wrong include format for project header DataFormatsFDD/Digit.h [wrong-format-local]
-```
-
-#### `Detectors/FIT/FDD/simulation/include/FDDSimulation/Digits2Raw.h`
-
-```text
-Detectors/FIT/FDD/simulation/include/FDDSimulation/Digits2Raw.h:0: Unused header [unused]
 ```
 
 #### `Detectors/FIT/FDD/simulation/src/Detector.cxx`
@@ -4009,6 +3989,12 @@ Detectors/HMPID/calibration/testWorkflow/hmpid-dcs-data-workflow.cxx:23: Wrong i
 Detectors/HMPID/reconstruction/include/HMPIDReconstruction/Clusterer.h:25: Wrong include format for external header TMatrixF.h [wrong-format-external]
 ```
 
+#### `Detectors/HMPID/reconstruction/include/HMPIDReconstruction/HmpidDecoder.h`
+
+```text
+Detectors/HMPID/reconstruction/include/HMPIDReconstruction/HmpidDecoder.h:0: Unused header [unused]
+```
+
 #### `Detectors/HMPID/reconstruction/include/HMPIDReconstruction/Recon.h`
 
 ```text
@@ -4037,19 +4023,6 @@ Detectors/HMPID/simulation/src/Detector.cxx:20: Wrong include format for externa
 Detectors/HMPID/simulation/src/Detector.cxx:21: Wrong include format for external header TF1.h [wrong-format-external]
 Detectors/HMPID/simulation/src/Detector.cxx:22: Wrong include format for external header TF2.h [wrong-format-external]
 Detectors/HMPID/simulation/src/Detector.cxx:23: Wrong include format for external header TMath.h [wrong-format-external]
-```
-
-#### `Detectors/HMPID/workflow/include/HMPIDWorkflow/ClusterizerSpec.h_notused.h`
-
-```text
-Detectors/HMPID/workflow/include/HMPIDWorkflow/ClusterizerSpec.h_notused.h:0: Unused header [unused]
-```
-
-#### `Detectors/HMPID/workflow/include/HMPIDWorkflow/DigitReaderSpec.h_notused.h`
-
-```text
-Detectors/HMPID/workflow/include/HMPIDWorkflow/DigitReaderSpec.h_notused.h:17: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/HMPID/workflow/include/HMPIDWorkflow/DigitReaderSpec.h_notused.h:0: Unused header [unused]
 ```
 
 #### `Detectors/HMPID/workflow/include/HMPIDWorkflow/DigitsToClustersSpec.h`
@@ -7717,12 +7690,6 @@ Detectors/TPC/qc/src/Tracks.cxx:19: Wrong include format for external header TFi
 Detectors/TPC/qc/src/Tracks.cxx:20: Wrong include format for external header TRandom3.h [wrong-format-external]
 ```
 
-#### `Detectors/TPC/reconstruction/include/TPCReconstruction/ClusterContainer.h`
-
-```text
-Detectors/TPC/reconstruction/include/TPCReconstruction/ClusterContainer.h:0: Unused header [unused]
-```
-
 #### `Detectors/TPC/reconstruction/include/TPCReconstruction/ClustererTask.h`
 
 ```text
@@ -8198,18 +8165,6 @@ Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:24: Wrong include format for
 Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:26: Incomplete absolute path GPUO2InterfaceUtils.h to GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h [incomplete-absolute-path]
 Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:27: Incomplete absolute path GPUHostDataTypes.h to GPU/GPUTracking/DataTypes/GPUHostDataTypes.h [incomplete-absolute-path]
 Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:45: Incomplete absolute path GPUO2InterfaceConfiguration.h to GPU/GPUTracking/Interface/GPUO2InterfaceConfiguration.h [incomplete-absolute-path]
-```
-
-#### `Detectors/TPC/workflow/src/time-series-merge-integrator.cxx`
-
-```text
-Detectors/TPC/workflow/src/time-series-merge-integrator.cxx:12: Wrong include format for external header TPCWorkflow/TPCMergeTimeSeriesSpec.h [wrong-format-external]
-```
-
-#### `Detectors/TPC/workflow/src/time-series-reader.cxx`
-
-```text
-Detectors/TPC/workflow/src/time-series-reader.cxx:12: Wrong include format for external header TPCWorkflow/TPCTimeSeriesReaderSpec.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/workflow/src/tpc-time-series.cxx`

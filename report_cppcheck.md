@@ -18,7 +18,7 @@ To access the full raw file, add `.md` in the URL.
 | `constStatement`                      | 4 |
 | `containerOutOfBounds`                | 40 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 307 |
+| `dangerousTypeCast`                   | 306 |
 | `danglingLifetime`                    | 2 |
 | `danglingTempReference`               | 3 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
@@ -63,14 +63,14 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `throwInEntryPoint`                   | 15 |
 | `throwInNoexceptFunction`             | 5 |
-| `uninitMemberVar`                     | 1109 |
+| `uninitMemberVar`                     | 1105 |
 | `uninitMemberVarPrivate`              | 2 |
 | `uninitvar`                           | 31 |
-| `unknownEvaluationOrder`              | 4 |
+| `unknownEvaluationOrder`              | 3 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 1994 |
+| total                                 | 1988 |
 
 ### Per directory, per line
 
@@ -79,8 +79,8 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 3 | 1.34 |
 | [`CCDB`](#ccdb)                             | 23 | 3.95 |
 | [`Common`](#common)                         | 36 | 1.6 |
-| [`DataFormats`](#dataformats)               | 175 | 3.45 |
-| [`Detectors`](#detectors)                   | 1202 | 2.09 |
+| [`DataFormats`](#dataformats)               | 172 | 3.39 |
+| [`Detectors`](#detectors)                   | 1199 | 2.09 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
 | [`Framework`](#framework)                   | 264 | 2.54 |
 | [`GPU`](#gpu)                               | 211 | 2.53 |
@@ -89,7 +89,7 @@ To access the full raw file, add `.md` in the URL.
 | [`Utilities`](#utilities)                   | 33 | 1.52 |
 | [`macro`](#macro)                           | 6 | 1.48 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 1994 | 2.22 |
+| total                                       | 1988 | 2.22 |
 
 ## Issues
 
@@ -308,14 +308,6 @@ DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:
 DataFormats/Detectors/Common/test/testCTFEntropyCoder.cxx:252:7: error: Unhandled exception thrown in function declared not to throw exceptions. [throwInNoexceptFunction]
 DataFormats/Detectors/Common/test/testCTFEntropyCoder.cxx:272:7: error: Unhandled exception thrown in function declared not to throw exceptions. [throwInNoexceptFunction]
 DataFormats/Detectors/Common/test/testCTFEntropyCoder.cxx:94:7: error: Unhandled exception thrown in function declared not to throw exceptions. [throwInNoexceptFunction]
-```
-
-#### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EMCALChannelData.h`
-
-```text
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EMCALChannelData.h:34:3: warning: Member variable 'EMCALChannelData::mEMCALCellID' is not initialized in the constructor. [uninitMemberVar]
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EMCALChannelData.h:34:3: warning: Member variable 'EMCALChannelData::mTimestamp' is not initialized in the constructor. [uninitMemberVar]
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EMCALChannelData.h:34:3: warning: Member variable 'EMCALChannelData::mFlags' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ErrorTypeFEE.h`
@@ -1169,6 +1161,7 @@ Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Membe
 Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinNumberOfEntries' is not initialized in the constructor. [uninitMemberVar]
 Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinAmplitudeSideA' is not initialized in the constructor. [uninitMemberVar]
 Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinAmplitudeSideC' is not initialized in the constructor. [uninitMemberVar]
+Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Member variable 'FT0EventsPerBcProcessor::mMinSumOfAmplitude' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/FIT/FT0/simulation/include/FT0Simulation/Detector.h`
@@ -1177,13 +1170,6 @@ Detectors/FIT/FT0/calibration/workflow/FT0EventsPerBcSpec.h:33:3: warning: Membe
 Detectors/FIT/FT0/simulation/include/FT0Simulation/Detector.h:67:3: warning: Member variable 'Detector::mTrackIdTop' is not initialized in the constructor. [uninitMemberVar]
 Detectors/FIT/FT0/simulation/include/FT0Simulation/Detector.h:67:3: warning: Member variable 'Detector::mTrackIdMCPtop' is not initialized in the constructor. [uninitMemberVar]
 Detectors/FIT/FT0/simulation/include/FT0Simulation/Detector.h:67:3: warning: Member variable 'Detector::mSim2LUT' is not initialized in the constructor. [uninitMemberVar]
-```
-
-#### `Detectors/FIT/FT0/workflow/include/FT0Workflow/RawReaderFT0.h`
-
-```text
-Detectors/FIT/FT0/workflow/include/FT0Workflow/RawReaderFT0.h:46:3: warning: Member variable 'RawReaderFT0::mDumpData' is not initialized in the constructor. [uninitMemberVar]
-Detectors/FIT/FT0/workflow/include/FT0Workflow/RawReaderFT0.h:103:3: warning: Member variable 'RawReaderFT0ext::mDumpData' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/RecoQCworkflow.h`
@@ -1492,13 +1478,6 @@ Detectors/HMPID/calibration/src/HMPIDDCSProcessor.cxx:785:9: warning: Either the
 Detectors/HMPID/calibration/src/HMPIDDCSProcessor.cxx:820:3: warning: Either the condition 'pPhotMean!=nullptr' is redundant or there is possible null pointer dereference: pPhotMean. [nullPointerRedundantCheck]
 ```
 
-#### `Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:361:36: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/HMPID/reconstruction/src/HmpidDecoder.cxx:435:95: error: Expression '((eq->mBusyTimeAverage*eq->mBusyTimeSamples)+eq->mBusyTimeValue)/(++(eq->mBusyTimeSamples))' depends on order of evaluation of side effects [unknownEvaluationOrder]
-```
-
 #### `Detectors/HMPID/reconstruction/src/HmpidDecoder2.cxx`
 
 ```text
@@ -1690,8 +1669,8 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Me
 #### `Detectors/ITSMFT/ITS/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:818:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:833:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:819:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:834:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/src/V3Services.cxx`
@@ -3068,11 +3047,11 @@ Detectors/Upgrades/ALICE3/FD3/simulation/include/FD3Simulation/Detector.h:50:3: 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:25:3: warning: Member variable 'Layer::mInnerRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:25:3: warning: Member variable 'Layer::mOuterRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:25:3: warning: Member variable 'Layer::mZLength' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:25:3: warning: Member variable 'Layer::mX2X0' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:25:3: warning: Member variable 'Layer::mChipThickness' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:27:3: warning: Member variable 'Layer::mInnerRadius' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:27:3: warning: Member variable 'Layer::mOuterRadius' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:27:3: warning: Member variable 'Layer::mZLength' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:27:3: warning: Member variable 'Layer::mX2X0' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:27:3: warning: Member variable 'Layer::mChipThickness' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/MID/simulation/include/MI3Simulation/MIDLayer.h`
@@ -3700,7 +3679,7 @@ Framework/Core/src/WSDriverClient.cxx:265:38: warning: Potentially invalid type 
 
 ```text
 Framework/Core/src/runDataProcessing.cxx:613:5: warning: If memory allocation fails, then there is a possible null pointer dereference: req [nullPointerOutOfMemory]
-Framework/Core/src/runDataProcessing.cxx:1538:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
+Framework/Core/src/runDataProcessing.cxx:1540:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
 Framework/Core/src/runDataProcessing.cxx:473:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:483:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:519:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
