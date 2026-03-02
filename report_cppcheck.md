@@ -15,7 +15,7 @@ To access the full raw file, add `.md` in the URL.
 | `clarifyStatement`                    | 2 |
 | `compareBoolExpressionWithInt`        | 1 |
 | `comparePointers`                     | 4 |
-| `constStatement`                      | 4 |
+| `constStatement`                      | 2 |
 | `containerOutOfBounds`                | 40 |
 | `ctunullpointer`                      | 2 |
 | `dangerousTypeCast`                   | 306 |
@@ -37,8 +37,8 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_sint`           | 18 |
 | `invalidPrintfArgType_uint`           | 10 |
 | `invalidscanf`                        | 2 |
-| `leakReturnValNotUsed`                | 5 |
-| `legacyUninitvar`                     | 8 |
+| `leakReturnValNotUsed`                | 6 |
+| `legacyUninitvar`                     | 9 |
 | `memleak`                             | 1 |
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
@@ -48,7 +48,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noCopyConstructor`                   | 10 |
 | `noOperatorEq`                        | 10 |
-| `nullPointer`                         | 9 |
+| `nullPointer`                         | 11 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
 | `nullPointerArithmeticRedundantCheck` | 2 |
 | `nullPointerDefaultArg`               | 1 |
@@ -63,33 +63,32 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `throwInEntryPoint`                   | 15 |
 | `throwInNoexceptFunction`             | 5 |
-| `uninitMemberVar`                     | 1105 |
+| `uninitMemberVar`                     | 1100 |
 | `uninitMemberVarPrivate`              | 2 |
-| `uninitvar`                           | 31 |
+| `uninitvar`                           | 30 |
 | `unknownEvaluationOrder`              | 3 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
-| `zerodivcond`                         | 2 |
-| total                                 | 1988 |
+| total                                 | 1982 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 1.34 |
-| [`CCDB`](#ccdb)                             | 23 | 3.95 |
+| [`CCDB`](#ccdb)                             | 24 | 4.12 |
 | [`Common`](#common)                         | 36 | 1.6 |
 | [`DataFormats`](#dataformats)               | 172 | 3.39 |
 | [`Detectors`](#detectors)                   | 1199 | 2.09 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
-| [`Framework`](#framework)                   | 264 | 2.54 |
-| [`GPU`](#gpu)                               | 211 | 2.53 |
-| [`Generators`](#generators)                 | 2 | 0.261 |
+| [`Framework`](#framework)                   | 260 | 2.5 |
+| [`GPU`](#gpu)                               | 208 | 2.49 |
+| [`Generators`](#generators)                 | 2 | 0.259 |
 | [`Steer`](#steer)                           | 4 | 0.521 |
 | [`Utilities`](#utilities)                   | 33 | 1.52 |
 | [`macro`](#macro)                           | 6 | 1.48 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 1988 | 2.22 |
+| total                                       | 1982 | 2.21 |
 
 ## Issues
 
@@ -133,6 +132,7 @@ CCDB/src/CCDBDownloader.cxx:344:3: warning: If memory allocation fails, then the
 ```text
 CCDB/src/CcdbApi.cxx:2152:5: warning: Class 'CCDBSemaphore' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 CCDB/src/CcdbApi.cxx:2152:5: warning: Class 'CCDBSemaphore' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+CCDB/src/CcdbApi.cxx:800:12: error: Return value of allocation function 'malloc' is not stored. [leakReturnValNotUsed]
 ```
 
 #### `CCDB/test/testBasicCCDBManager.cxx`
@@ -655,15 +655,18 @@ DataFormats/simulation/include/SimulationDataFormat/DigitizationContext.h:57:3: 
 #### `Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h`
 
 ```text
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:53:3: warning: Member variable 'BunchCrossings::mWindowSize' is not initialized in the constructor. [uninitMemberVar]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:218:3: warning: Member variable 'AODProducerWorkflowDPL::mZDCEnergyMap' is not initialized in the constructor. [uninitMemberVar]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:218:3: warning: Member variable 'AODProducerWorkflowDPL::mZDCTDCMap' is not initialized in the constructor. [uninitMemberVar]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:57:3: warning: Member variable 'BunchCrossings::mWindowSize' is not initialized in the constructor. [uninitMemberVar]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:222:3: warning: Member variable 'AODProducerWorkflowDPL::mTRDLocalGain' is not initialized in the constructor. [uninitMemberVar]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:222:3: warning: Member variable 'AODProducerWorkflowDPL::mTRDGainCalib' is not initialized in the constructor. [uninitMemberVar]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:222:3: warning: Member variable 'AODProducerWorkflowDPL::mTRDNoiseMap' is not initialized in the constructor. [uninitMemberVar]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:222:3: warning: Member variable 'AODProducerWorkflowDPL::mZDCEnergyMap' is not initialized in the constructor. [uninitMemberVar]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:222:3: warning: Member variable 'AODProducerWorkflowDPL::mZDCTDCMap' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/AOD/src/AODProducerWorkflowSpec.cxx`
 
 ```text
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1967:33: warning: Possible null pointer dereference: mcReader [nullPointer]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2092:33: warning: Possible null pointer dereference: mcReader [nullPointer]
 ```
 
 #### `Detectors/Align/include/Align/AlignableSensorTOF.h`
@@ -1846,8 +1849,8 @@ Detectors/ITSMFT/MFT/simulation/src/digi2raw.cxx:94:3: error: Unhandled exceptio
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:263:13: warning: In expression like '*A++' the result of '*' is unused. Did you intend to write '(*A)++;'? [clarifyStatement]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:321:13: warning: In expression like '*A++' the result of '*' is unused. Did you intend to write '(*A)++;'? [clarifyStatement]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:264:13: warning: In expression like '*A++' the result of '*' is unused. Did you intend to write '(*A)++;'? [clarifyStatement]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:322:13: warning: In expression like '*A++' the result of '*' is unused. Did you intend to write '(*A)++;'? [clarifyStatement]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/DigitPixelReader.h`
@@ -2169,6 +2172,13 @@ Detectors/MUON/MCH/Workflow/src/cru-page-reader-workflow.cxx:79:18: warning: Pot
 Detectors/MUON/MCH/Workflow/src/cru-page-reader-workflow.cxx:105:18: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Detectors/MUON/MCH/Workflow/src/cru-page-reader-workflow.cxx:121:18: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Detectors/MUON/MCH/Workflow/src/cru-page-reader-workflow.cxx:210:18: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
+#### `Detectors/MUON/MID/Workflow/src/RawGBTDecoderSpec.cxx`
+
+```text
+Detectors/MUON/MID/Workflow/src/RawGBTDecoderSpec.cxx:85:84: warning: Possible null pointer dereference: dh [nullPointer]
+Detectors/MUON/MID/Workflow/src/RawGBTDecoderSpec.cxx:86:87: warning: Possible null pointer dereference: dh [nullPointer]
 ```
 
 #### `Detectors/PHOS/calib/include/PHOSCalibWorkflow/PHOSBadMapCalibDevice.h`
@@ -3124,12 +3134,7 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: 
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mOuterRadius' is not initialized in the constructor. [uninitMemberVar]
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mNumberOfModules' is not initialized in the constructor. [uninitMemberVar]
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mX2X0' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mChipWidth' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mChipLength' is not initialized in the constructor. [uninitMemberVar]
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mChipThickness' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mDeadzoneWidth' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mSensorThickness' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mHalfNumberOfChips' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h`
@@ -3144,7 +3149,7 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:48:
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:259:3: error: Uninitialized variable: halfStaveVol [legacyUninitvar]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:257:3: error: Uninitialized variable: halfStaveVol [legacyUninitvar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/macros/plotHits.C`
@@ -3567,7 +3572,7 @@ Framework/Core/src/DataAllocator.cxx:169:21: warning: Access of moved variable '
 #### `Framework/Core/src/DataDescriptorQueryBuilder.cxx`
 
 ```text
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:130:13: error: Uninitialized variable: currentNumber [uninitvar]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:124:67: error: Uninitialized variable: &currentNumber [uninitvar]
 ```
 
 #### `Framework/Core/src/DataProcessingDevice.cxx`
@@ -3793,9 +3798,8 @@ Framework/DataInspector/src/DISocket.h:79:48: warning: Potentially invalid type 
 ```text
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3206:53: warning: Assert statement calls a function which may have desired side effects: 'stream'. [assertWithSideEffect]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5179:34: warning: Either the condition 'parent' is redundant or there is possible null pointer dereference: parent. [nullPointerRedundantCheck]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1878:0: warning: Redundant code: Found unused function. [constStatement]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5943:0: warning: Redundant code: Found unused function. [constStatement]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9951:42: warning: Conversion of char literal '1' to bool always evaluates to true. [incorrectCharBooleanError]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1880:17: error: Uninitialized variable: end [legacyUninitvar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:42: error: Null pointer dereference [nullPointer]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:42: error: Null pointer dereference [nullPointer]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4621:30: error: Null pointer dereference: input [ctunullpointer]
@@ -3850,12 +3854,6 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4602:17: warning: Mem
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4252:26: warning: The struct 'MessageBuilder' defines member function with name 'operator<<' also defined in its parent struct 'MessageStream'. [duplInheritedMember]
 ```
 
-#### `Framework/Foundation/src/BacktraceHelpers.cxx`
-
-```text
-Framework/Foundation/src/BacktraceHelpers.cxx:104:111: error: Uninitialized variable: exe [uninitvar]
-```
-
 #### `Framework/Foundation/src/o2Log.cxx`
 
 ```text
@@ -3868,13 +3866,6 @@ Framework/Foundation/src/o2Log.cxx:121:18: warning: Uninitialized variable: addr
 
 ```text
 Framework/Foundation/test/test_CompilerBuiltins.cxx:33:20: error: Uninitialized variable: b[i] [legacyUninitvar]
-```
-
-#### `Framework/GUISupport/src/FrameworkGUIDebugger.cxx`
-
-```text
-Framework/GUISupport/src/FrameworkGUIDebugger.cxx:137:31: warning: Either the condition 'historySize' is redundant or there is division by zero at line 137. [zerodivcond]
-Framework/GUISupport/src/FrameworkGUIDebugger.cxx:138:30: warning: Either the condition 'historySize' is redundant or there is division by zero at line 138. [zerodivcond]
 ```
 
 #### `Framework/GUISupport/src/FrameworkGUIDeviceInspector.cxx`
@@ -3987,14 +3978,6 @@ GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:269
 ```text
 GPU/GPUTracking/DataTypes/GPUOutputControl.h:79:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/DataTypes/GPUOutputControl.h:80:60: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-```
-
-#### `GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h`
-
-```text
-GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h:32:3: warning: Member variable 'GPUTRDRecoParam::mAngleToDyA' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h:32:3: warning: Member variable 'GPUTRDRecoParam::mAngleToDyB' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h:32:3: warning: Member variable 'GPUTRDRecoParam::mAngleToDyC' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h`
