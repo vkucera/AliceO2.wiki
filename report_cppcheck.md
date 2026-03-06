@@ -43,7 +43,7 @@ To access the full raw file, add `.md` in the URL.
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
 | `mismatchAllocDealloc`                | 1 |
-| `missingReturn`                       | 1 |
+| `missingReturn`                       | 6 |
 | `negativeContainerIndex`              | 1 |
 | `negativeIndex`                       | 2 |
 | `noCopyConstructor`                   | 10 |
@@ -69,7 +69,7 @@ To access the full raw file, add `.md` in the URL.
 | `unknownEvaluationOrder`              | 3 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
-| total                                 | 1982 |
+| total                                 | 1987 |
 
 ### Per directory, per line
 
@@ -78,17 +78,17 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 3 | 1.34 |
 | [`CCDB`](#ccdb)                             | 24 | 4.12 |
 | [`Common`](#common)                         | 36 | 1.6 |
-| [`DataFormats`](#dataformats)               | 172 | 3.39 |
-| [`Detectors`](#detectors)                   | 1199 | 2.09 |
+| [`DataFormats`](#dataformats)               | 173 | 3.4 |
+| [`Detectors`](#detectors)                   | 1200 | 2.08 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
-| [`Framework`](#framework)                   | 260 | 2.5 |
+| [`Framework`](#framework)                   | 263 | 2.53 |
 | [`GPU`](#gpu)                               | 208 | 2.49 |
 | [`Generators`](#generators)                 | 2 | 0.259 |
-| [`Steer`](#steer)                           | 4 | 0.521 |
+| [`Steer`](#steer)                           | 4 | 0.519 |
 | [`Utilities`](#utilities)                   | 33 | 1.52 |
 | [`macro`](#macro)                           | 6 | 1.48 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 1982 | 2.21 |
+| total                                       | 1987 | 2.21 |
 
 ## Issues
 
@@ -620,6 +620,12 @@ DataFormats/Reconstruction/include/ReconstructionDataFormats/MatchInfoTOF.h:32:3
 
 ```text
 DataFormats/Reconstruction/include/ReconstructionDataFormats/MatchInfoTOFReco.h:40:3: warning: Member variable 'MatchInfoTOFReco::mTrackType' is not initialized in the constructor. [uninitMemberVar]
+```
+
+#### `DataFormats/Reconstruction/include/ReconstructionDataFormats/MatchingType.h`
+
+```text
+DataFormats/Reconstruction/include/ReconstructionDataFormats/MatchingType.h:35:3: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 ```
 
 #### `DataFormats/TimeFrame/include/TimeFrame/TimeFrame.h`
@@ -1381,7 +1387,7 @@ Detectors/GlobalTracking/src/MatchTOF.cxx:1405:58: error: Out of bounds access i
 #### `Detectors/GlobalTracking/src/MatchTPCITS.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2554:9: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2553:9: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/TOFEventTimeChecker.cxx`
@@ -1441,8 +1447,8 @@ Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:683:20: warning: Uni
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:73:3: warning: Member variable 'TrackingStudySpec::mNTPCOccBinLengthInv' is not initialized in the constructor. [uninitMemberVar]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:494:17: warning: Either the condition 'tpcTr' is redundant or there is possible null pointer dereference: tpcTr. [nullPointerRedundantCheck]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:501:46: warning: Either the condition 'tpcTr' is redundant or there is possible null pointer dereference: tpcTr. [nullPointerRedundantCheck]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:493:17: warning: Either the condition 'tpcTr' is redundant or there is possible null pointer dereference: tpcTr. [nullPointerRedundantCheck]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:500:46: warning: Either the condition 'tpcTr' is redundant or there is possible null pointer dereference: tpcTr. [nullPointerRedundantCheck]
 ```
 
 #### `Detectors/HMPID/calibration/include/HMPIDCalibration/HMPIDDCSProcessor.h`
@@ -2402,6 +2408,12 @@ Detectors/Passive/src/PipeRun4.cxx:2790:62: error: Uninitialized variable: rmaxl
 Detectors/Raw/TFReaderDD/src/TFReaderSpec.cxx:329:104: warning: Either the condition 'mFileFetcher' is redundant or there is possible null pointer dereference: mFileFetcher. [nullPointerRedundantCheck]
 ```
 
+#### `Detectors/Raw/include/DetectorsRaw/RDHUtils.h`
+
+```text
+Detectors/Raw/include/DetectorsRaw/RDHUtils.h:75:5: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+```
+
 #### `Detectors/Raw/src/rawfileSplit.cxx`
 
 ```text
@@ -2411,7 +2423,7 @@ Detectors/Raw/src/rawfileSplit.cxx:197:13: error: Unhandled exception thrown in 
 #### `Detectors/TOF/base/include/TOFBase/CalibTOFapi.h`
 
 ```text
-Detectors/TOF/base/include/TOFBase/CalibTOFapi.h:42:3: warning: Member variable 'CalibTOFapi::mTimeStamp' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TOF/base/include/TOFBase/CalibTOFapi.h:47:3: warning: Member variable 'CalibTOFapi::mTimeStamp' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/TOF/base/include/TOFBase/Digit.h`
@@ -3797,11 +3809,13 @@ Framework/DataInspector/src/DISocket.h:79:48: warning: Potentially invalid type 
 
 ```text
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3206:53: warning: Assert statement calls a function which may have desired side effects: 'stream'. [assertWithSideEffect]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3767:17: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5179:34: warning: Either the condition 'parent' is redundant or there is possible null pointer dereference: parent. [nullPointerRedundantCheck]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9951:42: warning: Conversion of char literal '1' to bool always evaluates to true. [incorrectCharBooleanError]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1880:17: error: Uninitialized variable: end [legacyUninitvar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:42: error: Null pointer dereference [nullPointer]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:42: error: Null pointer dereference [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3808:13: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4621:30: error: Null pointer dereference: input [ctunullpointer]
 ```
 
@@ -3852,6 +3866,7 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Memb
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the move constructor. [uninitMemberVar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4602:17: warning: Member variable 'ResultValueBase < ParseResultType >::m_value' is not initialized in the constructor. [uninitMemberVar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4252:26: warning: The struct 'MessageBuilder' defines member function with name 'operator<<' also defined in its parent struct 'MessageStream'. [duplInheritedMember]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7284:25: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 ```
 
 #### `Framework/Foundation/src/o2Log.cxx`

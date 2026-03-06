@@ -8,21 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 117 |
-| total  | 117 |
+| `none` | 116 |
+| total  | 116 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 53 | 0.0922 |
+| [`Detectors`](#detectors) | 52 | 0.0903 |
 | [`Framework`](#framework) | 44 | 0.423 |
 | [`GPU`](#gpu)             | 10 | 0.12 |
 | [`Utilities`](#utilities) | 3 | 0.138 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.267 |
-| total                     | 117 | 0.131 |
+| total                     | 116 | 0.129 |
 
 ## Issues
 
@@ -314,12 +314,6 @@ Detectors/MUON/MCH/Mapping/Impl4/src/GenCathodeSegmentationCreatorForSegType9.cx
 
 ```text
 Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx
-```
-
-#### `Detectors/TPC/qc/test/test_DCSPTemperature.cxx`
-
-```text
-Detectors/TPC/qc/test/test_DCSPTemperature.cxx
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/digit-reader-workflow.cxx`
