@@ -38,7 +38,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 10 |
 | `invalidscanf`                        | 2 |
 | `leakReturnValNotUsed`                | 6 |
-| `legacyUninitvar`                     | 9 |
+| `legacyUninitvar`                     | 8 |
 | `memleak`                             | 1 |
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
@@ -63,7 +63,7 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `throwInEntryPoint`                   | 15 |
 | `throwInNoexceptFunction`             | 5 |
-| `uninitMemberVar`                     | 1100 |
+| `uninitMemberVar`                     | 1101 |
 | `uninitMemberVarPrivate`              | 2 |
 | `uninitvar`                           | 30 |
 | `unknownEvaluationOrder`              | 3 |
@@ -78,7 +78,7 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 3 | 1.34 |
 | [`CCDB`](#ccdb)                             | 24 | 4.12 |
 | [`Common`](#common)                         | 36 | 1.6 |
-| [`DataFormats`](#dataformats)               | 173 | 3.4 |
+| [`DataFormats`](#dataformats)               | 173 | 3.39 |
 | [`Detectors`](#detectors)                   | 1200 | 2.08 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
 | [`Framework`](#framework)                   | 263 | 2.53 |
@@ -3141,12 +3141,13 @@ Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/RICHRing.h:110:
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mLayerNumber' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mInnerRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mOuterRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mNumberOfModules' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mX2X0' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:28:3: warning: Member variable 'TRKLayer::mChipThickness' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:3: warning: Member variable 'TRKCylindricalLayer::mLayerNumber' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:3: warning: Member variable 'TRKCylindricalLayer::mInnerRadius' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:3: warning: Member variable 'TRKCylindricalLayer::mOuterRadius' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:3: warning: Member variable 'TRKCylindricalLayer::mLength' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:3: warning: Member variable 'TRKCylindricalLayer::mX2X0' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:3: warning: Member variable 'TRKCylindricalLayer::mChipThickness' is not initialized in the constructor. [uninitMemberVar]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:70:3: warning: Member variable 'TRKSegmentedLayer::mNumberOfModules' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h`
@@ -3156,12 +3157,6 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:48:
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:48:3: warning: Member variable 'TRKServices::mColdPlateZLength' is not initialized in the constructor. [uninitMemberVar]
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:48:3: warning: Member variable 'TRKServices::mColdPlateThickness' is not initialized in the constructor. [uninitMemberVar]
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h:48:3: warning: Member variable 'TRKServices::mColdPlateX0' is not initialized in the constructor. [uninitMemberVar]
-```
-
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
-
-```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:257:3: error: Uninitialized variable: halfStaveVol [legacyUninitvar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/macros/plotHits.C`
@@ -3411,7 +3406,7 @@ Framework/AODMerger/src/aodMerger.cxx:425:5: warning: Possible null pointer dere
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:414:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:412:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Framework/AnalysisSupport/src/RNTuplePlugin.cxx`

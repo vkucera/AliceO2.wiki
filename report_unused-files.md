@@ -8,21 +8,22 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 116 |
-| total  | 116 |
+| `none` | 117 |
+| total  | 117 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 52 | 0.0903 |
+| [`Detectors`](#detectors) | 52 | 0.0902 |
 | [`Framework`](#framework) | 44 | 0.423 |
 | [`GPU`](#gpu)             | 10 | 0.12 |
 | [`Utilities`](#utilities) | 3 | 0.138 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.267 |
-| total                     | 116 | 0.129 |
+| [`scripts`](#scripts)     | 1 | 9.01 |
+| total                     | 117 | 0.13 |
 
 ## Issues
 
@@ -734,4 +735,12 @@ cmake/checks/cxx14-test-user-defined-literals.cxx
 
 ```text
 run/o2sim_mbudget.cxx
+```
+
+### scripts
+
+#### `scripts/geometry/g4_nist_database/nist_export_all.cxx`
+
+```text
+scripts/geometry/g4_nist_database/nist_export_all.cxx
 ```

@@ -14,10 +14,10 @@ To access the full raw file, add `.md` in the URL.
 | `not-found`                | 3 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 10 |
-| `wrong-format-external`    | 2951 |
-| `wrong-format-local`       | 707 |
+| `wrong-format-external`    | 2956 |
+| `wrong-format-local`       | 708 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5218 |
+| total                      | 5224 |
 
 ### Per directory, per line
 
@@ -26,19 +26,20 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 9 | 4.03 |
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 129 | 5.73 |
-| [`DataFormats`](#dataformats)               | 274 | 5.38 |
-| [`Detectors`](#detectors)                   | 2665 | 4.63 |
+| [`DataFormats`](#dataformats)               | 274 | 5.36 |
+| [`Detectors`](#detectors)                   | 2667 | 4.63 |
 | [`EventVisualisation`](#eventvisualisation) | 44 | 5.87 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 185 | 1.78 |
 | [`GPU`](#gpu)                               | 1393 | 16.7 |
 | [`Generators`](#generators)                 | 128 | 16.6 |
 | [`Steer`](#steer)                           | 94 | 12.2 |
-| [`Utilities`](#utilities)                   | 53 | 2.45 |
+| [`Utilities`](#utilities)                   | 53 | 2.44 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 105 | 25.9 |
 | [`run`](#run)                               | 116 | 31 |
-| total                                       | 5218 | 5.81 |
+| [`scripts`](#scripts)                       | 4 | 36 |
+| total                                       | 5224 | 5.81 |
 
 ## Issues
 
@@ -1530,9 +1531,9 @@ DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:17: Wrong 
 #### `DataFormats/Reconstruction/src/TrackFwd.cxx`
 
 ```text
-DataFormats/Reconstruction/src/TrackFwd.cxx:13: Wrong include format for external header Math/MatrixFunctions.h [wrong-format-external]
-DataFormats/Reconstruction/src/TrackFwd.cxx:14: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
-DataFormats/Reconstruction/src/TrackFwd.cxx:14: Wrong include format for project header GPUCommonLogger.h [wrong-format-local]
+DataFormats/Reconstruction/src/TrackFwd.cxx:15: Wrong include format for external header Math/MatrixFunctions.h [wrong-format-external]
+DataFormats/Reconstruction/src/TrackFwd.cxx:16: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
+DataFormats/Reconstruction/src/TrackFwd.cxx:16: Wrong include format for project header GPUCommonLogger.h [wrong-format-local]
 ```
 
 #### `DataFormats/Reconstruction/src/TrackParametrization.cxx`
@@ -6616,6 +6617,7 @@ Detectors/TOF/prototyping/ConvertRun2CalibrationToO2.C:12: Wrong include format 
 ```text
 Detectors/TOF/prototyping/checkDRMobj_tof.C:13: Wrong include format for external header TFile.h [wrong-format-external]
 Detectors/TOF/prototyping/checkDRMobj_tof.C:14: Wrong include format for external header TH2F.h [wrong-format-external]
+Detectors/TOF/prototyping/checkDRMobj_tof.C:15: Wrong include format for external header TCanvas.h [wrong-format-external]
 ```
 
 #### `Detectors/TOF/prototyping/checkRotation.C`
@@ -9054,7 +9056,7 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:39: Wrong include form
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:28: Wrong include format for external header TMathBase.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:27: Wrong include format for external header TMathBase.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx`
@@ -9176,8 +9178,9 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Hit.h:20: Wrong i
 Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:12: Wrong include format for project header TRKSimulation/TRKServices.h [wrong-format-local]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:13: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:14: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:15: Wrong include format for project header FT3Base/GeometryTGeo.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:24: Wrong include format for project header Framework/Logger.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:15: Wrong include format for project header TRKBase/TRKBaseParam.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:16: Wrong include format for project header FT3Base/GeometryTGeo.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:25: Wrong include format for project header Framework/Logger.h [wrong-format-local]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx`
@@ -14818,4 +14821,15 @@ run/o2sim_parallel.cxx:35: Wrong include format for external header TTree.h [wro
 run/o2sim_parallel.cxx:39: Incomplete absolute path O2Version.h to version/O2Version.h [incomplete-absolute-path]
 run/o2sim_parallel.cxx:48: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
 run/o2sim_parallel.cxx:49: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
+```
+
+### scripts
+
+#### `scripts/geometry/g4_nist_database/nist_export_all.cxx`
+
+```text
+scripts/geometry/g4_nist_database/nist_export_all.cxx:9: Wrong include format for external header G4NistManager.hh [wrong-format-external]
+scripts/geometry/g4_nist_database/nist_export_all.cxx:10: Wrong include format for external header G4Material.hh [wrong-format-external]
+scripts/geometry/g4_nist_database/nist_export_all.cxx:11: Wrong include format for external header G4Element.hh [wrong-format-external]
+scripts/geometry/g4_nist_database/nist_export_all.cxx:12: Wrong include format for external header G4SystemOfUnits.hh [wrong-format-external]
 ```
