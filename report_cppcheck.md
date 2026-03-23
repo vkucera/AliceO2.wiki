@@ -8,7 +8,7 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `accessMoved`                         | 8 |
+| `accessMoved`                         | 5 |
 | `arrayIndexOutOfBounds`               | 2 |
 | `assertWithSideEffect`                | 1 |
 | `bufferAccessOutOfBounds`             | 6 |
@@ -23,7 +23,7 @@ To access the full raw file, add `.md` in the URL.
 | `danglingTempReference`               | 3 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
 | `doubleFree`                          | 1 |
-| `duplInheritedMember`                 | 90 |
+| `duplInheritedMember`                 | 78 |
 | `funcArgOrderDifferent`               | 1 |
 | `identicalConditionAfterEarlyExit`    | 5 |
 | `identicalInnerCondition`             | 8 |
@@ -69,7 +69,8 @@ To access the full raw file, add `.md` in the URL.
 | `unknownEvaluationOrder`              | 3 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
-| total                                 | 1987 |
+| `zerodivcond`                         | 2 |
+| total                                 | 1974 |
 
 ### Per directory, per line
 
@@ -81,14 +82,14 @@ To access the full raw file, add `.md` in the URL.
 | [`DataFormats`](#dataformats)               | 173 | 3.39 |
 | [`Detectors`](#detectors)                   | 1200 | 2.08 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
-| [`Framework`](#framework)                   | 263 | 2.53 |
+| [`Framework`](#framework)                   | 258 | 2.48 |
 | [`GPU`](#gpu)                               | 208 | 2.49 |
 | [`Generators`](#generators)                 | 2 | 0.259 |
 | [`Steer`](#steer)                           | 4 | 0.519 |
-| [`Utilities`](#utilities)                   | 33 | 1.52 |
+| [`Utilities`](#utilities)                   | 25 | 1.15 |
 | [`macro`](#macro)                           | 6 | 1.48 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 1987 | 2.21 |
+| total                                       | 1974 | 2.2 |
 
 ## Issues
 
@@ -672,7 +673,7 @@ Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:222:3: warni
 #### `Detectors/AOD/src/AODProducerWorkflowSpec.cxx`
 
 ```text
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2092:33: warning: Possible null pointer dereference: mcReader [nullPointer]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2093:33: warning: Possible null pointer dereference: mcReader [nullPointer]
 ```
 
 #### `Detectors/Align/include/Align/AlignableSensorTOF.h`
@@ -3406,7 +3407,7 @@ Framework/AODMerger/src/aodMerger.cxx:425:5: warning: Possible null pointer dere
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:412:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:416:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Framework/AnalysisSupport/src/RNTuplePlugin.cxx`
@@ -3441,15 +3442,12 @@ Framework/Core/include/Framework/ASoA.h:4076:8: warning: The class 'Filtered' de
 Framework/Core/include/Framework/ASoA.h:4084:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:4089:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:4094:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4100:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4106:8: warning: The class 'Filtered' defines member function with name 'sliceBy' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3401:31: warning: The struct 'JoinFull' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3402:31: warning: The struct 'JoinFull' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3412:12: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3417:18: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3422:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3427:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3433:8: warning: The struct 'JoinFull' defines member function with name 'sliceBy' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3438:12: warning: The struct 'JoinFull' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3445:12: warning: The struct 'JoinFull' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3450:8: warning: The struct 'JoinFull' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
@@ -3760,12 +3758,9 @@ Framework/Core/test/test_InputRecord.cxx:71:12: warning: If memory allocation fa
 #### `Framework/Core/test/test_MessageSet.cxx`
 
 ```text
-Framework/Core/test/test_MessageSet.cxx:83:26: warning: Access of moved variable 'msg'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:83:42: warning: Access of moved variable 'msg2'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:104:25: warning: Access of moved variable 'msg'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:104:41: warning: Access of moved variable 'msg2'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:107:26: warning: Access of moved variable 'msg'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:107:42: warning: Access of moved variable 'msg2'. [accessMoved]
+Framework/Core/test/test_MessageSet.cxx:111:25: warning: Access of moved variable 'msg'. [accessMoved]
+Framework/Core/test/test_MessageSet.cxx:111:41: warning: Access of moved variable 'msg2'. [accessMoved]
+Framework/Core/test/test_MessageSet.cxx:143:46: warning: Access of moved variable 'msg2'. [accessMoved]
 ```
 
 #### `Framework/Core/test/test_Parallel.cxx`
@@ -3860,7 +3855,6 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Memb
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the copy constructor. [uninitMemberVar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the move constructor. [uninitMemberVar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4602:17: warning: Member variable 'ResultValueBase < ParseResultType >::m_value' is not initialized in the constructor. [uninitMemberVar]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4252:26: warning: The struct 'MessageBuilder' defines member function with name 'operator<<' also defined in its parent struct 'MessageStream'. [duplInheritedMember]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7284:25: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 ```
 
@@ -3876,6 +3870,13 @@ Framework/Foundation/src/o2Log.cxx:121:18: warning: Uninitialized variable: addr
 
 ```text
 Framework/Foundation/test/test_CompilerBuiltins.cxx:33:20: error: Uninitialized variable: b[i] [legacyUninitvar]
+```
+
+#### `Framework/GUISupport/src/FrameworkGUIDebugger.cxx`
+
+```text
+Framework/GUISupport/src/FrameworkGUIDebugger.cxx:137:31: warning: Either the condition 'historySize' is redundant or there is division by zero at line 137. [zerodivcond]
+Framework/GUISupport/src/FrameworkGUIDebugger.cxx:138:30: warning: Either the condition 'historySize' is redundant or there is division by zero at line 138. [zerodivcond]
 ```
 
 #### `Framework/GUISupport/src/FrameworkGUIDeviceInspector.cxx`
@@ -4037,14 +4038,14 @@ GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1341:87: warning: Potenti
 ```text
 GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:53:71: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:209:6: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:256:88: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:286:75: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:354:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:364:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:370:90: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:392:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:403:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:414:90: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:267:88: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:295:75: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:363:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:373:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:379:90: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:401:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:412:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:423:90: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:65:26: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
@@ -4225,10 +4226,10 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Memb
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:47:26: warning: Member variable 'GPUDisplayBackendVulkan::mGraphicsFamily' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:47:26: warning: Member variable 'GPUDisplayBackendVulkan::mVBO' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:47:26: warning: Member variable 'GPUDisplayBackendVulkan::mIndirectCommandBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:47:26: warning: Member variable 'GPUDisplayBackendVulkan::mMixingTextureVertexArray' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mGraphicsFamily' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mVBO' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mIndirectCommandBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mMixingTextureVertexArray' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h`
@@ -4429,19 +4430,6 @@ Utilities/rANS/include/rANS/internal/containers/Container.h:157:40: warning: The
 Utilities/rANS/include/rANS/internal/containers/Container.h:159:36: warning: The class 'HashContainer' defines member function with name 'getOffset' also defined in its parent class 'Container'. [duplInheritedMember]
 Utilities/rANS/include/rANS/internal/containers/Container.h:189:40: warning: The class 'SetContainer' defines member function with name 'operator[]' also defined in its parent class 'Container'. [duplInheritedMember]
 Utilities/rANS/include/rANS/internal/containers/Container.h:191:36: warning: The class 'SetContainer' defines member function with name 'getOffset' also defined in its parent class 'Container'. [duplInheritedMember]
-```
-
-#### `Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h`
-
-```text
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:154:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:161:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:307:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:327:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:195:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:202:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:237:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
-Utilities/rANS/include/rANS/internal/encode/EncoderSymbolMapper.h:253:34: warning: The class 'EncoderSymbolMapper' defines member function with name 'unpackSymbols' also defined in its parent class 'EncoderSymbolMapperInterface'. [duplInheritedMember]
 ```
 
 #### `Utilities/rANS/test/test_ransSerialize.cxx`

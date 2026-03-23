@@ -13,11 +13,11 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-relative-path` | 118 |
 | `not-found`                | 3 |
 | `suspicious-suffix`        | 9 |
-| `unused`                   | 10 |
-| `wrong-format-external`    | 2956 |
+| `unused`                   | 9 |
+| `wrong-format-external`    | 2954 |
 | `wrong-format-local`       | 708 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5224 |
+| total                      | 5221 |
 
 ### Per directory, per line
 
@@ -27,10 +27,10 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 129 | 5.73 |
 | [`DataFormats`](#dataformats)               | 274 | 5.36 |
-| [`Detectors`](#detectors)                   | 2667 | 4.63 |
+| [`Detectors`](#detectors)                   | 2665 | 4.62 |
 | [`EventVisualisation`](#eventvisualisation) | 44 | 5.87 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
-| [`Framework`](#framework)                   | 185 | 1.78 |
+| [`Framework`](#framework)                   | 184 | 1.77 |
 | [`GPU`](#gpu)                               | 1393 | 16.7 |
 | [`Generators`](#generators)                 | 128 | 16.6 |
 | [`Steer`](#steer)                           | 94 | 12.2 |
@@ -39,7 +39,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 105 | 25.9 |
 | [`run`](#run)                               | 116 | 31 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5224 | 5.81 |
+| total                                       | 5221 | 5.81 |
 
 ## Issues
 
@@ -9165,13 +9165,6 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h:21: W
 Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h:22: Wrong include format for external header TObject.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Hit.h`
-
-```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Hit.h:19: Wrong include format for external header Rtypes.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Hit.h:20: Wrong include format for external header TVector3.h [wrong-format-external]
-```
-
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx`
 
 ```text
@@ -10004,12 +9997,6 @@ Framework/Core/include/Framework/ArrowTypes.h:15: Wrong include format for exter
 
 ```text
 Framework/Core/include/Framework/DataDescriptorMatcher.h:318: Wrong include format for external header DataDescriptorMatcher.inc [wrong-format-external]
-```
-
-#### `Framework/Core/include/Framework/DataModelViews.h`
-
-```text
-Framework/Core/include/Framework/DataModelViews.h:0: Unused header [unused]
 ```
 
 #### `Framework/Core/include/Framework/DataOutputDirector.h`
@@ -11357,7 +11344,7 @@ GPU/GPUTracking/Definitions/GPUSettingsList.h:22: Incomplete absolute path GPUCo
 GPU/GPUTracking/Global/GPUChain.h:18: Incomplete absolute path GPUReconstructionCPU.h to GPU/GPUTracking/Base/GPUReconstructionCPU.h [incomplete-absolute-path]
 GPU/GPUTracking/Global/GPUChain.h:19: Incomplete absolute path GPUReconstructionCPUKernels.h to GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h [incomplete-absolute-path]
 GPU/GPUTracking/Global/GPUChain.h:20: Incomplete absolute path GPUKernelClassesFwd.h to GPU/GPUTracking/DataTypes/GPUKernelClassesFwd.h [incomplete-absolute-path]
-GPU/GPUTracking/Global/GPUChain.h:256: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
+GPU/GPUTracking/Global/GPUChain.h:257: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainITS.cxx`
@@ -12736,7 +12723,7 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:19: Incomplete absol
 GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:21: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
 GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:22: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
 GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:23: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:29: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:30: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h`
