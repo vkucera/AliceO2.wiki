@@ -13,11 +13,11 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-relative-path` | 118 |
 | `not-found`                | 3 |
 | `suspicious-suffix`        | 9 |
-| `unused`                   | 9 |
-| `wrong-format-external`    | 2954 |
+| `unused`                   | 8 |
+| `wrong-format-external`    | 2911 |
 | `wrong-format-local`       | 708 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5221 |
+| total                      | 5177 |
 
 ### Per directory, per line
 
@@ -26,11 +26,11 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 9 | 4.03 |
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 129 | 5.73 |
-| [`DataFormats`](#dataformats)               | 274 | 5.36 |
-| [`Detectors`](#detectors)                   | 2665 | 4.62 |
+| [`DataFormats`](#dataformats)               | 273 | 5.35 |
+| [`Detectors`](#detectors)                   | 2622 | 4.53 |
 | [`EventVisualisation`](#eventvisualisation) | 44 | 5.87 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
-| [`Framework`](#framework)                   | 184 | 1.77 |
+| [`Framework`](#framework)                   | 184 | 1.76 |
 | [`GPU`](#gpu)                               | 1393 | 16.7 |
 | [`Generators`](#generators)                 | 128 | 16.6 |
 | [`Steer`](#steer)                           | 94 | 12.2 |
@@ -39,7 +39,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 105 | 25.9 |
 | [`run`](#run)                               | 116 | 31 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5221 | 5.81 |
+| total                                       | 5177 | 5.75 |
 
 ## Issues
 
@@ -1368,12 +1368,6 @@ DataFormats/Detectors/TRD/src/Tracklet64.cxx:14: Wrong include format for extern
 ```text
 DataFormats/Detectors/Upgrades/ALICE3/FD3/include/DataFormatsFD3/Hit.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
 DataFormats/Detectors/Upgrades/ALICE3/FD3/include/DataFormatsFD3/Hit.h:21: Wrong include format for external header TVector3.h [wrong-format-external]
-```
-
-#### `DataFormats/Detectors/ZDC/include/DataFormatsZDC/FEEConfig.h`
-
-```text
-DataFormats/Detectors/ZDC/include/DataFormatsZDC/FEEConfig.h:0: Unused header [unused]
 ```
 
 #### `DataFormats/Detectors/ZDC/src/RecEventFlat.cxx`
@@ -9220,98 +9214,10 @@ Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/TrackerSpec.h:30: Wro
 Detectors/Upgrades/ALICE3/TRK/workflow/src/DigitReaderSpec.cxx:14: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h`
-
-```text
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:15: Wrong include format for external header Math/IFunction.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:16: Wrong include format for external header Math/Minimizer.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h`
-
-```text
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h:15: Wrong include format for external header Math/Transform3D.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h:16: Wrong include format for external header Math/Translation3D.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h:17: Wrong include format for external header Math/Rotation3D.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h:18: Wrong include format for external header Math/EulerAngles.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h:19: Wrong include format for external header Math/PositionVector3D.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentManager.h:20: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentParameters.h`
-
-```text
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentParameters.h:20: Wrong include format for external header TNamed.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentParameters.h:21: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentParameters.h:22: Wrong include format for external header TMatrixD.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/src/MisalignmentHits.cxx`
-
-```text
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentHits.cxx:18: Wrong include format for external header Math/Factory.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentHits.cxx:19: Wrong include format for external header Math/UnaryOperators.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentHits.cxx:20: Wrong include format for external header TGeoNode.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentHits.cxx:21: Wrong include format for external header TGeoBBox.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentHits.cxx:22: Wrong include format for external header TString.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/src/MisalignmentManager.cxx`
-
-```text
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentManager.cxx:17: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentManager.cxx:18: Wrong include format for external header TStopwatch.h [wrong-format-external]
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentManager.cxx:19: Wrong include format for external header TGeoManager.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/src/MisalignmentParameters.cxx`
-
-```text
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentParameters.cxx:18: Wrong include format for external header TFile.h [wrong-format-external]
-```
-
 #### `Detectors/Upgrades/ITS3/base/include/ITS3Base/SpecsV2.h`
 
 ```text
 Detectors/Upgrades/ITS3/base/include/ITS3Base/SpecsV2.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/macros/align/CreateMisalignmentITS3.C`
-
-```text
-Detectors/Upgrades/ITS3/macros/align/CreateMisalignmentITS3.C:13: Wrong include format for external header TRandom.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/CreateMisalignmentITS3.C:14: Wrong include format for external header TMatrixD.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C`
-
-```text
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:13: Wrong include format for external header Math/Factory.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:14: Wrong include format for external header Math/Minimizer.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:15: Wrong include format for external header TAxis.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:16: Wrong include format for external header TCanvas.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:17: Wrong include format for external header TGraph.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:18: Wrong include format for external header TGraph2D.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:19: Wrong include format for external header TLegend.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:20: Wrong include format for external header TMarker.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:21: Wrong include format for external header TMultiGraph.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:22: Wrong include format for external header TRandom.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/ShowCoefficients.C:23: Wrong include format for external header TMath.h [wrong-format-external]
-```
-
-#### `Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C`
-
-```text
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:13: Wrong include format for external header Math/Factory.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:14: Wrong include format for external header Math/Minimizer.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:15: Wrong include format for external header TAxis.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:16: Wrong include format for external header TCanvas.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:17: Wrong include format for external header TGraph.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:18: Wrong include format for external header TGraph2D.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:19: Wrong include format for external header TLegend.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:20: Wrong include format for external header TMarker.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:21: Wrong include format for external header TMultiGraph.h [wrong-format-external]
-Detectors/Upgrades/ITS3/macros/align/TestLegendrePol.C:22: Wrong include format for external header TRandom.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ITS3/macros/test/CheckChipResponseFile.C`
@@ -10646,7 +10552,7 @@ GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:31: Incomplete absolute path GPULo
 GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:32: Incomplete absolute path GPUMemorySizeScalers.h to GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.h [incomplete-absolute-path]
 GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:33: Wrong include format for external header GPUReconstructionProcessingKernels.inc [wrong-format-external]
 GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:34: Incomplete absolute path GPUTPCClusterOccupancyMap.h to GPU/GPUTracking/DataTypes/GPUTPCClusterOccupancyMap.h [incomplete-absolute-path]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:130: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
+GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:131: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h`
@@ -10678,8 +10584,8 @@ GPU/GPUTracking/Base/GPUReconstructionConvert.h:21: Incomplete absolute path GPU
 #### `GPU/GPUTracking/Base/GPUReconstructionDebug.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:16: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
-GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:17: Incomplete absolute path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:17: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:18: Incomplete absolute path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionDeviceBase.cxx`

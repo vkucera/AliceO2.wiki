@@ -19,11 +19,11 @@ To access the full raw file, add `.md` in the URL.
 | `containerOutOfBounds`                | 40 |
 | `ctunullpointer`                      | 2 |
 | `dangerousTypeCast`                   | 306 |
-| `danglingLifetime`                    | 2 |
-| `danglingTempReference`               | 3 |
+| `danglingLifetime`                    | 3 |
+| `danglingTempReference`               | 27 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
 | `doubleFree`                          | 1 |
-| `duplInheritedMember`                 | 78 |
+| `duplInheritedMember`                 | 61 |
 | `funcArgOrderDifferent`               | 1 |
 | `identicalConditionAfterEarlyExit`    | 5 |
 | `identicalInnerCondition`             | 8 |
@@ -31,7 +31,7 @@ To access the full raw file, add `.md` in the URL.
 | `incorrectCharBooleanError`           | 1 |
 | `incorrectLogicOperator`              | 2 |
 | `incorrectStringBooleanError`         | 1 |
-| `internalAstError`                    | 10 |
+| `internalAstError`                    | 11 |
 | `invalidContainer`                    | 2 |
 | `invalidPrintfArgType_float`          | 1 |
 | `invalidPrintfArgType_sint`           | 18 |
@@ -43,7 +43,7 @@ To access the full raw file, add `.md` in the URL.
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
 | `mismatchAllocDealloc`                | 1 |
-| `missingReturn`                       | 6 |
+| `missingReturn`                       | 5 |
 | `negativeContainerIndex`              | 1 |
 | `negativeIndex`                       | 2 |
 | `noCopyConstructor`                   | 10 |
@@ -54,7 +54,7 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerDefaultArg`               | 1 |
 | `nullPointerOutOfMemory`              | 71 |
 | `nullPointerOutOfResources`           | 39 |
-| `nullPointerRedundantCheck`           | 49 |
+| `nullPointerRedundantCheck`           | 48 |
 | `operatorEqVarError`                  | 56 |
 | `overlappingStrcmp`                   | 2 |
 | `pointerSize`                         | 1 |
@@ -63,14 +63,14 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `throwInEntryPoint`                   | 15 |
 | `throwInNoexceptFunction`             | 5 |
-| `uninitMemberVar`                     | 1101 |
+| `uninitMemberVar`                     | 1072 |
 | `uninitMemberVarPrivate`              | 2 |
 | `uninitvar`                           | 30 |
 | `unknownEvaluationOrder`              | 3 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 1974 |
+| total                                 | 1952 |
 
 ### Per directory, per line
 
@@ -80,16 +80,16 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 24 | 4.12 |
 | [`Common`](#common)                         | 36 | 1.6 |
 | [`DataFormats`](#dataformats)               | 173 | 3.39 |
-| [`Detectors`](#detectors)                   | 1200 | 2.08 |
+| [`Detectors`](#detectors)                   | 1178 | 2.04 |
 | [`EventVisualisation`](#eventvisualisation) | 30 | 4 |
-| [`Framework`](#framework)                   | 258 | 2.48 |
+| [`Framework`](#framework)                   | 258 | 2.47 |
 | [`GPU`](#gpu)                               | 208 | 2.49 |
 | [`Generators`](#generators)                 | 2 | 0.259 |
-| [`Steer`](#steer)                           | 4 | 0.519 |
+| [`Steer`](#steer)                           | 4 | 0.52 |
 | [`Utilities`](#utilities)                   | 25 | 1.15 |
 | [`macro`](#macro)                           | 6 | 1.48 |
 | [`run`](#run)                               | 5 | 1.34 |
-| total                                       | 1974 | 2.2 |
+| total                                       | 1952 | 2.17 |
 
 ## Issues
 
@@ -557,9 +557,9 @@ DataFormats/Detectors/ZDC/include/DataFormatsZDC/RecEventAux.h:48:3: warning: Me
 #### `DataFormats/Headers/include/Headers/DataHeader.h`
 
 ```text
-DataFormats/Headers/include/Headers/DataHeader.h:630:29: warning: The struct 'DataHeader' defines member variable with name 'sVersion' also defined in its parent struct 'BaseHeader'. [duplInheritedMember]
-DataFormats/Headers/include/Headers/DataHeader.h:631:43: warning: The struct 'DataHeader' defines member variable with name 'sHeaderType' also defined in its parent struct 'BaseHeader'. [duplInheritedMember]
-DataFormats/Headers/include/Headers/DataHeader.h:632:52: warning: The struct 'DataHeader' defines member variable with name 'sSerializationMethod' also defined in its parent struct 'BaseHeader'. [duplInheritedMember]
+DataFormats/Headers/include/Headers/DataHeader.h:631:29: warning: The struct 'DataHeader' defines member variable with name 'sVersion' also defined in its parent struct 'BaseHeader'. [duplInheritedMember]
+DataFormats/Headers/include/Headers/DataHeader.h:632:43: warning: The struct 'DataHeader' defines member variable with name 'sHeaderType' also defined in its parent struct 'BaseHeader'. [duplInheritedMember]
+DataFormats/Headers/include/Headers/DataHeader.h:633:52: warning: The struct 'DataHeader' defines member variable with name 'sSerializationMethod' also defined in its parent struct 'BaseHeader'. [duplInheritedMember]
 ```
 
 #### `DataFormats/Headers/include/Headers/NameHeader.h`
@@ -3169,37 +3169,10 @@ Detectors/Upgrades/ALICE3/macros/plotHits.C:58:3: warning: Possible null pointer
 Detectors/Upgrades/ALICE3/macros/plotHits.C:60:56: warning: Possible null pointer dereference: trkTree [nullPointer]
 ```
 
-#### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h`
+#### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mEvent' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mTrackID' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mType' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mDetID' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mLayerID' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mSensorID' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mPhi' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mU' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mV' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mPhiBorder1' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:69:5: warning: Member variable 'WorkingHit::mPhiBorder2' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:134:5: warning: Member variable 'StraightLine::mD' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:134:5: warning: Member variable 'StraightLine::mSensorID' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:134:5: warning: Member variable 'StraightLine::mRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:134:5: warning: Member variable 'StraightLine::mPhiTot' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:134:5: warning: Member variable 'StraightLine::mPhi1' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:158:5: warning: Member variable 'Propagator::mBz' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:158:5: warning: Member variable 'Propagator::mSensorID' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:158:5: warning: Member variable 'Propagator::mRadius' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:158:5: warning: Member variable 'Propagator::mPhiTot' is not initialized in the constructor. [uninitMemberVar]
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/MisalignmentHits.h:158:5: warning: Member variable 'Propagator::mPhi1' is not initialized in the constructor. [uninitMemberVar]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/src/MisalignmentManager.cxx`
-
-```text
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentManager.cxx:69:35: warning: Either the condition 'origFile==nullptr' is redundant or there is possible null pointer dereference: origFile. [nullPointerRedundantCheck]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:180:5: error: Non-local variable 'mRecoData' will use pointer to local variable 'recoData'. [danglingLifetime]
 ```
 
 #### `Detectors/Upgrades/ITS3/macros/test/CheckClustersITS3.C`
@@ -3427,31 +3400,7 @@ Framework/AnalysisSupport/src/TTreePlugin.cxx:381:3: warning: Member variable 'S
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
-Framework/Core/include/Framework/ASoA.h:1771:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrent' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrentPos' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mLast' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mColumn' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:528:3: warning: Member variable 'ColumnIterator::mOffset' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:3963:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3968:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4069:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4076:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4084:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4089:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4094:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3401:31: warning: The struct 'JoinFull' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3402:31: warning: The struct 'JoinFull' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3412:12: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3417:18: warning: The struct 'JoinFull' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3422:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3427:8: warning: The struct 'JoinFull' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3438:12: warning: The struct 'JoinFull' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3445:12: warning: The struct 'JoinFull' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3450:8: warning: The struct 'JoinFull' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3455:8: warning: The struct 'JoinFull' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:1840:92: error: Syntax Error: AST broken, binary operator '>' doesn't have two operands. [internalAstError]
 ```
 
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
@@ -3599,7 +3548,7 @@ Framework/Core/src/DataProcessingDevice.cxx:775:9: warning: If memory allocation
 Framework/Core/src/DataProcessingDevice.cxx:776:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:777:9: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:778:9: warning: If memory allocation fails, then there is a possible null pointer dereference: poller [nullPointerOutOfMemory]
-Framework/Core/src/DataProcessingDevice.cxx:2251:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:2254:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/DeviceConfigInfo.cxx`
@@ -3758,9 +3707,33 @@ Framework/Core/test/test_InputRecord.cxx:71:12: warning: If memory allocation fa
 #### `Framework/Core/test/test_MessageSet.cxx`
 
 ```text
-Framework/Core/test/test_MessageSet.cxx:111:25: warning: Access of moved variable 'msg'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:111:41: warning: Access of moved variable 'msg2'. [accessMoved]
-Framework/Core/test/test_MessageSet.cxx:143:46: warning: Access of moved variable 'msg2'. [accessMoved]
+Framework/Core/test/test_MessageSet.cxx:225:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:226:56: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:230:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:231:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:235:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:236:56: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:240:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:241:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:300:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:301:56: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:304:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:305:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:309:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:310:56: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:315:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:316:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:320:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:321:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:325:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:326:11: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:385:13: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:386:57: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:391:13: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:392:13: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_MessageSet.cxx:127:25: warning: Access of moved variable 'msg'. [accessMoved]
+Framework/Core/test/test_MessageSet.cxx:127:41: warning: Access of moved variable 'msg2'. [accessMoved]
+Framework/Core/test/test_MessageSet.cxx:159:46: warning: Access of moved variable 'msg2'. [accessMoved]
 ```
 
 #### `Framework/Core/test/test_Parallel.cxx`
@@ -4125,7 +4098,7 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.h:44:25: warning: Member
 #### `GPU/GPUTracking/Standalone/Benchmark/standalone.cxx`
 
 ```text
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:770:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:774:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
 ```
 
 #### `GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h`
