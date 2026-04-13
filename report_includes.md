@@ -14,10 +14,10 @@ To access the full raw file, add `.md` in the URL.
 | `not-found`                | 3 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 8 |
-| `wrong-format-external`    | 2911 |
+| `wrong-format-external`    | 2913 |
 | `wrong-format-local`       | 708 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5177 |
+| total                      | 5179 |
 
 ### Per directory, per line
 
@@ -27,10 +27,10 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 129 | 5.73 |
 | [`DataFormats`](#dataformats)               | 273 | 5.35 |
-| [`Detectors`](#detectors)                   | 2622 | 4.53 |
+| [`Detectors`](#detectors)                   | 2624 | 4.53 |
 | [`EventVisualisation`](#eventvisualisation) | 44 | 5.87 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
-| [`Framework`](#framework)                   | 184 | 1.76 |
+| [`Framework`](#framework)                   | 184 | 1.75 |
 | [`GPU`](#gpu)                               | 1393 | 16.7 |
 | [`Generators`](#generators)                 | 128 | 16.6 |
 | [`Steer`](#steer)                           | 94 | 12.2 |
@@ -39,7 +39,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 105 | 25.9 |
 | [`run`](#run)                               | 116 | 31 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5177 | 5.75 |
+| total                                       | 5179 | 5.74 |
 
 ## Issues
 
@@ -3212,8 +3212,8 @@ Detectors/FIT/FT0/simulation/src/Detector.cxx:33: Wrong include format for exter
 #### `Detectors/FIT/FT0/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:19: Wrong include format for external header TMath.h [wrong-format-external]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:20: Wrong include format for external header TRandom.h [wrong-format-external]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:26: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:27: Wrong include format for external header TRandom.h [wrong-format-external]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/DigitReaderSpec.h`
@@ -9152,6 +9152,13 @@ Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/GeometryTGeo.h:16: Wrong incl
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:12: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TrackerACTS.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TrackerACTS.h:22: Wrong include format for external header Acts/Definitions/Units.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TrackerACTS.h:26: Wrong include format for external header TH2F.h [wrong-format-external]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h`
 
 ```text
@@ -9992,7 +9999,7 @@ Framework/Core/src/DataOutputDirector.cxx:25: Wrong include format for external 
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:57: Wrong include format for project header Framework/Tracing.h [wrong-format-local]
+Framework/Core/src/DataProcessingDevice.cxx:58: Wrong include format for project header Framework/Tracing.h [wrong-format-local]
 ```
 
 #### `Framework/Core/src/DeviceSpec.cxx`
@@ -10091,7 +10098,7 @@ Framework/Core/test/test_ControlServiceHelpers.cxx:12: Explicit relative path ..
 #### `Framework/Core/test/test_DataRelayer.cxx`
 
 ```text
-Framework/Core/test/test_DataRelayer.cxx:23: Explicit relative path ../src/DataRelayerHelpers.h [explicit-relative-path]
+Framework/Core/test/test_DataRelayer.cxx:24: Explicit relative path ../src/DataRelayerHelpers.h [explicit-relative-path]
 ```
 
 #### `Framework/Core/test/test_DeviceSpec.cxx`

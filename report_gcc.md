@@ -15,28 +15,28 @@ To access the full raw file, add `.md` in the URL.
 | `-Wcomment`                    | 10 |
 | `-Wdelete-non-virtual-dtor`    | 3 |
 | `-Wdeprecated-copy`            | 6 |
+| `-Wdeprecated-declarations`    | 7 |
 | `-Wformat-overflow=`           | 1 |
 | `-Wignored-qualifiers`         | 84 |
 | `-Wimplicit-fallthrough=`      | 11 |
-| `-Wint-in-bool-context`        | 5 |
-| `-Wmaybe-uninitialized`        | 88 |
-| `-Wmissing-field-initializers` | 673 |
+| `-Wint-in-bool-context`        | 4 |
+| `-Wmaybe-uninitialized`        | 82 |
+| `-Wmissing-field-initializers` | 674 |
 | `-Wnonnull`                    | 1 |
 | `-Woverloaded-virtual=`        | 1 |
 | `-Wparentheses`                | 15 |
-| `-Wpessimizing-move`           | 135 |
-| `-Wredundant-move`             | 3 |
-| `-Wreorder`                    | 817 |
+| `-Wpessimizing-move`           | 118 |
+| `-Wreorder`                    | 584 |
 | `-Wsequence-point`             | 5 |
-| `-Wsign-compare`               | 1544 |
+| `-Wsign-compare`               | 1548 |
 | `-Wsizeof-pointer-div`         | 1 |
 | `-Wstrict-aliasing`            | 9 |
 | `-Wstringop-truncation`        | 8 |
 | `-Wtype-limits`                | 30 |
 | `-Wuninitialized`              | 2 |
-| `-Wunused-but-set-variable`    | 130 |
-| `-Wunused-variable`            | 1520 |
-| total                          | 5127 |
+| `-Wunused-but-set-variable`    | 122 |
+| `-Wunused-variable`            | 1482 |
+| total                          | 4833 |
 
 ### Per directory, per line
 
@@ -44,17 +44,17 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 1 | 0.448 |
 | [`CCDB`](#ccdb)                             | 22 | 3.78 |
-| [`Common`](#common)                         | 61 | 2.71 |
+| [`Common`](#common)                         | 28 | 1.24 |
 | [`DataFormats`](#dataformats)               | 217 | 4.25 |
-| [`Detectors`](#detectors)                   | 3824 | 6.61 |
+| [`Detectors`](#detectors)                   | 3838 | 6.63 |
 | [`EventVisualisation`](#eventvisualisation) | 27 | 3.6 |
-| [`Framework`](#framework)                   | 744 | 7.12 |
+| [`Framework`](#framework)                   | 468 | 4.44 |
 | [`GPU`](#gpu)                               | 60 | 0.718 |
 | [`Generators`](#generators)                 | 35 | 4.54 |
 | [`Steer`](#steer)                           | 68 | 8.84 |
-| [`Utilities`](#utilities)                   | 49 | 2.26 |
+| [`Utilities`](#utilities)                   | 50 | 2.3 |
 | [`run`](#run)                               | 19 | 5.07 |
-| total                                       | 5127 | 5.69 |
+| total                                       | 4833 | 5.35 |
 
 ## Issues
 
@@ -122,42 +122,12 @@ CCDB/test/testCcdbApiHeaders.cxx:346:9: warning: unused variable 'goodObj' [-Wun
 
 ### Common
 
-#### `Common/DCAFitter/include/DCAFitter/DCAFitterN.h`
-
-```text
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:770:8: warning: variable 'oldPCA' set but not used [-Wunused-but-set-variable]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1179:15: warning: unused variable 'trP' [-Wunused-variable]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1180:15: warning: unused variable 'trN' [-Wunused-variable]
-```
-
-#### `Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h`
-
-```text
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:64:73: warning: unused variable 'cspI' [-Wunused-variable]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:787:10: warning: unused variable 'z' [-Wunused-variable]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:796:10: warning: unused variable 'X' [-Wunused-variable]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:797:10: warning: unused variable 'Y' [-Wunused-variable]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:841:20: warning: 'finalZ' may be used uninitialized [-Wmaybe-uninitialized]
-```
-
-#### `Common/Field/src/MagFieldFast.cxx`
-
-```text
-Common/Field/src/MagFieldFast.cxx:73:7: warning: unused variable 'valI' [-Wunused-variable]
-```
-
 #### `Common/Field/src/MagneticField.cxx`
 
 ```text
 Common/Field/src/MagneticField.cxx:178:87: warning: 'fldCoeffL3' may be used uninitialized [-Wmaybe-uninitialized]
 Common/Field/src/MagneticField.cxx:178:87: warning: 'fldCoeffDip' may be used uninitialized [-Wmaybe-uninitialized]
 Common/Field/src/MagneticField.cxx:178:87: warning: 'fldType' may be used uninitialized [-Wmaybe-uninitialized]
-```
-
-#### `Common/Field/test/testMagneticField.cxx`
-
-```text
-Common/Field/test/testMagneticField.cxx:37:49: warning: unused variable 'dummyAcc' [-Wunused-variable]
 ```
 
 #### `Common/MathUtils/include/MathUtils/fit.h`
@@ -185,41 +155,6 @@ Common/Utils/include/CommonUtils/BoostHistogramUtils.h:338:10: warning: variable
 Common/Utils/include/CommonUtils/BoostHistogramUtils.h:601:21: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
 ```
 
-#### `Common/Utils/include/CommonUtils/CompStream.h`
-
-```text
-Common/Utils/include/CommonUtils/CompStream.h:81:17: warning: 'o2::io::icomp_stream::mInputFile' will be initialized after [-Wreorder]
-Common/Utils/include/CommonUtils/CompStream.h:121:18: warning: 'o2::io::ocomp_stream::mStreamBuffer' will be initialized after [-Wreorder]
-```
-
-#### `Common/Utils/include/CommonUtils/FileFetcher.h`
-
-```text
-Common/Utils/include/CommonUtils/FileFetcher.h:96:15: warning: 'o2::utils::FileFetcher::mCopyCmd' will be initialized after [-Wreorder]
-Common/Utils/include/CommonUtils/FileFetcher.h:94:15: warning:   'std::string o2::utils::FileFetcher::mCopyDirName' [-Wreorder]
-```
-
-#### `Common/Utils/src/CompStream.cxx`
-
-```text
-Common/Utils/src/CompStream.cxx:102:114: warning:   base 'std::basic_istream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:101:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:109:63: warning:   base 'std::basic_istream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:108:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:116:114: warning:   base 'std::basic_istream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:115:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:123:63: warning:   base 'std::basic_istream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:122:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:130:49: warning:   base 'std::basic_ostream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:129:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:137:49: warning:   base 'std::basic_ostream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:136:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:144:49: warning:   base 'std::basic_ostream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:143:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/CompStream.cxx:151:49: warning:   base 'std::basic_ostream<char>' [-Wreorder]
-Common/Utils/src/CompStream.cxx:150:1: warning:   when initialized here [-Wreorder]
-```
-
 #### `Common/Utils/src/ConfigurableParam.cxx`
 
 ```text
@@ -234,14 +169,6 @@ Common/Utils/src/ConfigurableParam.cxx:660:33: warning: division 'sizeof (char*)
 Common/Utils/src/ConfigurableParamHelper.cxx:374:21: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
 Common/Utils/src/ConfigurableParamHelper.cxx:389:10: warning: unused variable 'dt' [-Wunused-variable]
 Common/Utils/src/ConfigurableParamHelper.cxx:436:10: warning: unused variable 'dt' [-Wunused-variable]
-```
-
-#### `Common/Utils/src/FileFetcher.cxx`
-
-```text
-Common/Utils/src/FileFetcher.cxx:34:1: warning:   when initialized here [-Wreorder]
-Common/Utils/src/FileFetcher.cxx:180:15: warning: unused variable 'ptr' [-Wunused-variable]
-Common/Utils/src/FileFetcher.cxx:329:8: warning: unused variable 'aliencpMode' [-Wunused-variable]
 ```
 
 #### `Common/Utils/src/IRFrameSelector.cxx`
@@ -1002,6 +929,7 @@ Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of i
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > >, std::allocator<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > >, std::allocator<std::unique_ptr<std::vector<o2::tpc::HitGroup>, std::default_delete<std::vector<o2::tpc::HitGroup> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
@@ -1264,7 +1192,7 @@ Detectors/Calibration/workflow/src/MeanVertexCalibratorSpec.cxx:50:35: warning: 
 #### `Detectors/DCS/include/DetectorsDCS/DataPointIdentifier.h`
 
 ```text
-Detectors/DCS/include/DetectorsDCS/DataPointIdentifier.h:173:10: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
+Detectors/DCS/include/DetectorsDCS/DataPointIdentifier.h:160:10: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
 ```
 
 #### `Detectors/DCS/include/DetectorsDCS/DataPointValue.h`
@@ -1961,9 +1889,12 @@ Detectors/FIT/FT0/simulation/src/Detector.cxx:1409:13: warning: comparison of in
 #### `Detectors/FIT/FT0/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:126:46: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:143:29: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:149:47: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:193:46: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:210:29: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:216:47: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:351:18: warning: comparison of integer expressions of different signedness: 'int' and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:326:13: warning: variable 'tcmHash' set but not used [-Wunused-but-set-variable]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:424:16: warning: comparison of integer expressions of different signedness: 'Int_t' {aka 'int'} and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/RecoQCworkflow.h`
@@ -2072,11 +2003,11 @@ Detectors/FIT/FV0/simulation/src/Detector.cxx:214:27: warning: unused variable '
 ```text
 Detectors/FIT/FV0/simulation/src/Digitizer.cxx:174:35: warning: comparison of integer expressions of different signedness: 'const Int_t' {aka 'const int'} and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
 Detectors/FIT/FV0/simulation/src/Digitizer.cxx:198:29: warning: comparison of integer expressions of different signedness: 'int' and 'UInt_t' {aka 'unsigned int'} [-Wsign-compare]
-Detectors/FIT/FV0/simulation/src/Digitizer.cxx:347:40: warning: comparison of integer expressions of different signedness: 'const int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
-Detectors/FIT/FV0/simulation/src/Digitizer.cxx:347:74: warning: comparison of integer expressions of different signedness: 'const int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
-Detectors/FIT/FV0/simulation/src/Digitizer.cxx:370:37: warning: comparison of integer expressions of different signedness: 'Int_t' {aka 'int'} and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
-Detectors/FIT/FV0/simulation/src/Digitizer.cxx:376:24: warning: comparison of integer expressions of different signedness: 'int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
-Detectors/FIT/FV0/simulation/src/Digitizer.cxx:381:24: warning: comparison of integer expressions of different signedness: 'int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
+Detectors/FIT/FV0/simulation/src/Digitizer.cxx:353:40: warning: comparison of integer expressions of different signedness: 'const int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
+Detectors/FIT/FV0/simulation/src/Digitizer.cxx:353:74: warning: comparison of integer expressions of different signedness: 'const int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
+Detectors/FIT/FV0/simulation/src/Digitizer.cxx:376:37: warning: comparison of integer expressions of different signedness: 'Int_t' {aka 'int'} and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
+Detectors/FIT/FV0/simulation/src/Digitizer.cxx:382:24: warning: comparison of integer expressions of different signedness: 'int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
+Detectors/FIT/FV0/simulation/src/Digitizer.cxx:387:24: warning: comparison of integer expressions of different signedness: 'int' and 'const UInt_t' {aka 'const unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/digits-writer-workflow.cxx`
@@ -4924,6 +4855,18 @@ Detectors/MUON/MCH/Mapping/SegContour/src/CathodeSegmentationSVGWriter.cxx:92:26
 Detectors/MUON/MCH/Mapping/SegContour/src/CathodeSegmentationSVGWriter.cxx:75:8: warning: variable 'box' set but not used [-Wunused-but-set-variable]
 ```
 
+#### `Detectors/MUON/MCH/Mapping/test/src/BenchCathodeSegmentation.cxx`
+
+```text
+Detectors/MUON/MCH/Mapping/test/src/BenchCathodeSegmentation.cxx:41:63: warning: 'benchmark::internal::Benchmark' is deprecated: Use ::benchmark::Benchmark instead [-Wdeprecated-declarations]
+```
+
+#### `Detectors/MUON/MCH/Mapping/test/src/BenchSegmentation.cxx`
+
+```text
+Detectors/MUON/MCH/Mapping/test/src/BenchSegmentation.cxx:20:63: warning: 'benchmark::internal::Benchmark' is deprecated: Use ::benchmark::Benchmark instead [-Wdeprecated-declarations]
+```
+
 #### `Detectors/MUON/MCH/Mapping/test/src/TestParameters.cxx`
 
 ```text
@@ -5216,6 +5159,7 @@ Detectors/MUON/MCH/Simulation/test/DigitMerging.cxx:96:14: warning: comparison o
 #### `Detectors/MUON/MCH/Simulation/test/benchDigitMerging.cxx`
 
 ```text
+Detectors/MUON/MCH/Simulation/test/benchDigitMerging.cxx:68:69: warning: 'benchmark::internal::Benchmark' is deprecated: Use ::benchmark::Benchmark instead [-Wdeprecated-declarations]
 Detectors/MUON/MCH/Simulation/test/benchDigitMerging.cxx:70:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<o2::mch::Digit> (*)(const std::vector<o2::mch::Digit>&, const std::vector<o2::MCCompLabel>&)>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
@@ -5367,6 +5311,12 @@ Detectors/MUON/MID/Clustering/src/Clusterizer.cxx:160:25: warning: comparison of
 Detectors/MUON/MID/Clustering/src/PreClustersDE.cxx:48:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::mid::PreClustersDE::BP>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
+#### `Detectors/MUON/MID/Clustering/test/bench_Clusterizer.cxx`
+
+```text
+Detectors/MUON/MID/Clustering/test/bench_Clusterizer.cxx:139:66: warning: 'benchmark::internal::Benchmark' is deprecated: Use ::benchmark::Benchmark instead [-Wdeprecated-declarations]
+```
+
 #### `Detectors/MUON/MID/QC/exe/raw-ul-checker.cxx`
 
 ```text
@@ -5397,6 +5347,7 @@ Detectors/MUON/MID/Raw/src/Decoder.cxx:27:1: warning:   when initialized here [-
 ```text
 Detectors/MUON/MID/Raw/test/bench_Raw.cxx:71:33: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/MUON/MID/Raw/test/bench_Raw.cxx:80:47: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/MUON/MID/Raw/test/bench_Raw.cxx:156:66: warning: 'benchmark::internal::Benchmark' is deprecated: Use ::benchmark::Benchmark instead [-Wdeprecated-declarations]
 ```
 
 #### `Detectors/MUON/MID/Raw/test/testCrateMapper.cxx`
@@ -5445,6 +5396,7 @@ Detectors/MUON/MID/Simulation/test/testSimulation.cxx:601:34: warning: compariso
 
 ```text
 Detectors/MUON/MID/Tracking/test/bench_Tracker.cxx:38:12: warning: unused variable 'isFired' [-Wunused-variable]
+Detectors/MUON/MID/Tracking/test/bench_Tracker.cxx:87:66: warning: 'benchmark::internal::Benchmark' is deprecated: Use ::benchmark::Benchmark instead [-Wdeprecated-declarations]
 ```
 
 #### `Detectors/MUON/MID/Tracking/test/testTracker.cxx`
@@ -5858,6 +5810,12 @@ Detectors/TOF/calibration/src/TOFChannelCalibrator.cxx:733:41: warning: comparis
 ```text
 Detectors/TOF/calibration/src/TOFDCSProcessor.cxx:382:32: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::dcs::DataPointValue>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/TOF/calibration/src/TOFDCSProcessor.cxx:383:38: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::dcs::DataPointValue>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+```
+
+#### `Detectors/TOF/calibration/src/TOFDiagnosticCalibrator.cxx`
+
+```text
+Detectors/TOF/calibration/src/TOFDiagnosticCalibrator.cxx:36:31: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
 ```
 
 #### `Detectors/TOF/calibration/testWorkflow/DataGeneratorSpec.h`
@@ -8043,11 +8001,24 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:227:7: warning: unuse
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:228:8: warning: unused variable 'justSkipped' [-Wunused-variable]
 ```
 
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:56:9: warning: 'o2::iotof::Layer::mSensorThickness' will be initialized after [-Wreorder]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:54:9: warning:   'float o2::iotof::Layer::mX2X0' [-Wreorder]
+```
+
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx`
 
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:323:22: warning: unused variable 'p' [-Wunused-variable]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:259:7: warning: unused variable 'volID' [-Wunused-variable]
+```
+
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx:30:1: warning:   when initialized here [-Wreorder]
 ```
 
 #### `Detectors/Upgrades/ALICE3/MID/simulation/include/MI3Simulation/MIDLayer.h`
@@ -8144,18 +8115,18 @@ Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:129:11: warning: unus
 #### `Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:208:7: warning: unused variable 'lay' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:239:7: warning: unused variable 'lay' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:266:7: warning: unused variable 'lay' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:308:15: warning: unused variable 'Nmod' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:298:7: warning: unused variable 'lay' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:468:14: warning: unused variable 'chipInGlo' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:505:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1004:9: warning: unused variable 'lrID' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1153:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1155:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1161:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1163:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:209:7: warning: unused variable 'lay' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:240:7: warning: unused variable 'lay' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:267:7: warning: unused variable 'lay' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:309:15: warning: unused variable 'Nmod' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:299:7: warning: unused variable 'lay' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:469:14: warning: unused variable 'chipInGlo' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:506:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1005:9: warning: unused variable 'lrID' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1154:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1156:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1162:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1164:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short unsigned int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx`
@@ -8197,21 +8168,21 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:91:9: warning: unused
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:158:13: warning: unused variable 'vacuumASide' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:159:13: warning: unused variable 'vacuumCSide' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:321:24: warning: operation on 'rMinMiddleServices' may be undefined [-Wsequence-point]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:529:15: warning: unused variable 'medPU' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:530:15: warning: unused variable 'medH2O' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:539:9: warning: unused variable 'puCoolingAreaB' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:540:9: warning: unused variable 'h2oCoolingAreaB' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:550:9: warning: unused variable 'puCoolingAreaD' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:551:9: warning: unused variable 'h2oCoolingAreaD' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:832:15: warning: unused variable 'medPU' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:833:15: warning: unused variable 'medH2O' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:842:9: warning: unused variable 'puCoolingAreaD' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:843:9: warning: unused variable 'h2oCoolingAreaD' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:853:9: warning: unused variable 'puCoolingAreaB' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:854:9: warning: unused variable 'h2oCoolingAreaB' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:161:13: warning: unused variable 'vacuumASide' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:162:13: warning: unused variable 'vacuumCSide' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:324:24: warning: operation on 'rMinMiddleServices' may be undefined [-Wsequence-point]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:532:15: warning: unused variable 'medPU' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:533:15: warning: unused variable 'medH2O' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:542:9: warning: unused variable 'puCoolingAreaB' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:543:9: warning: unused variable 'h2oCoolingAreaB' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:553:9: warning: unused variable 'puCoolingAreaD' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:554:9: warning: unused variable 'h2oCoolingAreaD' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:835:15: warning: unused variable 'medPU' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:836:15: warning: unused variable 'medH2O' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:845:9: warning: unused variable 'puCoolingAreaD' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:846:9: warning: unused variable 'h2oCoolingAreaD' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:856:9: warning: unused variable 'puCoolingAreaB' [-Wunused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:857:9: warning: unused variable 'h2oCoolingAreaB' [-Wunused-variable]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx`
@@ -8223,25 +8194,25 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:434:20: warni
 #### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/TrackFit.h`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/TrackFit.h:116:14: warning: unused variable 'geom' [-Wunused-variable]
+Detectors/Upgrades/ITS3/alignment/include/ITS3Align/TrackFit.h:118:14: warning: unused variable 'geom' [-Wunused-variable]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:152:20: warning: 'o2::its3::align::AlignmentSpec::mTracksSrc' will be initialized after [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:150:8: warning:   'bool o2::its3::align::AlignmentSpec::mUseMC' [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:101:3: warning:   when initialized here [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:151:8: warning: 'o2::its3::align::AlignmentSpec::mWithPV' will be initialized after [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:140:8: warning:   'bool o2::its3::align::AlignmentSpec::mIsITS3' [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:140:8: warning: 'o2::its3::align::AlignmentSpec::mIsITS3' will be initialized after [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:136:14: warning:   'o2::its3::align::OutputEnum o2::its3::align::AlignmentSpec::mOutOpt' [-Wreorder]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:243:32: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:266:18: warning: unused variable 'hasPV' [-Wunused-variable]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:510:10: warning: unused variable 'geom' [-Wunused-variable]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:578:14: warning: unused variable 'bz' [-Wunused-variable]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:667:8: warning: unused variable 'geom' [-Wunused-variable]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:815:28: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:153:20: warning: 'o2::its3::align::AlignmentSpec::mTracksSrc' will be initialized after [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:151:8: warning:   'bool o2::its3::align::AlignmentSpec::mUseMC' [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:102:3: warning:   when initialized here [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:152:8: warning: 'o2::its3::align::AlignmentSpec::mWithPV' will be initialized after [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:141:8: warning:   'bool o2::its3::align::AlignmentSpec::mIsITS3' [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:141:8: warning: 'o2::its3::align::AlignmentSpec::mIsITS3' will be initialized after [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:137:14: warning:   'o2::its3::align::OutputEnum o2::its3::align::AlignmentSpec::mOutOpt' [-Wreorder]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:244:32: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:267:18: warning: unused variable 'hasPV' [-Wunused-variable]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:489:10: warning: unused variable 'geom' [-Wunused-variable]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:549:14: warning: unused variable 'bz' [-Wunused-variable]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:638:8: warning: unused variable 'geom' [-Wunused-variable]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:786:28: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx`
@@ -8289,17 +8260,17 @@ Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:346:24: warning: 'col' may 
 #### `Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:151:20: warning: 'o2::its3::study::TrackingStudySpec::mTracksSrc' will be initialized after [-Wreorder]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:150:8: warning:   'bool o2::its3::study::TrackingStudySpec::mUseMC' [-Wreorder]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:71:3: warning:   when initialized here [-Wreorder]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:184:10: warning: unused variable 'grp' [-Wunused-variable]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:400:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:427:46: warning: unused variable 'rof' [-Wunused-variable]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:430:14: warning: unused variable 'propagator' [-Wunused-variable]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:483:23: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:627:27: warning: comparison of integer expressions of different signedness: 'std::vector<o2::dataformats::GlobalTrackID>::size_type' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:784:28: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::MCTrackT<float> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:802:35: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::itsmft::CompClusterExt, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:149:20: warning: 'o2::its3::study::TrackingStudySpec::mTracksSrc' will be initialized after [-Wreorder]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:148:8: warning:   'bool o2::its3::study::TrackingStudySpec::mUseMC' [-Wreorder]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:69:3: warning:   when initialized here [-Wreorder]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:182:10: warning: unused variable 'grp' [-Wunused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:381:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:408:46: warning: unused variable 'rof' [-Wunused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:411:14: warning: unused variable 'propagator' [-Wunused-variable]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:464:23: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:608:27: warning: comparison of integer expressions of different signedness: 'std::vector<o2::dataformats::GlobalTrackID>::size_type' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:765:28: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::MCTrackT<float> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:783:35: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::itsmft::CompClusterExt, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx`
@@ -8804,25 +8775,6 @@ EventVisualisation/Workflow/src/O2DPLDisplay.cxx:355:8: warning: variable 'isRan
 
 ### Framework
 
-#### `Framework/AODMerger/src/aodThinner.cxx`
-
-```text
-Framework/AODMerger/src/aodThinner.cxx:234:32: warning: 'trackQA' may be used uninitialized [-Wmaybe-uninitialized]
-```
-
-#### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
-
-```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:60:1: warning:   when initialized here [-Wreorder]
-```
-
-#### `Framework/AnalysisSupport/src/DataInputDirector.h`
-
-```text
-Framework/AnalysisSupport/src/DataInputDirector.h:112:7: warning: 'o2::framework::DataInputDescriptor::mLevel' will be initialized after [-Wreorder]
-Framework/AnalysisSupport/src/DataInputDirector.h:109:29: warning:   'o2::framework::DataInputDirectorContext& o2::framework::DataInputDescriptor::mContext' [-Wreorder]
-```
-
 #### `Framework/AnalysisSupport/src/RNTuplePlugin.cxx`
 
 ```text
@@ -8836,14 +8788,6 @@ Framework/AnalysisSupport/src/RNTuplePlugin.cxx:118:106: warning: 'this' pointer
 
 ```text
 Framework/AnalysisSupport/src/TTreePlugin.cxx:258:11: warning: comparison of integer expressions of different signedness: 'long int' and 'std::vector<o2::framework::ReadOps>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:853:25: warning: redundant move in return statement [-Wredundant-move]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1048:11: warning: variable 'valuesIdealBasketSize' set but not used [-Wunused-but-set-variable]
-```
-
-#### `Framework/AnalysisSupport/src/TableTreeHelpers.cxx`
-
-```text
-Framework/AnalysisSupport/src/TableTreeHelpers.cxx:41:25: warning: redundant move in return statement [-Wredundant-move]
 ```
 
 #### `Framework/CCDBSupport/src/CCDBFetcherHelper.cxx`
@@ -8862,124 +8806,14 @@ Framework/CCDBSupport/src/CCDBHelpers.cxx:303:72: warning: comparison of integer
 Framework/CCDBSupport/src/CCDBHelpers.cxx:110:15: warning: this statement may fall through [-Wimplicit-fallthrough=]
 ```
 
-#### `Framework/Core/include/Framework/ASoA.h`
-
-```text
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<int, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<int>* o2::soa::ColumnIterator<int, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:514:3: warning:   when initialized here [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<long unsigned int, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<long unsigned int>* o2::soa::ColumnIterator<long unsigned int, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<unsigned char, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<unsigned char>* o2::soa::ColumnIterator<unsigned char, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<float, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<float>* o2::soa::ColumnIterator<float, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<short unsigned int, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<short unsigned int>* o2::soa::ColumnIterator<short unsigned int, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<signed char, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<signed char>* o2::soa::ColumnIterator<signed char, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<unsigned int, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<unsigned int>* o2::soa::ColumnIterator<unsigned int, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<short int, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<short int>* o2::soa::ColumnIterator<short int, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<int [2], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const int (* o2::soa::ColumnIterator<int [2], o2::soa::Chunked>::mCurrent)[2]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<float [10], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const float (* o2::soa::ColumnIterator<float [10], o2::soa::Chunked>::mCurrent)[10]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<float [4], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const float (* o2::soa::ColumnIterator<float [4], o2::soa::Chunked>::mCurrent)[4]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<std::vector<float>, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<std::vector<float> >* o2::soa::ColumnIterator<std::vector<float>, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<std::vector<unsigned char>, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<std::vector<unsigned char> >* o2::soa::ColumnIterator<std::vector<unsigned char>, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<short int [8], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const short int (* o2::soa::ColumnIterator<short int [8], o2::soa::Chunked>::mCurrent)[8]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<float [8], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const float (* o2::soa::ColumnIterator<float [8], o2::soa::Chunked>::mCurrent)[8]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<int [6], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const int (* o2::soa::ColumnIterator<int [6], o2::soa::Chunked>::mCurrent)[6]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<float [6], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const float (* o2::soa::ColumnIterator<float [6], o2::soa::Chunked>::mCurrent)[6]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<std::vector<int>, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<std::vector<int> >* o2::soa::ColumnIterator<std::vector<int>, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<std::span<std::byte>, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<std::span<std::byte> >* o2::soa::ColumnIterator<std::span<std::byte>, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<int [4], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const int (* o2::soa::ColumnIterator<int [4], o2::soa::Chunked>::mCurrent)[4]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<bool, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<bool>* o2::soa::ColumnIterator<bool, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<float [3], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const float (* o2::soa::ColumnIterator<float [3], o2::soa::Chunked>::mCurrent)[3]' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<double, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<double>* o2::soa::ColumnIterator<double, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<std::vector<double>, o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'o2::soa::unwrap_t<std::vector<double> >* o2::soa::ColumnIterator<std::vector<double>, o2::soa::Chunked>::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:623:30: warning: 'o2::soa::ColumnIterator<signed char [32], o2::soa::Chunked>::mColumn' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoA.h:620:30: warning:   'const signed char (* o2::soa::ColumnIterator<signed char [32], o2::soa::Chunked>::mCurrent)[32]' [-Wreorder]
-```
-
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
 
 ```text
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:146:3: warning:   when initialized here [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mCurrent' [-Wreorder]
 Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<1, std::tuple<long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<0, std::tuple<long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<o2::aod::collision::PosX, o2::aod::collision::PosY>, int, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<o2::aod::collision::PosX, o2::aod::collision::PosY>, int, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:725:3: warning:   when initialized here [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:758:28: warning: comparison of integer expressions of different signedness: 'const uint64_t' {aka 'const long unsigned int'} and 'const int' [-Wsign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:756:20: warning: unused variable 'k' [-Wunused-variable]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mCurrent' [-Wreorder]
+Framework/Core/include/Framework/ASoAHelpers.h:788:28: warning: comparison of integer expressions of different signedness: 'const uint64_t' {aka 'const long unsigned int'} and 'const int' [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:275:25: warning: comparison of integer expressions of different signedness: 'int64_t' {aka 'long int'} and 'const long unsigned int' [-Wsign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<599863064>, o2::aod::Hash<2944948204>, o2::aod::Hash<2286545062> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<810491976>, o2::aod::Hash<3277622561>, o2::aod::Hash<2286545062> > > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::X>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::X>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:726:3: warning:   when initialized here [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::X>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::X>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<3134993956>, o2::aod::Hash<4008350648>, test::X> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<o2::aod::collision::NumContrib>, int, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<o2::aod::collision::NumContrib>, int, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<o2::aod::collision::NumContrib>, int, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<o2::aod::collision::NumContrib>, int, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMinWindowSize' [-Wreorder]
 Framework/Core/include/Framework/ASoAHelpers.h:398:23: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> > >::mCurrent' [-Wreorder]
 Framework/Core/include/Framework/ASoAHelpers.h:306:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<1, std::tuple<long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:306:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<0, std::tuple<long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:306:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<4, std::tuple<long unsigned int, long unsigned int, long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
@@ -8994,85 +8828,7 @@ Framework/Core/include/Framework/ASoAHelpers.h:311:25: warning: comparison of in
 Framework/Core/include/Framework/ASoAHelpers.h:311:25: warning: comparison of integer expressions of different signedness: 'int64_t' {aka 'long int'} and 'std::__tuple_element_t<3, std::tuple<long unsigned int, long unsigned int, long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:311:25: warning: comparison of integer expressions of different signedness: 'int64_t' {aka 'long int'} and 'std::__tuple_element_t<2, std::tuple<long unsigned int, long unsigned int, long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:311:25: warning: comparison of integer expressions of different signedness: 'int64_t' {aka 'long int'} and 'std::__tuple_element_t<1, std::tuple<long unsigned int, long unsigned int, long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >, o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >, o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >, o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >, o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >, o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >, o2::soa::Filtered<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<test::Y, test::FloatZ>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<test::Y, test::FloatZ>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >, o2::soa::Concat<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> > >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mCurrent' [-Wreorder]
 Framework/Core/include/Framework/ASoAHelpers.h:288:62: warning: comparison of integer expressions of different signedness: 'int64_t' {aka 'long int'} and 'const long unsigned int' [-Wsign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::Z>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<test::Y, test::FloatZ>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<test::Y, test::FloatZ>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<test::Y, test::FloatZ>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::ColumnBinningPolicy<test::Y, test::FloatZ>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::Y>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::Y>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: 'o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::Y>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mOutsider' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning:   'const int o2::soa::CombinationsBlockSameIndexPolicyBase<o2::framework::NoBinningPolicy<test::Y>, int, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y> >::mMinWindowSize' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mCurrent' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:200:8: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mIsEnd' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::IndicesType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMaxOffset' [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:199:15: warning: 'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mMaxOffset' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/ASoAHelpers.h:198:19: warning:   'o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::CombinationType o2::soa::CombinationsIndexPolicyBase<o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ>, o2::soa::Table<o2::aod::Hash<4008350648>, o2::aod::Hash<0>, o2::aod::Hash<4008350648>, o2::soa::Index<0, -1>, test::X, test::Y, test::FloatZ> >::mCurrent' [-Wreorder]
 Framework/Core/include/Framework/ASoAHelpers.h:306:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<2, std::tuple<long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:306:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<1, std::tuple<long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:306:73: warning: comparison of integer expressions of different signedness: 'const long int' and 'std::__tuple_element_t<0, std::tuple<long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
@@ -9091,25 +8847,6 @@ Framework/Core/include/Framework/ASoAHelpers.h:230:25: warning: comparison of in
 Framework/Core/include/Framework/ASoAHelpers.h:230:25: warning: comparison of integer expressions of different signedness: 'int64_t' {aka 'long int'} and 'std::__tuple_element_t<1, std::tuple<long unsigned int, long unsigned int, long unsigned int> >' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
-#### `Framework/Core/include/Framework/AnalysisDataModel.h`
-
-```text
-Framework/Core/include/Framework/AnalysisDataModel.h:416:175: warning: enum constant in boolean context [-Wint-in-bool-context]
-Framework/Core/include/Framework/AnalysisDataModel.h:1192:35: warning: unused variable 'ne' [-Wunused-variable]
-```
-
-#### `Framework/Core/include/Framework/AnalysisManagers.h`
-
-```text
-Framework/Core/include/Framework/AnalysisManagers.h:264:23: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-```
-
-#### `Framework/Core/include/Framework/ArrowTypes.h`
-
-```text
-Framework/Core/include/Framework/ArrowTypes.h:133:30: warning: redundant move in return statement [-Wredundant-move]
-```
-
 #### `Framework/Core/include/Framework/BinningPolicy.h`
 
 ```text
@@ -9118,59 +8855,10 @@ Framework/Core/include/Framework/BinningPolicy.h:289:21: warning: comparison of 
 Framework/Core/include/Framework/BinningPolicy.h:317:21: warning: comparison of integer expressions of different signedness: 'uint64_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
 ```
 
-#### `Framework/Core/include/Framework/Configurable.h`
-
-```text
-Framework/Core/include/Framework/Configurable.h:109:13: warning: 'o2::framework::ProcessConfigurable<P, const o2::soa::Table<o2::aod::Hash<1373761118>, o2::aod::Hash<4191360419>, o2::aod::Hash<2286545062> >&>::process' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/Configurable.h:106:97: warning:   base 'o2::framework::Configurable<bool, o2::framework::kProcessFlag>' [-Wreorder]
-Framework/Core/include/Framework/Configurable.h:104:3: warning:   when initialized here [-Wreorder]
-Framework/Core/include/Framework/Configurable.h:109:13: warning: 'o2::framework::ProcessConfigurable<AodToHepmc, const o2::soa::Table<o2::aod::Hash<412502005>, o2::aod::Hash<545027608>, o2::aod::Hash<2286545062> >::TableIteratorBase<o2::soa::DefaultIndexPolicy, o2::soa::Table<o2::aod::Hash<412502005>, o2::aod::Hash<545027608>, o2::aod::Hash<2286545062> > >&, const o2::soa::JoinFull<o2::aod::Hash<3313470560>, o2::soa::Table<o2::aod::Hash<3827758336>, o2::aod::Hash<4186066504>, o2::aod::Hash<2286545062> >, o2::soa::Table<o2::aod::Hash<3988646457>, o2::aod::Hash<3313470560>, o2::aod::Hash<1926198916> > >&>::process' will be initialized after [-Wreorder]
-```
-
-#### `Framework/Core/include/Framework/DataAllocator.h`
-
-```text
-Framework/Core/include/Framework/DataAllocator.h:244:10: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Framework/Core/include/Framework/DataAllocator.h:235:10: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-```
-
-#### `Framework/Core/include/Framework/DataProcessingStates.h`
-
-```text
-Framework/Core/include/Framework/DataProcessingStates.h:185:56: warning: 'o2::framework::DataProcessingStates::getTimestamp' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStates.h:152:23: warning:   'std::atomic<long unsigned int> o2::framework::DataProcessingStates::statesSize' [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStates.h:53:3: warning:   when initialized here [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStates.h:209:24: warning: 'o2::framework::DataProcessingStates::updatedMetricsLapse' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStates.h:156:40: warning:   'std::array<char, 262144> o2::framework::DataProcessingStates::store' [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStates.h:183:55: warning:   'std::function<void(long int&, long int&)> o2::framework::DataProcessingStates::getRealtimeBase' [-Wreorder]
-```
-
-#### `Framework/Core/include/Framework/DataProcessingStats.h`
-
-```text
-Framework/Core/include/Framework/DataProcessingStats.h:217:56: warning: 'o2::framework::DataProcessingStats::getTimestamp' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStats.h:215:55: warning:   'std::function<void(long int&, long int&)> o2::framework::DataProcessingStats::getRealtimeBase' [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStats.h:215:55: warning: 'o2::framework::DataProcessingStats::getRealtimeBase' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/DataProcessingStats.h:85:17: warning:   'o2::framework::DataProcessingStats::DefaultConfig o2::framework::DataProcessingStats::config' [-Wreorder]
-```
-
-#### `Framework/Core/include/Framework/DataRefUtils.h`
-
-```text
-Framework/Core/include/Framework/DataRefUtils.h:158:15: warning: unused variable 'classInfo' [-Wunused-variable]
-```
-
 #### `Framework/Core/include/Framework/ExpressionHelpers.h`
 
 ```text
 Framework/Core/include/Framework/ExpressionHelpers.h:80:14: warning: this statement may fall through [-Wimplicit-fallthrough=]
-```
-
-#### `Framework/Core/include/Framework/FreePortFinder.h`
-
-```text
-Framework/Core/include/Framework/FreePortFinder.h:39:18: warning: 'o2::framework::FreePortFinder::mStep' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/FreePortFinder.h:36:7: warning:   'int o2::framework::FreePortFinder::mSocket' [-Wreorder]
 ```
 
 #### `Framework/Core/include/Framework/GroupSlicer.h`
@@ -9182,24 +8870,13 @@ Framework/Core/include/Framework/GroupSlicer.h:142:41: warning: comparison of in
 #### `Framework/Core/include/Framework/InputRecord.h`
 
 ```text
-Framework/Core/include/Framework/InputRecord.h:478:10: warning: unused variable 'payloadSize' [-Wunused-variable]
-Framework/Core/include/Framework/InputRecord.h:432:9: warning: deleting object of polymorphic class type 'o2::cpv::GainCalibData' which has non-virtual destructor might cause undefined behavior [-Wdelete-non-virtual-dtor]
+Framework/Core/include/Framework/InputRecord.h:442:9: warning: deleting object of polymorphic class type 'o2::cpv::GainCalibData' which has non-virtual destructor might cause undefined behavior [-Wdelete-non-virtual-dtor]
 ```
 
 #### `Framework/Core/include/Framework/RootArrowFilesystem.h`
 
 ```text
-Framework/Core/include/Framework/RootArrowFilesystem.h:49:9: warning: 'o2::framework::RootObjectHandler::payload' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/RootArrowFilesystem.h:46:47: warning:   'std::shared_ptr<arrow::dataset::FileFormat> o2::framework::RootObjectHandler::format' [-Wreorder]
-Framework/Core/include/Framework/RootArrowFilesystem.h:32:3: warning:   when initialized here [-Wreorder]
 Framework/Core/include/Framework/RootArrowFilesystem.h:60:44: warning: 'virtual arrow::Result<std::vector<arrow::fs::FileInfo> > o2::framework::VirtualRootFileSystemBase::GetFileInfo(const arrow::fs::FileSelector&)' was hidden [-Woverloaded-virtual=]
-```
-
-#### `Framework/Core/include/Framework/TimesliceIndex.h`
-
-```text
-Framework/Core/include/Framework/TimesliceIndex.h:164:10: warning: 'o2::framework::TimesliceIndex::mMaxLanes' will be initialized after [-Wreorder]
-Framework/Core/include/Framework/TimesliceIndex.h:155:34: warning:   'std::vector<o2::framework::InputChannelInfo>& o2::framework::TimesliceIndex::mChannels' [-Wreorder]
 ```
 
 #### `Framework/Core/src/Base64.cxx`
@@ -9218,12 +8895,6 @@ Framework/Core/src/Base64.cxx:92:19: warning: this statement may fall through [-
 Framework/Core/src/CommandInfo.cxx:28:26: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
 ```
 
-#### `Framework/Core/src/CommonDataProcessors.cxx`
-
-```text
-Framework/Core/src/CommonDataProcessors.cxx:159:17: warning: variable 'lastTimeslice' set but not used [-Wunused-but-set-variable]
-```
-
 #### `Framework/Core/src/CommonServices.cxx`
 
 ```text
@@ -9236,9 +8907,6 @@ Framework/Core/src/CommonServices.cxx:652:73: warning: comparison of integer exp
 Framework/Core/src/CommonServices.cxx:670:27: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/CommonServices.cxx:708:48: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
 Framework/Core/src/CommonServices.cxx:712:48: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
-Framework/Core/src/CommonServices.cxx:718:19: warning: unused variable 'state' [-Wunused-variable]
-Framework/Core/src/CommonServices.cxx:775:9: warning: unused variable 'spec' [-Wunused-variable]
-Framework/Core/src/CommonServices.cxx:1271:26: warning: 'ci' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
 #### `Framework/Core/src/CompletionPolicyHelpers.cxx`
@@ -9259,12 +8927,6 @@ Framework/Core/src/ComputingQuotaEvaluator.cxx:131:21: warning: comparison of in
 Framework/Core/src/ComputingQuotaEvaluator.cxx:221:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::ComputingQuotaOffer, 32>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
-#### `Framework/Core/src/ConfigParamsHelper.cxx`
-
-```text
-Framework/Core/src/ConfigParamsHelper.cxx:31:8: warning: variable 'proxy' set but not used [-Wunused-but-set-variable]
-```
-
 #### `Framework/Core/src/ControlServiceHelpers.cxx`
 
 ```text
@@ -9274,8 +8936,8 @@ Framework/Core/src/ControlServiceHelpers.cxx:93:20: warning: comparison of integ
 #### `Framework/Core/src/DPLWebSocket.cxx`
 
 ```text
-Framework/Core/src/DPLWebSocket.cxx:559:63: warning: missing initializer for member 'o2::framework::WriteRequestContext::buf' [-Wmissing-field-initializers]
-Framework/Core/src/DPLWebSocket.cxx:572:67: warning: missing initializer for member 'o2::framework::BulkWriteRequestContext::buffers' [-Wmissing-field-initializers]
+Framework/Core/src/DPLWebSocket.cxx:567:63: warning: missing initializer for member 'o2::framework::WriteRequestContext::buf' [-Wmissing-field-initializers]
+Framework/Core/src/DPLWebSocket.cxx:580:67: warning: missing initializer for member 'o2::framework::BulkWriteRequestContext::buffers' [-Wmissing-field-initializers]
 ```
 
 #### `Framework/Core/src/DataAllocator.cxx`
@@ -9291,27 +8953,14 @@ Framework/Core/src/DataDescriptorMatcher.cxx:28:24: warning: comparison of integ
 Framework/Core/src/DataDescriptorMatcher.cxx:56:24: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
 ```
 
-#### `Framework/Core/src/DataDescriptorQueryBuilder.cxx`
-
-```text
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:371:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:75:12: warning: variable 'currentLifetime' set but not used [-Wunused-but-set-variable]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:401:19: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:445:19: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-```
-
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:562:39: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:566:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:597:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:622:9: warning: unused variable 'proxy' [-Wunused-variable]
+Framework/Core/src/DataProcessingDevice.cxx:563:39: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int64_t' {aka 'long int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:567:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:598:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/DataProcessingDevice.cxx:1581:29: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
 Framework/Core/src/DataProcessingDevice.cxx:1763:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:1913:10: warning: variable 'hasData' set but not used [-Wunused-but-set-variable]
-Framework/Core/src/DataProcessingDevice.cxx:1798:31: warning: variable 'cid' set but not used [-Wunused-but-set-variable]
-Framework/Core/src/DataProcessingDevice.cxx:677:25: warning: 'channelInfo' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
@@ -9323,7 +8972,6 @@ Framework/Core/src/DataProcessingHelpers.cxx:114:23: warning: comparison of inte
 #### `Framework/Core/src/DataProcessingStates.cxx`
 
 ```text
-Framework/Core/src/DataProcessingStates.cxx:27:1: warning:   when initialized here [-Wreorder]
 Framework/Core/src/DataProcessingStates.cxx:100:14: warning: comparison of integer expressions of different signedness: 'short int' and 'std::array<std::__cxx11::basic_string<char>, 2048>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/DataProcessingStates.cxx:103:14: warning: comparison of integer expressions of different signedness: 'short int' and 'std::array<o2::framework::DataProcessingStates::UpdateInfo, 2048>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/DataProcessingStates.cxx:170:71: warning: comparison of integer expressions of different signedness: 'long int' and 'uint64_t' {aka 'long unsigned int'} [-Wsign-compare]
@@ -9332,7 +8980,6 @@ Framework/Core/src/DataProcessingStates.cxx:170:71: warning: comparison of integ
 #### `Framework/Core/src/DataProcessingStats.cxx`
 
 ```text
-Framework/Core/src/DataProcessingStats.cxx:22:1: warning:   when initialized here [-Wreorder]
 Framework/Core/src/DataProcessingStats.cxx:61:11: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::DataProcessingStats::Command, 64>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/DataProcessingStats.cxx:76:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::framework::DataProcessingStats::Command, 64>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/DataProcessingStats.cxx:219:69: warning: comparison of integer expressions of different signedness: 'long int' and 'uint64_t' {aka 'long unsigned int'} [-Wsign-compare]
@@ -9345,19 +8992,12 @@ Framework/Core/src/DataProcessingStats.cxx:267:21: warning: comparison of intege
 Framework/Core/src/DataProcessor.cxx:53:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<fair::mq::Parts>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
-#### `Framework/Core/src/DataRefUtils.cxx`
-
-```text
-Framework/Core/src/DataRefUtils.cxx:85:10: warning: unused variable 'flSize' [-Wunused-variable]
-```
-
 #### `Framework/Core/src/DataRelayer.cxx`
 
 ```text
-Framework/Core/src/DataRelayer.cxx:107:23: warning: comparison of integer expressions of different signedness: 'short int' and 'long unsigned int' [-Wsign-compare]
-Framework/Core/src/DataRelayer.cxx:475:15: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'const int' [-Wsign-compare]
-Framework/Core/src/DataRelayer.cxx:968:19: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
-Framework/Core/src/DataRelayer.cxx:1028:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/DataRelayer.cxx:108:23: warning: comparison of integer expressions of different signedness: 'short int' and 'long unsigned int' [-Wsign-compare]
+Framework/Core/src/DataRelayer.cxx:483:15: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'const int' [-Wsign-compare]
+Framework/Core/src/DataRelayer.cxx:1044:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Framework/Core/src/DeviceSpecHelpers.cxx`
@@ -9393,7 +9033,6 @@ Framework/Core/src/DeviceSpecHelpers.cxx:880:37: warning: missing initializer fo
 
 ```text
 Framework/Core/src/DevicesManager.cxx:22:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::framework::DeviceSpec>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/DevicesManager.cxx:54:8: warning: unused variable 'r' [-Wunused-variable]
 ```
 
 #### `Framework/Core/src/EmptyFragment.cxx`
@@ -9427,24 +9066,16 @@ Framework/Core/src/FairMQDeviceProxy.cxx:167:21: warning: comparison of integer 
 Framework/Core/src/FairMQDeviceProxy.cxx:177:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::framework::ForwardChannelInfo>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
-#### `Framework/Core/src/FreePortFinder.cxx`
-
-```text
-Framework/Core/src/FreePortFinder.cxx:24:1: warning:   when initialized here [-Wreorder]
-```
-
 #### `Framework/Core/src/HTTPParser.cxx`
 
 ```text
-Framework/Core/src/HTTPParser.cxx:50:9: warning: unused variable 'finalHeader' [-Wunused-variable]
-Framework/Core/src/HTTPParser.cxx:145:22: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HTTPParser.cxx:149:26: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HTTPParser.cxx:144:22: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HTTPParser.cxx:148:26: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HTTPParser.cxx:149:31: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/HTTPParser.cxx:150:31: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HTTPParser.cxx:151:31: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HTTPParser.cxx:377:28: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HTTPParser.cxx:398:28: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HTTPParser.cxx:412:48: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HTTPParser.cxx:231:18: warning: unused variable 'state' [-Wunused-variable]
+Framework/Core/src/HTTPParser.cxx:375:28: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HTTPParser.cxx:396:28: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HTTPParser.cxx:410:48: warning: comparison of integer expressions of different signedness: 'long int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Framework/Core/src/HistogramRegistry.cxx`
@@ -9461,21 +9092,14 @@ Framework/Core/src/HistogramRegistry.cxx:58:10: warning: 'char* strncpy(char*, c
 
 ```text
 Framework/Core/src/InputRecord.cxx:137:22: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/InputRecord.cxx:158:9: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/InputRecord.cxx:168:9: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Framework/Core/src/LifetimeHelpers.cxx`
 
 ```text
 Framework/Core/src/LifetimeHelpers.cxx:153:41: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'std::chrono::duration<long int>::rep' {aka 'long int'} [-Wsign-compare]
-Framework/Core/src/LifetimeHelpers.cxx:195:10: warning: variable 'newOldest' set but not used [-Wunused-but-set-variable]
 Framework/Core/src/LifetimeHelpers.cxx:315:15: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'std::chrono::duration<long int, std::ratio<1, 1000000> >::rep' {aka 'long int'} [-Wsign-compare]
-```
-
-#### `Framework/Core/src/LocalRootFileService.cxx`
-
-```text
-Framework/Core/src/LocalRootFileService.cxx:43:19: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
 ```
 
 #### `Framework/Core/src/MessageContext.cxx`
@@ -9531,16 +9155,9 @@ Framework/Core/src/ServiceRegistry.cxx:211:23: warning: comparison of integer ex
 Framework/Core/src/StepTHn.cxx:98:22: warning: comparison of integer expressions of different signedness: 'Int_t' {aka 'int'} and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
-#### `Framework/Core/src/StringContext.cxx`
-
-```text
-Framework/Core/src/StringContext.cxx:33:14: warning: unused variable 'm' [-Wunused-variable]
-```
-
 #### `Framework/Core/src/TimesliceIndex.cxx`
 
 ```text
-Framework/Core/src/TimesliceIndex.cxx:20:1: warning:   when initialized here [-Wreorder]
 Framework/Core/src/TimesliceIndex.cxx:124:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::framework::InputChannelInfo>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/src/TimesliceIndex.cxx:153:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::framework::InputChannelInfo>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
@@ -9562,61 +9179,55 @@ Framework/Core/src/WorkflowHelpers.cxx:844:93: warning: missing initializer for 
 Framework/Core/src/WorkflowHelpers.cxx:844:93: warning: missing initializer for member 'o2::framework::DeviceConnectionEdge::kind' [-Wmissing-field-initializers]
 ```
 
-#### `Framework/Core/src/WorkflowSerializationHelpers.cxx`
-
-```text
-Framework/Core/src/WorkflowSerializationHelpers.cxx:380:13: warning: unused variable 'matcher' [-Wunused-variable]
-```
-
 #### `Framework/Core/src/runDataProcessing.cxx`
 
 ```text
-Framework/Core/src/runDataProcessing.cxx:243:11: warning: unused variable 'total_bytes_read' [-Wunused-variable]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::minFailureLevel' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::history' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::historyLevel' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::firstSevereError' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::lastError' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::unprinted' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::deviceState' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::currentConfig' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:410:41: warning: missing initializer for member 'o2::framework::DeviceInfo::currentProvenance' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::history' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::historyLevel' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::firstSevereError' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::lastError' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::unprinted' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::deviceState' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::currentConfig' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:791:24: warning: missing initializer for member 'o2::framework::DeviceInfo::currentProvenance' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:1301:19: warning: catching polymorphic type 'class std::invalid_argument' by value [-Wcatch-value=]
-Framework/Core/src/runDataProcessing.cxx:1303:19: warning: catching polymorphic type 'class std::out_of_range' by value [-Wcatch-value=]
-Framework/Core/src/runDataProcessing.cxx:1306:51: warning: comparison is always false due to limited range of data type [-Wtype-limits]
-Framework/Core/src/runDataProcessing.cxx:1381:86: warning: missing initializer for member 'o2::framework::RunningWorkflowInfo::devices' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:1519:3: warning: missing initializer for member 'o2::framework::DriverServerContext::serverHandle' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::states' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::sa_handle_child' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::sigintRequested' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::sigchldRequested' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::channelPolicies' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::completionPolicies' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::dispatchPolicies' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::resourcePolicies' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::argc' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::argv' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::processingPolicies' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::startTime' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::startTimeMsFromEpoch' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::timeout' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::deployHostname' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::resources' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::processorInfo' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::configContext' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::frameCost' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::frameLatency' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::metrics' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::noSHMCleanup' [-Wmissing-field-initializers]
-Framework/Core/src/runDataProcessing.cxx:3171:43: warning: missing initializer for member 'o2::framework::DriverInfo::lastError' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::minFailureLevel' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::history' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::historyLevel' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::firstSevereError' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::lastError' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::unprinted' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::deviceState' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::currentConfig' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:411:41: warning: missing initializer for member 'o2::framework::DeviceInfo::currentProvenance' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::history' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::historyLevel' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::firstSevereError' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::lastError' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::unprinted' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::deviceState' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::currentConfig' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:792:24: warning: missing initializer for member 'o2::framework::DeviceInfo::currentProvenance' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:1303:19: warning: catching polymorphic type 'class std::invalid_argument' by value [-Wcatch-value=]
+Framework/Core/src/runDataProcessing.cxx:1305:19: warning: catching polymorphic type 'class std::out_of_range' by value [-Wcatch-value=]
+Framework/Core/src/runDataProcessing.cxx:1308:51: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+Framework/Core/src/runDataProcessing.cxx:1383:86: warning: missing initializer for member 'o2::framework::RunningWorkflowInfo::devices' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:1521:3: warning: missing initializer for member 'o2::framework::DriverServerContext::statusHandlers' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:1521:3: warning: missing initializer for member 'o2::framework::DriverServerContext::serverHandle' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::states' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::sa_handle_child' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::sigintRequested' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::sigchldRequested' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::channelPolicies' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::completionPolicies' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::dispatchPolicies' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::resourcePolicies' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::argc' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::argv' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::processingPolicies' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::startTime' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::startTimeMsFromEpoch' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::timeout' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::deployHostname' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::resources' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::processorInfo' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::configContext' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::frameCost' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::frameLatency' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::metrics' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::noSHMCleanup' [-Wmissing-field-initializers]
+Framework/Core/src/runDataProcessing.cxx:3178:43: warning: missing initializer for member 'o2::framework::DriverInfo::lastError' [-Wmissing-field-initializers]
 ```
 
 #### `Framework/Core/test/benchmark_ASoAHelpers.cxx`
@@ -9643,8 +9254,8 @@ Framework/Core/test/benchmark_ASoAHelpers.cxx:858:16: warning: unused variable '
 #### `Framework/Core/test/benchmark_DataRelayer.cxx`
 
 ```text
-Framework/Core/test/benchmark_DataRelayer.cxx:314:24: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Framework/Core/test/benchmark_DataRelayer.cxx:378:24: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Framework/Core/test/benchmark_DataRelayer.cxx:315:24: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Framework/Core/test/benchmark_DataRelayer.cxx:379:24: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
 ```
 
 #### `Framework/Core/test/benchmark_DeviceMetricsInfo.cxx`
@@ -9670,7 +9281,6 @@ Framework/Core/test/benchmark_EventMixing.cxx:187:11: warning: unused variable '
 ```text
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:139:33: warning: comparison of integer expressions of different signedness: 'std::chrono::duration<long int>::rep' {aka 'long int'} and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:364:52: warning: comparison of integer expressions of different signedness: 'std::chrono::duration<long int>::rep' {aka 'long int'} and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:380:32: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:311:12: warning: variable 'createSequence' set but not used [-Wunused-but-set-variable]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:390:30: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:410:30: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
@@ -9810,7 +9420,6 @@ Framework/Core/test/test_DeviceSpecHelpers.cxx:356:40: warning: missing initiali
 
 ```text
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:238:24: warning: comparison of integer expressions of different signedness: 'std::__shared_ptr_access<long unsigned int, __gnu_cxx::_S_atomic, false, false>::element_type' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:258:32: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:385:19: warning: comparison of integer expressions of different signedness: 'int' and 'fair::mq::Parts::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
@@ -9824,9 +9433,6 @@ Framework/Core/test/test_FairMQ.cxx:207:18: warning: comparison of integer expre
 #### `Framework/Core/test/test_FairMQResizableBuffer.cxx`
 
 ```text
-Framework/Core/test/test_FairMQResizableBuffer.cxx:31:21: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Framework/Core/test/test_FairMQResizableBuffer.cxx:40:21: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Framework/Core/test/test_FairMQResizableBuffer.cxx:84:21: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
 Framework/Core/test/test_FairMQResizableBuffer.cxx:94:8: warning: unused variable 'old_ptr' [-Wunused-variable]
 ```
 
@@ -9869,15 +9475,15 @@ Framework/Core/test/test_HTTPParser.cxx:331:9: warning: unused variable 'someSee
 #### `Framework/Core/test/test_InputRecordWalker.cxx`
 
 ```text
-Framework/Core/test/test_InputRecordWalker.cxx:73:13: warning: missing initializer for member 'o2::framework::InputRoute::timeslice' [-Wmissing-field-initializers]
-Framework/Core/test/test_InputRecordWalker.cxx:151:17: warning: unused variable 'dh' [-Wunused-variable]
+Framework/Core/test/test_InputRecordWalker.cxx:69:13: warning: missing initializer for member 'o2::framework::InputRoute::timeslice' [-Wmissing-field-initializers]
+Framework/Core/test/test_InputRecordWalker.cxx:147:17: warning: unused variable 'dh' [-Wunused-variable]
 ```
 
 #### `Framework/Core/test/test_InputSpan.cxx`
 
 ```text
 Framework/Core/test/test_InputSpan.cxx:26:32: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Framework/Core/test/test_InputSpan.cxx:43:18: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/test/test_InputSpan.cxx:47:18: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Framework/Core/test/test_Mermaid.cxx`
@@ -10011,17 +9617,7 @@ Framework/Core/test/test_WorkflowSerialization.cxx:130:91: warning: missing init
 #### `Framework/DataInspector/src/DataInspectorService.cxx`
 
 ```text
-Framework/DataInspector/src/DataInspectorService.cxx:119:1: warning:   when initialized here [-Wreorder]
 Framework/DataInspector/src/DataInspectorService.cxx:227:24: warning: comparison of integer expressions of different signedness: 'int' and 'fair::mq::Parts::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-```
-
-#### `Framework/DataInspector/src/DataInspectorService.h`
-
-```text
-Framework/DataInspector/src/DataInspectorService.h:52:22: warning: 'o2::framework::DataInspectorProxyService::serviceRegistry' will be initialized after [-Wreorder]
-Framework/DataInspector/src/DataInspectorService.h:46:21: warning:   'const std::string o2::framework::DataInspectorProxyService::deviceName' [-Wreorder]
-Framework/DataInspector/src/DataInspectorService.h:50:12: warning: 'o2::framework::DataInspectorProxyService::socket' will be initialized after [-Wreorder]
-Framework/DataInspector/src/DataInspectorService.h:47:21: warning:   'const std::string o2::framework::DataInspectorProxyService::runId' [-Wreorder]
 ```
 
 #### `Framework/Foundation/include/Framework/Signpost.h`
@@ -10039,13 +9635,6 @@ Framework/Foundation/include/Framework/Signpost.h:442:9: warning: comparison of 
 ```text
 Framework/Foundation/src/RuntimeError.cxx:69:11: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
 Framework/Foundation/src/RuntimeError.cxx:90:11: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
-```
-
-#### `Framework/Foundation/src/o2Log.cxx`
-
-```text
-Framework/Foundation/src/o2Log.cxx:121:12: warning: 'pid' may be used uninitialized [-Wmaybe-uninitialized]
-Framework/Foundation/src/o2Log.cxx:121:12: warning: 'addr' may be used uninitialized [-Wmaybe-uninitialized]
 ```
 
 #### `Framework/GUISupport/src/FrameworkGUIDebugger.cxx`
@@ -10072,8 +9661,6 @@ Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:470:26: warning: compariso
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:490:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::framework::DeviceSpec>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:808:25: warning: comparison of integer expressions of different signedness: 'std::size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:843:25: warning: comparison of integer expressions of different signedness: 'std::size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:666:8: warning: unused variable 'fgDrawList' [-Wunused-variable]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:274:16: warning: variable 'pos' set but not used [-Wunused-but-set-variable]
 ```
 
 #### `Framework/GUISupport/src/SpyServiceHelpers.cxx`
@@ -10096,37 +9683,10 @@ Framework/GUISupport/test/test_CustomGUIGL.cxx:40:16: warning: unused variable '
 Framework/GUISupport/test/test_CustomGUISokol.cxx:42:16: warning: unused variable 'out' [-Wunused-variable]
 ```
 
-#### `Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx`
-
-```text
-Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:48:16: warning: unused variable 'aData' [-Wunused-variable]
-Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:49:16: warning: unused variable 'bData' [-Wunused-variable]
-```
-
-#### `Framework/TestWorkflows/src/o2DiamondWorkflow.cxx`
-
-```text
-Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:68:13: warning: unused variable 'bData' [-Wunused-variable]
-Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:84:15: warning: unused variable 'aData' [-Wunused-variable]
-Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:85:15: warning: unused variable 'bData' [-Wunused-variable]
-```
-
-#### `Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx`
-
-```text
-Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:67:13: warning: unused variable 'bData' [-Wunused-variable]
-```
-
 #### `Framework/TestWorkflows/src/o2FairMQHeaderSizeTest.cxx`
 
 ```text
 Framework/TestWorkflows/src/o2FairMQHeaderSizeTest.cxx:48:21: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
-```
-
-#### `Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx`
-
-```text
-Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:41:16: warning: unused variable 'aData' [-Wunused-variable]
 ```
 
 #### `Framework/TestWorkflows/src/o2SyncReconstructionDummy.cxx`
@@ -10144,12 +9704,6 @@ Framework/TestWorkflows/test/test_MakeDPLObjects.cxx:49:17: warning: unused vari
 Framework/TestWorkflows/test/test_MakeDPLObjects.cxx:86:22: warning: unused variable 'x' [-Wunused-variable]
 ```
 
-#### `Framework/Utils/include/DPLUtils/DPLRawPageSequencer.h`
-
-```text
-Framework/Utils/include/DPLUtils/DPLRawPageSequencer.h:117:19: warning: unused variable 'iterator' [-Wunused-variable]
-```
-
 #### `Framework/Utils/include/DPLUtils/DPLRawParser.h`
 
 ```text
@@ -10161,19 +9715,10 @@ Framework/Utils/include/DPLUtils/DPLRawParser.h:83:133: warning: missing initial
 Framework/Utils/include/DPLUtils/DPLRawParser.h:83:133: warning: missing initializer for member 'o2::header::RAWDataHeaderV7::<unnamed union>::<unnamed struct>::endPointID' [-Wmissing-field-initializers]
 ```
 
-#### `Framework/Utils/include/DPLUtils/RootTreeReader.h`
-
-```text
-Framework/Utils/include/DPLUtils/RootTreeReader.h:515:105: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:521:107: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:536:48: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-```
-
 #### `Framework/Utils/include/DPLUtils/RootTreeWriter.h`
 
 ```text
 Framework/Utils/include/DPLUtils/RootTreeWriter.h:844:27: warning: missing initializer for member 'o2::framework::RootTreeWriter::BranchSpec::branches' [-Wmissing-field-initializers]
-Framework/Utils/include/DPLUtils/RootTreeWriter.h:884:85: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
 ```
 
 #### `Framework/Utils/src/RawParser.cxx`
@@ -10181,16 +9726,6 @@ Framework/Utils/include/DPLUtils/RootTreeWriter.h:884:85: warning: moving a temp
 ```text
 Framework/Utils/src/RawParser.cxx:49:22: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
 Framework/Utils/src/RawParser.cxx:50:184: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
-```
-
-#### `Framework/Utils/src/raw-parser.cxx`
-
-```text
-Framework/Utils/src/raw-parser.cxx:51:25: warning: unused variable 'rdh' [-Wunused-variable]
-Framework/Utils/src/raw-parser.cxx:53:25: warning: unused variable 'raw' [-Wunused-variable]
-Framework/Utils/src/raw-parser.cxx:55:25: warning: unused variable 'payload' [-Wunused-variable]
-Framework/Utils/src/raw-parser.cxx:57:20: warning: unused variable 'payloadSize' [-Wunused-variable]
-Framework/Utils/src/raw-parser.cxx:59:20: warning: unused variable 'offset' [-Wunused-variable]
 ```
 
 #### `Framework/Utils/test/RawPageTestData.cxx`
@@ -10766,6 +10301,12 @@ Utilities/Mergers/test/multinodeBenchmarkProducers.cxx:76:50: warning: 'randomsA
 
 ```text
 Utilities/Tools/cpulimit/process_iterator_linux.c:122:36: warning: '/stat' directive writing 5 bytes into a region of size between 4 and 13 [-Wformat-overflow=]
+```
+
+#### `Utilities/rANS/benchmarks/bench_ransHistogram.cxx`
+
+```text
+Utilities/rANS/benchmarks/bench_ransHistogram.cxx:185:31: warning: 'typename std::enable_if<(std::is_trivially_copyable<_Tp>::value && (sizeof (Tp) <= sizeof (Tp*)))>::type benchmark::DoNotOptimize(const Tp&) [with Tp = unsigned int; typename std::enable_if<(std::is_trivially_copyable<_Tp>::value && (sizeof (Tp) <= sizeof (Tp*)))>::type = void]' is deprecated: The const-ref version of this method can permit undesired compiler optimizations in benchmarks [-Wdeprecated-declarations]
 ```
 
 ### run
