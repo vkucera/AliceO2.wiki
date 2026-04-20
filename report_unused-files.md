@@ -8,14 +8,14 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 117 |
-| total  | 117 |
+| `none` | 116 |
+| total  | 116 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 52 | 0.0898 |
+| [`Detectors`](#detectors) | 51 | 0.0874 |
 | [`Framework`](#framework) | 44 | 0.418 |
 | [`GPU`](#gpu)             | 10 | 0.12 |
 | [`Utilities`](#utilities) | 3 | 0.138 |
@@ -23,7 +23,7 @@ To access the full raw file, add `.md` in the URL.
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.267 |
 | [`scripts`](#scripts)     | 1 | 9.01 |
-| total                     | 117 | 0.13 |
+| total                     | 116 | 0.128 |
 
 ## Issues
 
@@ -35,16 +35,10 @@ To access the full raw file, add `.md` in the URL.
 Detectors/EMCAL/calib/test/testBadChannelScaleFactors.cxx
 ```
 
-#### `Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx`
+#### `Detectors/ITSMFT/common/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx`
-
-```text
-Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx
+Detectors/ITSMFT/common/base/src/GeometryTGeo.cxx
 ```
 
 #### `Detectors/MUON/Common/src/mch-dcs-sim-workflow.cxx`

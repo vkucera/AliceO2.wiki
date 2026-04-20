@@ -8,10 +8,10 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `bugprone-assignment-in-if-condition`                      | 148 |
+| `bugprone-assignment-in-if-condition`                      | 147 |
 | `bugprone-copy-constructor-init`                           | 4 |
 | `bugprone-fold-init-type`                                  | 2 |
-| `bugprone-incorrect-roundings`                             | 49 |
+| `bugprone-incorrect-roundings`                             | 51 |
 | `bugprone-integer-division`                                | 88 |
 | `bugprone-misplaced-widening-cast`                         | 8 |
 | `bugprone-redundant-branch-condition`                      | 2 |
@@ -21,7 +21,7 @@ To access the full raw file, add `.md` in the URL.
 | `bugprone-suspicious-memory-comparison`                    | 5 |
 | `bugprone-suspicious-realloc-usage`                        | 5 |
 | `bugprone-suspicious-string-compare`                       | 16 |
-| `bugprone-suspicious-stringview-data-usage`                | 218 |
+| `bugprone-suspicious-stringview-data-usage`                | 219 |
 | `bugprone-swapped-arguments`                               | 4 |
 | `bugprone-switch-missing-default-case`                     | 58 |
 | `bugprone-throw-keyword-missing`                           | 2 |
@@ -31,20 +31,20 @@ To access the full raw file, add `.md` in the URL.
 | `bugprone-unused-return-value`                             | 7 |
 | `bugprone-use-after-move`                                  | 25 |
 | `clang-analyzer-core.BitwiseShift`                         | 3 |
-| `clang-analyzer-core.CallAndMessage`                       | 37 |
+| `clang-analyzer-core.CallAndMessage`                       | 39 |
 | `clang-analyzer-core.DivideZero`                           | 2 |
 | `clang-analyzer-core.NonNullParamChecker`                  | 36 |
 | `clang-analyzer-core.NullDereference`                      | 6 |
 | `clang-analyzer-core.UndefinedBinaryOperatorResult`        | 23 |
 | `clang-analyzer-core.VLASize`                              | 17 |
-| `clang-analyzer-core.uninitialized.Assign`                 | 8 |
+| `clang-analyzer-core.uninitialized.Assign`                 | 9 |
 | `clang-analyzer-core.uninitialized.Branch`                 | 2 |
 | `clang-analyzer-core.uninitialized.UndefReturn`            | 4 |
 | `clang-analyzer-cplusplus.Move`                            | 19 |
 | `clang-analyzer-cplusplus.NewDelete`                       | 7 |
-| `clang-analyzer-cplusplus.NewDeleteLeaks`                  | 47 |
+| `clang-analyzer-cplusplus.NewDeleteLeaks`                  | 52 |
 | `clang-analyzer-cplusplus.StringChecker`                   | 35 |
-| `clang-analyzer-deadcode.DeadStores`                       | 1178 |
+| `clang-analyzer-deadcode.DeadStores`                       | 1193 |
 | `clang-analyzer-optin.core.EnumCastOutOfRange`             | 31 |
 | `clang-analyzer-optin.cplusplus.UninitializedObject`       | 8 |
 | `clang-analyzer-optin.cplusplus.VirtualCall`               | 35 |
@@ -69,11 +69,11 @@ To access the full raw file, add `.md` in the URL.
 | `clang-diagnostic-dangling-assignment-gsl`                 | 2 |
 | `clang-diagnostic-delete-non-abstract-non-virtual-dtor`    | 3 |
 | `clang-diagnostic-deprecated-copy`                         | 12 |
-| `clang-diagnostic-deprecated-copy-with-user-provided-copy` | 2 |
+| `clang-diagnostic-deprecated-copy-with-user-provided-copy` | 1 |
 | `clang-diagnostic-deprecated-declarations`                 | 7 |
 | `clang-diagnostic-deprecated-literal-operator`             | 2 |
-| `clang-diagnostic-error`                                   | 1136 |
-| `clang-diagnostic-final-dtor-non-final-class`              | 46 |
+| `clang-diagnostic-error`                                   | 1129 |
+| `clang-diagnostic-final-dtor-non-final-class`              | 45 |
 | `clang-diagnostic-ignored-qualifiers`                      | 64 |
 | `clang-diagnostic-implicit-fallthrough`                    | 16 |
 | `clang-diagnostic-logical-op-parentheses`                  | 9 |
@@ -82,40 +82,40 @@ To access the full raw file, add `.md` in the URL.
 | `clang-diagnostic-missing-field-initializers`              | 111 |
 | `clang-diagnostic-nontrivial-memcall`                      | 1 |
 | `clang-diagnostic-overloaded-virtual`                      | 4 |
-| `clang-diagnostic-pessimizing-move`                        | 169 |
-| `clang-diagnostic-reorder-ctor`                            | 146 |
-| `clang-diagnostic-sign-compare`                            | 1387 |
-| `clang-diagnostic-sometimes-uninitialized`                 | 16 |
+| `clang-diagnostic-pessimizing-move`                        | 181 |
+| `clang-diagnostic-reorder-ctor`                            | 169 |
+| `clang-diagnostic-sign-compare`                            | 1392 |
+| `clang-diagnostic-sometimes-uninitialized`                 | 18 |
 | `clang-diagnostic-tautological-overlap-compare`            | 9 |
 | `clang-diagnostic-tautological-type-limit-compare`         | 2 |
 | `clang-diagnostic-tautological-unsigned-enum-zero-compare` | 9 |
 | `clang-diagnostic-tautological-unsigned-zero-compare`      | 31 |
 | `clang-diagnostic-uninitialized`                           | 8 |
-| `clang-diagnostic-unused-but-set-variable`                 | 129 |
+| `clang-diagnostic-unused-but-set-variable`                 | 134 |
 | `clang-diagnostic-unused-const-variable`                   | 31 |
 | `clang-diagnostic-unused-value`                            | 1 |
-| `clang-diagnostic-unused-variable`                         | 1617 |
+| `clang-diagnostic-unused-variable`                         | 1666 |
 | `clang-diagnostic-vla-cxx-extension`                       | 287 |
-| `cppcoreguidelines-avoid-const-or-ref-data-members`        | 366 |
+| `cppcoreguidelines-avoid-const-or-ref-data-members`        | 372 |
 | `cppcoreguidelines-explicit-virtual-functions`             | 43 |
-| `cppcoreguidelines-init-variables`                         | 4333 |
+| `cppcoreguidelines-init-variables`                         | 4368 |
 | `cppcoreguidelines-missing-std-forward`                    | 95 |
 | `cppcoreguidelines-pro-type-const-cast`                    | 139 |
-| `cppcoreguidelines-pro-type-cstyle-cast`                   | 2068 |
-| `cppcoreguidelines-pro-type-member-init`                   | 1195 |
-| `cppcoreguidelines-pro-type-reinterpret-cast`              | 1177 |
-| `cppcoreguidelines-pro-type-union-access`                  | 2534 |
-| `cppcoreguidelines-slicing`                                | 87 |
+| `cppcoreguidelines-pro-type-cstyle-cast`                   | 2073 |
+| `cppcoreguidelines-pro-type-member-init`                   | 1191 |
+| `cppcoreguidelines-pro-type-reinterpret-cast`              | 1179 |
+| `cppcoreguidelines-pro-type-union-access`                  | 2536 |
+| `cppcoreguidelines-slicing`                                | 85 |
 | `cppcoreguidelines-virtual-class-destructor`               | 94 |
-| `google-global-names-in-headers`                           | 201 |
+| `google-global-names-in-headers`                           | 207 |
 | `misc-header-include-cycle`                                | 7 |
-| `misc-include-cleaner`                                     | 51083 |
+| `misc-include-cleaner`                                     | 51269 |
 | `misc-misplaced-const`                                     | 2 |
 | `misc-redundant-expression`                                | 49 |
 | `misc-unused-alias-decls`                                  | 21 |
 | `misc-unused-parameters`                                   | 1836 |
 | `misc-unused-using-decls`                                  | 40 |
-| total                                                      | 73351 |
+| total                                                      | 73699 |
 
 ### Per directory, per line
 
@@ -123,22 +123,22 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 193 | 86.5 |
 | [`CCDB`](#ccdb)                             | 537 | 92.2 |
-| [`Common`](#common)                         | 1144 | 50.8 |
-| [`DataFormats`](#dataformats)               | 3972 | 77.8 |
-| [`Detectors`](#detectors)                   | 47424 | 81.9 |
+| [`Common`](#common)                         | 1171 | 52 |
+| [`DataFormats`](#dataformats)               | 3984 | 77.6 |
+| [`Detectors`](#detectors)                   | 47646 | 81.6 |
 | [`EventVisualisation`](#eventvisualisation) | 763 | 102 |
 | [`Examples`](#examples)                     | 26 | 112 |
-| [`Framework`](#framework)                   | 8207 | 77.9 |
-| [`GPU`](#gpu)                               | 6866 | 82.1 |
+| [`Framework`](#framework)                   | 8296 | 78.8 |
+| [`GPU`](#gpu)                               | 6860 | 82.1 |
 | [`Generators`](#generators)                 | 727 | 94.2 |
-| [`Steer`](#steer)                           | 775 | 101 |
+| [`Steer`](#steer)                           | 779 | 101 |
 | [`Utilities`](#utilities)                   | 2029 | 93.5 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`cmake`](#cmake)                           | 3 | 46.2 |
-| [`macro`](#macro)                           | 280 | 69.2 |
+| [`macro`](#macro)                           | 280 | 69.3 |
 | [`run`](#run)                               | 401 | 107 |
 | [`scripts`](#scripts)                       | 3 | 27 |
-| total                                       | 73351 | 81.3 |
+| total                                       | 73699 | 81.2 |
 
 ## Issues
 
@@ -1144,14 +1144,15 @@ Common/DCAFitter/include/DCAFitter/DCAFitterN.h:236:95: warning: no header provi
 Common/DCAFitter/include/DCAFitter/DCAFitterN.h:332:24: warning: no header providing "std::is_convertible" is directly included [misc-include-cleaner]
 Common/DCAFitter/include/DCAFitter/DCAFitterN.h:424:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
 Common/DCAFitter/include/DCAFitter/DCAFitterN.h:525:3: warning: no header providing "memset" is directly included [misc-include-cleaner]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:785:12: warning: variable 'x' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:785:15: warning: variable 'y' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1003:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1074:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1152:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1157:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1159:17: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1290:82: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:786:12: warning: variable 'x' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:786:15: warning: variable 'y' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1004:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1075:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1153:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1158:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1160:17: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1295:82: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1179:15: warning: unused variable 'trP' [clang-diagnostic-unused-variable]
 ```
 
 #### `Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h`
@@ -1167,6 +1168,8 @@ Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:38:3: warning: constructor do
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:51:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:61:3: warning: constructor does not initialize these fields: dxdz, dydz, d2xdz2, d2ydz2 [cppcoreguidelines-pro-type-member-init]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:64:42: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:64:73: warning: Value stored to 'cspI' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:64:73: warning: unused variable 'cspI' [clang-diagnostic-unused-variable]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:77:7: warning: constructor does not initialize these fields: mNIters, mTrPropDone [cppcoreguidelines-pro-type-member-init]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:87:29: warning: no header providing "ROOT::Math::SVector" is directly included [misc-include-cleaner]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:88:29: warning: no header providing "ROOT::Math::SVector" is directly included [misc-include-cleaner]
@@ -1192,11 +1195,20 @@ Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:246:24: warning: no header pr
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:306:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:365:14: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:402:3: warning: no header providing "memset" is directly included [misc-include-cleaner]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:745:10: warning: variable 'newDstXY' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:860:10: warning: variable 'finalZ' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1119:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1193:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1258:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:743:10: warning: unused variable 'Z' [clang-diagnostic-unused-variable]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:746:10: warning: variable 'newDstXY' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:787:10: warning: unused variable 'z' [clang-diagnostic-unused-variable]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:796:10: warning: unused variable 'X' [clang-diagnostic-unused-variable]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:797:10: warning: unused variable 'Y' [clang-diagnostic-unused-variable]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:802:10: warning: variable 'finalZ' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:853:10: warning: unused variable 'X' [clang-diagnostic-unused-variable]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:854:10: warning: unused variable 'Y' [clang-diagnostic-unused-variable]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:869:10: warning: variable 'finalZ' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1128:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1202:9: warning: variable 'chi2Upd' is not initialized [cppcoreguidelines-init-variables]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1267:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:806:10: warning: variable 'finalZ' is used uninitialized whenever 'while' loop exits because its condition is false [clang-diagnostic-sometimes-uninitialized]
+Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:841:20: warning: Assigned value is garbage or undefined [clang-analyzer-core.uninitialized.Assign]
 ```
 
 #### `Common/DCAFitter/src/DCAFitterN.cxx`
@@ -1357,6 +1369,8 @@ Common/Field/src/MagFieldFast.cxx:40:1: warning: constructor does not initialize
 Common/Field/src/MagFieldFast.cxx:40:34: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Common/Field/src/MagFieldFast.cxx:44:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 Common/Field/src/MagFieldFast.cxx:49:1: warning: constructor does not initialize these fields: mSolPar [cppcoreguidelines-pro-type-member-init]
+Common/Field/src/MagFieldFast.cxx:73:7: warning: unused variable 'valI' [clang-diagnostic-unused-variable]
+Common/Field/src/MagFieldFast.cxx:73:7: warning: variable 'valI' is not initialized [cppcoreguidelines-init-variables]
 Common/Field/src/MagFieldFast.cxx:76:15: warning: no header providing "std::getline" is directly included [misc-include-cleaner]
 Common/Field/src/MagFieldFast.cxx:121:7: warning: variable 'zSeg' is not initialized [cppcoreguidelines-init-variables]
 Common/Field/src/MagFieldFast.cxx:121:13: warning: variable 'rSeg' is not initialized [cppcoreguidelines-init-variables]
@@ -1485,6 +1499,7 @@ Common/Field/test/testMagneticField.cxx:18:1: warning: included header MagFieldF
 Common/Field/test/testMagneticField.cxx:26:1: warning: no header providing "BOOST_AUTO_TEST_CASE" is directly included [misc-include-cleaner]
 Common/Field/test/testMagneticField.cxx:29:107: warning: no header providing "o2::field::MagFieldParam" is directly included [misc-include-cleaner]
 Common/Field/test/testMagneticField.cxx:33:3: warning: no header providing "BOOST_CHECK_CLOSE" is directly included [misc-include-cleaner]
+Common/Field/test/testMagneticField.cxx:37:49: warning: unused variable 'dummyAcc' [clang-diagnostic-unused-variable]
 Common/Field/test/testMagneticField.cxx:41:41: warning: no header providing "TMath::Cos" is directly included [misc-include-cleaner]
 Common/Field/test/testMagneticField.cxx:41:61: warning: no header providing "TMath::Pi" is directly included [misc-include-cleaner]
 Common/Field/test/testMagneticField.cxx:42:41: warning: no header providing "TMath::Sin" is directly included [misc-include-cleaner]
@@ -2370,9 +2385,17 @@ Common/Utils/src/BoostHistogramUtils.cxx:45:58: warning: parameter 'errorcode' i
 Common/Utils/src/CompStream.cxx:19:1: warning: included header stream.hpp is not used directly [misc-include-cleaner]
 Common/Utils/src/CompStream.cxx:20:1: warning: included header copy.hpp is not used directly [misc-include-cleaner]
 Common/Utils/src/CompStream.cxx:83:21: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Common/Utils/src/CompStream.cxx:102:10: warning: no header providing "std::istream" is directly included [misc-include-cleaner]
-Common/Utils/src/CompStream.cxx:102:78: warning: no header providing "std::ios_base" is directly included [misc-include-cleaner]
-Common/Utils/src/CompStream.cxx:130:10: warning: no header providing "std::ostream" is directly included [misc-include-cleaner]
+Common/Utils/src/CompStream.cxx:102:22: warning: field 'mInputFile' will be initialized after base 'std::istream' (aka 'basic_istream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:102:48: warning: no header providing "std::ios_base" is directly included [misc-include-cleaner]
+Common/Utils/src/CompStream.cxx:102:92: warning: no header providing "std::istream" is directly included [misc-include-cleaner]
+Common/Utils/src/CompStream.cxx:109:22: warning: field 'mInputFile' will be initialized after base 'std::istream' (aka 'basic_istream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:116:22: warning: field 'mInputFile' will be initialized after base 'std::istream' (aka 'basic_istream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:123:22: warning: field 'mInputFile' will be initialized after base 'std::istream' (aka 'basic_istream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:130:5: warning: field 'mStreamBuffer' will be initialized after base 'std::ostream' (aka 'basic_ostream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:130:27: warning: no header providing "std::ostream" is directly included [misc-include-cleaner]
+Common/Utils/src/CompStream.cxx:137:5: warning: field 'mStreamBuffer' will be initialized after base 'std::ostream' (aka 'basic_ostream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:144:5: warning: field 'mStreamBuffer' will be initialized after base 'std::ostream' (aka 'basic_ostream<char>') [clang-diagnostic-reorder-ctor]
+Common/Utils/src/CompStream.cxx:151:5: warning: field 'mStreamBuffer' will be initialized after base 'std::ostream' (aka 'basic_ostream<char>') [clang-diagnostic-reorder-ctor]
 ```
 
 #### `Common/Utils/src/ConfigurableParam.cxx`
@@ -2478,6 +2501,7 @@ Common/Utils/src/DebugStreamer.cxx:22:1: warning: no header providing "O2ParamIm
 ```text
 Common/Utils/src/FileFetcher.cxx:23:1: warning: included header chrono is not used directly [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:34:37: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:36:5: warning: field 'mCopyCmd' will be initialized after field 'mCopyDirName' [clang-diagnostic-reorder-ctor]
 Common/Utils/src/FileFetcher.cxx:39:39: warning: no header providing "std::regex" is directly included [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:55:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:55:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
@@ -2490,16 +2514,19 @@ Common/Utils/src/FileFetcher.cxx:162:15: warning: no header providing "std::isal
 Common/Utils/src/FileFetcher.cxx:167:18: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:179:8: warning: no header providing "std::lock_guard" is directly included [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:179:24: warning: no header providing "std::mutex" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:180:15: warning: Value stored to 'ptr' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Common/Utils/src/FileFetcher.cxx:180:15: warning: unused variable 'ptr' [clang-diagnostic-unused-variable]
 Common/Utils/src/FileFetcher.cxx:259:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:260:5: warning: no header providing "setenv" is directly included [misc-include-cleaner]
 Common/Utils/src/FileFetcher.cxx:278:36: warning: no header providing "std::operator""ms" is directly included [misc-include-cleaner]
-Common/Utils/src/FileFetcher.cxx:342:43: warning: no header providing "std::stoi" is directly included [misc-include-cleaner]
-Common/Utils/src/FileFetcher.cxx:342:48: warning: The parameter must not be null [clang-analyzer-cplusplus.StringChecker]
-Common/Utils/src/FileFetcher.cxx:346:37: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Common/Utils/src/FileFetcher.cxx:346:37: warning: no header providing "strcmp" is directly included [misc-include-cleaner]
-Common/Utils/src/FileFetcher.cxx:352:23: warning: no header providing "std::regex_replace" is directly included [misc-include-cleaner]
-Common/Utils/src/FileFetcher.cxx:353:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Common/Utils/src/FileFetcher.cxx:358:31: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:329:8: warning: unused variable 'aliencpMode' [clang-diagnostic-unused-variable]
+Common/Utils/src/FileFetcher.cxx:343:43: warning: no header providing "std::stoi" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:343:48: warning: The parameter must not be null [clang-analyzer-cplusplus.StringChecker]
+Common/Utils/src/FileFetcher.cxx:347:37: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Common/Utils/src/FileFetcher.cxx:347:37: warning: no header providing "strcmp" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:353:23: warning: no header providing "std::regex_replace" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:354:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Common/Utils/src/FileFetcher.cxx:359:31: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 ```
 
 #### `Common/Utils/src/FileSystemUtils.cxx`
@@ -4818,17 +4845,37 @@ DataFormats/Detectors/HMPID/src/Digit.cxx:334:37: warning: no header providing "
 DataFormats/Detectors/HMPID/src/Trigger.cxx:26:1: warning: no header providing "ClassImp" is directly included [misc-include-cleaner]
 ```
 
+#### `DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TimeEstBC.h`
+
+```text
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TimeEstBC.h:18:1: warning: included header GPUCommonRtypes.h is not used directly [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TimeEstBC.h:98:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
+```
+
 #### `DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h`
 
 ```text
 DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:186:18: warning: definition of implicit copy assignment operator for 'TrackITSExt' is deprecated because it has a user-declared copy constructor [clang-diagnostic-deprecated-copy]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:19:1: warning: included header vector is not used directly [misc-include-cleaner]
 DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:46:33: warning: no header providing "o2::track::TrackParametrization<>::TrackParametrization" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:102:28: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:162:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:173:59: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:179:82: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:179:91: warning: parameter 'rof' is unused [misc-unused-parameters]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:164:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:174:115: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:180:91: warning: parameter 'rof' is unused [misc-unused-parameters]
+```
+
+#### `DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h`
+
+```text
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h:15:1: warning: included header GPUCommonDef.h is not used directly [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h:17:1: warning: included header type_traits is not used directly [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h:19:1: warning: included header Vertex.h is not used directly [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h:21:10: error: 'DataFormatsITS/TimeEstBC.h' file not found [clang-diagnostic-error]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h:27:26: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+```
+
+#### `DataFormats/Detectors/ITSMFT/ITS/src/TimeEstBC.cxx`
+
+```text
+DataFormats/Detectors/ITSMFT/ITS/src/TimeEstBC.cxx:13:1: warning: no header providing "ClassImp" is directly included [misc-include-cleaner]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/ITS/src/TrackITS.cxx`
@@ -4882,10 +4929,10 @@ DataFormats/Detectors/ITSMFT/MFT/src/TrackMFT.cxx:38:93: warning: no header prov
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:32:36: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:33:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:38:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:49:15: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:50:15: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:59:15: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:71:20: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:39:3: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:51:15: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:52:15: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CTF.h:73:20: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/Cluster.h`
@@ -4925,6 +4972,13 @@ DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CompCluster.h:35:2
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CompCluster.h:47:3: warning: constructor does not initialize these fields: mData [cppcoreguidelines-pro-type-member-init]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CompCluster.h:47:15: warning: no header providing "UShort_t" is directly included [misc-include-cleaner]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CompCluster.h:91:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+```
+
+#### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/DPLAlpideParam.h`
+
+```text
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/DPLAlpideParam.h:69:51: warning: 'true' and 'false' expressions are equivalent [misc-redundant-expression]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/DPLAlpideParam.h:92:85: warning: no header providing "std::true_type" is directly included [misc-include-cleaner]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/Digit.h`
@@ -5047,6 +5101,19 @@ DataFormats/Detectors/ITSMFT/common/src/ClusterTopology.cxx:124:16: warning: no 
 
 ```text
 DataFormats/Detectors/ITSMFT/common/src/CompCluster.cxx:34:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+```
+
+#### `DataFormats/Detectors/ITSMFT/common/src/DPLAlpideParam.cxx`
+
+```text
+DataFormats/Detectors/ITSMFT/common/src/DPLAlpideParam.cxx:18:74: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+```
+
+#### `DataFormats/Detectors/ITSMFT/common/src/DPLAlpideParamInitializer.cxx`
+
+```text
+DataFormats/Detectors/ITSMFT/common/src/DPLAlpideParamInitializer.cxx:20:54: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+DataFormats/Detectors/ITSMFT/common/src/DPLAlpideParamInitializer.cxx:28:91: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/src/Digit.cxx`
@@ -5784,6 +5851,13 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/AltroSyncSignal.h:28:3: warning
 
 ```text
 DataFormats/Detectors/TPC/include/DataFormatsTPC/BetheBlochAleph.h:21:1: warning: no header providing "GPUdi" is directly included [misc-include-cleaner]
+```
+
+#### `DataFormats/Detectors/TPC/include/DataFormatsTPC/CMV.h`
+
+```text
+DataFormats/Detectors/TPC/include/DataFormatsTPC/CMV.h:92:32: warning: casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include <cmath>) instead [bugprone-incorrect-roundings]
+DataFormats/Detectors/TPC/include/DataFormatsTPC/CMV.h:92:54: warning: casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include <cmath>) instead [bugprone-incorrect-roundings]
 ```
 
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/CTF.h`
@@ -8307,11 +8381,11 @@ DataFormats/Reconstruction/include/ReconstructionDataFormats/V0.h:70:3: warning:
 ```text
 DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:17:1: warning: included header Cartesian.h is not used directly [misc-include-cleaner]
 DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:127:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
-DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:160:25: warning: no header providing "uint" is directly included [misc-include-cleaner]
-DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:181:6: warning: no header providing "std::ostream" is directly included [misc-include-cleaner]
-DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:187:23: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
-DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:192:51: warning: no header providing "std::convertible_to" is directly included [misc-include-cleaner]
-DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:223:8: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
+DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:163:25: warning: no header providing "uint" is directly included [misc-include-cleaner]
+DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:184:6: warning: no header providing "std::ostream" is directly included [misc-include-cleaner]
+DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:193:11: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
+DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:201:11: warning: no header providing "std::convertible_to" is directly included [misc-include-cleaner]
+DataFormats/Reconstruction/include/ReconstructionDataFormats/Vertex.h:242:8: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
 ```
 
 #### `DataFormats/Reconstruction/include/ReconstructionDataFormats/VtxTrackIndex.h`
@@ -8348,8 +8422,8 @@ DataFormats/Reconstruction/src/BaseCluster.cxx:15:1: warning: no header providin
 ```text
 DataFormats/Reconstruction/src/Decay3Body.cxx:16:35: warning: no header providing "std::array" is directly included [misc-include-cleaner]
 DataFormats/Reconstruction/src/Decay3Body.cxx:16:192: warning: no header providing "o2::track::PID" is directly included [misc-include-cleaner]
-DataFormats/Reconstruction/src/Decay3Body.cxx:32:61: warning: parameter 'mass2' is unused [misc-unused-parameters]
-DataFormats/Reconstruction/src/Decay3Body.cxx:35:22: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
+DataFormats/Reconstruction/src/Decay3Body.cxx:31:61: warning: parameter 'mass2' is unused [misc-unused-parameters]
+DataFormats/Reconstruction/src/Decay3Body.cxx:34:22: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
 ```
 
 #### `DataFormats/Reconstruction/src/GlobalTrackID.cxx`
@@ -9741,8 +9815,8 @@ Detectors/AOD/src/aod-mc-producer-workflow.cxx:42:15: warning: no header providi
 Detectors/AOD/src/aod-producer-workflow.cxx:13:1: warning: included header CompletionPolicy.h is not used directly [misc-include-cleaner]
 Detectors/AOD/src/aod-producer-workflow.cxx:19:1: warning: included header CallbacksPolicy.h is not used directly [misc-include-cleaner]
 Detectors/AOD/src/aod-producer-workflow.cxx:20:1: warning: included header DPLWorkflowUtils.h is not used directly [misc-include-cleaner]
-Detectors/AOD/src/aod-producer-workflow.cxx:35:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/AOD/src/aod-producer-workflow.cxx:54:82: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/AOD/src/aod-producer-workflow.cxx:36:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/AOD/src/aod-producer-workflow.cxx:56:82: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Align/Workflow/include/AlignmentWorkflow/BarrelAlignmentSpec.h`
@@ -9803,14 +9877,14 @@ Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:24:1: warning: includ
 Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:25:1: warning: included header TOFMatchedReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:26:1: warning: included header ClusterReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:29:1: warning: included header TrackTPCITSReaderSpec.h is not used directly [misc-include-cleaner]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:31:1: warning: included header RangeTokenizer.h is not used directly [misc-include-cleaner]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:42:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:52:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:64:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:91:8: warning: Value stored to 'disableRootOut' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:91:8: warning: unused variable 'disableRootOut' [clang-diagnostic-unused-variable]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:170:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:170:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:32:1: warning: included header RangeTokenizer.h is not used directly [misc-include-cleaner]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:43:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:53:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:66:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:93:8: warning: Value stored to 'disableRootOut' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:93:8: warning: unused variable 'disableRootOut' [clang-diagnostic-unused-variable]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:172:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:172:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Align/include/Align/AlgPntDbg.h`
@@ -12957,7 +13031,8 @@ Detectors/CTF/test/test_ctf_io_itsmft.cxx:37:88: warning: no header providing "o
 Detectors/CTF/test/test_ctf_io_itsmft.cxx:39:58: warning: no header providing "boost::unit_test::data::make" is directly included [misc-include-cleaner]
 Detectors/CTF/test/test_ctf_io_itsmft.cxx:64:12: warning: no header providing "std::sort" is directly included [misc-include-cleaner]
 Detectors/CTF/test/test_ctf_io_itsmft.cxx:82:24: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
-Detectors/CTF/test/test_ctf_io_itsmft.cxx:84:29: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
+Detectors/CTF/test/test_ctf_io_itsmft.cxx:84:29: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/CTF/test/test_ctf_io_itsmft.cxx:84:56: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
 Detectors/CTF/test/test_ctf_io_itsmft.cxx:109:10: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 Detectors/CTF/test/test_ctf_io_itsmft.cxx:109:33: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Detectors/CTF/test/test_ctf_io_itsmft.cxx:110:5: warning: no header providing "BOOST_CHECK" is directly included [misc-include-cleaner]
@@ -13218,154 +13293,149 @@ Detectors/CTF/utils/extractCTF.C:104:41: warning: no header providing "std::make
 
 ```text
 Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:18:1: warning: included header Task.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:36:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:44:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:51:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:37:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:45:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/include/CTFWorkflow/CTFReaderSpec.h:52:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/CTF/workflow/include/CTFWorkflow/CTFWriterSpec.h`
 
 ```text
-Detectors/CTF/workflow/include/CTFWorkflow/CTFWriterSpec.h:18:1: warning: included header Task.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/include/CTFWorkflow/CTFWriterSpec.h:27:93: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/include/CTFWorkflow/CTFWriterSpec.h:28:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/CTF/workflow/src/CTFReaderSpec.cxx`
 
 ```text
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:67:43: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:80:30: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:82:45: warning: no header providing "o2::framework::Task" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:87:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:88:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:91:60: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:103:8: warning: no header providing "std::map" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:103:34: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:104:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:122:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:162:29: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:166:40: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:173:23: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:203:23: warning: comparison of integers of different signs: 'int' and 'const uint32_t' (aka 'const unsigned int') [clang-diagnostic-sign-compare]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:207:32: warning: no header providing "o2::dataformats::IRFrame" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:228:46: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:235:8: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:241:15: warning: no header providing "std::getline" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:256:12: warning: variable 'rmin' is not initialized [cppcoreguidelines-init-variables]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:256:18: warning: variable 'rmax' is not initialized [cppcoreguidelines-init-variables]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:258:20: warning: no header providing "std::stoi" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:259:21: warning: no header providing "std::stol" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:300:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:300:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:302:20: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:330:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:378:34: warning: no header providing "std::chrono::time_point_cast" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:378:63: warning: no header providing "std::chrono::microseconds" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:378:90: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:412:12: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:413:32: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:414:41: warning: no header providing "std::endl" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:451:53: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:455:8: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:504:18: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:509:24: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:557:13: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:557:36: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:557:61: warning: no header providing "o2::header::get" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:561:14: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:561:40: warning: no header providing "o2::framework::DataProcessingHeader" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:561:75: warning: no header providing "o2::header::get" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:575:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:620:31: warning: no header providing "std::ceil" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:629:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:632:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:633:15: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:635:24: warning: no header providing "o2::framework::OutputLabel" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:635:77: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:646:61: warning: no header providing "o2::header::gDataOriginFLP" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:646:89: warning: no header providing "o2::header::gDataDescriptionDISTSTF" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:648:58: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:665:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFReaderSpec.cxx:665:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:68:43: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:81:30: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:83:45: warning: no header providing "o2::framework::Task" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:88:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:89:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:92:60: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:104:8: warning: no header providing "std::map" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:104:34: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:105:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:123:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:163:29: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:167:40: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:174:23: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:209:49: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:212:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:212:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:228:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:246:23: warning: comparison of integers of different signs: 'int' and 'const uint32_t' (aka 'const unsigned int') [clang-diagnostic-sign-compare]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:250:32: warning: no header providing "o2::dataformats::IRFrame" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:271:46: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:278:8: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:284:15: warning: no header providing "std::getline" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:299:12: warning: variable 'rmin' is not initialized [cppcoreguidelines-init-variables]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:299:18: warning: variable 'rmax' is not initialized [cppcoreguidelines-init-variables]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:301:20: warning: no header providing "std::stoi" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:302:21: warning: no header providing "std::stol" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:343:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:345:20: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:373:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:421:34: warning: no header providing "std::chrono::time_point_cast" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:421:63: warning: no header providing "std::chrono::microseconds" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:421:90: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:455:12: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:456:32: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:457:41: warning: no header providing "std::endl" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:494:53: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:498:8: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:547:18: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:552:24: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:600:13: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:600:36: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:600:61: warning: no header providing "o2::header::get" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:604:14: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:604:40: warning: no header providing "o2::framework::DataProcessingHeader" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:604:75: warning: no header providing "o2::header::get" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:647:31: warning: no header providing "std::ceil" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:656:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:659:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:660:15: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:662:24: warning: no header providing "o2::framework::OutputLabel" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:662:77: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:685:61: warning: no header providing "o2::header::gDataOriginFLP" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:685:89: warning: no header providing "o2::header::gDataDescriptionDISTSTF" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:687:58: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:704:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFReaderSpec.cxx:704:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/CTF/workflow/src/CTFWriterSpec.cxx`
 
 ```text
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:15:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:19:1: warning: included header CommonServices.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:22:1: warning: included header Device.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:24:1: warning: included header GRPECSObject.h is not used directly [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:21:1: warning: included header Device.h is not used directly [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:23:1: warning: included header GRPECSObject.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:48:1: warning: included header histogram.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:75:45: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:87:35: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:94:30: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:95:26: warning: no header providing "o2::rans::DenseHistogram" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:95:41: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:97:45: warning: no header providing "o2::framework::Task" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:102:20: warning: class with destructor marked 'final' cannot be inherited from [clang-diagnostic-final-dtor-non-final-class]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:103:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:104:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:105:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:105:55: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:109:82: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:136:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:171:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:182:35: warning: no header providing "o2::ctf::Metadata" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:183:19: warning: no header providing "std::bitset" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:184:19: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:194:16: warning: field 'mOutputType' will be initialized after field 'mReportInterval' [clang-diagnostic-reorder-ctor]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:196:8: warning: no header providing "std::for_each" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:245:31: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:268:19: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:272:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:279:17: warning: no header providing "_POSIX_HOST_NAME_MAX" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:293:29: warning: no header providing "o2::parameters::GRPECS::getRawDataPersistencyMode" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:170:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:181:35: warning: no header providing "o2::ctf::Metadata" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:182:19: warning: no header providing "std::bitset" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:183:19: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:195:8: warning: no header providing "std::for_each" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:244:31: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:267:19: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:271:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:278:17: warning: no header providing "_POSIX_HOST_NAME_MAX" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:292:29: warning: no header providing "o2::parameters::GRPECS::getRawDataPersistencyMode" is directly included [misc-include-cleaner]
 Detectors/CTF/workflow/src/CTFWriterSpec.cxx:305:25: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:308:41: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:312:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:329:42: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:349:46: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:349:99: warning: no header providing "o2::rans::countNUsedAlphabetSymbols" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:350:46: warning: no header providing "o2::rans::trim" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:350:61: warning: no header providing "o2::rans::makeHistogramView" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:356:50: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:371:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:371:60: warning: no header providing "fmt::group_digits" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:386:8: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:386:39: warning: no header providing "std::remove_reference" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:392:17: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:399:65: warning: result of a `data()` call may not be null terminated, provide size information to the callee to prevent potential issues [bugprone-suspicious-stringview-data-usage]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:431:21: warning: unused local variable 'NAStr' of type 'const std::string' (aka 'const basic_string<char>') [bugprone-unused-local-non-trivial-variable]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:452:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:455:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:471:21: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:478:112: warning: missing field 'detectors' initializer [clang-diagnostic-missing-field-initializers]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:498:11: warning: folding type 'unsigned long' into type 'int' might result in loss of precision [bugprone-fold-init-type]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:516:25: warning: no header providing "SEEK_SET" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:523:68: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:525:125: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:592:22: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:600:40: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:604:24: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:634:16: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:663:17: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:667:23: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:669:58: warning: missing field 'detectors' initializer [clang-diagnostic-missing-field-initializers]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:689:48: warning: no header providing "TObject" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:714:26: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:721:35: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:737:10: warning: no header providing "std::error_code" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:746:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:768:11: warning: uninitialized record type: 'statbuf' [cppcoreguidelines-pro-type-member-init]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:775:39: warning: no header providing "std::chrono::duration_cast" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:775:66: warning: no header providing "std::chrono::seconds" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:775:88: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:791:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:797:87: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:804:14: warning: no header providing "o2::framework::OutputLabel" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:806:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:806:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/CTFWriterSpec.cxx:808:32: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:317:43: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:321:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:338:44: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:358:48: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:358:101: warning: no header providing "o2::rans::countNUsedAlphabetSymbols" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:359:48: warning: no header providing "o2::rans::trim" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:359:63: warning: no header providing "o2::rans::makeHistogramView" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:365:52: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:381:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:381:60: warning: no header providing "fmt::group_digits" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:396:8: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:396:39: warning: no header providing "std::remove_reference" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:402:17: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:409:65: warning: result of a `data()` call may not be null terminated, provide size information to the callee to prevent potential issues [bugprone-suspicious-stringview-data-usage]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:450:21: warning: unused local variable 'NAStr' of type 'const std::string' (aka 'const basic_string<char>') [bugprone-unused-local-non-trivial-variable]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:471:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:474:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:490:21: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:497:112: warning: missing field 'detectors' initializer [clang-diagnostic-missing-field-initializers]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:517:11: warning: folding type 'unsigned long' into type 'int' might result in loss of precision [bugprone-fold-init-type]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:535:25: warning: no header providing "SEEK_SET" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:542:68: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:544:125: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:611:22: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:619:40: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:623:24: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:653:16: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:682:17: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:686:23: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:688:58: warning: missing field 'detectors' initializer [clang-diagnostic-missing-field-initializers]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:708:48: warning: no header providing "TObject" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:733:26: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:740:35: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:756:10: warning: no header providing "std::error_code" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:787:11: warning: uninitialized record type: 'statbuf' [cppcoreguidelines-pro-type-member-init]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:794:39: warning: no header providing "std::chrono::duration_cast" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:794:66: warning: no header providing "std::chrono::seconds" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:794:88: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:810:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:824:119: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:832:14: warning: no header providing "o2::framework::OutputLabel" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:834:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/CTFWriterSpec.cxx:837:26: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/CTF/workflow/src/ctf-reader-workflow.cxx`
@@ -13377,18 +13447,18 @@ Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:18:1: warning: included heade
 Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:19:1: warning: included header NameConf.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:23:1: warning: included header RangeTokenizer.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:24:1: warning: included header DPLWorkflowUtils.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:28:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:29:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:30:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:36:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:31:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:37:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:54:50: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:109:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:118:23: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:142:47: warning: no header providing "fmt::runtime" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:155:29: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:175:41: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:177:5: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:38:1: warning: included header EntropyDecoderSpec.h is not used directly [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:55:50: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:112:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:121:23: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:146:47: warning: no header providing "fmt::runtime" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:161:29: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:181:41: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-reader-workflow.cxx:183:5: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/CTF/workflow/src/ctf-writer-workflow.cxx`
@@ -13398,12 +13468,12 @@ Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:14:1: warning: included heade
 Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:15:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:18:1: warning: included header InputSpec.h is not used directly [misc-include-cleaner]
 Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:19:1: warning: included header NameConf.h is not used directly [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:32:48: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:38:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:41:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:65:18: warning: no header providing "std::invalid_argument" is directly included [misc-include-cleaner]
-Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:72:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:72:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:33:48: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:40:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:43:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:67:18: warning: no header providing "std::invalid_argument" is directly included [misc-include-cleaner]
+Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:78:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/CTF/workflow/src/ctf-writer-workflow.cxx:78:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/CTP/macro/CheckAOD2CTPDigits.C`
@@ -19137,13 +19207,13 @@ Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:166:3: war
 Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:166:28: warning: unused variable 'clCount' [clang-diagnostic-unused-variable]
 Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:166:41: warning: unused variable 'chipCount' [clang-diagnostic-unused-variable]
 Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:167:7: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:178:5: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:179:5: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:180:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:181:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:235:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:267:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:291:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:180:5: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:181:5: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:182:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:183:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:237:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:269:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/CTFCoder.h:293:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/FIT/FDD/reconstruction/include/FDDReconstruction/Reconstructor.h`
@@ -19484,26 +19554,26 @@ Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:16:1: warning: included he
 Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:17:1: warning: included header ConfigParamRegistry.h is not used directly [misc-include-cleaner]
 Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:27:66: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:27:107: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:35:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:37:30: warning: no header providing "o2::fdd::CTF" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:42:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:47:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:51:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:54:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:54:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:56:57: warning: no header providing "o2::fdd::Digit" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:57:59: warning: no header providing "o2::fdd::ChannelData" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:66:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:69:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:69:58: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:71:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:75:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:77:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:78:50: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:82:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:94:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:94:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:95:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:36:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:38:30: warning: no header providing "o2::fdd::CTF" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:43:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:48:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:52:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:55:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:55:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:57:57: warning: no header providing "o2::fdd::Digit" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:58:59: warning: no header providing "o2::fdd::ChannelData" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:67:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:70:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:70:58: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:72:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:76:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:78:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:79:50: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:83:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:95:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:95:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/FIT/FDD/workflow/src/EntropyDecoderSpec.cxx:96:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/FIT/FDD/workflow/src/EntropyEncoderSpec.cxx`
@@ -20058,13 +20128,13 @@ Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:166:3: war
 Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:166:28: warning: unused variable 'clCount' [clang-diagnostic-unused-variable]
 Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:166:41: warning: unused variable 'chipCount' [clang-diagnostic-unused-variable]
 Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:167:7: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:180:5: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:181:5: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:182:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:183:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:238:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:273:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:298:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:182:5: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:183:5: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:184:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:185:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:240:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:275:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CTFCoder.h:300:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/FIT/FT0/reconstruction/include/FT0Reconstruction/CollisionTimeRecoTask.h`
@@ -20562,26 +20632,26 @@ Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:16:1: warning: included he
 Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:17:1: warning: included header ConfigParamRegistry.h is not used directly [misc-include-cleaner]
 Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:27:66: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:27:107: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:35:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:37:30: warning: no header providing "o2::ft0::CTF" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:42:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:47:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:51:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:54:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:54:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:56:57: warning: no header providing "o2::ft0::Digit" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:57:59: warning: no header providing "o2::ft0::ChannelData" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:66:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:69:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:69:58: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:71:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:75:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:77:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:78:50: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:82:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:94:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:94:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:95:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:36:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:38:30: warning: no header providing "o2::ft0::CTF" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:43:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:48:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:52:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:55:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:55:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:57:57: warning: no header providing "o2::ft0::Digit" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:58:59: warning: no header providing "o2::ft0::ChannelData" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:67:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:70:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:70:58: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:72:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:76:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:78:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:79:50: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:83:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:95:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:95:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/FIT/FT0/workflow/src/EntropyDecoderSpec.cxx:96:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/EntropyEncoderSpec.cxx`
@@ -21167,13 +21237,13 @@ Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:169:3: war
 Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:169:28: warning: unused variable 'clCount' [clang-diagnostic-unused-variable]
 Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:169:41: warning: unused variable 'chipCount' [clang-diagnostic-unused-variable]
 Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:170:7: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:183:5: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:184:5: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:185:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:186:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:226:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:259:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:283:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:185:5: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:186:5: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:187:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:188:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:228:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:261:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/reconstruction/include/FV0Reconstruction/CTFCoder.h:285:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx`
@@ -21489,26 +21559,26 @@ Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:16:1: warning: included he
 Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:17:1: warning: included header ConfigParamRegistry.h is not used directly [misc-include-cleaner]
 Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:27:66: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:27:107: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:35:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:37:30: warning: no header providing "o2::fv0::CTF" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:42:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:47:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:51:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:54:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:54:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:56:57: warning: no header providing "o2::fv0::Digit" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:57:59: warning: no header providing "o2::fv0::ChannelData" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:66:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:69:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:69:58: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:71:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:75:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:77:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:78:50: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:82:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:94:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:94:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:95:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:36:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:38:30: warning: no header providing "o2::fv0::CTF" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:43:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:48:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:52:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:55:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:55:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:57:57: warning: no header providing "o2::fv0::Digit" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:58:59: warning: no header providing "o2::fv0::ChannelData" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:67:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:70:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:70:58: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:72:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:76:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:78:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:79:50: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:83:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:95:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:95:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/FIT/FV0/workflow/src/EntropyDecoderSpec.cxx:96:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/EntropyEncoderSpec.cxx`
@@ -23258,11 +23328,11 @@ Detectors/Filtering/src/filtered-tf-writer-workflow.cxx:39:15: warning: no heade
 
 ```text
 Detectors/Filtering/src/filtering-workflow.cxx:13:1: warning: included header CompletionPolicy.h is not used directly [misc-include-cleaner]
-Detectors/Filtering/src/filtering-workflow.cxx:25:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/Filtering/src/filtering-workflow.cxx:34:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/Filtering/src/filtering-workflow.cxx:40:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/Filtering/src/filtering-workflow.cxx:65:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/Filtering/src/filtering-workflow.cxx:65:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/Filtering/src/filtering-workflow.cxx:26:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/Filtering/src/filtering-workflow.cxx:35:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/Filtering/src/filtering-workflow.cxx:42:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/Filtering/src/filtering-workflow.cxx:67:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/Filtering/src/filtering-workflow.cxx:67:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ForwardAlign/include/ForwardAlign/MatrixSparse.h`
@@ -24363,7 +24433,7 @@ Detectors/GlobalTracking/src/MatchCosmics.cxx:429:109: warning: no header provid
 Detectors/GlobalTracking/src/MatchCosmics.cxx:435:38: warning: no header providing "o2::track::CovarMap" is directly included [misc-include-cleaner]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:497:66: warning: no header providing "std::decay_t" is directly included [misc-include-cleaner]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:515:37: warning: slicing object from type 'GPUTRDTrack_t<o2::gpu::trackInterface<o2::track::TrackParCov>>' to 'TrackParametrizationWithError<>' discards 180 bytes of state [cppcoreguidelines-slicing]
-Detectors/GlobalTracking/src/MatchCosmics.cxx:515:37: warning: slicing object from type 'TrackITS' to 'TrackParametrizationWithError<>' discards 108 bytes of state [cppcoreguidelines-slicing]
+Detectors/GlobalTracking/src/MatchCosmics.cxx:515:37: warning: slicing object from type 'TrackITS' to 'TrackParametrizationWithError<>' discards 116 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:515:37: warning: slicing object from type 'TrackTPC' to 'TrackParametrizationWithError<>' discards 216 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:515:37: warning: slicing object from type 'TrackTPCITS' to 'TrackParametrizationWithError<>' discards 164 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:515:37: warning: slicing object from type 'TrackTPCTOF' to 'TrackParametrizationWithError<>' discards 108 bytes of state [cppcoreguidelines-slicing]
@@ -24917,14 +24987,13 @@ Detectors/GlobalTrackingWorkflow/helpers/src/GlobalTrackClusterReader.cxx:80:15:
 #### `Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:27:1: warning: included header MatchedMFTMCHReaderSpec.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:54:30: warning: no header providing "o2::dataformats::GlobalTrackID" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:56:38: warning: no header providing "o2::framework::ConfigContext" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:56:68: warning: no header providing "o2::framework::WorkflowSpec" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:73:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:101:10: warning: no header providing "getenv" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:101:54: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:101:54: warning: no header providing "atoi" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:28:1: warning: included header MatchedMFTMCHReaderSpec.h is not used directly [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:55:30: warning: no header providing "o2::dataformats::GlobalTrackID" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:57:68: warning: no header providing "o2::framework::WorkflowSpec" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:74:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:104:10: warning: no header providing "getenv" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:104:54: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Detectors/GlobalTrackingWorkflow/helpers/src/InputHelper.cxx:104:54: warning: no header providing "atoi" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/helpers/src/NoInpDummyOutSpec.cxx`
@@ -25587,7 +25656,7 @@ Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:103:21: warning: n
 Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:109:33: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:117:68: warning: no header providing "o2::math_utils::numberOfBitsSet" is directly included [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:127:50: warning: slicing object from type 'GPUTRDTrack_t<o2::gpu::trackInterface<o2::track::TrackParCov>>' to 'TrackParametrizationWithError<>' discards 180 bytes of state [cppcoreguidelines-slicing]
-Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:127:50: warning: slicing object from type 'TrackITS' to 'TrackParametrizationWithError<>' discards 108 bytes of state [cppcoreguidelines-slicing]
+Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:127:50: warning: slicing object from type 'TrackITS' to 'TrackParametrizationWithError<>' discards 116 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:127:50: warning: slicing object from type 'TrackTPC' to 'TrackParametrizationWithError<>' discards 216 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:127:50: warning: slicing object from type 'TrackTPCITS' to 'TrackParametrizationWithError<>' discards 164 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx:127:50: warning: slicing object from type 'TrackTPCTOF' to 'TrackParametrizationWithError<>' discards 108 bytes of state [cppcoreguidelines-slicing]
@@ -25938,12 +26007,12 @@ Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:23:1: warning: i
 Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:24:1: warning: included header ClusterReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:27:1: warning: included header TrackTPCITSReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:30:1: warning: included header RangeTokenizer.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:40:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:50:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:57:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:103:15: warning: unused variable 'srcCl' [clang-diagnostic-unused-variable]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:119:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:119:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:41:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:51:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:59:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:105:15: warning: unused variable 'srcCl' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:121:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:121:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/globalfwd-assessment-workflow.cxx`
@@ -25959,12 +26028,12 @@ Detectors/GlobalTrackingWorkflow/src/globalfwd-assessment-workflow.cxx:38:82: wa
 
 ```text
 Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:13:1: warning: included header DetID.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:28:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:33:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:44:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:50:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:98:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:98:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:29:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:34:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:45:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:52:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:100:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/src/globalfwd-matcher-workflow.cxx:100:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/hmp-matcher-workflow.cxx`
@@ -26056,11 +26125,11 @@ Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:18:1: warn
 Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:19:1: warning: included header TrackReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:21:1: warning: included header TOFMatchedReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:22:1: warning: included header ClusterReaderSpec.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:38:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:54:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:67:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:138:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:138:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:39:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:55:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:69:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:140:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:140:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx`
@@ -26071,14 +26140,14 @@ Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:19:1: war
 Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:20:1: warning: included header SecondaryVertexWriterSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:21:1: warning: included header TrackTPCITSReaderSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:22:1: warning: included header PrimaryVertexReaderSpec.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:44:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:50:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:56:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:62:8: warning: Value stored to 'useRootInput' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:62:8: warning: unused variable 'useRootInput' [clang-diagnostic-unused-variable]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:66:82: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:85:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:85:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:45:43: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:52:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:58:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:64:8: warning: Value stored to 'useRootInput' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:64:8: warning: unused variable 'useRootInput' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:68:82: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:87:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:87:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/tfidinfo-writer-workflow.cxx`
@@ -26171,11 +26240,13 @@ Detectors/GlobalTrackingWorkflow/src/tof-matcher-workflow.cxx:216:15: warning: n
 ```text
 Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:12:1: warning: included header ClusterSharingMapSpec.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:19:1: warning: included header DetID.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:32:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:41:32: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:51:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:108:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:108:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:33:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:42:32: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:53:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:81:8: warning: Value stored to 'doStag' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:81:8: warning: unused variable 'doStag' [clang-diagnostic-unused-variable]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:111:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:111:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/CheckResid.h`
@@ -26391,7 +26462,7 @@ Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:169:30: warning: The v
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:203:19: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:19: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:92: warning: slicing object from type 'GPUTRDTrack_t<o2::gpu::trackInterface<o2::track::TrackParCov>>' to 'TrackParametrization<>' discards 240 bytes of state [cppcoreguidelines-slicing]
-Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:92: warning: slicing object from type 'TrackITS' to 'TrackParametrization<>' discards 168 bytes of state [cppcoreguidelines-slicing]
+Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:92: warning: slicing object from type 'TrackITS' to 'TrackParametrization<>' discards 176 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:92: warning: slicing object from type 'TrackTPC' to 'TrackParametrization<>' discards 276 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:92: warning: slicing object from type 'TrackTPCITS' to 'TrackParametrization<>' discards 224 bytes of state [cppcoreguidelines-slicing]
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:205:92: warning: slicing object from type 'TrackTPCTOF' to 'TrackParametrization<>' discards 168 bytes of state [cppcoreguidelines-slicing]
@@ -26844,11 +26915,11 @@ Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:16:1: warnin
 Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:18:1: warning: included header CompletionPolicyHelpers.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:20:1: warning: included header DPLWorkflowUtils.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:24:1: warning: included header TPCScalerSpec.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:31:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:41:34: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:48:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:77:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:77:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:32:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:42:34: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:50:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:79:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:79:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx`
@@ -26857,11 +26928,11 @@ Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:77:15: warni
 Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:16:1: warning: included header CompletionPolicy.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:18:1: warning: included header CompletionPolicyHelpers.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:20:1: warning: included header DPLWorkflowUtils.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:29:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:39:23: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:43:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:71:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:71:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:30:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:40:23: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:45:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:73:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx:73:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/sv-study-workflow.cxx`
@@ -26922,12 +26993,12 @@ Detectors/GlobalTrackingWorkflow/study/src/track-dump-workflow.cxx:73:15: warnin
 Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:16:1: warning: included header CompletionPolicy.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:18:1: warning: included header CompletionPolicyHelpers.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:20:1: warning: included header DPLWorkflowUtils.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:31:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:41:23: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:49:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:62:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:91:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:91:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:32:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:42:23: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:51:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:64:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:93:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:93:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx`
@@ -26936,11 +27007,11 @@ Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:91:15: warn
 Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:16:1: warning: included header CompletionPolicy.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:18:1: warning: included header CompletionPolicyHelpers.h is not used directly [misc-include-cleaner]
 Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:20:1: warning: included header DPLWorkflowUtils.h is not used directly [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:31:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:41:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:48:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:83:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:83:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:32:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:42:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:50:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:85:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:85:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/tofworkflow/src/tof-calibinfo-reader.cxx`
@@ -27154,10 +27225,10 @@ Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCUnbinnedResidua
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:27:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:37:28: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:48:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:104:8: warning: Value stored to 'useMC' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:28:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:38:28: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:50:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-interpolation-workflow.cxx:106:8: warning: Value stored to 'useMC' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/tpc-map-creator.cxx`
@@ -29345,8 +29416,6 @@ Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:24:1: warning: included header TH2D
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:25:1: warning: included header TH3D.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:28:1: warning: included header THStack.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:36:1: warning: included header TrackReference.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:48:33: warning: no header providing "o2::dataformats::Vertex" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:48:57: warning: no header providing "o2::dataformats::TimeStamp" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:52:8: warning: constructor does not initialize these fields: event, pdg, pt, eta, phi, mother, first, dcaxy, dcaz [cppcoreguidelines-pro-type-member-init]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:76:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:96:8: warning: constructor does not initialize these fields: purity [cppcoreguidelines-pro-type-member-init]
@@ -29390,23 +29459,23 @@ Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:797:29: warning: do not use C-style
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:801:30: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:816:25: warning: no header providing "Form" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:865:26: warning: no header providing "TH3D" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:905:12: warning: variable 'leg' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:906:8: warning: variable 'h' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:912:7: warning: no header providing "strcmp" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:949:30: warning: no header providing "EColor" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:956:19: warning: no header providing "kCyan" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:958:19: warning: no header providing "kOrange" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:960:19: warning: no header providing "kGray" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:962:24: warning: no header providing "kMagenta" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:992:21: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1020:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1136:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:906:12: warning: variable 'leg' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:907:8: warning: variable 'h' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:913:7: warning: no header providing "strcmp" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:950:30: warning: no header providing "EColor" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:957:19: warning: no header providing "kCyan" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:959:19: warning: no header providing "kOrange" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:961:19: warning: no header providing "kGray" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:963:24: warning: no header providing "kMagenta" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:993:21: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1021:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1137:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1214:21: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1242:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1322:29: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1346:27: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1413:3: warning: no header providing "TString" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1138:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1215:21: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1243:19: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1323:29: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1347:27: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckDROF.C:1414:3: warning: no header providing "TString" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/macros/test/CheckDigits.C`
@@ -29499,6 +29568,28 @@ Detectors/ITSMFT/ITS/macros/test/CheckLUtime.C:104:49: warning: no header provid
 Detectors/ITSMFT/ITS/macros/test/CheckLUtime.C:109:8: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
 ```
 
+#### `Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C`
+
+```text
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:17:1: warning: included header cstdint is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:20:1: warning: included header unordered_map is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:21:1: warning: included header unordered_set is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:22:1: warning: included header utility is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:23:1: warning: included header vector is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:28:1: warning: included header TH1D.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:29:1: warning: included header TFile.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:40:10: error: 'Steer/MCKinematicsReader.h' file not found [clang-diagnostic-error]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:259:21: warning: no header providing "kFALSE" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:305:49: warning: no header providing "kGray" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:306:46: warning: no header providing "kAzure" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:308:44: warning: no header providing "kOrange" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:310:26: warning: no header providing "kGreen" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:311:26: warning: no header providing "kRed" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:578:3: warning: no header providing "gPad" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:648:31: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:650:43: warning: no header providing "kBlack" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/ITSMFT/ITS/macros/test/CheckSquasher.C`
 
 ```text
@@ -29533,6 +29624,37 @@ Detectors/ITSMFT/ITS/macros/test/CheckSquasher.C:281:23: warning: variable 'mod'
 Detectors/ITSMFT/ITS/macros/test/CheckSquasher.C:281:28: warning: variable 'chipInMod' is not initialized [cppcoreguidelines-init-variables]
 Detectors/ITSMFT/ITS/macros/test/CheckSquasher.C:282:3: warning: uninitialized record type: 'sensorIDs' [cppcoreguidelines-pro-type-member-init]
 Detectors/ITSMFT/ITS/macros/test/CheckSquasher.C:282:22: warning: unused variable 'sensorIDs' [clang-diagnostic-unused-variable]
+```
+
+#### `Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C`
+
+```text
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:14:1: warning: included header vector is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:24:1: warning: included header TH2F.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:26:1: warning: included header THStack.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:29:1: warning: included header TLatex.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:37:1: warning: included header CompCluster.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:38:1: warning: included header TrackITS.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:40:1: warning: included header TimeEstBC.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:47:10: error: 'DetectorsVertexing/SVertexHypothesis.h' file not found [clang-diagnostic-error]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:61:56: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:91:19: warning: no header providing "o2::base::MatLayerCylSet" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:97:23: warning: no header providing "TH1D" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:98:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:100:26: warning: no header providing "Form" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:131:24: warning: no header providing "o2::track::PID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:133:21: warning: no header providing "TH2F" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:134:20: warning: no header providing "TH1F" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:155:8: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:170:5: warning: no header providing "fflush" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:239:30: warning: no header providing "o2::dataformats::DCA" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:240:24: warning: no header providing "o2::track::TrackParCov" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:246:22: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:256:74: warning: no header providing "TMath::DegToRad" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:275:17: warning: variable 'ncand' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:359:5: warning: no header providing "gPad" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:368:28: warning: no header providing "kRed" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:370:28: warning: no header providing "kDashed" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/macros/test/CheckTracks.C`
@@ -30597,24 +30719,15 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:652:42: warni
 ```text
 Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:14:1: warning: included header CompletionPolicy.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:16:1: warning: included header CompletionPolicyHelpers.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:31:30: warning: no header providing "o2::dataformats::GlobalTrackID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:32:30: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:34:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:44:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:58:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:71:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:73:31: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:142:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:142:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/FastMultEst.h`
-
-```text
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/FastMultEst.h:41:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/FastMultEst.h:48:76: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/FastMultEst.h:48:83: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/FastMultEst.h:64:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:32:30: warning: no header providing "o2::dataformats::GlobalTrackID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:33:30: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:35:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:45:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:60:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:73:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:75:31: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:144:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:144:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h`
@@ -30625,46 +30738,6 @@ Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h:4
 Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h:51:45: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h:57:20: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h:117:37: warning: no header providing "fabs" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/TrivialVertexer.h`
-
-```text
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/TrivialVertexer.h:19:1: warning: included header Rtypes.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/TrivialVertexer.h:55:3: warning: no header providing "Bool_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/TrivialVertexer.h:55:30: warning: no header providing "Char_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/TrivialVertexer.h:57:27: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/TrivialVertexer.h:57:77: warning: no header providing "Double_t" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx`
-
-```text
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:42:46: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:42:69: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:44:59: warning: no header providing "o2::itsmft::ChipMappingITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:48:7: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:57:48: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:80:31: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:127:63: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:128:63: warning: no header providing "o2::itsmft::PhysTrigger" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:128:87: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:128:94: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:136:10: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:136:34: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:142:21: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:146:73: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:149:36: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:167:9: warning: no header providing "std::sort" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:169:9: warning: no header providing "std::sort" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:177:17: warning: Value stored to 'sr' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEst.cxx:177:17: warning: unused variable 'sr' [clang-diagnostic-unused-variable]
-```
-
-#### `Detectors/ITSMFT/ITS/reconstruction/src/FastMultEstConfig.cxx`
-
-```text
-Detectors/ITSMFT/ITS/reconstruction/src/FastMultEstConfig.cxx:15:1: warning: no header providing "O2ParamImpl" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/reconstruction/src/RecoGeomHelper.cxx`
@@ -30699,23 +30772,6 @@ Detectors/ITSMFT/ITS/reconstruction/src/RecoGeomHelper.cxx:159:30: warning: vari
 Detectors/ITSMFT/ITS/reconstruction/src/RecoGeomHelper.cxx:159:36: warning: variable 'pchipInMod' is not initialized [cppcoreguidelines-init-variables]
 Detectors/ITSMFT/ITS/reconstruction/src/RecoGeomHelper.cxx:169:23: warning: no header providing "std::atan2" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/reconstruction/src/RecoGeomHelper.cxx:190:37: warning: no header providing "o2::constants::math::TwoPI" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx`
-
-```text
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:31:22: error: no member named 'math_utils' in namespace 'o2' [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:45:1: warning: no header providing "Bool_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:45:45: warning: no header providing "Char_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:51:12: warning: no header providing "kFALSE" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:53:11: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:59:3: warning: no header providing "Int_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:65:10: warning: no header providing "kTRUE" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:68:23: error: out-of-line definition of 'process' does not match any declaration in 'o2::its::TrivialVertexer' [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:68:42: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:68:90: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:68:96: warning: no header providing "Double_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/reconstruction/src/TrivialVertexer.cxx:88:23: warning: comparison of integers of different signs: 'Int_t' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/include/ITSSimulation/DescriptorInnerBarrelITS2.h`
@@ -31709,56 +31765,25 @@ Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:463:33: warning: no header prov
 Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:465:26: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
 ```
 
-#### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/ClusterLinesGPU.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/ClusterLinesGPU.h:19:1: warning: included header cstdint is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/ClusterLinesGPU.h:30:11: warning: constructor does not initialize these fields: xCoord, yCoord, zCoord, errorX, errorY, errorZ, contributors, timeStamp [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/ClusterLinesGPU.h:34:11: warning: constructor does not initialize these fields: timeStamp [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/ClusterLinesGPU.h:34:54: warning: parameter 'eX' is unused [misc-unused-parameters]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:17:1: warning: included header TimeFrame.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:19:10: error: 'ITStrackingGPU/ClusterLinesGPU.h' file not found [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:22:1: warning: included header gsl is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:58:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:63:3: warning: constructor does not initialize these fields: mHostClusters, mHostIndexTables, mCellsDevice, mCellsDeviceArray, mNeighboursCellDeviceArray, mNeighboursCellLookupTablesDeviceArray, mCUBTmpBufferDevice, mFoundTrackletsDevice, mNFoundCellsDevice, mLinesDevice, mNFoundLinesDevice, mNExclusiveFoundLinesDevice, mUsedTrackletsDevice, mClusteredLinesDevice [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:76:3: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:79:3: warning: no header providing "o2::its::Tracklet" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:97:3: warning: no header providing "o2::its::Line" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameChunk.h:110:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-```
-
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h`
 
 ```text
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:19:1: warning: included header BoundedAllocator.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:22:10: error: 'ITStrackingGPU/Utils.h' file not found [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:28:7: warning: constructor does not initialize these fields: mMultMaskDevice, mPrimaryVerticesDevice, mROFramesPVDevice, mClustersDeviceArray, mUnsortedClustersDeviceArray, mClustersIndexTablesDeviceArray, mUsedClustersDeviceArray, mROFramesClustersDeviceArray, mCellSeedsDeviceArray, mCellSeedsChi2DeviceArray, mTrackITSExtDevice, mNeighbourPairsDevice, mTrackingFrameInfoDeviceArray, mUsedTrackletsDevice, mNLinesPerClusterDevice, mNLinesPerClusterSumDevice, mNTrackletsPerROFDeviceArray, mNTrackletsPerClusterDeviceArray, mNTrackletsPerClusterSumDeviceArray, mLinesDevice, mGpuStreams, mTrackITSExt [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:83:38: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:91:42: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:115:3: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:118:19: warning: no header providing "o2::base::Propagator" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:121:3: warning: no header providing "o2::its::Road" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:122:3: warning: no header providing "o2::its::TrackITSExt" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:126:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:129:3: warning: no header providing "o2::its::TrackingFrameInfo" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:131:9: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:135:3: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:137:3: warning: no header providing "o2::its::Tracklet" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:145:14: warning: no header providing "o2::track::TrackParCovF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:160:3: warning: no header providing "o2::its::Line" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:163:44: warning: no header providing "o2::base::PropagatorImpl" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:184:72: warning: no header providing "o2::gpu::GPUMemoryResource" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TracerGPU.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TracerGPU.h:12:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:28:7: warning: constructor does not initialize these fields: mPrimaryVerticesDevice, mROFramesPVDevice, mClustersDeviceArray, mUnsortedClustersDeviceArray, mClustersIndexTablesDeviceArray, mUsedClustersDeviceArray, mROFramesClustersDeviceArray, mCellSeedsDeviceArray, mCellSeedsChi2DeviceArray, mTrackITSExtDevice, mNeighbourPairsDevice, mTrackingFrameInfoDeviceArray, mGpuStreams, mTrackITSExt [cppcoreguidelines-pro-type-member-init]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:86:38: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:114:3: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:117:19: warning: no header providing "o2::base::Propagator" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:120:3: warning: no header providing "o2::its::TrackITSExt" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:124:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:127:3: warning: no header providing "o2::its::TrackingFrameInfo" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:129:9: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:133:3: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:135:3: warning: no header providing "o2::its::Tracklet" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:143:14: warning: no header providing "o2::track::TrackParCovF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:147:44: warning: no header providing "o2::base::PropagatorImpl" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:168:53: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:168:72: warning: no header providing "o2::gpu::GPUMemoryResource" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h`
@@ -31766,7 +31791,7 @@ Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TracerGPU.h:12:1: warning: incl
 ```text
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:17:10: error: 'ITStrackingGPU/TimeFrameGPU.h' file not found [clang-diagnostic-error]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:31:23: warning: no header providing "o2::its::TimeFrame" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:54:8: warning: no header providing "o2::its::gpu::TimeFrameGPU" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:51:8: warning: no header providing "o2::its::gpu::TimeFrameGPU" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h`
@@ -31774,10 +31799,11 @@ Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:54:8: warnin
 ```text
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:16:1: warning: included header gsl is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:18:1: warning: included header BoundedAllocator.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:20:10: error: 'ITStrackingGPU/Utils.h' file not found [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:22:1: warning: included header GPUCommonDef.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:38:40: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:59:39: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:20:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:21:10: error: 'ITStrackingGPU/Utils.h' file not found [clang-diagnostic-error]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:23:1: warning: included header GPUCommonDef.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:44:40: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:57:39: warning: no header providing "std::array" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h`
@@ -31789,32 +31815,11 @@ Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:21:1: warning: included
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:23:10: error: 'ITStracking/MathUtils.h' file not found [clang-diagnostic-error]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:27:1: warning: included header GPUCommonHelpers.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:28:1: warning: included header GPUCommonLogger.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:54:22: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:118:27: warning: 'DefaultStream' declared with a const-qualified type alias; results in the type being 'void *const' instead of 'const void *' [misc-misplaced-const]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:123:23: warning: parameter 'flags' is unused [misc-unused-parameters]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:175:7: warning: constructor does not initialize these fields: mStreams [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:178:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:20:1: warning: included header vector is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:24:1: warning: included header Cluster.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:25:1: warning: included header Constants.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:26:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:27:1: warning: included header Tracklet.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:29:10: error: 'ITStrackingGPU/TimeFrameGPU.h' file not found [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:39:23: warning: no header providing "o2::its::TimeFrame" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexerTraitsGPU.h:49:8: warning: no header providing "o2::its::gpu::TimeFrameGPU" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexingKernels.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexingKernels.h:17:1: warning: included header span is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexingKernels.h:22:10: error: 'ITStrackingGPU/Utils.h' file not found [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/VertexingKernels.h:29:66: warning: no header providing "GPUrestrict" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:58:22: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:122:27: warning: 'DefaultStream' declared with a const-qualified type alias; results in the type being 'void *const' instead of 'const void *' [misc-misplaced-const]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:127:23: warning: parameter 'flags' is unused [misc-unused-parameters]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:179:7: warning: constructor does not initialize these fields: mStreams [cppcoreguidelines-pro-type-member-init]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:182:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx`
@@ -31827,16 +31832,7 @@ Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:17:1: warning: inclu
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:19:10: error: 'ITStrackingGPU/TrackerTraitsGPU.h' file not found [clang-diagnostic-error]
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:21:1: warning: included header TrackingConfigParam.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:22:1: warning: included header Constants.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:322:7: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:392:31: warning: no header providing "INT_MAX" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/GPU/cuda/VertexerTraitsGPU.cxx`
-
-```text
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/VertexerTraitsGPU.cxx:14:1: warning: included header span is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/VertexerTraitsGPU.cxx:16:1: warning: included header TrackingConfigParam.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/VertexerTraitsGPU.cxx:17:10: error: 'ITStrackingGPU/VertexingKernels.h' file not found [clang-diagnostic-error]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:314:7: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h`
@@ -31846,63 +31842,49 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:27:1: warni
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:38:25: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:44:9: warning: no header providing "snprintf" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:61:67: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:114:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:123:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:153:34: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:117:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:126:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:156:34: warning: no header providing "std::array" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h`
 
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:19:10: error: 'ITStracking/Constants.h' file not found [clang-diagnostic-error]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:28:7: warning: constructor does not initialize these fields: mTime [cppcoreguidelines-pro-type-member-init]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:32:11: warning: constructor does not initialize these fields: mTime [cppcoreguidelines-pro-type-member-init]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:68:9: warning: no header providing "printf" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:80:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h`
 
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:21:1: warning: included header GPUCommonRtypes.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:30:3: warning: no header providing "GPUhdDefault" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:31:3: warning: no header providing "GPUhd" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:35:36: warning: no header providing "float3" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:54:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:55:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:20:1: warning: included header GPUCommonRtypes.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:26:3: warning: no header providing "GPUhdDefault" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:27:3: warning: no header providing "GPUhd" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:39:3: warning: no header providing "GPUhdi" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:57:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:175:3: warning: no header providing "printf" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:179:7: warning: constructor does not initialize these fields: mAMatrix, mBMatrix [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:27:11: warning: definition of implicit copy assignment operator for 'Line' is deprecated because it has a user-provided copy constructor [clang-diagnostic-deprecated-copy-with-user-provided-copy]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:23:1: warning: included header GPUCommonRtypes.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:31:66: warning: no header providing "ROOT::Math::MatRepSym" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:47:3: warning: no header providing "o2::its::TimeEstBC" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:49:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:76:45: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:20:1: warning: included header array is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:37:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:71:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:90:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:153:13: warning: no header providing "int8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:161:22: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:80:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Configuration.h:134:22: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h:20:1: warning: included header utility is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h:22:10: error: 'ITStracking/Definitions.h' file not found [clang-diagnostic-error]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h:45:28: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Definitions.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Definitions.h:38:57: warning: no header providing "o2::dataformats::TimeStamp" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h`
@@ -31915,6 +31897,14 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h:28:21: war
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h:31:34: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h:45:31: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h:61:42: warning: parameter 'alignment' is unused [misc-unused-parameters]
+```
+
+#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/FastMultEst.h`
+
+```text
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/FastMultEst.h:20:1: warning: included header Vertex.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/FastMultEst.h:43:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/FastMultEst.h:54:83: warning: parameter 'overlapView' is unused [misc-unused-parameters]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/IOUtils.h`
@@ -31938,53 +31928,47 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:110:3: warni
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:65:30: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 ```
 
-#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Road.h`
+#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Road.h:41:12: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Smoother.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Smoother.h:27:7: warning: constructor does not initialize these fields: mLayerToSmooth, mBz, mInitStatus, mCorr, mBestChi2 [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Smoother.h:45:49: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Smoother.h:46:49: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Smoother.h:50:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:20:1: warning: included header ranges is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:50:5: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:782:10: warning: no header providing "std::memset" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:818:18: warning: no header providing "std::ranges::transform" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:823:10: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:445:29: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'unsigned int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:358:32: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'const BCType' (aka 'const unsigned int') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:793:36: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'const BCType' (aka 'const unsigned int') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:269:27: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'unsigned int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:611:32: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'const BCType' (aka 'const unsigned int') [clang-diagnostic-sign-compare]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:28:1: warning: included header Constants.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:39:1: warning: included header Vertex.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:97:25: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:112:37: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:132:13: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:192:27: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:209:23: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:243:13: warning: no header providing "std::pmr::memory_resource" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:688:29: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:29:1: warning: included header Constants.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:31:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:106:37: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:128:13: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:203:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:211:27: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:226:23: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:248:13: warning: no header providing "std::pmr::memory_resource" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:33:1: warning: included header MathConstants.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:34:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:35:1: warning: included header MathUtils.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:38:1: warning: included header Road.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:41:1: warning: included header TrackITS.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:42:1: warning: included header MCCompLabel.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:57:24: warning: no header providing "std::function" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:57:49: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:65:54: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:66:54: warning: no header providing "std::cerr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:68:33: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:122:28: warning: no header providing "o2::its::constants::DoTimeBenchmarks" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:127:40: warning: no header providing "std::milli" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:141:56: warning: no header providing "std::tolower" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:142:12: warning: no header providing "std::replace" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:50:24: warning: no header providing "std::function" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:50:49: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:58:54: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:59:54: warning: no header providing "std::cerr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:61:33: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:65:21: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:113:28: warning: no header providing "o2::its::constants::DoTimeBenchmarks" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:118:40: warning: no header providing "std::milli" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:132:56: warning: no header providing "std::tolower" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:133:12: warning: no header providing "std::replace" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h`
@@ -31992,26 +31976,26 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:142:12: warning: no 
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:19:1: warning: included header tbb.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:21:1: warning: included header Propagator.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:65:44: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:73:27: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:77:3: warning: no header providing "GPUhd" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:77:28: warning: no header providing "int4" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:79:32: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:84:48: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:95:10: warning: no header providing "o2::track::TrackParCov" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:95:93: warning: no header providing "o2::its::TrackingFrameInfo" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:97:106: warning: no header providing "o2::constants::math::VeryBig" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:97:237: warning: no header providing "o2::track::TrackPar" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:115:36: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:116:65: warning: no header providing "o2::constants::math::PI" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:118:92: warning: no header providing "o2::constants::math::TwoPI" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:58:44: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:65:27: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:69:3: warning: no header providing "GPUhd" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:69:28: warning: no header providing "int4" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:72:47: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:75:48: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:84:10: warning: no header providing "o2::track::TrackParCov" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:84:93: warning: no header providing "o2::its::TrackingFrameInfo" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:86:106: warning: no header providing "o2::constants::math::VeryBig" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:86:237: warning: no header providing "o2::track::TrackPar" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:103:36: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:104:65: warning: no header providing "o2::constants::math::PI" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:106:92: warning: no header providing "o2::constants::math::TwoPI" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingConfigParam.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingConfigParam.h:56:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingConfigParam.h:71:3: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingConfigParam.h:60:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingConfigParam.h:75:3: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h`
@@ -32023,26 +32007,28 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:28:1: warn
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:29:1: warning: included header GPUChainITS.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:35:7: warning: destructor of 'ITSTrackingInterface' is public and non-virtual [cppcoreguidelines-virtual-class-destructor]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:45:3: warning: constructor does not initialize these fields: mMeanVertex [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:56:7: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:65:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:69:40: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:73:38: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:73:64: warning: no header providing "o2::its::TrackingMode::Unset" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:81:29: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:58:7: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:67:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:71:40: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:75:38: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:75:64: warning: no header providing "o2::its::TrackingMode::Unset" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:83:29: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:94:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:97:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:85:29: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:95:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:95:30: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:99:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:102:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:45:3: warning: 1 uninitialized field at the end of the constructor call [clang-analyzer-optin.cplusplus.UninitializedObject]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:21:1: warning: included header GPUCommonRtypes.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:24:1: warning: included header GPUCommonLogger.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:28:1: warning: included header string is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:29:1: warning: included header format.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:52:5: warning: no header providing "printf" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:22:1: warning: included header GPUCommonRtypes.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:25:1: warning: included header GPUCommonLogger.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:29:1: warning: included header string is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:30:1: warning: included header format.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:50:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:61:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:87:60: warning: parameter 't' is unused [misc-unused-parameters]
 ```
@@ -32050,15 +32036,16 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracklet.h:87:60: warning: par
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h`
 
 ```text
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:29:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:43:24: warning: no header providing "std::function" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:43:49: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:53:33: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:60:70: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:91:57: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:101:8: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:132:40: warning: no header providing "std::milli" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:146:56: warning: no header providing "std::tolower" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:147:12: warning: no header providing "std::replace" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:57:70: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:90:57: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:100:8: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:131:40: warning: no header providing "std::milli" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:145:56: warning: no header providing "std::tolower" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:146:12: warning: no header providing "std::replace" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h`
@@ -32069,10 +32056,10 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:21:1: warning
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:26:1: warning: included header ClusterLines.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:28:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:31:1: warning: included header Tracklet.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:87:15: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:87:10: warning: no header providing "o2::its::VertexLabel" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:93:10: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:93:41: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:105:17: warning: no header providing "std::make_pair" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:108:17: warning: no header providing "std::make_pair" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx`
@@ -32089,29 +32076,56 @@ Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx:77:94: warning: no header providin
 #### `Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:21:17: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:28:36: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:82:1: warning: constructor does not initialize these fields: mAMatrix, mBMatrix [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:83:39: warning: parameter 'weight' is unused [misc-unused-parameters]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:184:24: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:188:1: warning: constructor does not initialize these fields: mAMatrix, mBMatrix [cppcoreguidelines-pro-type-member-init]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:277:76: warning: parameter 'weight' is unused [misc-unused-parameters]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:362:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:369:1: warning: no header providing "GPUhdi" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:19:18: warning: no header providing "o2::its::Tracklet" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:19:44: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:28:44: warning: no header providing "ROOT::Math::Dot" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:31:64: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:47:35: warning: no header providing "ROOT::Math::Cross" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:108:21: warning: no header providing "ROOT::Math::SVector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:112:34: warning: no header providing "ROOT::Math::Dot" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:151:33: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:159:8: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx`
 
 ```text
 Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:25:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:41:8: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:64:54: warning: no header providing "std::tolower" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:70:18: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:71:10: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:173:24: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:173:38: warning: no header providing "o2::base::Propagator" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:202:30: warning: no header providing "o2::base::PropagatorImpl" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:253:26: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:42:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:73:54: warning: no header providing "std::tolower" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:79:18: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:80:10: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:177:24: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:177:38: warning: no header providing "o2::base::Propagator" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:201:30: warning: no header providing "o2::base::PropagatorImpl" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:233:26: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+```
+
+#### `Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx`
+
+```text
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:29:28: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:31:24: warning: no header providing "o2::its::LayerTiming" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:34:9: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:44:51: warning: no header providing "o2::its::ROFOverlapTable" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:45:36: warning: no header providing "o2::its::ROFMaskTable" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:60:6: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:60:53: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:60:64: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:60:87: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:61:87: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:74:28: warning: no header providing "o2::itsmft::ChipMappingITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:112:7: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:162:40: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:164:63: warning: no header providing "o2::itsmft::PhysTrigger" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:165:29: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:219:55: warning: comparison of integers of different signs: 'int' and 'unsigned int' [clang-diagnostic-sign-compare]
+```
+
+#### `Detectors/ITSMFT/ITS/tracking/src/FastMultEstConfig.cxx`
+
+```text
+Detectors/ITSMFT/ITS/tracking/src/FastMultEstConfig.cxx:15:1: warning: no header providing "O2ParamImpl" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/IOUtils.cxx`
@@ -32124,133 +32138,124 @@ Detectors/ITSMFT/ITS/tracking/src/IOUtils.cxx:37:54: warning: no header providin
 Detectors/ITSMFT/ITS/tracking/src/IOUtils.cxx:38:52: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
 ```
 
-#### `Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx`
+#### `Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx:23:40: error: use of undeclared identifier 'index_table_utils' [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx:24:36: error: no member named 'index_table' in namespace 'o2::its::constants' [clang-diagnostic-error]
-Detectors/ITSMFT/ITS/tracking/src/IndexTableUtils.cxx:24:68: error: no member named 'index_table' in namespace 'o2::its::constants' [clang-diagnostic-error]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/src/Smoother.cxx`
-
-```text
-Detectors/ITSMFT/ITS/tracking/src/Smoother.cxx:21:16: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Smoother.cxx:119:66: warning: no header providing "o2::track::TrackParCov" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Smoother.cxx:128:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:34:65: warning: no header providing "ROOT::Math::MatRepSym" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:51:17: warning: no header providing "o2::its::Line" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:67:16: warning: Value stored to 'xb' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:67:16: warning: unused variable 'xb' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:68:16: warning: Value stored to 'yb' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:68:16: warning: unused variable 'yb' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:70:43: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:83:34: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:83:45: warning: no header providing "o2::its::BoundedMemoryResource" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:237:48: warning: no header providing "o2::its::TimeStampType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:239:80: warning: no header providing "o2::its::TimeStampErrorType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:261:22: warning: no header providing "std::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:299:29: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:327:20: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:406:34: warning: no header providing "ROOT::Math::Dot" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:746:70: warning: no header providing "std::greater" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:794:66: warning: no header providing "std::pmr::polymorphic_allocator" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:937:1: warning: no header providing "o2::its::ClusterLines" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:22:1: warning: included header Cluster.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:29:1: warning: included header TrackingConfigParam.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:50:66: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:66:71: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:66:76: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:81:29: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:106:46: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:110:60: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:113:41: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:113:66: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:118:8: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:126:23: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:136:23: warning: no header providing "o2::itsmft::ClusterPattern" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:145:38: warning: no header providing "std::clamp" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:153:40: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:164:22: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:212:48: warning: no header providing "o2::its::TrackingParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:223:42: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:231:15: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:241:23: warning: no header providing "std::clamp" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:247:34: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:267:12: warning: no header providing "std::fill" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:304:41: warning: comparison of integers of different signs: 'unsigned int' and 'const int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:307:46: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:334:35: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:347:39: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:354:81: warning: no header providing "o2::constants::math::Almost0" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:362:31: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:362:134: warning: no header providing "o2::constants::math::PI" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:389:20: warning: no header providing "o2::its::Tracklet" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:397:24: warning: no header providing "o2::its::Road" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:403:89: warning: no header providing "o2::its::constants::MB" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:419:8: warning: no header providing "ushort" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:420:37: warning: comparison of integers of different signs: 'unsigned int' and 'int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:433:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:564:45: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:569:15: warning: no header providing "std::pmr::memory_resource" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:617:48: warning: no header providing "o2::its::ExternalAllocator" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:620:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:47:49: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:59:47: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:64:61: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:64:78: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:67:41: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:67:66: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:78:8: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:78:30: warning: comparison of integers of different signs: 'int32_t' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:84:23: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:94:23: warning: no header providing "o2::itsmft::ClusterPattern" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:103:62: warning: no header providing "std::clamp" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:110:40: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:127:24: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:169:16: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:182:48: warning: no header providing "o2::its::TrackingParameters" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:189:40: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:201:15: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:211:23: warning: no header providing "std::clamp" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:217:34: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:237:12: warning: no header providing "std::fill" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:268:41: warning: comparison of integers of different signs: 'unsigned int' and 'const int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:271:46: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:289:21: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:301:35: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:309:39: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:316:83: warning: no header providing "o2::constants::math::Almost0" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:324:31: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:324:134: warning: no header providing "o2::constants::math::PI" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:351:20: warning: no header providing "o2::its::Tracklet" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:365:89: warning: no header providing "o2::its::constants::MB" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:371:8: warning: no header providing "ushort" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:372:37: warning: comparison of integers of different signs: 'unsigned int' and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:383:45: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:388:15: warning: no header providing "std::pmr::memory_resource" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:432:48: warning: no header providing "o2::its::ExternalAllocator" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:435:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:19:1: warning: included header Cell.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:21:1: warning: included header IndexTableUtils.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:22:1: warning: included header Tracklet.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:26:1: warning: included header Track.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:58:29: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:60:27: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:66:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:69:36: warning: no header providing "std::bad_alloc" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:91:22: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:148:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:185:10: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:185:22: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:185:27: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:311:7: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:326:33: warning: comparison of integers of different signs: 'unsigned long' and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:58:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:62:36: warning: no header providing "std::bad_alloc" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:84:22: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:114:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:140:10: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:140:22: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:140:27: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:171:5: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:186:31: warning: comparison of integers of different signs: 'unsigned long' and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:211:8: warning: no header providing "std::iota" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:17:1: warning: included header iostream is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:19:1: warning: included header ranges is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:27:1: warning: included header blocked_range.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:33:1: warning: included header Cell.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:37:1: warning: included header IndexTableUtils.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:69:9: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:70:8: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:101:15: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:114:70: warning: no header providing "o2::its::math_utils::Sq" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:216:14: warning: no header providing "std::exclusive_scan" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:270:11: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:318:21: warning: unused variable 'nextLbl' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:325:41: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:350:19: warning: no header providing "o2::its::TrackingFrameInfo" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:583:3: warning: no header providing "CA_DEBUGGER" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:767:29: warning: slicing object from type 'TrackITSExt' to 'TrackParametrization<>' discards 232 bytes of state [cppcoreguidelines-slicing]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:775:120: warning: no header providing "o2::track::CovLabels" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:782:34: warning: slicing object from type 'TrackITSExt' to 'TrackParametrizationWithError<>' discards 172 bytes of state [cppcoreguidelines-slicing]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:863:12: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:863:31: warning: no header providing "INT_MAX" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:927:131: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:942:29: warning: slicing object from type 'TrackITSExt' to 'TrackParametrizationWithError<>' discards 172 bytes of state [cppcoreguidelines-slicing]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1014:25: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1043:29: warning: slicing object from type 'TrackITSExt' to 'TrackParametrizationWithError<>' discards 172 bytes of state [cppcoreguidelines-slicing]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1116:8: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1125:66: warning: no header providing "o2::track::DirAuto" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1146:13: warning: no header providing "int4" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1269:9: warning: variable 'ca' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1269:13: warning: variable 'sa' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1279:9: warning: variable 'snp' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1279:14: warning: variable 'q2pt' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1279:20: warning: variable 'q2pt2' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1284:25: warning: no header providing "o2::track::kMostProbablePt" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1287:35: warning: no header providing "o2::its::math_utils::computeCurvature" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1288:42: warning: no header providing "o2::its::math_utils::computeCurvatureCentreX" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1293:41: warning: no header providing "o2::its::math_utils::computeTanDipAngle" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1295:32: warning: no header providing "o2::track::kC1Pt2max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1297:205: warning: no header providing "o2::track::kCSnp2max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1297:238: warning: no header providing "o2::track::kCTgl2max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1315:54: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1315:70: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1321:23: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1321:57: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1322:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:18:1: warning: included header ranges is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:21:1: warning: included header blocked_range.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:28:1: warning: included header Cell.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:30:1: warning: included header IndexTableUtils.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:31:1: warning: included header ROFLookupTables.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:58:9: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:59:8: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:72:47: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:92:15: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:107:70: warning: no header providing "o2::its::math_utils::Sq" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:123:70: warning: comparison of integers of different signs: 'int' and 'unsigned int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:151:77: warning: no header providing "o2::math_utils::toPMPi" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:190:14: warning: no header providing "std::exclusive_scan" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:237:11: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:287:48: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:303:19: warning: no header providing "o2::its::TrackingFrameInfo" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:686:29: warning: slicing object from type 'TrackITSExt' to 'TrackParametrization<>' discards 240 bytes of state [cppcoreguidelines-slicing]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:694:120: warning: no header providing "o2::track::CovLabels" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:701:34: warning: slicing object from type 'TrackITSExt' to 'TrackParametrizationWithError<>' discards 180 bytes of state [cppcoreguidelines-slicing]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:797:13: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:939:9: warning: variable 'ca' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:939:13: warning: variable 'sa' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:949:9: warning: variable 'snp' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:949:14: warning: variable 'q2pt' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:949:20: warning: variable 'q2pt2' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:954:25: warning: no header providing "o2::track::kMostProbablePt" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:957:35: warning: no header providing "o2::its::math_utils::computeCurvature" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:958:42: warning: no header providing "o2::its::math_utils::computeCurvatureCentreX" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:963:41: warning: no header providing "o2::its::math_utils::computeTanDipAngle" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:965:32: warning: no header providing "o2::track::kC1Pt2max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:967:205: warning: no header providing "o2::track::kCSnp2max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:967:238: warning: no header providing "o2::track::kCTgl2max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:979:54: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:979:70: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:985:23: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:985:57: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingConfigParam.cxx`
@@ -32264,56 +32269,51 @@ Detectors/ITSMFT/ITS/tracking/src/TrackingConfigParam.cxx:34:19: warning: no hea
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:41:37: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:41:89: warning: no header providing "o2::its::TrackingMode::Unset" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:42:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:42:96: warning: no header providing "o2::its::TrackingMode::toString" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:45:36: warning: no header providing "o2::its::TrackingMode::getTrackingParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:46:35: warning: no header providing "o2::its::TrackingMode::getVertexingParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:51:30: warning: no header providing "o2::its::TrackingMode::Cosmics" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:62:27: warning: no header providing "std::thread" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:64:23: warning: no header providing "std::clamp" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:68:57: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:76:44: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:76:61: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:79:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:81:9: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:97:69: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:103:22: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:103:39: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:109:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:113:60: warning: no header providing "o2::its::TrackITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:115:50: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:118:15: warning: no header providing "o2::pmr::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:126:8: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:126:17: warning: unused variable 'roFrame' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:139:29: warning: no header providing "o2::base::Propagator" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:146:32: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:151:15: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:152:25: warning: variable 'cutUPCVertex' set but not used [clang-diagnostic-unused-but-set-variable]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:166:24: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:168:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:198:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:231:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:238:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:241:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:252:43: warning: no header providing "o2::its::TrackingMode::Async" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:258:5: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:264:30: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:273:13: warning: Value stored to 'offset' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:273:13: warning: unused variable 'offset' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:281:14: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:281:106: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:286:15: warning: Value stored to 'ncl' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:286:15: warning: unused variable 'ncl' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:286:48: warning: variable 'nclf' set but not used [clang-diagnostic-unused-but-set-variable]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:295:11: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:327:33: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:333:43: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:333:68: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:360:26: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:372:19: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:377:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:47:37: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:47:89: warning: no header providing "o2::its::TrackingMode::Unset" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:48:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:48:96: warning: no header providing "o2::its::TrackingMode::toString" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:51:36: warning: no header providing "o2::its::TrackingMode::getTrackingParameters" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:52:35: warning: no header providing "o2::its::TrackingMode::getVertexingParameters" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:57:30: warning: no header providing "o2::its::TrackingMode::Cosmics" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:68:27: warning: no header providing "std::thread" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:74:57: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:82:73: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:93:63: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:96:19: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:96:38: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:99:33: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:99:50: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:100:14: warning: no header providing "o2::framework::DataRef" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:101:58: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:125:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:129:57: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:131:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:133:9: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:151:60: warning: no header providing "o2::its::TrackITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:153:50: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:157:15: warning: no header providing "o2::pmr::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:171:29: warning: no header providing "o2::base::Propagator" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:211:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:239:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:245:23: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:254:41: warning: no header providing "o2::its::TrackingMode::Async" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:261:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:267:28: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:272:94: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:284:79: warning: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:314:13: warning: Value stored to 'ncl' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:314:13: warning: unused variable 'ncl' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:314:46: warning: variable 'nclf' set but not used [clang-diagnostic-unused-but-set-variable]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:323:9: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:328:12: warning: no header providing "std::exclusive_scan" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:369:33: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:375:43: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:375:68: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:412:24: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:433:26: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:445:19: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:450:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx`
@@ -32327,57 +32327,52 @@ Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:23:1: warning: included header Ve
 Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:24:1: warning: included header TrackingConfigParam.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:33:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:41:35: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:47:3: warning: no header providing "o2::its::TrackingParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:48:3: warning: no header providing "o2::its::TimeFrameGPUParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:52:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:62:46: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:82:23: warning: no header providing "std::bad_alloc" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:101:103: warning: parameter 'initT' is unused [misc-unused-parameters]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:49:3: warning: no header providing "o2::its::TrackingParameters" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:53:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:63:46: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:83:23: warning: no header providing "std::bad_alloc" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:98:18: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:99:8: warning: no header providing "std::iota" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:111:18: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:119:20: warning: no header providing "o2::its::VertexLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:137:103: warning: parameter 'initT' is unused [misc-unused-parameters]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:35:11: warning: no header providing "o2::its::TrackletMode" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:37:14: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:37:25: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:39:19: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:44:9: warning: no header providing "o2::its::IndexTableUtils" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:53:69: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:56:11: warning: no header providing "int4" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:73:24: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:73:55: warning: no header providing "o2::its::math_utils::smallestAngleDifference" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:157:68: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:157:75: warning: no header providing "o2::its::VertexingParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:157:111: warning: no header providing "o2::its::TimeFrameGPUParameters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:157:135: warning: parameter 'tfPar' is unused [misc-unused-parameters]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:162:113: warning: no header providing "o2::constants::math::TwoPI" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:221:12: warning: unused variable 'mobileOffset0' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:222:12: warning: unused variable 'mobileOffset1' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:307:24: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:333:56: warning: no header providing "std::plus" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:348:18: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:349:23: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:370:16: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:393:12: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:393:35: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:437:48: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:448:62: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:504:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:508:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:508:71: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:519:26: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:569:71: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:628:28: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:630:30: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:633:23: warning: unused variable 'eve' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:641:10: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:649:23: warning: unused variable 'tracklet' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:705:21: warning: unused variable 'line' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:748:28: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:750:30: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:753:23: warning: unused variable 'eve' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:768:21: warning: unused variable 'pv' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:15:1: warning: included header ranges is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:41:14: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:41:25: warning: no header providing "o2::its::Cluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:43:19: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:48:9: warning: no header providing "o2::its::IndexTableUtils" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:49:9: warning: no header providing "o2::its::TimeEstBC" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:58:69: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:61:11: warning: no header providing "int4" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:78:24: warning: no header providing "o2::gpu::GPUCommonMath" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:78:55: warning: no header providing "o2::its::math_utils::smallestAngleDifference" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:155:68: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:155:75: warning: no header providing "o2::its::VertexingParameters" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:160:113: warning: no header providing "o2::constants::math::TwoPI" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:320:56: warning: no header providing "std::plus" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:331:27: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:332:27: warning: no header providing "o2::its::VertexLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:366:99: warning: no header providing "o2::its::constants::Tolerance" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:379:30: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:389:47: warning: no header providing "std::floor" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:406:46: warning: no header providing "o2::its::math_utils::SqSum" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:419:35: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:421:21: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:441:7: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:504:10: warning: no header providing "std::iota" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:514:29: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:517:60: warning: comparison of integers of different signs: 'size_type' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:523:22: warning: no header providing "ushort" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:569:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:572:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:572:71: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:577:26: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:613:71: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx`
@@ -32404,6 +32399,22 @@ Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx:165:8: warning:
 Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx:165:8: warning: unused variable 'usedAfter' [clang-diagnostic-unused-variable]
 Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx:181:10: warning: no header providing "std::generate" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx:184:25: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
+```
+
+#### `Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx`
+
+```text
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:17:1: warning: included header unit_test.hpp is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:22:1: warning: no header providing "BOOST_AUTO_TEST_CASE" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:127:9: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:479:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:479:24: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:489:14: warning: Value stored to 'view' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:489:14: warning: unused variable 'view' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:531:3: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:562:8: warning: no header providing "std::sort" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:708:5: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:708:12: warning: variable 'exactCount' set but not used [clang-diagnostic-unused-but-set-variable]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/DCSAdaposParserSpec.h`
@@ -32530,11 +32541,11 @@ Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/ThresholdCalibratorSpec.h:181:
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:39:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:40:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:43:31: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:45:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:57:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:37:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:38:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:41:31: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:43:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackReaderSpec.h:55:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h`
@@ -32544,11 +32555,11 @@ Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:17:1: warning: i
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:18:1: warning: included header TopologyDictionary.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:19:1: warning: included header MeanVertexObject.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:43:19: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:46:34: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:46:62: warning: no header providing "o2::its::TrackingMode::Unset" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:50:24: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:52:31: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:59:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:47:34: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:47:62: warning: no header providing "o2::its::TrackingMode::Unset" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:51:24: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:53:31: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h:60:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/VertexReaderSpec.h`
@@ -32691,19 +32702,19 @@ Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:30:12: warning: no header pro
 Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:31:51: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:39:60: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:51:32: warning: no header providing "o2::its::TrackingMode::Off" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:58:7: warning: missing field 'nnEvalMode' initializer [clang-diagnostic-missing-designated-field-initializers]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:60:7: warning: no header providing "o2::framework::Inputs" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:61:29: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:65:63: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:68:19: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:69:19: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:69:72: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:71:7: warning: no header providing "o2::framework::Options" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:72:12: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:72:56: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:74:26: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:78:22: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:78:36: warning: no header providing "o2::framework::adoptTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:59:7: warning: missing field 'nnEvalMode' initializer [clang-diagnostic-missing-designated-field-initializers]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:61:7: warning: no header providing "o2::framework::Inputs" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:62:29: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:66:63: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:69:19: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:70:19: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:70:72: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:72:7: warning: no header providing "o2::framework::Options" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:73:12: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:73:56: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:75:26: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:79:22: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:79:36: warning: no header providing "o2::framework::adoptTask" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/ThresholdAggregatorSpec.cxx`
@@ -32819,27 +32830,26 @@ Detectors/ITSMFT/ITS/workflow/src/ThresholdCalibratorSpec.cxx:2035:25: warning: 
 #### `Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:19:1: warning: included header NameConf.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:34:24: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:36:31: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:41:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:46:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:66:15: warning: no header providing "TFile" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:68:15: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:96:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:98:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:99:52: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:113:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:113:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:115:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:27:24: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:34:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:39:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:59:15: warning: no header providing "TFile" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:61:15: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:83:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:85:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:86:52: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:100:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:100:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:102:29: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:38:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:43:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:48:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:37:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:41:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:41:38: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackWriterSpec.cxx:46:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/TrackWriterWorkflow.cxx`
@@ -32853,29 +32863,30 @@ Detectors/ITSMFT/ITS/workflow/src/TrackWriterWorkflow.cxx:23:12: warning: no hea
 ```text
 Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:14:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:15:1: warning: included header ConfigParamRegistry.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:19:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:27:29: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:27:50: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:30:44: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:32:47: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:32:67: warning: field 'mGGCCDBRequest' will be initialized after field 'mRecChain' [clang-diagnostic-reorder-ctor]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:39:23: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:39:36: warning: parameter 'ic' is unused [misc-unused-parameters]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:55:22: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:63:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:68:17: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:68:52: warning: no header providing "o2::base::NameConf" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:74:31: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:79:30: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:79:50: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:87:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:90:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:92:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:94:65: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:104:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:119:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:143:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:143:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:20:1: warning: included header Definitions.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:28:29: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:28:50: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:32:44: warning: no header providing "o2::its::TrackingMode::Type" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:34:47: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:34:67: warning: field 'mGGCCDBRequest' will be initialized after field 'mRecChain' [clang-diagnostic-reorder-ctor]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:41:23: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:41:36: warning: parameter 'ic' is unused [misc-unused-parameters]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:57:22: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:65:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:70:17: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:70:52: warning: no header providing "o2::base::NameConf" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:76:31: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:81:30: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:81:50: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:89:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:92:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:94:74: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:95:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:97:72: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:111:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:126:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:143:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:143:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx`
@@ -32899,19 +32910,18 @@ Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx:79:29: warning: no header
 #### `Detectors/ITSMFT/ITS/workflow/src/its-cluster-reader-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-reader-workflow.cxx:19:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-reader-workflow.cxx:29:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-reader-workflow.cxx:20:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-reader-workflow.cxx:30:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:18:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:18:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:29:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:35:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:40:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:40:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:19:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:19:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:30:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:42:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:42:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/its-dcs-adapos-parser-workflow.cxx`
@@ -32944,12 +32954,12 @@ Detectors/ITSMFT/ITS/workflow/src/its-dcs-parser-workflow.cxx:24:15: warning: no
 #### `Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:29:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:40:45: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:54:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:70:55: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:107:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:107:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:30:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:41:45: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:56:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:72:55: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:112:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:112:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/its-threshold-aggregator-workflow.cxx`
@@ -32978,9 +32988,8 @@ Detectors/ITSMFT/ITS/workflow/src/its-threshold-calib-workflow.cxx:27:8: warning
 Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:18:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:18:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:26:74: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:30:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:35:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:35:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:34:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/ITSMFT/ITS/workflow/src/its-track-writer-workflow.cxx:34:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/alignment/include/MFTAlignment/AlignConfig.h`
@@ -35896,7 +35905,7 @@ Detectors/ITSMFT/MFT/workflow/src/MFTAssessmentSpec.cxx:174:19: warning: no head
 ```text
 Detectors/ITSMFT/MFT/workflow/src/RecoWorkflow.cxx:14:1: warning: included header TTree.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/MFT/workflow/src/RecoWorkflow.cxx:33:12: warning: no header providing "o2::framework::WorkflowSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/RecoWorkflow.cxx:49:27: warning: no header providing "o2::mft::MFTTrackingParam" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/RecoWorkflow.cxx:50:27: warning: no header providing "o2::mft::MFTTrackingParam" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx`
@@ -35920,9 +35929,9 @@ Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx:100:29: warning: no header
 
 ```text
 Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:18:1: warning: included header TrackCA.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:38:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:42:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:47:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:37:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:41:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackWriterSpec.cxx:46:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx`
@@ -35944,35 +35953,35 @@ Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:78:54: warning: parameter 'r' 
 Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:80:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:86:64: warning: no header providing "o2::dataformats::IRFrame" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:89:37: warning: no header providing "fair::Severity" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:115:8: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:115:17: warning: variable 'roFrameId' set but not used [clang-diagnostic-unused-but-set-variable]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:117:29: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:127:25: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:246:16: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:246:66: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:339:17: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:339:52: warning: no header providing "o2::base::NameConf" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:346:30: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:346:50: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:349:5: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:363:110: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:366:41: warning: no header providing "o2::itsmft::DPLAlpideParam" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:374:43: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:374:68: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:386:56: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:395:55: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:404:31: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:411:13: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:416:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:426:87: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:438:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:440:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:441:65: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:451:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:451:47: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:462:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:478:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:478:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:109:8: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:109:17: warning: variable 'roFrameId' set but not used [clang-diagnostic-unused-but-set-variable]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:111:29: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:121:25: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:240:16: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:240:66: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:332:17: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:332:52: warning: no header providing "o2::base::NameConf" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:339:30: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:339:50: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:342:5: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:356:110: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:359:41: warning: no header providing "o2::itsmft::DPLAlpideParam" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:367:43: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:367:68: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:379:56: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:388:55: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:397:31: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:404:13: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:409:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:419:87: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:431:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:433:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:434:65: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:444:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:444:47: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:455:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:469:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:469:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/TracksToRecordsSpec.cxx`
@@ -36017,28 +36026,27 @@ Detectors/ITSMFT/MFT/workflow/src/mft-assessment-workflow.cxx:38:82: warning: no
 #### `Detectors/ITSMFT/MFT/workflow/src/mft-cluster-reader-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/src/mft-cluster-reader-workflow.cxx:18:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-cluster-reader-workflow.cxx:28:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-cluster-reader-workflow.cxx:19:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-cluster-reader-workflow.cxx:29:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:18:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:18:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:27:50: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:31:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:19:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:19:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-cluster-writer-workflow.cxx:28:50: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:20:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:25:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:36:45: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:48:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:86:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:86:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:21:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:26:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:37:45: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:50:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:90:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:90:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/mft-tracks2records-workflow.cxx`
@@ -36050,13 +36058,6 @@ Detectors/ITSMFT/MFT/workflow/src/mft-tracks2records-workflow.cxx:24:8: warning:
 Detectors/ITSMFT/MFT/workflow/src/mft-tracks2records-workflow.cxx:34:82: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/MFT/workflow/src/mft-tracks2records-workflow.cxx:37:8: warning: Value stored to 'runTracks2Records' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
 Detectors/ITSMFT/MFT/workflow/src/mft-tracks2records-workflow.cxx:37:8: warning: unused variable 'runTracks2Records' [clang-diagnostic-unused-variable]
-```
-
-#### `Detectors/ITSMFT/common/base/include/ITSMFTBase/DPLAlpideParam.h`
-
-```text
-Detectors/ITSMFT/common/base/include/ITSMFTBase/DPLAlpideParam.h:83:51: warning: 'true' and 'false' expressions are equivalent [misc-redundant-expression]
-Detectors/ITSMFT/common/base/include/ITSMFTBase/DPLAlpideParam.h:106:85: warning: no header providing "std::true_type" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/base/include/ITSMFTBase/GeometryTGeo.h`
@@ -36076,12 +36077,6 @@ Detectors/ITSMFT/common/base/include/ITSMFTBase/GeometryTGeo.h:50:3: warning: no
 Detectors/ITSMFT/common/base/include/ITSMFTBase/SegmentationAlpide.h:19:1: warning: included header Cartesian.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/base/include/ITSMFTBase/SegmentationAlpide.h:89:66: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/base/include/ITSMFTBase/SegmentationAlpide.h:94:59: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-```
-
-#### `Detectors/ITSMFT/common/base/src/DPLAlpideParam.cxx`
-
-```text
-Detectors/ITSMFT/common/base/src/DPLAlpideParam.cxx:20:74: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/base/src/GeometryTGeo.cxx`
@@ -36140,25 +36135,25 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/BuildTopolog
 
 ```text
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:20:1: warning: included header iterator is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:45:24: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:45:47: warning: no header providing "o2::itsmft::ClusterPattern" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:46:27: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:53:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:53:51: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:72:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:83:50: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:91:23: warning: no header providing "o2::ctf::Metadata" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:115:42: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:171:7: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:172:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:179:25: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:179:42: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:189:10: warning: no header providing "std::function" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:238:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:246:17: warning: no header providing "round" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:251:70: warning: unused variable 'nMasked' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:337:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:340:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:49:24: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:49:47: warning: no header providing "o2::itsmft::ClusterPattern" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:50:27: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:57:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:57:51: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:76:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:87:58: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:98:23: warning: no header providing "o2::ctf::Metadata" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:126:42: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:157:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:159:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:190:7: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:198:25: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:198:42: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:208:10: warning: no header providing "std::function" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:265:17: warning: no header providing "round" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:270:70: warning: unused variable 'nMasked' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:356:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/CTFCoder.h:359:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingITS.h`
@@ -36197,7 +36192,7 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingM
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingMFT.h:232:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingMFT.h:257:3: warning: 'const' type qualifier on return type has no effect [clang-diagnostic-ignored-qualifiers]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingMFT.h:258:3: warning: 'const' type qualifier on return type has no effect [clang-diagnostic-ignored-qualifiers]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingMFT.h:438:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingMFT.h:270:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h`
@@ -36415,7 +36410,7 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/PixelData.h:
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/PixelReader.h`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/PixelReader.h:62:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/PixelReader.h:57:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RUDecodeData.h`
@@ -36453,17 +36448,18 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RUInfo.h:58:
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:19:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:22:1: warning: included header HBFUtils.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:31:1: warning: included header GBTWord.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:57:39: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:98:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:105:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:121:39: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:124:15: warning: no header providing "o2::itsmft::PhysTrigger" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:135:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:225:5: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:289:32: warning: no header providing "o2::itsmft::ChipError" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:20:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:24:1: warning: included header HBFUtils.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:33:1: warning: included header GBTWord.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:58:39: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:95:91: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:102:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:109:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:125:39: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:128:15: warning: no header providing "o2::itsmft::PhysTrigger" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:139:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:230:5: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDecoder.h:294:32: warning: no header providing "o2::itsmft::ChipError" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h`
@@ -36504,55 +36500,55 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelRead
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:570:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:588:13: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:633:30: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:704:15: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:726:16: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:733:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:759:14: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:759:18: warning: variable 'ruOnLr' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:759:26: warning: variable 'linkIDinRU' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:763:23: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:763:52: warning: no header providing "o2::header::RDHAny" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:768:30: warning: no header providing "o2::itsmft::GBTLinkDecodingStat" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:782:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:801:17: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:802:107: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:816:35: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:824:16: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:836:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:866:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:883:37: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:884:34: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:893:14: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:894:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:935:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:987:16: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:993:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1009:14: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1009:18: warning: variable 'ruOnLr' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1009:26: warning: variable 'linkIDinRU' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1027:23: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1049:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1067:17: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1068:107: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1082:35: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1092:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1093:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1095:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1099:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1114:27: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1128:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1145:37: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1146:34: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1149:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1161:14: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1162:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1204:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1246:15: warning: variable 'h' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1251:28: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1269:34: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1324:29: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1354:20: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1471:3: warning: no header providing "ClassDefOverride" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:703:15: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:725:16: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:732:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:758:14: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:758:18: warning: variable 'ruOnLr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:758:26: warning: variable 'linkIDinRU' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:762:23: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:762:52: warning: no header providing "o2::header::RDHAny" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:767:30: warning: no header providing "o2::itsmft::GBTLinkDecodingStat" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:781:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:800:17: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:801:107: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:815:35: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:823:16: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:835:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:865:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:882:37: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:883:34: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:892:14: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:893:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:934:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:986:16: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:992:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1008:14: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1008:18: warning: variable 'ruOnLr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1008:26: warning: variable 'linkIDinRU' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1026:23: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1048:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1066:17: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1067:107: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1081:35: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1091:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1092:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1094:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1098:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1113:27: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1127:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1144:37: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1145:34: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1148:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1160:14: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1161:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1203:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1245:15: warning: variable 'h' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1250:28: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1268:34: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1323:29: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1353:20: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:1470:3: warning: no header providing "ClassDefOverride" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/TopologyFastSimulation.h`
@@ -36615,30 +36611,30 @@ Detectors/ITSMFT/common/reconstruction/src/BuildTopologyDictionary.cxx:300:8: wa
 #### `Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:17:1: warning: included header StringUtils.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:24:42: warning: no header providing "o2::itsmft::CTF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:31:58: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:31:65: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:32:41: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:32:111: warning: no header providing "o2::itsmft::NoiseMap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:32:137: warning: no header providing "o2::itsmft::LookUp" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:34:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:41:25: warning: no header providing "o2::itsmft::CompressedClusters" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:42:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:53:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:54:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:56:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:96:5: warning: no header providing "memcpy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:101:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:116:48: warning: no header providing "o2::itsmft::CompCluster" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:117:23: warning: no header providing "o2::itsmft::ClusterPattern" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:130:30: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:132:33: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:194:71: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:198:62: warning: no header providing "o2::rans::RenormedDenseHistogram" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:232:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:237:85: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:241:47: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:25:45: warning: no header providing "o2::itsmft::CTF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:33:69: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:33:76: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:34:44: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:34:114: warning: no header providing "o2::itsmft::NoiseMap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:34:140: warning: no header providing "o2::itsmft::LookUp" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:36:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:44:28: warning: no header providing "o2::itsmft::CompressedClusters" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:45:39: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:56:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:57:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:59:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:99:5: warning: no header providing "memcpy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:104:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:119:48: warning: no header providing "o2::itsmft::CompCluster" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:120:23: warning: no header providing "o2::itsmft::ClusterPattern" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:133:30: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:135:33: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:198:74: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:202:62: warning: no header providing "o2::rans::RenormedDenseHistogram" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:237:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:243:88: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:247:47: warning: no header providing "o2::ctf::CTFDictHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:266:40: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/src/ChipMappingITS.cxx`
@@ -36681,6 +36677,8 @@ Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:19:12: warning: no
 Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1623:1: warning: constructor does not initialize these fields: mChipInfoEntryRU [cppcoreguidelines-pro-type-member-init]
 Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1627:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1737:3: warning: no header providing "printf" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1758:6: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1758:13: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx`
@@ -36887,36 +36885,38 @@ Detectors/ITSMFT/common/reconstruction/src/RUInfo.cxx:38:19: warning: no header 
 Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:18:1: warning: included header InputRecordWalker.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:20:1: warning: included header DataRefUtils.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:26:10: error: 'omp.h' file not found [clang-diagnostic-error]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:52:16: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:53:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:56:16: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:60:16: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:69:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:224:13: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:229:49: warning: no header providing "o2::header::gDataOriginInvalid" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:230:56: warning: no header providing "o2::header::gDataDescriptionInvalid" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:230:95: warning: no header providing "o2::header::gDataDescriptionRawData" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:231:53: warning: no header providing "o2::framework::ConcreteDataTypeMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:236:12: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:237:53: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:264:24: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:264:55: warning: no header providing "o2::header::RDHAny" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:270:96: warning: no header providing "o2::itsmft::GBTPaddedWordLength" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:270:130: warning: no header providing "o2::itsmft::GBTWordLength" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:299:7: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:329:7: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:329:16: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:329:20: warning: variable 'ruOnLr' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:329:28: warning: variable 'linkInRU' is not initialized [cppcoreguidelines-init-variables]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:356:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:376:10: warning: loop variable has narrower type 'uint16_t' than iteration's upper bound 'size_type' [bugprone-too-small-loop-variable]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:409:10: warning: loop variable has narrower type 'uint16_t' than iteration's upper bound 'size_type' [bugprone-too-small-loop-variable]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:428:22: warning: no header providing "o2::itsmft::ChipMappingMFT" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:433:12: warning: loop variable has narrower type 'uint16_t' than iteration's upper bound 'size_type' [bugprone-too-small-loop-variable]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:563:10: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:565:10: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:565:35: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:602:56: warning: no header providing "o2::itsmft::ChipMappingITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:44:39: warning: no header providing "o2::framework::ConcreteDataTypeMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:44:97: warning: no header providing "o2::header::gDataDescriptionRawData" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:53:16: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:54:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:57:16: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:61:16: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:70:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:231:13: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:236:49: warning: no header providing "o2::header::gDataOriginInvalid" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:237:56: warning: no header providing "o2::header::gDataDescriptionInvalid" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:250:12: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:251:53: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:275:3: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:275:12: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:275:16: warning: variable 'dummy' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:279:24: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:279:55: warning: no header providing "o2::header::RDHAny" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:287:96: warning: no header providing "o2::itsmft::GBTPaddedWordLength" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:287:130: warning: no header providing "o2::itsmft::GBTWordLength" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:316:7: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:346:16: warning: variable 'lr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:346:20: warning: variable 'ruOnLr' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:346:28: warning: variable 'linkInRU' is not initialized [cppcoreguidelines-init-variables]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:373:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:393:10: warning: loop variable has narrower type 'uint16_t' than iteration's upper bound 'size_type' [bugprone-too-small-loop-variable]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:426:10: warning: loop variable has narrower type 'uint16_t' than iteration's upper bound 'size_type' [bugprone-too-small-loop-variable]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:445:22: warning: no header providing "o2::itsmft::ChipMappingMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:450:12: warning: loop variable has narrower type 'uint16_t' than iteration's upper bound 'size_type' [bugprone-too-small-loop-variable]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:580:10: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:582:10: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:582:35: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:619:56: warning: no header providing "o2::itsmft::ChipMappingITS" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/src/TopologyFastSimulation.cxx`
@@ -37203,29 +37203,27 @@ Detectors/ITSMFT/common/simulation/test/testAlpideSimResponse.cxx:35:3: warning:
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:30:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:46:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:47:12: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:50:31: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:55:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:55:19: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:28:1: warning: included header DPLAlpideParam.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:32:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:47:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:48:12: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:51:31: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:61:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:23:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:31:35: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:32:32: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:32:95: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:32:124: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:36:21: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:38:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:45:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:49:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:52:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:36:76: warning: field 'mGGCCDBRequest' will be initialized after field 'mUseMC' [clang-diagnostic-reorder-ctor]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:22:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:30:35: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:31:32: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:31:95: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:31:124: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:34:21: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:36:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:43:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:47:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:51:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DeadMapBuilderSpec.h`
@@ -37266,14 +37264,12 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DeadMapBuilderSpec.h:115
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:31:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:50:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:51:12: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:54:31: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:59:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:59:19: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:60:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:63:57: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:22:1: warning: included header DPLAlpideParam.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:34:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:51:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:52:12: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:55:31: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:63:58: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:66:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 ```
 
@@ -37281,121 +37277,129 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:66:8: 
 
 ```text
 Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:25:1: warning: included header memory is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:35:101: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:37:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:38:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:39:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:40:36: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:47:25: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:36:85: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:38:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:39:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:40:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:41:36: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyDecoderSpec.h:44:35: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:33:74: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:35:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:36:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:37:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:39:36: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:35:58: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:37:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:38:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:39:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:41:36: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/EntropyEncoderSpec.h:44:35: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:24:1: warning: included header string_view is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:50:15: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:62:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:63:12: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:64:20: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:64:40: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:66:21: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:89:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:31:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:53:15: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:67:13: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:68:12: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:69:20: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:69:40: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:71:21: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:98:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:99:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/STFDecoderSpec.h:100:7: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx`
 
 ```text
 Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:25:1: warning: included header NameConf.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:36:173: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:36:186: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:38:8: warning: no header providing "std::transform" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:38:78: warning: no header providing "tolower" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:48:29: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:50:26: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:56:28: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:62:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:117:41: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:127:7: warning: no header providing "Int_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:135:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:139:58: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:156:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:161:47: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:162:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:162:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:164:30: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:174:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:49:29: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:51:26: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:57:28: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:63:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:63:36: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:64:71: warning: no header providing "std::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:93:36: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:115:41: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:125:7: warning: no header providing "Int_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:133:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:137:58: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:153:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:158:47: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:159:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:159:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:161:30: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:171:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:44:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:46:32: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:46:70: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:46:95: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:46:124: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:48:39: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:50:49: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:50:55: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:51:86: warning: no header providing "o2::framework::DataRef" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:52:22: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:52:58: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:58:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:20:1: warning: included header ConcreteDataMatcher.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:43:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:45:32: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:45:70: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:45:95: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:45:124: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:47:39: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:49:56: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:50:86: warning: no header providing "o2::framework::DataRef" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:51:22: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:51:58: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:57:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:66:33: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:72:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:17:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:29:1: warning: included header GRPObject.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:31:1: warning: included header GeometryManager.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:34:1: warning: included header DetectorNameConf.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:41:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:43:21: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:43:45: warning: no header providing "o2::itsmft::Clusterer" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:44:46: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:47:20: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:52:62: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:62:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:67:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:67:19: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:71:14: warning: no header providing "o2::framework::DataRef" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:72:22: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:72:58: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:89:13: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:93:3: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:94:3: warning: no header providing "TStopwatch" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:96:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:99:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:118:10: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:118:38: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:120:28: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:125:5: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:141:14: warning: unused variable 'prevEntry' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:145:9: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:248:36: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:256:33: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:278:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:280:88: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:280:117: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:18:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:30:1: warning: included header GRPObject.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:32:1: warning: included header GeometryManager.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:35:1: warning: included header DetectorNameConf.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:42:36: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:42:57: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:42:104: warning: field 'mGGCCDBRequest' will be initialized after field 'mUseMC' [clang-diagnostic-reorder-ctor]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:50:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:52:21: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:52:45: warning: no header providing "o2::itsmft::Clusterer" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:53:46: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:56:20: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:61:62: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:70:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:75:20: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:78:14: warning: no header providing "o2::framework::DataRef" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:79:22: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:79:58: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:93:13: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:97:3: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:98:3: warning: no header providing "TStopwatch" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:100:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:100:35: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:103:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:121:10: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:121:38: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:123:28: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:128:5: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:144:14: warning: unused variable 'prevEntry' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:148:9: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:249:36: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:257:33: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:279:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:281:88: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:281:117: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:294:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:294:47: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:302:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:316:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:318:37: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:325:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:330:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:315:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:317:37: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:324:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:329:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/DeadMapBuilderSpec.cxx`
@@ -37454,39 +37458,38 @@ Detectors/ITSMFT/common/workflow/src/DeadMapBuilderSpec.cxx:439:29: warning: no 
 #### `Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:29:1: warning: included header NameConf.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:30:1: warning: included header NameConf.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:53:8: warning: no header providing "std::transform" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:53:78: warning: no header providing "tolower" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:55:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:64:27: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:66:26: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:75:26: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:77:56: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:96:8: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:131:29: warning: no header providing "o2::itsmft::Digit" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:132:29: warning: no header providing "o2::itsmft::GBTCalibData" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:133:29: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:134:29: warning: no header providing "o2::itsmft::MC2ROFRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:135:22: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:174:136: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:178:36: warning: either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion [bugprone-misplaced-widening-cast]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:178:36: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:179:22: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:179:100: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:191:45: warning: comparison of integers of different signs: 'int' and 'ROFtype' (aka 'unsigned int') [clang-diagnostic-sign-compare]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:246:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:277:7: warning: no header providing "Int_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:285:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:287:88: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:287:117: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:291:52: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:306:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:306:73: warning: parameter 'useTriggers' is unused [misc-unused-parameters]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:312:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:312:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:314:28: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:318:73: warning: parameter 'useTriggers' is unused [misc-unused-parameters]
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:324:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:106:10: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:106:38: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:130:29: warning: no header providing "o2::itsmft::Digit" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:131:29: warning: no header providing "o2::itsmft::GBTCalibData" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:132:29: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:133:22: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:172:20: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:172:136: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:176:36: warning: either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion [bugprone-misplaced-widening-cast]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:176:36: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:177:22: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:177:100: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:218:36: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:223:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:253:7: warning: no header providing "Int_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:261:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:263:88: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:263:117: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:267:52: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:281:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:287:18: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:287:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:289:28: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:299:32: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx`
@@ -37495,14 +37498,15 @@ Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:324:32: warning: no hea
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:32:45: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:46:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:53:69: warning: no header providing "tolower" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:54:43: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:54:49: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:54:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:54:50: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:56:22: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:66:27: warning: no header providing "TFile" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:68:5: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:70:20: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:72:9: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:80:27: warning: no header providing "TObject" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:91:97: warning: no header providing "std::format" is directly included [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:95:26: warning: no header providing "o2::framework::RootTreeWriter" is directly included [misc-include-cleaner]
 ```
 
@@ -37512,37 +37516,40 @@ Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:95:26: warning: no head
 Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:16:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:21:1: warning: included header ClustererParam.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:22:1: warning: included header DetectorNameConf.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:23:1: warning: included header PhysTrigger.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:31:52: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:31:111: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:32:39: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:32:90: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:34:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:42:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:44:18: warning: no header providing "o2::itsmft::CTF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:49:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:56:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:58:36: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:58:50: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:65:58: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:67:62: warning: no header providing "o2::itsmft::Digit" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:72:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:85:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:85:58: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:87:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:95:35: warning: no header providing "o2::itsmft::NoiseMap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:98:35: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:104:54: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:107:17: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:113:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:121:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:123:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:130:68: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:139:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:141:111: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:152:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:152:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:153:28: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:24:1: warning: included header PhysTrigger.h is not used directly [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:34:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:36:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:41:24: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:50:49: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:52:27: warning: no header providing "o2::itsmft::CTF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:58:33: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:65:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:66:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:69:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:71:38: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:71:52: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:76:7: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:81:60: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:83:64: warning: no header providing "o2::itsmft::Digit" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:105:41: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:105:61: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:117:35: warning: no header providing "o2::itsmft::NoiseMap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:120:35: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:128:57: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:131:17: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:132:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:137:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:150:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:152:88: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:152:117: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:156:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:157:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:164:82: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:175:104: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:187:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:188:28: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:195:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:200:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx`
@@ -37550,84 +37557,97 @@ Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:153:28: warning: no 
 ```text
 Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:16:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
 Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:17:1: warning: included header ConfigParamRegistry.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:30:52: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:30:92: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:31:39: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:31:90: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:33:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:38:46: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:40:18: warning: no header providing "o2::itsmft::CTF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:43:30: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:52:44: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:54:53: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:56:78: warning: no header providing "o2::dataformats::IRFrame" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:58:57: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:65:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:68:38: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:68:58: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:70:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:79:35: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:89:39: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:93:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:114:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:116:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:117:64: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:122:96: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:134:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:134:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:135:36: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:32:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:34:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:39:24: warning: no header providing "o2::ctf::CTFCoderBase" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:48:49: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:50:27: warning: no header providing "o2::itsmft::CTF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:54:33: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:63:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:66:56: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:66:78: warning: no header providing "o2::dataformats::IRFrame" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:68:12: warning: no header providing "o2::ctf::CTFIOSize" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:72:55: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:74:59: warning: no header providing "o2::ctf::BufferType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:82:3: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:86:41: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:86:61: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:88:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:98:35: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:105:42: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:109:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:124:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:126:88: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:126:117: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:128:15: warning: unused variable 'par' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:131:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:132:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:134:116: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:141:98: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:153:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:154:36: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:162:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
+Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:167:3: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:20:1: warning: included header ControlService.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:31:1: warning: included header DetectorNameConf.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:34:1: warning: included header DetID.h is not used directly [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:49:64: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:59:32: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:67:13: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:68:13: warning: no header providing "o2::header::DataDescription" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:74:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:75:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:86:22: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:92:26: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:100:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:100:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:104:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:122:23: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:144:7: warning: unused variable 'nSlots' [clang-diagnostic-unused-variable]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:153:15: warning: no header providing "o2::itsmft::GBTCalibData" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:155:59: warning: no header providing "o2::framework::Output" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:173:9: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:181:11: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:201:63: warning: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:203:34: warning: no header providing "std::chrono::time_point_cast" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:203:63: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:203:90: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:232:21: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:248:52: warning: no header providing "o2::itsmft::GBTLinkDecodingStat" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:249:51: warning: no header providing "o2::itsmft::ChipError" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:250:53: warning: no header providing "o2::itsmft::ErrorMessage" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:285:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:303:33: warning: no header providing "o2::itsmft::NoiseMap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:309:35: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:318:131: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:326:83: warning: no header providing "o2::constants::lhc::LHCBunchSpacingMUS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:344:7: warning: no header providing "o2::itsmft::AlpideCoder" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:344:35: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:351:33: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:379:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:381:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:384:51: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:410:57: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:417:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:430:31: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:430:62: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:430:87: warning: no header providing "o2::itsmft::ChipMappingITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:430:137: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:430:162: warning: no header providing "o2::itsmft::ChipMappingMFT" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:432:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:47:64: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:64:32: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:71:13: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:72:13: warning: no header providing "o2::header::DataDescription" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:81:23: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:82:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:93:22: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:98:26: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:106:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:106:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:110:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:131:23: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:137:10: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:137:37: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:140:93: warning: no header providing "o2::header::gDataDescriptionRawData" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:140:131: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:166:7: warning: unused variable 'nSlots' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:172:59: warning: no header providing "o2::framework::Output" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:173:52: warning: no header providing "o2::itsmft::GBTLinkDecodingStat" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:174:51: warning: no header providing "o2::itsmft::ChipError" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:175:53: warning: no header providing "o2::itsmft::ErrorMessage" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:176:54: warning: no header providing "o2::itsmft::PhysTrigger" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:178:35: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:180:51: warning: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:187:17: warning: no header providing "o2::itsmft::GBTCalibData" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:206:11: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:214:13: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:214:186: warning: no header providing "std::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:234:36: warning: no header providing "std::chrono::time_point_cast" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:234:65: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:234:92: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:265:31: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:311:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:316:7: warning: no header providing "LOG_IF" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:332:33: warning: no header providing "o2::itsmft::NoiseMap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:338:35: warning: no header providing "o2::itsmft::TopologyDictionary" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:347:131: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:355:83: warning: no header providing "o2::constants::lhc::LHCBunchSpacingMUS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:381:7: warning: no header providing "o2::itsmft::AlpideCoder" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:381:35: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:388:33: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:436:12: warning: unused variable 'prevEntry' [clang-diagnostic-unused-variable]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:440:118: warning: no header providing "std::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:478:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:480:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:483:33: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:485:40: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:490:58: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:516:57: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:523:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:536:75: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:536:100: warning: no header providing "o2::itsmft::ChipMappingITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:536:150: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:536:175: warning: no header providing "o2::itsmft::ChipMappingMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:538:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/deadmap-builder-workflow.cxx`
@@ -37641,38 +37661,38 @@ Detectors/ITSMFT/common/workflow/src/deadmap-builder-workflow.cxx:26:8: warning:
 #### `Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx:22:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx:32:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx:38:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx:23:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx:33:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-reader-workflow.cxx:40:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:20:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:20:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:31:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:36:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:21:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:21:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:32:35: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/digit-writer-workflow.cxx:37:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:21:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:25:31: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:30:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:22:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:26:31: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/entropy-encoder-workflow.cxx:31:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:21:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:25:31: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:37:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:63:30: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:69:30: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:76:20: warning: no header providing "getenv" is directly included [misc-include-cleaner]
-Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:77:26: warning: no header providing "atoi" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:22:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:26:31: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:38:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:65:30: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:72:30: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:80:20: warning: no header providing "getenv" is directly included [misc-include-cleaner]
+Detectors/ITSMFT/common/workflow/src/stf-decoder-workflow.cxx:81:26: warning: no header providing "atoi" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/trigger-writer-workflow.cxx`
@@ -39800,9 +39820,9 @@ Detectors/MUON/MCH/Contour/include/MCHContour/Interval.h:37:18: warning: no head
 #### `Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h`
 
 ```text
+Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:206:22: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:71:24: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:89:24: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:206:22: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:19:1: warning: included header utility is not used directly [misc-include-cleaner]
 Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:22:1: warning: included header sstream is not used directly [misc-include-cleaner]
 Detectors/MUON/MCH/Contour/include/MCHContour/Polygon.h:133:18: warning: no header providing "std::logic_error" is directly included [misc-include-cleaner]
@@ -51079,10 +51099,10 @@ Detectors/Raw/TFReaderDD/src/TFReaderSpec.cxx:664:18: warning: no header providi
 ```text
 Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:17:1: warning: included header WorkflowSpec.h is not used directly [misc-include-cleaner]
 Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:26:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:39:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:44:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:51:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:55:16: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:40:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:45:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:52:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/TFReaderSpec.h:56:16: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx`
@@ -51092,11 +51112,11 @@ Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:15:1: warning: included head
 Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:17:1: warning: included header bitset is not used directly [misc-include-cleaner]
 Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:23:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:27:51: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:48:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:63:31: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:71:19: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:83:31: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:83:43: warning: no header providing "fmt::runtime" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:49:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:64:31: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:72:19: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:85:31: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/Raw/TFReaderDD/src/tf-reader-workflow.cxx:85:43: warning: no header providing "fmt::runtime" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Raw/include/DetectorsRaw/HBFUtils.h`
@@ -56087,7 +56107,7 @@ Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1411:13: warnin
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1423:38: warning: no header providing "o2::tpc::param::sEps" is directly included [misc-include-cleaner]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1459:3: warning: uninitialized record type: 'yAcc' [cppcoreguidelines-pro-type-member-init]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1460:3: warning: uninitialized record type: 'yDiffLong' [cppcoreguidelines-pro-type-member-init]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1618:26: warning: slicing object from type 'TrackITS' to 'TrackParametrizationWithError<>' discards 108 bytes of state [cppcoreguidelines-slicing]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1618:26: warning: slicing object from type 'TrackITS' to 'TrackParametrizationWithError<>' discards 116 bytes of state [cppcoreguidelines-slicing]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1620:78: warning: no header providing "o2::track::CovLabels" is directly included [misc-include-cleaner]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1627:9: warning: Value stored to 'chip' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1627:9: warning: unused variable 'chip' [clang-diagnostic-unused-variable]
@@ -56174,6 +56194,13 @@ Detectors/TPC/calibration/SpacePoints/test/testTrackResiduals.cxx:47:18: warning
 Detectors/TPC/calibration/SpacePoints/test/testTrackResiduals.cxx:47:24: warning: variable 'pRef' is not initialized [cppcoreguidelines-init-variables]
 Detectors/TPC/calibration/SpacePoints/test/testTrackResiduals.cxx:47:30: warning: variable 'zRef' is not initialized [cppcoreguidelines-init-variables]
 Detectors/TPC/calibration/SpacePoints/test/testTrackResiduals.cxx:53:9: warning: no header providing "BOOST_CHECK_SMALL" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/TPC/calibration/include/TPCCalibration/CMVContainer.h`
+
+```text
+Detectors/TPC/calibration/include/TPCCalibration/CMVContainer.h:76:27: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/include/TPCCalibration/CMVContainer.h:91:3: warning: no header providing "ClassDefNV" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h`
@@ -56722,6 +56749,26 @@ Detectors/TPC/calibration/macro/comparePedestalsAndNoise.C:38:42: warning: no he
 Detectors/TPC/calibration/macro/comparePedestalsAndNoise.C:73:30: warning: no header providing "TH2F" is directly included [misc-include-cleaner]
 ```
 
+#### `Detectors/TPC/calibration/macro/drawCMV.C`
+
+```text
+Detectors/TPC/calibration/macro/drawCMV.C:14:1: warning: included header vector is not used directly [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:16:1: warning: included header format.h is not used directly [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:21:1: warning: included header TH1F.h is not used directly [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:22:1: warning: included header TH2F.h is not used directly [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:41:20: warning: result of a `data()` call may not be null terminated, provide size information to the callee to prevent potential issues [bugprone-suspicious-stringview-data-usage]
+Detectors/TPC/calibration/macro/drawCMV.C:43:10: warning: no header providing "fmt::print" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:52:10: warning: no header providing "fmt::print" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:55:8: warning: no header providing "fmt::print" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:69:8: warning: no header providing "fmt::print" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:77:25: warning: no header providing "o2::tpc::CRU" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:78:34: warning: no header providing "o2::tpc::cmv::NTimeBinsPerTF" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:80:3: warning: no header providing "TH2F" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:84:3: warning: no header providing "TH1F" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:95:8: warning: no header providing "fmt::print" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/macro/drawCMV.C:139:8: warning: no header providing "fmt::print" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/TPC/calibration/macro/drawNoiseAndPedestal.C`
 
 ```text
@@ -56864,6 +56911,19 @@ Detectors/TPC/calibration/macro/runPulser.C:21:86: warning: no header providing 
 Detectors/TPC/calibration/macro/runPulser.C:25:16: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 Detectors/TPC/calibration/macro/runPulser.C:47:5: warning: no header providing "o2::tpc::CalDet" is directly included [misc-include-cleaner]
 Detectors/TPC/calibration/macro/runPulser.C:68:36: warning: result of a `data()` call may not be null terminated, provide size information to the callee to prevent potential issues [bugprone-suspicious-stringview-data-usage]
+```
+
+#### `Detectors/TPC/calibration/src/CMVContainer.cxx`
+
+```text
+Detectors/TPC/calibration/src/CMVContainer.cxx:77:54: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/src/CMVContainer.cxx:172:22: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/src/CMVContainer.cxx:228:9: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/src/CMVContainer.cxx:620:14: warning: variable 'raw' is not initialized [cppcoreguidelines-init-variables]
+Detectors/TPC/calibration/src/CMVContainer.cxx:691:6: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/src/CMVContainer.cxx:691:17: warning: no header providing "TTree" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/src/CMVContainer.cxx:693:20: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/TPC/calibration/src/CMVContainer.cxx:719:39: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/TPC/calibration/src/CalculatedEdx.cxx`
@@ -60461,6 +60521,14 @@ Detectors/TPC/spacecharge/test/testO2TPCTricubic.cxx:93:11: warning: no header p
 Detectors/TPC/spacecharge/test/testO2TPCTricubic.cxx:95:11: warning: no header providing "BOOST_CHECK_CLOSE" is directly included [misc-include-cleaner]
 ```
 
+#### `Detectors/TPC/workflow/include/TPCWorkflow/CMVToVectorSpec.h`
+
+```text
+Detectors/TPC/workflow/include/TPCWorkflow/CMVToVectorSpec.h:26:64: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/CMVToVectorSpec.h:26:87: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/CMVToVectorSpec.h:26:94: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/TPC/workflow/include/TPCWorkflow/CalDetMergerPublisherSpec.h`
 
 ```text
@@ -60761,6 +60829,52 @@ Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadRawSpec.h:256:22: warning:
 Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadRawSpec.h:265:1: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
+#### `Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h`
+
+```text
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:28:1: warning: included header DataTakingContext.h is not used directly [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:43:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:44:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:45:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:53:42: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:53:189: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:62:7: warning: field 'mUsePreciseTimestamp' will be initialized after field 'mSendCCDBOutputOrbitReset' [clang-diagnostic-reorder-ctor]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:68:10: warning: no header providing "std::sort" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:80:137: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:87:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:104:43: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:119:12: warning: no header providing "std::fill" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:141:37: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:160:34: warning: no header providing "std::abs" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:205:42: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:207:18: warning: no header providing "std::binary_search" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:208:48: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:241:39: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:267:13: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:283:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:317:22: warning: member 'mTimeFrames' of type 'const unsigned int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:318:13: warning: member 'mNTFsBuffer' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:319:8: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:321:31: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:340:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:382:26: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:402:10: warning: no header providing "std::fill" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:427:35: warning: no header providing "std::clamp" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:434:59: warning: parameter 'pc' is unused [misc-unused-parameters]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:460:45: warning: no header providing "o2::framework::FairMQDeviceProxy" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:463:9: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:463:30: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:487:58: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:490:103: warning: no header providing "o2::constants::lhc::LHCOrbitMUS" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:496:19: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:496:57: warning: parameter 'tf' is unused [misc-unused-parameters]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:519:27: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:575:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:588:27: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:602:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:603:38: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeIDCSpec.h`
 
 ```text
@@ -60824,6 +60938,33 @@ Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeSACSpec.h:114:15: warnin
 Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeSACSpec.h:115:77: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeSACSpec.h:118:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
 Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeSACSpec.h:128:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h`
+
+```text
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:30:1: warning: included header CRU.h is not used directly [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:33:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:34:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:35:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:43:53: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:46:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:60:42: warning: no header providing "o2::framework::DataRefUtils" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:63:55: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:74:47: warning: no header providing "o2::pmr::vector" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:74:54: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:98:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:115:13: warning: member 'mLane' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:116:31: warning: member 'mCRUs' of type 'const std::vector<uint32_t>' (aka 'const vector<unsigned int>') is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:124:21: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:124:32: warning: member 'mFilter' of type 'const std::vector<InputSpec>' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:124:106: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:126:32: warning: member 'mOrbitFilter' of type 'const std::vector<InputSpec>' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:128:19: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:139:95: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:145:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:167:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h:168:31: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPIDCSpec.h`
@@ -61257,6 +61398,54 @@ Detectors/TPC/workflow/src/ApplyCCDBCalibSpec.cxx:49:25: warning: no header prov
 Detectors/TPC/workflow/src/ApplyCCDBCalibSpec.cxx:82:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
 Detectors/TPC/workflow/src/ApplyCCDBCalibSpec.cxx:83:65: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 Detectors/TPC/workflow/src/ApplyCCDBCalibSpec.cxx:91:5: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/TPC/workflow/src/CMVToVectorSpec.cxx`
+
+```text
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:24:1: warning: included header chrono.h is not used directly [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:37:1: warning: included header DataHeaderHelpers.h is not used directly [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:58:39: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:60:28: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:78:17: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:78:112: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:79:17: warning: unused variable 'mapper' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:83:51: warning: no header providing "fmt::runtime" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:83:87: warning: no header providing "fmt::arg" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:89:12: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:93:111: warning: no header providing "fmt::arg" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:95:45: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:98:14: warning: unused variable 'heartbeatOrbit' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:99:5: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:99:14: warning: unused variable 'heartbeatBC' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:101:10: warning: unused variable 'first' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:112:18: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:115:9: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:130:25: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:130:60: warning: no header providing "o2::header::RDHAny" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:165:26: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:166:46: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:167:43: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:177:27: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:180:21: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:181:29: warning: no header providing "std::chrono::time_point" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:181:53: warning: no header providing "std::chrono::steady_clock" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:185:34: warning: no header providing "std::operator""min" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:242:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:242:55: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:261:34: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:277:21: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:277:53: warning: parameter 'tfCounter' is unused [misc-unused-parameters]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:295:19: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:324:17: warning: unused variable 'mapper' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:328:14: warning: unused variable 'seen' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:329:21: warning: unused variable 'firstOrbit' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:336:13: warning: unused variable 'infos' [clang-diagnostic-unused-variable]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:359:102: warning: no header providing "o2::header::RAWDataHeader" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:381:27: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:398:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:411:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/CMVToVectorSpec.cxx:424:23: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/TPC/workflow/src/CalDetMergerPublisherSpec.cxx`
@@ -62656,6 +62845,28 @@ Detectors/TPC/workflow/src/tpc-cluster-qc.cxx:21:43: warning: no header providin
 Detectors/TPC/workflow/src/tpc-cluster-qc.cxx:41:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
 ```
 
+#### `Detectors/TPC/workflow/src/tpc-cmv-to-vector.cxx`
+
+```text
+Detectors/TPC/workflow/src/tpc-cmv-to-vector.cxx:14:1: warning: included header format.h is not used directly [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-cmv-to-vector.cxx:41:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-cmv-to-vector.cxx:47:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-cmv-to-vector.cxx:64:50: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx`
+
+```text
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:24:43: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:33:65: warning: no header providing "o2::tpc::CRU" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:36:14: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:44:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:68:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:73:29: warning: comparison of integers of different signs: 'int' and 'const unsigned int' [clang-diagnostic-sign-compare]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:78:28: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-distribute-cmv.cxx:79:23: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/TPC/workflow/src/tpc-distribute-idc.cxx`
 
 ```text
@@ -62705,6 +62916,19 @@ Detectors/TPC/workflow/src/tpc-factorize-sac.cxx:28:20: warning: no header provi
 Detectors/TPC/workflow/src/tpc-factorize-sac.cxx:36:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
 Detectors/TPC/workflow/src/tpc-factorize-sac.cxx:57:41: warning: variable 'compression' is not initialized [cppcoreguidelines-init-variables]
 Detectors/TPC/workflow/src/tpc-factorize-sac.cxx:72:29: warning: comparison of integers of different signs: 'int' and 'const unsigned int' [clang-diagnostic-sign-compare]
+```
+
+#### `Detectors/TPC/workflow/src/tpc-flp-cmv.cxx`
+
+```text
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:27:33: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:30:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:37:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:48:28: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:61:29: warning: comparison of integers of different signs: 'int' and 'unsigned long const' [clang-diagnostic-sign-compare]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:66:28: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:67:23: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/TPC/workflow/src/tpc-flp-cmv.cxx:68:27: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
 #### `Detectors/TPC/workflow/src/tpc-flp-idc.cxx`
@@ -66498,13 +66722,13 @@ Detectors/TRD/workflow/src/trd-kr-clusterer.cxx:32:8: warning: no header providi
 
 ```text
 Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:19:1: warning: included header PIDBase.h is not used directly [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:34:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:50:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:67:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:103:12: warning: no header providing "o2::trd::PIDPolicy" is directly included [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:106:30: warning: no header providing "o2::trd::PIDPolicyString" is directly included [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:108:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:108:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:35:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:51:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:69:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:105:12: warning: no header providing "o2::trd::PIDPolicy" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:108:30: warning: no header providing "o2::trd::PIDPolicyString" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:110:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:110:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/AOD/include/UpgradesAODUtils/Run2LikeAO2D.h`
@@ -67229,36 +67453,36 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:85:126: warning: no h
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:100:10: warning: unused variable 'inactive_width' [clang-diagnostic-unused-variable]
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:115:10: warning: variable 'x_offset' is not initialized [cppcoreguidelines-init-variables]
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:116:10: warning: variable 'y_offset' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:224:17: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:227:7: warning: unused variable 'placementCounter' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:228:8: warning: unused variable 'justSkipped' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:284:5: warning: Variable 'x' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:288:9: warning: variable 'rowCounter' set but not used [clang-diagnostic-unused-but-set-variable]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:289:15: warning: unused variable 'rowsToAlternate' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:291:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:299:7: warning: Variable 'y' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:438:13: warning: variable 'SiColor' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:443:23: warning: variable 'sensor' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:446:18: warning: unused variable 'left_inactive_x_shift' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:446:18: warning: variable 'left_inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:447:18: warning: unused variable 'right_inactive_x_shift' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:447:18: warning: variable 'right_inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:448:18: warning: variable 'active_x_shift_sensor' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:452:20: warning: variable 'active_x_shift' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:452:36: warning: variable 'inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:466:20: warning: variable 'inactive_x_shift_left' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:466:43: warning: variable 'inactive_x_shift_right' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:502:27: warning: no header providing "kOrange" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:509:27: warning: no header providing "kGreen" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:514:69: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:522:38: warning: no header providing "kRed" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:550:36: warning: no header providing "kBlue" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:557:38: warning: no header providing "kBlack" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:585:20: warning: variable 'inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:585:38: warning: variable 'active_x_shift' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:586:20: warning: variable 'active_x_shift_sensor' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:600:20: warning: variable 'inactive_x_shift_left' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:600:43: warning: variable 'inactive_x_shift_right' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:230:17: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:233:7: warning: unused variable 'placementCounter' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:234:8: warning: unused variable 'justSkipped' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:290:5: warning: Variable 'x' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:294:9: warning: variable 'rowCounter' set but not used [clang-diagnostic-unused-but-set-variable]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:295:15: warning: unused variable 'rowsToAlternate' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:297:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:305:7: warning: Variable 'y' with floating point type 'double' should not be used as a loop counter [clang-analyzer-security.FloatLoopCounter]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:444:13: warning: variable 'SiColor' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:449:23: warning: variable 'sensor' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:452:18: warning: unused variable 'left_inactive_x_shift' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:452:18: warning: variable 'left_inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:453:18: warning: unused variable 'right_inactive_x_shift' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:453:18: warning: variable 'right_inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:454:18: warning: variable 'active_x_shift_sensor' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:458:20: warning: variable 'active_x_shift' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:458:36: warning: variable 'inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:472:20: warning: variable 'inactive_x_shift_left' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:472:43: warning: variable 'inactive_x_shift_right' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:508:27: warning: no header providing "kOrange" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:515:27: warning: no header providing "kGreen" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:520:69: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:528:38: warning: no header providing "kRed" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:556:36: warning: no header providing "kBlue" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:563:38: warning: no header providing "kBlack" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:591:20: warning: variable 'inactive_x_shift' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:591:38: warning: variable 'active_x_shift' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:592:20: warning: variable 'active_x_shift_sensor' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:606:20: warning: variable 'inactive_x_shift_left' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:606:43: warning: variable 'inactive_x_shift_right' is not initialized [cppcoreguidelines-init-variables]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h`
@@ -67288,6 +67512,20 @@ Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:69:3: warning: Call to
 
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/base/src/IOTOFBaseParam.cxx:14:1: warning: no header providing "O2ParamImpl" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:15:1: warning: included header TH2F.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:18:1: warning: included header TStyle.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:65:3: warning: no header providing "gPad" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:77:26: warning: no header providing "kGray" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:89:30: warning: no header providing "kBlue" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:95:31: warning: no header providing "kRed" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:120:31: warning: no header providing "kGreen" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:121:26: warning: no header providing "kBlack" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/IOTOF/macros/defineIOTOFGeo.C:133:30: warning: no header providing "Form" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h`
@@ -67697,6 +67935,12 @@ Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:149:153: warning: res
 Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:217:3: warning: no header providing "TGeoTranslation" is directly included [misc-include-cleaner]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/AlmiraParam.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/AlmiraParam.h:42:52: warning: no header providing "std::true_type" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/GeometryTGeo.h`
 
 ```text
@@ -67734,6 +67978,12 @@ Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/SegmentationChip.h:247:33: wa
 ```text
 Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h:41:8: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/TRKBaseParam.h:43:3: warning: no header providing "Bool_t" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRK/base/src/AlmiraParam.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/base/src/AlmiraParam.cxx:14:1: warning: no header providing "O2ParamImpl" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx`
@@ -67799,6 +68049,26 @@ Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1223:19: warning: no hea
 
 ```text
 Detectors/Upgrades/ALICE3/TRK/base/src/TRKBaseParam.cxx:14:1: warning: no header providing "O2ParamImpl" is directly included [misc-include-cleaner]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:21:1: warning: included header TH1D.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:22:1: warning: included header TH2F.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:48:26: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:80:66: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:84:23: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:86:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:97:11: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:106:20: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:120:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:131:35: warning: no header providing "TH1D" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:168:14: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:168:84: warning: no header providing "std::endl" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:170:7: warning: no header providing "Int_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:197:36: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:229:31: warning: no header providing "TH2F" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C`
@@ -67900,6 +68170,57 @@ Detectors/Upgrades/ALICE3/TRK/macros/test/CheckTracksCA.C:479:36: warning: no he
 Detectors/Upgrades/ALICE3/TRK/macros/test/CheckTracksCA.C:577:55: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C`
+
+```text
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:19:1: warning: included header TH1F.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:20:1: warning: included header TH2F.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:21:1: warning: included header TNtuple.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:33:38: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:38:17: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:42:3: warning: no header providing "Float_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:42:11: warning: variable 'event' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:43:11: warning: variable 'mcTrackID' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:44:11: warning: variable 'hitLocX' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:44:20: warning: variable 'hitLocZ' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:45:11: warning: variable 'hitGlobX' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:45:21: warning: variable 'hitGlobY' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:45:31: warning: variable 'hitGlobZ' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:46:11: warning: variable 'clusGlobX' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:46:22: warning: variable 'clusGlobY' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:46:33: warning: variable 'clusGlobZ' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:47:11: warning: variable 'clusLocX' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:47:21: warning: variable 'clusLocZ' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:48:11: warning: variable 'rofFrame' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:49:11: warning: variable 'clusSize' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:50:11: warning: variable 'chipID' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:51:11: warning: variable 'layer' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:52:11: warning: variable 'disk' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:53:11: warning: variable 'subdet' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:54:11: warning: variable 'row' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:54:16: warning: variable 'col' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:55:11: warning: variable 'pt' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:81:3: warning: no header providing "TH1F" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:86:3: warning: no header providing "TH2F" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:97:9: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:113:20: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:114:11: warning: Value stored to 'clustPhi' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:114:11: warning: unused variable 'clustPhi' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:114:22: warning: no header providing "std::atan2" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:116:23: warning: no header providing "std::log" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:116:27: warning: no header providing "std::tan" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:131:10: warning: Value stored to 'fout' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:131:10: warning: unused variable 'fout' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:152:19: warning: no header providing "kRed" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:152:25: warning: no header providing "kBlue" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:152:36: warning: no header providing "kMagenta" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:154:19: warning: no header providing "kCyan" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:154:30: warning: no header providing "kGray" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:154:75: warning: no header providing "kAzure" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:154:87: warning: no header providing "kOrange" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/macros/test/postClusterSizeVsEta.C:161:5: warning: no header providing "gPad" is directly included [misc-include-cleaner]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/Clusterer.h`
 
 ```text
@@ -67931,10 +68252,9 @@ Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame
 Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:23:1: warning: included header vector is not used directly [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:24:1: warning: included header unordered_map is not used directly [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:25:1: warning: included header bitset is not used directly [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:26:1: warning: included header cstdint is not used directly [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:28:1: warning: included header json.hpp is not used directly [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:56:80: warning: no header providing "nlohmann::json" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:63:65: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:54:80: warning: no header providing "nlohmann::json" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TimeFrame.h:62:65: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/reconstruction/include/TRKReconstruction/TrackerACTS.h`
@@ -67993,23 +68313,28 @@ Detectors/Upgrades/ALICE3/TRK/reconstruction/src/ClustererACTS.cxx:233:7: warnin
 #### `Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:30:98: warning: no header providing "nlohmann::json" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:33:9: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:35:41: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:35:66: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:47:32: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:85:32: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:88:84: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:94:34: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:94:51: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:108:23: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:117:31: warning: no header providing "o2::math_utils::Transform3D" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:123:18: warning: no header providing "std::hypot" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:127:22: warning: no header providing "std::atan2" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:128:25: warning: no header providing "o2::math_utils::bringTo02Pi" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:129:30: warning: no header providing "std::cos" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:130:30: warning: no header providing "std::sin" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:177:14: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:32:98: warning: no header providing "nlohmann::json" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:35:9: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:37:41: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:37:66: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:48:13: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:49:12: warning: no header providing "o2::its::ROFOverlapTable" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:57:12: warning: no header providing "o2::its::ROFVertexLookupTable" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:66:32: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:101:57: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:105:84: warning: no header providing "std::sqrt" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:111:35: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:111:52: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:126:23: warning: no header providing "o2::math_utils::Point3D" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:135:31: warning: no header providing "o2::math_utils::Transform3D" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:141:18: warning: no header providing "std::hypot" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:145:22: warning: no header providing "std::atan2" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:146:25: warning: no header providing "o2::math_utils::bringTo02Pi" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:147:30: warning: no header providing "std::cos" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:148:30: warning: no header providing "std::sin" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:188:76: warning: parameter 'nRofs' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:198:14: warning: no header providing "o2::its::Vertex" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TimeFrame.cxx:206:11: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/reconstruction/src/TrackerACTS.cxx`
@@ -68102,10 +68427,10 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h:125:4
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:18:1: warning: included header TRKBaseParam.h is not used directly [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:30:7: warning: constructor does not initialize these fields: mLayerNumber, mInnerRadius, mOuterRadius, mLength, mX2X0, mChipThickness [cppcoreguidelines-pro-type-member-init]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:34:45: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:67:7: warning: constructor does not initialize these fields: mNumberOfModules [cppcoreguidelines-pro-type-member-init]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:16:1: warning: included header TRKBaseParam.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:33:7: warning: constructor does not initialize these fields: mLayerNumber, mInnerRadius, mOuterRadius, mLength, mX2X0, mChipThickness [cppcoreguidelines-pro-type-member-init]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:70:7: warning: constructor does not initialize these fields: mTiltAngle, mNumberOfModules, mNumberOfStaves [cppcoreguidelines-pro-type-member-init]
+Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKLayer.h:111:7: warning: constructor does not initialize these fields: mStaggerOffset [cppcoreguidelines-pro-type-member-init]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/TRKServices.h`
@@ -68166,68 +68491,68 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/DPLDigitizerParam.cxx:20:77: warnin
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:15:1: warning: included header TVirtualMCStack.h is not used directly [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:26:1: warning: included header type_traits is not used directly [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:37:36: warning: no header providing "std::cos" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:37:49: warning: no header providing "std::atan" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:37:59: warning: no header providing "std::exp" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:40:1: warning: constructor does not initialize these fields: mNumberOfVolumes, mNumberOfVolumesVD, mGeometryTGeo [cppcoreguidelines-pro-type-member-init]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:43:22: warning: no header providing "o2::utils::createSimVector" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:47:1: warning: constructor does not initialize these fields: mNumberOfVolumes, mNumberOfVolumesVD, mGeometryTGeo [cppcoreguidelines-pro-type-member-init]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:47:25: warning: parameter 'active' is unused [misc-unused-parameters]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:62:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:68:1: warning: constructor does not initialize these fields: mNumberOfVolumes, mNumberOfVolumesVD, mGeometryTGeo [cppcoreguidelines-pro-type-member-init]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:78:16: warning: no header providing "o2::utils::freeSimVector" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:94:14: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:102:28: warning: no header providing "o2::trk::GeometryTGeo" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:103:32: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:103:101: warning: no header providing "o2::trk::MatBudgetParamMode" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:113:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:113:46: warning: no header providing "o2::trk::TRKMLLayer" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:115:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:115:46: warning: no header providing "o2::trk::TRKOTLayer" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:129:8: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:148:10: warning: no header providing "std::stringstream" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:149:11: warning: unused variable 'val' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:149:11: warning: variable 'val' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:158:32: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:163:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:165:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:181:8: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:181:48: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:182:88: warning: no header providing "std::endl" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:211:9: warning: unused variable 'tmaxfdCer' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:212:9: warning: unused variable 'stemaxCer' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:213:9: warning: unused variable 'deemaxCer' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:214:9: warning: unused variable 'epsilCer' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:215:9: warning: unused variable 'stminCer' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:224:9: warning: unused variable 'aCf' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:225:9: warning: unused variable 'zCf' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:236:29: warning: no header providing "gGeoManager" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:243:31: warning: no header providing "TGeoTranslation" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:263:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:301:21: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:306:10: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:329:15: warning: variable 'v' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:350:20: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:352:11: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:370:7: warning: no header providing "FairRootManager" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:412:12: warning: no header providing "kFALSE" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:423:16: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:427:9: warning: no header providing "o2::TrackReference" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:505:10: warning: Value stored to 'p' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:505:10: warning: unused variable 'p' [clang-diagnostic-unused-variable]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:518:73: warning: no header providing "TVector3" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:526:34: warning: parameter 'vol' is unused [misc-unused-parameters]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:561:1: warning: no header providing "ClassImp" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:22:1: warning: included header TVirtualMCStack.h is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:27:1: warning: included header type_traits is not used directly [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:38:36: warning: no header providing "std::cos" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:38:49: warning: no header providing "std::atan" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:38:59: warning: no header providing "std::exp" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:41:1: warning: constructor does not initialize these fields: mNumberOfVolumes, mNumberOfVolumesVD, mGeometryTGeo [cppcoreguidelines-pro-type-member-init]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:44:22: warning: no header providing "o2::utils::createSimVector" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:48:1: warning: constructor does not initialize these fields: mNumberOfVolumes, mNumberOfVolumesVD, mGeometryTGeo [cppcoreguidelines-pro-type-member-init]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:48:25: warning: parameter 'active' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:63:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:69:1: warning: constructor does not initialize these fields: mNumberOfVolumes, mNumberOfVolumesVD, mGeometryTGeo [cppcoreguidelines-pro-type-member-init]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:79:16: warning: no header providing "o2::utils::freeSimVector" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:95:14: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:103:28: warning: no header providing "o2::trk::GeometryTGeo" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:104:32: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:104:101: warning: no header providing "o2::trk::MatBudgetParamMode" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:121:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:121:46: warning: no header providing "o2::trk::TRKMLLayer" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:123:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:123:46: warning: no header providing "o2::trk::TRKOTLayer" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:137:8: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:156:10: warning: no header providing "std::stringstream" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:157:11: warning: unused variable 'val' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:157:11: warning: variable 'val' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:178:32: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:216:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:223:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:239:8: warning: no header providing "std::ofstream" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:239:48: warning: no header providing "std::ios" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:240:88: warning: no header providing "std::endl" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:269:9: warning: unused variable 'tmaxfdCer' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:270:9: warning: unused variable 'stemaxCer' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:271:9: warning: unused variable 'deemaxCer' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:272:9: warning: unused variable 'epsilCer' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:273:9: warning: unused variable 'stminCer' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:282:9: warning: unused variable 'aCf' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:283:9: warning: unused variable 'zCf' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:294:29: warning: no header providing "gGeoManager" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:301:31: warning: no header providing "TGeoTranslation" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:321:7: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:359:21: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:364:10: warning: no header providing "std::cout" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:387:15: warning: variable 'v' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:408:20: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:410:11: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:428:7: warning: no header providing "FairRootManager" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:470:12: warning: no header providing "kFALSE" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:481:16: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:485:9: warning: no header providing "o2::TrackReference" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:563:10: warning: Value stored to 'p' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:563:10: warning: unused variable 'p' [clang-diagnostic-unused-variable]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:576:73: warning: no header providing "TVector3" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:584:34: warning: parameter 'vol' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:619:1: warning: no header providing "ClassImp" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx`
 
 ```text
 Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:61:3: warning: no header providing "printf" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:75:54: warning: no header providing "o2::itsmft::AlpideSimResponse" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:83:26: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:75:48: warning: no header providing "o2::itsmft::AlpideSimResponse" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:83:20: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx`
@@ -68244,41 +68569,38 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:80:56: warning: no he
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:91:9: warning: unused variable 'dOptTRK' [clang-diagnostic-unused-variable]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:91:52: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:138:8: warning: no header providing "std::sort" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:179:90: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:186:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:195:37: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:206:15: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:225:7: warning: no header providing "ULong64_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:250:25: warning: slicing object from type 'InteractionTimeRecord' to 'InteractionRecord' discards 8 bytes of state [cppcoreguidelines-slicing]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:325:15: warning: no header providing "o2::math_utils::Vector3D" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:330:17: warning: no header providing "o2::math_utils::Vector2D" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:380:10: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:385:11: warning: no header providing "o2::itsmft::AlpideRespSimMat" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:403:20: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:403:29: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:404:8: warning: no header providing "std::fill" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:412:35: warning: variable 'row' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:412:40: warning: variable 'col' is not initialized [cppcoreguidelines-init-variables]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:478:7: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:482:5: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:185:90: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:193:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:202:37: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:213:15: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:232:7: warning: no header providing "ULong64_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:257:25: warning: slicing object from type 'InteractionTimeRecord' to 'InteractionRecord' discards 8 bytes of state [cppcoreguidelines-slicing]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:332:15: warning: no header providing "o2::math_utils::Vector3D" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:337:17: warning: no header providing "o2::math_utils::Vector2D" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:387:10: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:392:11: warning: no header providing "o2::itsmft::AlpideRespSimMat" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:410:20: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:410:29: warning: variable length arrays in C++ are a Clang extension [clang-diagnostic-vla-cxx-extension]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:411:8: warning: no header providing "std::fill" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:419:35: warning: variable 'row' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:419:40: warning: variable 'col' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:485:7: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:489:5: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:28:64: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:46:3: warning: no header providing "TGeoMedium" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:46:23: warning: no header providing "gGeoManager" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:47:69: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:48:3: warning: no header providing "TGeoShape" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:50:25: warning: no header providing "kYellow" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:61:26: warning: no header providing "kGray" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:134:3: warning: no header providing "TGeoCombiTrans" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:171:5: warning: no header providing "TGeoRotation" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:224:27: warning: no header providing "std::ceil" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:229:24: warning: no header providing "std::atan" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:230:20: warning: no header providing "std::sin" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:231:20: warning: no header providing "std::cos" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:50:3: warning: no header providing "TGeoMedium" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:50:23: warning: no header providing "gGeoManager" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:52:3: warning: no header providing "TGeoShape" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:54:25: warning: no header providing "kYellow" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:65:26: warning: no header providing "kGray" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:92:131: warning: field 'mNumberOfStaves' will be initialized after field 'mNumberOfModules' [clang-diagnostic-reorder-ctor]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:139:3: warning: no header providing "TGeoCombiTrans" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:183:5: warning: no header providing "TGeoRotation" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:225:10: warning: variable 'radiusMin' is not initialized [cppcoreguidelines-init-variables]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx:367:12: warning: variable 'newRadiusMin' is not initialized [cppcoreguidelines-init-variables]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx`
@@ -68477,41 +68799,39 @@ Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackWriterSpec.cxx:41:5: warning: no
 Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:21:1: warning: included header ConfigParamRegistry.h is not used directly [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:22:1: warning: included header CCDBParamSpec.h is not used directly [misc-include-cleaner]
 Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:26:1: warning: included header SegmentationChip.h is not used directly [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:44:33: warning: no header providing "o2::dataformats::Vertex" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:44:57: warning: no header providing "o2::dataformats::TimeStamp" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:46:29: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:46:50: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:46:66: warning: parameter 'gr' is unused [misc-unused-parameters]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:47:29: warning: parameter 'isMC' is unused [misc-unused-parameters]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:48:35: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:49:47: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:49:58: warning: parameter 'dType' is unused [misc-unused-parameters]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:52:10: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:59:23: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:76:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:84:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:117:65: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:234:55: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:240:47: warning: no header providing "o2::base::PropagatorImpl" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:250:22: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:270:11: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:274:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:274:43: warning: no header providing "o2::its::BoundedMemoryResource" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:277:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:277:42: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:281:14: warning: no header providing "o2::its::TrackerTraits" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:282:14: warning: no header providing "o2::its::Tracker" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:334:26: warning: no header providing "o2::its::TrackITS" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:382:30: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:382:50: warning: parameter 'ec' is unused [misc-unused-parameters]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:387:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:389:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:390:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:391:44: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:392:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:407:7: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:407:21: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:411:44: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:45:29: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:45:50: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:45:66: warning: parameter 'gr' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:46:29: warning: parameter 'isMC' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:47:35: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:48:47: warning: no header providing "o2::gpu::gpudatatypes::DeviceType" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:48:58: warning: parameter 'dType' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:51:10: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:58:23: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:75:3: warning: no header providing "LOGF" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:83:5: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:110:65: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:221:55: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:227:47: warning: no header providing "o2::base::PropagatorImpl" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:237:22: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:257:11: warning: no header providing "Long64_t" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:261:26: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:261:43: warning: no header providing "o2::its::BoundedMemoryResource" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:264:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:264:42: warning: no header providing "tbb::task_arena" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:268:14: warning: no header providing "o2::its::TrackerTraits" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:269:14: warning: no header providing "o2::its::Tracker" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:323:26: warning: no header providing "o2::its::TrackITS" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:362:30: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:362:50: warning: parameter 'ec' is unused [misc-unused-parameters]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:367:1: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:369:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:370:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:371:44: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:372:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:387:7: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:387:21: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx:391:44: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/src/trk-reco-workflow.cxx`
@@ -69401,8 +69721,8 @@ Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterf
 Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:31:40: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
 Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:32:40: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
 Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:33:21: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:34:35: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:34:52: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:35:35: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/TrackingInterface.h:35:52: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ITS3/reconstruction/src/BuildTopologyDictionary.cxx`
@@ -69559,9 +69879,10 @@ Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:67:43: warning:
 Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:72:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:77:42: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
 Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:77:61: warning: no header providing "o2::itsmft::ROFRecord" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:78:42: warning: no header providing "gsl::span" is directly included [misc-include-cleaner]
 Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:78:61: warning: no header providing "o2::itsmft::CompClusterExt" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:80:56: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:80:73: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:81:56: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Detectors/Upgrades/ITS3/reconstruction/src/TrackingInterface.cxx:81:73: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/Upgrades/ITS3/simulation/include/ITS3Simulation/ChipDigitsContainer.h`
@@ -70485,16 +70806,16 @@ Detectors/Vertexing/src/VertexTrackMatcher.cxx:203:8: warning: no header providi
 #### `Detectors/Vertexing/test/PVFromPool.C`
 
 ```text
-Detectors/Vertexing/test/PVFromPool.C:3:10: error: 'DetectorsVertexing/PVertexer.h' file not found [clang-diagnostic-error]
-Detectors/Vertexing/test/PVFromPool.C:5:1: warning: included header GlobalTrackID.h is not used directly [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:6:1: warning: included header TGeoGlobalMagField.h is not used directly [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:9:1: warning: included header MagneticField.h is not used directly [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:11:1: warning: included header GRPECSObject.h is not used directly [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:28:3: warning: no header providing "TFile" is directly included [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:46:60: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:50:81: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:52:13: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
-Detectors/Vertexing/test/PVFromPool.C:65:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:14:10: error: 'DetectorsVertexing/PVertexer.h' file not found [clang-diagnostic-error]
+Detectors/Vertexing/test/PVFromPool.C:16:1: warning: included header GlobalTrackID.h is not used directly [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:17:1: warning: included header TGeoGlobalMagField.h is not used directly [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:20:1: warning: included header MagneticField.h is not used directly [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:22:1: warning: included header GRPECSObject.h is not used directly [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:39:3: warning: no header providing "TFile" is directly included [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:57:60: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:61:81: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:63:13: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
+Detectors/Vertexing/test/PVFromPool.C:76:3: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
 ```
 
 #### `Detectors/ZDC/base/include/ZDCBase/Constants.h`
@@ -75564,47 +75885,47 @@ EventVisualisation/Workflow/src/O2DPLDisplay.cxx:34:1: warning: included header 
 EventVisualisation/Workflow/src/O2DPLDisplay.cxx:36:1: warning: included header TrackMCH.h is not used directly [misc-include-cleaner]
 EventVisualisation/Workflow/src/O2DPLDisplay.cxx:37:1: warning: included header ROFRecord.h is not used directly [misc-include-cleaner]
 EventVisualisation/Workflow/src/O2DPLDisplay.cxx:39:1: warning: included header Cluster.h is not used directly [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:43:20: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:44:20: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:54:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:62:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:83:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:87:42: warning: parameter 'ic' is unused [misc-unused-parameters]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:93:29: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:109:35: warning: no header providing "std::chrono::high_resolution_clock" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:110:16: warning: no header providing "std::chrono::duration" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:144:56: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:146:8: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:147:26: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:152:41: warning: comparison of integers of different signs: 'std::size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:173:84: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:173:96: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:177:64: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:210:140: warning: no header providing "std::chrono::microseconds" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:216:8: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:233:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:241:36: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:263:37: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:273:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:278:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:304:13: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:316:17: warning: no header providing "_POSIX_HOST_NAME_MAX" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:322:20: warning: no header providing "getenv" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:323:26: warning: no header providing "atoi" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:350:14: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:350:19: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:352:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:355:8: warning: Value stored to 'isRangeEnabled' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:355:8: warning: unused variable 'isRangeEnabled' [clang-diagnostic-unused-variable]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:365:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:371:17: warning: no header providing "std::make_tuple" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:374:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:374:51: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:390:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:390:47: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:401:29: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:412:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:419:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:44:20: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:45:20: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:55:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:63:22: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:84:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:88:42: warning: parameter 'ic' is unused [misc-unused-parameters]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:94:29: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:110:35: warning: no header providing "std::chrono::high_resolution_clock" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:111:16: warning: no header providing "std::chrono::duration" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:145:56: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:147:8: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:148:26: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:153:41: warning: comparison of integers of different signs: 'std::size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:174:84: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:174:96: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:178:64: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:211:140: warning: no header providing "std::chrono::microseconds" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:217:8: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:234:37: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:242:36: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:264:37: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:274:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:279:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:305:13: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:317:17: warning: no header providing "_POSIX_HOST_NAME_MAX" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:323:20: warning: no header providing "getenv" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:324:26: warning: no header providing "atoi" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:351:14: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:351:19: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:353:16: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:356:8: warning: Value stored to 'isRangeEnabled' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:356:8: warning: unused variable 'isRangeEnabled' [clang-diagnostic-unused-variable]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:366:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:372:17: warning: no header providing "std::make_tuple" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:375:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:375:51: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:391:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:391:47: warning: no header providing "o2::base::GRPGeomRequest" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:402:29: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:413:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:420:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
 ```
 
 ### Examples
@@ -75844,6 +76165,7 @@ Framework/AODMerger/src/aodThinner.cxx:177:29: warning: no header providing "kNP
 Framework/AODMerger/src/aodThinner.cxx:193:27: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AODMerger/src/aodThinner.cxx:199:21: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AODMerger/src/aodThinner.cxx:205:16: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/AODMerger/src/aodThinner.cxx:212:12: warning: variable 'trackQA' is not initialized [cppcoreguidelines-init-variables]
 Framework/AODMerger/src/aodThinner.cxx:213:32: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
 Framework/AODMerger/src/aodThinner.cxx:213:34: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AODMerger/src/aodThinner.cxx:220:10: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
@@ -76034,6 +76356,7 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:35:1: warning: included head
 Framework/AnalysisSupport/src/DataInputDirector.cxx:42:1: warning: included header utility is not used directly [misc-include-cleaner]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:46:1: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:52:41: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:62:5: warning: field 'mLevel' will be initialized after field 'mContext' [clang-diagnostic-reorder-ctor]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:65:8: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:105:6: warning: no header providing "std::regex" is directly included [misc-include-cleaner]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:125:53: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
@@ -76288,13 +76611,16 @@ Framework/AnalysisSupport/src/TTreePlugin.cxx:661:38: warning: no header providi
 Framework/AnalysisSupport/src/TTreePlugin.cxx:680:24: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AnalysisSupport/src/TTreePlugin.cxx:695:24: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AnalysisSupport/src/TTreePlugin.cxx:846:24: warning: no header providing "EDataType" is directly included [misc-include-cleaner]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:853:21: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/AnalysisSupport/src/TTreePlugin.cxx:926:17: warning: variable 'type' is not initialized [cppcoreguidelines-init-variables]
 Framework/AnalysisSupport/src/TTreePlugin.cxx:1008:31: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1054:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1059:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1095:14: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1180:69: warning: no header providing "arrow::PrimitiveArray" is directly included [misc-include-cleaner]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1203:21: warning: no header providing "TObject" is directly included [misc-include-cleaner]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1048:11: warning: variable 'valuesIdealBasketSize' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1053:11: warning: Value stored to 'valuesIdealBasketSize' is never read [clang-analyzer-deadcode.DeadStores]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1056:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1061:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1097:14: warning: do not use C-style cast to downcast from a base to a derived class; use dynamic_cast instead [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1182:69: warning: no header providing "arrow::PrimitiveArray" is directly included [misc-include-cleaner]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1205:21: warning: no header providing "TObject" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/AnalysisSupport/src/TableTreeHelpers.cxx`
@@ -76306,7 +76632,6 @@ Framework/AnalysisSupport/src/TableTreeHelpers.cxx:16:1: warning: included heade
 Framework/AnalysisSupport/src/TableTreeHelpers.cxx:17:1: warning: included header record_batch.h is not used directly [misc-include-cleaner]
 Framework/AnalysisSupport/src/TableTreeHelpers.cxx:19:1: warning: included header key_value_metadata.h is not used directly [misc-include-cleaner]
 Framework/AnalysisSupport/src/TableTreeHelpers.cxx:20:1: warning: included header TBufferFile.h is not used directly [misc-include-cleaner]
-Framework/AnalysisSupport/src/TableTreeHelpers.cxx:23:1: warning: included header utility is not used directly [misc-include-cleaner]
 Framework/AnalysisSupport/src/TableTreeHelpers.cxx:25:1: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/AnalysisSupport/src/TableTreeHelpers.cxx:34:24: warning: no header providing "EDataType" is directly included [misc-include-cleaner]
 Framework/AnalysisSupport/src/TableTreeHelpers.cxx:71:13: warning: no header providing "o2::framework::runtime_error_f" is directly included [misc-include-cleaner]
@@ -76515,6 +76840,7 @@ Framework/CCDBSupport/src/Plugin.cxx:23:8: warning: destructor of 'AnalysisCCDBF
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
+Framework/Core/include/Framework/ASoA.h:515:7: warning: field 'mColumn' will be initialized after field 'mCurrent' [clang-diagnostic-reorder-ctor]
 Framework/Core/include/Framework/ASoA.h:41:25: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/ASoA.h:41:44: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/ASoA.h:43:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
@@ -76587,9 +76913,11 @@ Framework/Core/include/Framework/ASoA.h:3857:47: warning: no header providing "s
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
 
 ```text
+Framework/Core/include/Framework/ASoAHelpers.h:146:55: warning: initializer order does not match the declaration order [clang-diagnostic-reorder-ctor]
 Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of integers of different signs: 'const long' and '__tuple_element_t<0UL, tuple<unsigned long, unsigned long>>' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of integers of different signs: 'const long' and '__tuple_element_t<1UL, tuple<unsigned long, unsigned long>>' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/include/Framework/ASoAHelpers.h:788:28: warning: comparison of integers of different signs: 'const uint64_t' (aka 'const unsigned long') and 'const int' [clang-diagnostic-sign-compare]
+Framework/Core/include/Framework/ASoAHelpers.h:725:276: warning: field 'mOutsider' will be initialized after field 'mMinWindowSize' [clang-diagnostic-reorder-ctor]
+Framework/Core/include/Framework/ASoAHelpers.h:758:28: warning: comparison of integers of different signs: 'const uint64_t' (aka 'const unsigned long') and 'const int' [clang-diagnostic-sign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:16:1: warning: included header BinningPolicy.h is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/ASoAHelpers.h:17:1: warning: included header table.h is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/ASoAHelpers.h:26:16: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
@@ -76605,16 +76933,17 @@ Framework/Core/include/Framework/ASoAHelpers.h:409:26: warning: parameter 'table
 Framework/Core/include/Framework/ASoAHelpers.h:466:12: warning: member 'mBP' of type 'const BP' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
 Framework/Core/include/Framework/ASoAHelpers.h:467:13: warning: member 'mCategoryNeighbours' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
 Framework/Core/include/Framework/ASoAHelpers.h:468:11: warning: member 'mOutsider' of type 'const T' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
-Framework/Core/include/Framework/ASoAHelpers.h:804:20: warning: unused variable 'k' [clang-diagnostic-unused-variable]
-Framework/Core/include/Framework/ASoAHelpers.h:844:18: warning: member 'mSlidingWindowSize' of type 'const uint64_t' (aka 'const unsigned long') is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
-Framework/Core/include/Framework/ASoAHelpers.h:845:13: warning: member 'mMinWindowSize' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
-Framework/Core/include/Framework/ASoAHelpers.h:846:12: warning: member 'mBP' of type 'const BP' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
-Framework/Core/include/Framework/ASoAHelpers.h:847:13: warning: member 'mCategoryNeighbours' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
-Framework/Core/include/Framework/ASoAHelpers.h:848:12: warning: member 'mOutsider' of type 'const T1' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
-Framework/Core/include/Framework/ASoAHelpers.h:1060:3: warning: constructor does not initialize these fields: mBeginIndex [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/ASoAHelpers.h:1061:3: warning: constructor does not initialize these fields: mBeginIndex [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/ASoAHelpers.h:1067:3: warning: constructor does not initialize these fields: mBeginIndex [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/ASoAHelpers.h:1265:16: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/ASoAHelpers.h:756:20: warning: unused variable 'k' [clang-diagnostic-unused-variable]
+Framework/Core/include/Framework/ASoAHelpers.h:774:20: warning: unused variable 'k' [clang-diagnostic-unused-variable]
+Framework/Core/include/Framework/ASoAHelpers.h:814:18: warning: member 'mSlidingWindowSize' of type 'const uint64_t' (aka 'const unsigned long') is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Framework/Core/include/Framework/ASoAHelpers.h:815:13: warning: member 'mMinWindowSize' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Framework/Core/include/Framework/ASoAHelpers.h:816:12: warning: member 'mBP' of type 'const BP' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Framework/Core/include/Framework/ASoAHelpers.h:817:13: warning: member 'mCategoryNeighbours' of type 'const int' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Framework/Core/include/Framework/ASoAHelpers.h:818:12: warning: member 'mOutsider' of type 'const T1' is const qualified [cppcoreguidelines-avoid-const-or-ref-data-members]
+Framework/Core/include/Framework/ASoAHelpers.h:1030:3: warning: constructor does not initialize these fields: mBeginIndex [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/ASoAHelpers.h:1031:3: warning: constructor does not initialize these fields: mBeginIndex [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/ASoAHelpers.h:1037:3: warning: constructor does not initialize these fields: mBeginIndex [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/ASoAHelpers.h:1235:16: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/ASoAHelpers.h:118:23: warning: comparison of integers of different signs: 'int' and 'unsigned long' [clang-diagnostic-sign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:225:73: warning: comparison of integers of different signs: 'const long' and '__tuple_element_t<0UL, tuple<unsigned long, unsigned long, unsigned long>>' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:225:73: warning: comparison of integers of different signs: 'const long' and '__tuple_element_t<0UL, tuple<unsigned long, unsigned long>>' (aka 'unsigned long') [clang-diagnostic-sign-compare]
@@ -76647,6 +76976,7 @@ Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of in
 Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of integers of different signs: 'const long' and '__tuple_element_t<1UL, tuple<unsigned long, unsigned long, unsigned long>>' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:340:73: warning: comparison of integers of different signs: 'const long' and '__tuple_element_t<2UL, tuple<unsigned long, unsigned long, unsigned long>>' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/include/Framework/ASoAHelpers.h:398:23: warning: comparison of integers of different signs: 'int' and 'const unsigned long' [clang-diagnostic-sign-compare]
+Framework/Core/include/Framework/ASoAHelpers.h:726:329: warning: field 'mOutsider' will be initialized after field 'mMinWindowSize' [clang-diagnostic-reorder-ctor]
 ```
 
 #### `Framework/Core/include/Framework/AlgorithmSpec.h`
@@ -76690,48 +77020,48 @@ Framework/Core/include/Framework/AnalysisDataModel.h:1131:46: warning: no header
 Framework/Core/include/Framework/AnalysisDataModel.h:1142:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1166:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1184:41: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Framework/Core/include/Framework/AnalysisDataModel.h:1492:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1511:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1523:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1579:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1617:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1637:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1192:35: warning: unused variable 'ne' [clang-diagnostic-unused-variable]
+Framework/Core/include/Framework/AnalysisDataModel.h:1493:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1512:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1524:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1580:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1618:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1638:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1639:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1670:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1640:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1671:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1672:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1685:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1673:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1686:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1687:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1688:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1699:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1689:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1700:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1701:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1702:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1703:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1796:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1704:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1797:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1798:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1816:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1875:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1918:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:1922:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1799:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1817:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1876:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1919:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1923:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1924:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1925:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1926:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:1927:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2051:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2061:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2071:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2081:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:1928:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2052:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2062:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2072:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:2082:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2096:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2107:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2126:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2149:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
-Framework/Core/include/Framework/AnalysisDataModel.h:2180:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2083:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2097:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2108:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2127:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2150:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:2181:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:2182:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:2183:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
@@ -76739,6 +77069,7 @@ Framework/Core/include/Framework/AnalysisDataModel.h:2184:1: warning: constructo
 Framework/Core/include/Framework/AnalysisDataModel.h:2185:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:2186:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 Framework/Core/include/Framework/AnalysisDataModel.h:2187:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
+Framework/Core/include/Framework/AnalysisDataModel.h:2188:1: warning: constructor does not initialize these bases: Column [cppcoreguidelines-pro-type-member-init]
 ```
 
 #### `Framework/Core/include/Framework/AnalysisDataModelHelpers.h`
@@ -76915,6 +77246,7 @@ Framework/Core/include/Framework/ArrowTypes.h:68:39: warning: no header providin
 Framework/Core/include/Framework/ArrowTypes.h:99:31: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/ArrowTypes.h:123:30: warning: no header providing "std::decay_t" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/ArrowTypes.h:126:6: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/ArrowTypes.h:133:21: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/ArrowTypes.h:140:24: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
 ```
 
@@ -77120,12 +77452,13 @@ Framework/Core/include/Framework/ConfigParamsHelper.h:112:29: warning: no header
 #### `Framework/Core/include/Framework/Configurable.h`
 
 ```text
+Framework/Core/include/Framework/Configurable.h:105:7: warning: field 'process' will be initialized after base 'Configurable<bool, ConfigParamKind::kProcessFlag>' [clang-diagnostic-reorder-ctor]
 Framework/Core/include/Framework/Configurable.h:14:1: warning: included header Traits.h is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/Configurable.h:88:17: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/Configurable.h:90:39: warning: no header providing "std::decay_t" is directly included [misc-include-cleaner]
-Framework/Core/include/Framework/Configurable.h:104:69: warning: no header providing "std::forward" is directly included [misc-include-cleaner]
-Framework/Core/include/Framework/Configurable.h:120:6: warning: no header providing "std::ostream" is directly included [misc-include-cleaner]
-Framework/Core/include/Framework/Configurable.h:144:38: warning: no header providing "std::derived_from" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/Configurable.h:106:69: warning: no header providing "std::forward" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/Configurable.h:121:6: warning: no header providing "std::ostream" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/Configurable.h:145:38: warning: no header providing "std::derived_from" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/Core/include/Framework/ConfigurableHelpers.h`
@@ -77176,6 +77509,8 @@ Framework/Core/include/Framework/DataAllocator.h:154:17: warning: no header prov
 Framework/Core/include/Framework/DataAllocator.h:160:59: warning: no header providing "fair::mq::FreeFn" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/DataAllocator.h:180:15: warning: no header providing "fair::mq::MessagePtr" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/DataAllocator.h:181:131: warning: no header providing "o2::pmr::NoConstructAllocator" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/DataAllocator.h:235:15: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/include/Framework/DataAllocator.h:244:16: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 Framework/Core/include/Framework/DataAllocator.h:253:13: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 Framework/Core/include/Framework/DataAllocator.h:258:48: warning: no header providing "std::integral" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/DataAllocator.h:269:48: warning: no header providing "std::same_as" is directly included [misc-include-cleaner]
@@ -77329,6 +77664,7 @@ Framework/Core/include/Framework/DataProcessingStates.h:20:1: warning: included 
 Framework/Core/include/Framework/DataProcessingStates.h:21:1: warning: included header mutex is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/DataProcessingStates.h:22:1: warning: included header utility is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/DataProcessingStates.h:30:15: warning: no header providing "std::function" is directly included [misc-include-cleaner]
+Framework/Core/include/Framework/DataProcessingStates.h:55:7: warning: initializer order does not match the declaration order [clang-diagnostic-reorder-ctor]
 Framework/Core/include/Framework/DataProcessingStates.h:73:20: warning: no header providing "o2::framework::ServiceKind" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/DataProcessingStates.h:111:10: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/DataProcessingStates.h:136:8: warning: no header providing "std::string_view" is directly included [misc-include-cleaner]
@@ -77375,6 +77711,7 @@ Framework/Core/include/Framework/DataRef.h:15:1: warning: included header compar
 #### `Framework/Core/include/Framework/DataRefUtils.h`
 
 ```text
+Framework/Core/include/Framework/DataRefUtils.h:158:15: warning: unused variable 'classInfo' [clang-diagnostic-unused-variable]
 Framework/Core/include/Framework/DataRefUtils.h:14:1: warning: included header DataDescriptorMatcher.h is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/DataRefUtils.h:60:27: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 Framework/Core/include/Framework/DataRefUtils.h:60:48: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
@@ -77854,6 +78191,7 @@ Framework/Core/include/Framework/InitContext.h:36:24: warning: member 'mOptions'
 #### `Framework/Core/include/Framework/InputRecord.h`
 
 ```text
+Framework/Core/include/Framework/InputRecord.h:488:10: warning: unused variable 'payloadSize' [clang-diagnostic-unused-variable]
 Framework/Core/include/Framework/InputRecord.h:442:9: warning: delete called on non-final 'o2::cpv::GainCalibData' that has virtual functions but non-virtual destructor [clang-diagnostic-delete-non-abstract-non-virtual-dtor]
 Framework/Core/include/Framework/InputRecord.h:39:1: warning: included header FwdDecls.h is not used directly [misc-include-cleaner]
 Framework/Core/include/Framework/InputRecord.h:117:15: warning: no header providing "o2::framework::ServiceRegistryRef" is directly included [misc-include-cleaner]
@@ -78098,6 +78436,7 @@ Framework/Core/include/Framework/ResourcePolicyHelpers.h:17:1: warning: included
 
 ```text
 Framework/Core/include/Framework/RootArrowFilesystem.h:16:1: warning: included header dataset.h is not used directly [misc-include-cleaner]
+Framework/Core/include/Framework/RootArrowFilesystem.h:33:7: warning: field 'payload' will be initialized after field 'format' [clang-diagnostic-reorder-ctor]
 Framework/Core/include/Framework/RootArrowFilesystem.h:59:61: warning: no header providing "std::string" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/RootArrowFilesystem.h:60:28: warning: no header providing "arrow::fs::FileInfoVector" is directly included [misc-include-cleaner]
 Framework/Core/include/Framework/RootArrowFilesystem.h:84:44: warning: no header providing "arrow::io::InputStream" is directly included [misc-include-cleaner]
@@ -78962,22 +79301,23 @@ Framework/Core/src/CommonDataProcessors.cxx:105:30: warning: no header providing
 Framework/Core/src/CommonDataProcessors.cxx:113:8: warning: no header providing "std::copy_if" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonDataProcessors.cxx:114:21: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonDataProcessors.cxx:115:8: warning: no header providing "std::copy_if" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:159:20: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/CommonDataProcessors.cxx:159:21: warning: no header providing "o2::framework::ServiceRegistryRef" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:168:13: warning: no header providing "fair::mq::MessagePtr" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:169:52: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:172:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:207:82: warning: no header providing "o2::framework::ChannelIndex" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:207:95: warning: parameter 'channelIndex' is unused [misc-unused-parameters]
-Framework/Core/src/CommonDataProcessors.cxx:208:9: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:222:65: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:237:90: warning: parameter 'deviceState' is unused [misc-unused-parameters]
-Framework/Core/src/CommonDataProcessors.cxx:237:116: warning: parameter 'ic' is unused [misc-unused-parameters]
-Framework/Core/src/CommonDataProcessors.cxx:241:95: warning: parameter 'channelIndex' is unused [misc-unused-parameters]
-Framework/Core/src/CommonDataProcessors.cxx:291:37: warning: no header providing "std::array" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:291:43: warning: no header providing "o2::framework::ComputingQuotaOffer" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:292:32: warning: no header providing "o2::framework::ComputingQuotaStats" is directly included [misc-include-cleaner]
-Framework/Core/src/CommonDataProcessors.cxx:302:33: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:159:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:159:17: warning: variable 'lastTimeslice' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/CommonDataProcessors.cxx:160:20: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/CommonDataProcessors.cxx:160:21: warning: no header providing "o2::framework::ServiceRegistryRef" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:169:13: warning: no header providing "fair::mq::MessagePtr" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:170:52: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:209:82: warning: no header providing "o2::framework::ChannelIndex" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:209:95: warning: parameter 'channelIndex' is unused [misc-unused-parameters]
+Framework/Core/src/CommonDataProcessors.cxx:210:9: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:224:65: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:239:90: warning: parameter 'deviceState' is unused [misc-unused-parameters]
+Framework/Core/src/CommonDataProcessors.cxx:239:116: warning: parameter 'ic' is unused [misc-unused-parameters]
+Framework/Core/src/CommonDataProcessors.cxx:243:95: warning: parameter 'channelIndex' is unused [misc-unused-parameters]
+Framework/Core/src/CommonDataProcessors.cxx:293:37: warning: no header providing "std::array" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:293:43: warning: no header providing "o2::framework::ComputingQuotaOffer" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:294:32: warning: no header providing "o2::framework::ComputingQuotaStats" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonDataProcessors.cxx:304:33: warning: no header providing "std::min" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/Core/src/CommonDriverServices.cxx`
@@ -79117,6 +79457,7 @@ Framework/Core/src/CommonServices.cxx:670:27: warning: comparison of integers of
 Framework/Core/src/CommonServices.cxx:686:28: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/Core/src/CommonServices.cxx:708:48: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int64_t' (aka 'long') [clang-diagnostic-sign-compare]
 Framework/Core/src/CommonServices.cxx:712:48: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int64_t' (aka 'long') [clang-diagnostic-sign-compare]
+Framework/Core/src/CommonServices.cxx:718:19: warning: unused variable 'state' [clang-diagnostic-unused-variable]
 Framework/Core/src/CommonServices.cxx:742:59: warning: parameter 'numWorkers' is unused [misc-unused-parameters]
 Framework/Core/src/CommonServices.cxx:746:35: warning: parameter 'services' is unused [misc-unused-parameters]
 Framework/Core/src/CommonServices.cxx:746:82: warning: parameter 'options' is unused [misc-unused-parameters]
@@ -79124,6 +79465,7 @@ Framework/Core/src/CommonServices.cxx:753:17: warning: do not use reinterpret_ca
 Framework/Core/src/CommonServices.cxx:758:45: warning: parameter 'services' is unused [misc-unused-parameters]
 Framework/Core/src/CommonServices.cxx:760:31: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonServices.cxx:761:7: warning: no header providing "setenv" is directly included [misc-include-cleaner]
+Framework/Core/src/CommonServices.cxx:775:9: warning: unused variable 'spec' [clang-diagnostic-unused-variable]
 Framework/Core/src/CommonServices.cxx:822:1: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/Core/src/CommonServices.cxx:840:28: warning: no header providing "std::chrono::time_point" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonServices.cxx:840:52: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
@@ -79155,6 +79497,8 @@ Framework/Core/src/CommonServices.cxx:1243:22: warning: do not use C-style cast 
 Framework/Core/src/CommonServices.cxx:1255:82: warning: parameter 'options' is unused [misc-unused-parameters]
 Framework/Core/src/CommonServices.cxx:1259:61: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonServices.cxx:1266:60: warning: parameter 'service' is unused [misc-unused-parameters]
+Framework/Core/src/CommonServices.cxx:1271:19: warning: variable 'ci' is used uninitialized whenever lambda expression is called [clang-diagnostic-sometimes-uninitialized]
+Framework/Core/src/CommonServices.cxx:1271:19: warning: variable 'ci' is not initialized [cppcoreguidelines-init-variables]
 Framework/Core/src/CommonServices.cxx:1272:79: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonServices.cxx:1276:50: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Framework/Core/src/CommonServices.cxx:1286:25: warning: no header providing "o2::framework::ObjectCache" is directly included [misc-include-cleaner]
@@ -79287,6 +79631,8 @@ Framework/Core/src/ConfigParamStore.cxx:62:6: warning: no header providing "std:
 ```text
 Framework/Core/src/ConfigParamsHelper.cxx:13:1: warning: included header program_options.hpp is not used directly [misc-include-cleaner]
 Framework/Core/src/ConfigParamsHelper.cxx:27:8: warning: no header providing "boost::program_options::options_description" is directly included [misc-include-cleaner]
+Framework/Core/src/ConfigParamsHelper.cxx:31:8: warning: Value stored to 'proxy' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/ConfigParamsHelper.cxx:31:8: warning: unused variable 'proxy' [clang-diagnostic-unused-variable]
 Framework/Core/src/ConfigParamsHelper.cxx:41:12: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 Framework/Core/src/ConfigParamsHelper.cxx:148:38: warning: no header providing "boost::program_options::ambiguous_option" is directly included [misc-include-cleaner]
 Framework/Core/src/ConfigParamsHelper.cxx:156:10: warning: no header providing "std::stringstream" is directly included [misc-include-cleaner]
@@ -79609,42 +79955,51 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:63:15: warning: variable 'expe
 Framework/Core/src/DataDescriptorQueryBuilder.cxx:64:9: warning: variable 'endptr' is not initialized [cppcoreguidelines-init-variables]
 Framework/Core/src/DataDescriptorQueryBuilder.cxx:73:25: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
 Framework/Core/src/DataDescriptorQueryBuilder.cxx:74:17: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:75:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:75:10: warning: variable 'currentNumber' is not initialized [cppcoreguidelines-init-variables]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:88:37: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:88:39: warning: no header providing "strpbrk" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:113:9: warning: no header providing "memchr" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:140:15: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:149:63: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:75:3: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:75:12: warning: variable 'currentLifetime' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:76:3: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:76:10: warning: variable 'currentNumber' is not initialized [cppcoreguidelines-init-variables]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:89:37: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:89:39: warning: no header providing "strpbrk" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:114:9: warning: no header providing "memchr" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:141:15: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
 Framework/Core/src/DataDescriptorQueryBuilder.cxx:150:63: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:151:7: warning: no header providing "assert" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:154:5: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:163:36: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:184:16: warning: 2nd function call argument is an uninitialized value [clang-analyzer-core.CallAndMessage]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:186:24: warning: no header providing "strlen" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:190:25: warning: no header providing "strtoll" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:212:13: warning: no header providing "strchr" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:230:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:232:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:234:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:236:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:247:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:249:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:251:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:253:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:273:55: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:288:45: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:319:16: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:321:16: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:322:94: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:323:51: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:323:63: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:151:63: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:152:7: warning: no header providing "assert" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:164:36: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:185:16: warning: 2nd function call argument is an uninitialized value [clang-analyzer-core.CallAndMessage]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:187:24: warning: no header providing "strlen" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:191:25: warning: no header providing "strtoll" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:213:13: warning: no header providing "strchr" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:231:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:233:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:235:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:237:47: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:248:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:250:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:252:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:254:52: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:274:55: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:289:45: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:320:16: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:321:13: warning: Value stored to 'currentLifetime' is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:323:16: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:324:94: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
 Framework/Core/src/DataDescriptorQueryBuilder.cxx:325:51: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:325:85: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:358:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:390:14: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:390:19: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Framework/Core/src/DataDescriptorQueryBuilder.cxx:434:14: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:325:63: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:327:51: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:327:85: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:332:13: warning: Value stored to 'currentLifetime' is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:343:13: warning: Value stored to 'currentLifetime' is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:362:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:371:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:371:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:394:14: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:394:19: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:401:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:401:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:438:14: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/DataDescriptorQueryBuilder.cxx:445:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 ```
 
 #### `Framework/Core/src/DataOutputDirector.cxx`
@@ -79784,79 +80139,83 @@ Framework/Core/src/DataProcessingDevice.cxx:572:29: warning: no header providing
 Framework/Core/src/DataProcessingDevice.cxx:589:61: warning: no header providing "o2::framework::TimesliceSlot" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingDevice.cxx:589:115: warning: no header providing "fair::mq::MessagePtr" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingDevice.cxx:598:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:630:22: warning: no header providing "std::span" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:641:79: warning: no header providing "fair::mq::RegionInfo" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:646:72: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Framework/Core/src/DataProcessingDevice.cxx:646:72: warning: no header providing "atoi" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:650:48: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:662:17: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:709:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:716:20: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:717:20: warning: no header providing "strdup" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:763:24: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:771:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:790:19: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:809:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:813:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:819:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:822:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:826:50: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:841:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:846:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:853:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:857:10: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:858:3: warning: no header providing "free" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:862:10: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:885:5: warning: no header providing "o2::framework::ExpirationHandler" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:887:21: warning: no header providing "o2::framework::RouteIndex" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:892:50: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:896:29: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:901:48: warning: no header providing "std::stoi" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:910:12: warning: no header providing "std::lock_guard" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:910:28: warning: no header providing "std::mutex" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:932:35: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:935:70: warning: no header providing "SIGUSR1" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:951:85: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:1030:7: warning: no header providing "o2::framework::ErrorContext" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1034:99: warning: parameter 'record' is unused [misc-unused-parameters]
-Framework/Core/src/DataProcessingDevice.cxx:1046:14: warning: no header providing "o2::framework::TerminationPolicy" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1088:29: warning: no header providing "o2::framework::EarlyForwardPolicy" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1102:41: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1178:27: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1217:5: warning: no header providing "setenv" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1265:49: warning: no header providing "fair::Severity" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1282:83: warning: no header providing "PRIu64" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1286:17: warning: no header providing "o2::framework::DataRelayer" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1359:175: warning: parameter 'offer' is unused [misc-unused-parameters]
-Framework/Core/src/DataProcessingDevice.cxx:1489:68: warning: no header providing "std::atoll" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1497:32: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/DataProcessingDevice.cxx:1576:47: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1581:29: warning: result of comparison of unsigned expression >= 0 is always true [clang-diagnostic-tautological-unsigned-zero-compare]
-Framework/Core/src/DataProcessingDevice.cxx:1664:32: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1673:40: warning: no header providing "std::chrono::time_point_cast" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1673:69: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1673:96: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1763:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/DataProcessingDevice.cxx:1804:52: warning: no header providing "std::optional" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1864:40: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Framework/Core/src/DataProcessingDevice.cxx:1864:65: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
-Framework/Core/src/DataProcessingDevice.cxx:1894:19: warning: no header providing "std::nullopt" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:1899:40: warning: parameter 'message' is unused [misc-unused-parameters]
-Framework/Core/src/DataProcessingDevice.cxx:1970:64: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2062:24: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
-Framework/Core/src/DataProcessingDevice.cxx:2069:30: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2135:58: warning: no header providing "o2::framework::DataRefIndices" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2168:37: warning: no header providing "o2::framework::CacheEntryStatus" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2205:58: warning: parameter 'slot' is unused [misc-unused-parameters]
-Framework/Core/src/DataProcessingDevice.cxx:2255:21: warning: variable 'pi' is uninitialized when used within its own initialization [clang-diagnostic-uninitialized]
-Framework/Core/src/DataProcessingDevice.cxx:2255:24: warning: The left operand of '+' is a garbage value [clang-analyzer-core.UndefinedBinaryOperatorResult]
-Framework/Core/src/DataProcessingDevice.cxx:2273:19: warning: no header providing "snprintf" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2295:16: warning: variable 'count' set but not used [clang-diagnostic-unused-but-set-variable]
-Framework/Core/src/DataProcessingDevice.cxx:2305:20: warning: no header providing "strchr" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2341:125: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2406:66: warning: function 'strcmp' is called without explicitly comparing result [bugprone-suspicious-string-compare]
-Framework/Core/src/DataProcessingDevice.cxx:2462:56: warning: no header providing "runtime_hash" is directly included [misc-include-cleaner]
-Framework/Core/src/DataProcessingDevice.cxx:2551:139: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:623:9: warning: unused variable 'proxy' [clang-diagnostic-unused-variable]
+Framework/Core/src/DataProcessingDevice.cxx:631:22: warning: no header providing "std::span" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:642:79: warning: no header providing "fair::mq::RegionInfo" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:647:72: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/DataProcessingDevice.cxx:647:72: warning: no header providing "atoi" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:651:48: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:663:17: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:678:25: warning: variable 'channelInfo' is not initialized [cppcoreguidelines-init-variables]
+Framework/Core/src/DataProcessingDevice.cxx:710:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:717:20: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:718:20: warning: no header providing "strdup" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:764:24: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:772:22: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:791:19: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:810:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:814:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:820:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:823:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:827:50: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:842:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:847:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:854:6: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:858:10: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:859:3: warning: no header providing "free" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:863:10: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:886:5: warning: no header providing "o2::framework::ExpirationHandler" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:888:21: warning: no header providing "o2::framework::RouteIndex" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:893:50: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:897:29: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:902:48: warning: no header providing "std::stoi" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:911:12: warning: no header providing "std::lock_guard" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:911:28: warning: no header providing "std::mutex" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:933:35: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:936:70: warning: no header providing "SIGUSR1" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:952:85: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:1031:7: warning: no header providing "o2::framework::ErrorContext" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1035:99: warning: parameter 'record' is unused [misc-unused-parameters]
+Framework/Core/src/DataProcessingDevice.cxx:1047:14: warning: no header providing "o2::framework::TerminationPolicy" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1089:29: warning: no header providing "o2::framework::EarlyForwardPolicy" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1103:41: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1179:27: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1218:5: warning: no header providing "setenv" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1266:49: warning: no header providing "fair::Severity" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1283:83: warning: no header providing "PRIu64" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1287:17: warning: no header providing "o2::framework::DataRelayer" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1360:175: warning: parameter 'offer' is unused [misc-unused-parameters]
+Framework/Core/src/DataProcessingDevice.cxx:1490:68: warning: no header providing "std::atoll" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1498:32: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/DataProcessingDevice.cxx:1577:47: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1582:29: warning: result of comparison of unsigned expression >= 0 is always true [clang-diagnostic-tautological-unsigned-zero-compare]
+Framework/Core/src/DataProcessingDevice.cxx:1665:32: warning: no header providing "o2::framework::TimingInfo" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1674:40: warning: no header providing "std::chrono::time_point_cast" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1674:69: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1674:96: warning: no header providing "std::chrono::system_clock" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1764:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/DataProcessingDevice.cxx:1799:31: warning: unused variable 'cid' [clang-diagnostic-unused-variable]
+Framework/Core/src/DataProcessingDevice.cxx:1805:52: warning: no header providing "std::optional" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1865:40: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Framework/Core/src/DataProcessingDevice.cxx:1865:65: warning: do not access members of unions; consider using (boost::)variant instead [cppcoreguidelines-pro-type-union-access]
+Framework/Core/src/DataProcessingDevice.cxx:1895:19: warning: no header providing "std::nullopt" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:1900:40: warning: parameter 'message' is unused [misc-unused-parameters]
+Framework/Core/src/DataProcessingDevice.cxx:1914:10: warning: variable 'hasData' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/DataProcessingDevice.cxx:1973:64: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2065:24: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+Framework/Core/src/DataProcessingDevice.cxx:2072:30: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2138:58: warning: no header providing "o2::framework::DataRefIndices" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2171:37: warning: no header providing "o2::framework::CacheEntryStatus" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2208:58: warning: parameter 'slot' is unused [misc-unused-parameters]
+Framework/Core/src/DataProcessingDevice.cxx:2258:21: warning: variable 'pi' is uninitialized when used within its own initialization [clang-diagnostic-uninitialized]
+Framework/Core/src/DataProcessingDevice.cxx:2258:24: warning: The left operand of '+' is a garbage value [clang-analyzer-core.UndefinedBinaryOperatorResult]
+Framework/Core/src/DataProcessingDevice.cxx:2276:19: warning: no header providing "snprintf" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2298:16: warning: variable 'count' set but not used [clang-diagnostic-unused-but-set-variable]
+Framework/Core/src/DataProcessingDevice.cxx:2308:20: warning: no header providing "strchr" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2344:125: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2409:66: warning: function 'strcmp' is called without explicitly comparing result [bugprone-suspicious-string-compare]
+Framework/Core/src/DataProcessingDevice.cxx:2465:56: warning: no header providing "runtime_hash" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingDevice.cxx:2554:139: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/Core/src/DataProcessingHeader.cxx`
@@ -79899,6 +80258,7 @@ Framework/Core/src/DataProcessingStates.cxx:18:1: warning: included header iostr
 Framework/Core/src/DataProcessingStates.cxx:20:1: warning: included header utility is not used directly [misc-include-cleaner]
 Framework/Core/src/DataProcessingStates.cxx:27:49: warning: no header providing "std::function" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingStates.cxx:27:63: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingStates.cxx:29:5: warning: field 'getTimestamp' will be initialized after field 'getRealtimeBase' [clang-diagnostic-reorder-ctor]
 Framework/Core/src/DataProcessingStates.cxx:42:5: warning: no header providing "memcpy" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingStates.cxx:46:5: warning: no header providing "assert" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingStates.cxx:54:20: warning: no header providing "memcmp" is directly included [misc-include-cleaner]
@@ -79922,6 +80282,7 @@ Framework/Core/src/DataProcessingStates.cxx:236:29: warning: no header providing
 ```text
 Framework/Core/src/DataProcessingStats.cxx:22:47: warning: no header providing "std::function" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingStats.cxx:22:61: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Framework/Core/src/DataProcessingStats.cxx:25:5: warning: initializer order does not match the declaration order [clang-diagnostic-reorder-ctor]
 Framework/Core/src/DataProcessingStats.cxx:61:11: warning: comparison of integers of different signs: '__int_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/src/DataProcessingStats.cxx:69:48: warning: no header providing "std::chrono::milliseconds" is directly included [misc-include-cleaner]
 Framework/Core/src/DataProcessingStats.cxx:76:18: warning: comparison of integers of different signs: '__int_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
@@ -80011,11 +80372,13 @@ Framework/Core/src/DataRefUtils.cxx:81:3: warning: no header providing "Int_t" i
 Framework/Core/src/DataRefUtils.cxx:83:26: warning: no header providing "o2::header::get" is directly included [misc-include-cleaner]
 Framework/Core/src/DataRefUtils.cxx:83:42: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
 Framework/Core/src/DataRefUtils.cxx:84:22: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Framework/Core/src/DataRefUtils.cxx:93:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-Framework/Core/src/DataRefUtils.cxx:98:28: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Framework/Core/src/DataRefUtils.cxx:113:6: warning: no header providing "std::map" is directly included [misc-include-cleaner]
-Framework/Core/src/DataRefUtils.cxx:116:22: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-Framework/Core/src/DataRefUtils.cxx:123:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Framework/Core/src/DataRefUtils.cxx:85:10: warning: Value stored to 'flSize' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DataRefUtils.cxx:85:10: warning: unused variable 'flSize' [clang-diagnostic-unused-variable]
+Framework/Core/src/DataRefUtils.cxx:94:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+Framework/Core/src/DataRefUtils.cxx:99:28: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Framework/Core/src/DataRefUtils.cxx:114:6: warning: no header providing "std::map" is directly included [misc-include-cleaner]
+Framework/Core/src/DataRefUtils.cxx:117:22: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
+Framework/Core/src/DataRefUtils.cxx:124:19: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 ```
 
 #### `Framework/Core/src/DataRelayer.cxx`
@@ -80085,6 +80448,8 @@ Framework/Core/src/DataRelayer.cxx:794:13: warning: no header providing "o2::fra
 Framework/Core/src/DataRelayer.cxx:810:26: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 Framework/Core/src/DataRelayer.cxx:811:39: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 Framework/Core/src/DataRelayer.cxx:857:9: warning: Value stored to 'action' is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DataRelayer.cxx:984:10: warning: moving a local object in a return statement prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/DataRelayer.cxx:984:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/src/DataRelayer.cxx:1044:23: warning: comparison of integers of different signs: 'int' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/src/DataRelayer.cxx:1094:17: warning: no header providing "snprintf" is directly included [misc-include-cleaner]
 ```
@@ -80461,6 +80826,9 @@ Framework/Core/src/DeviceStateHelpers.cxx:71:8: warning: no header providing "st
 Framework/Core/src/DevicesManager.cxx:13:1: warning: included header RuntimeError.h is not used directly [misc-include-cleaner]
 Framework/Core/src/DevicesManager.cxx:22:23: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/src/DevicesManager.cxx:53:18: warning: no header providing "std::remove_if" is directly included [misc-include-cleaner]
+Framework/Core/src/DevicesManager.cxx:54:8: warning: Value stored to 'r' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/DevicesManager.cxx:54:8: warning: unused variable 'r' [clang-diagnostic-unused-variable]
+Framework/Core/src/DevicesManager.cxx:54:17: warning: no header providing "std::distance" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/Core/src/DispatchPolicy.cxx`
@@ -80843,6 +81211,7 @@ Framework/Core/src/FragmentToBatch.cxx:44:51: warning: no header providing "arro
 
 ```text
 Framework/Core/src/FreePortFinder.cxx:24:1: warning: constructor does not initialize these fields: mPort [cppcoreguidelines-pro-type-member-init]
+Framework/Core/src/FreePortFinder.cxx:27:5: warning: field 'mStep' will be initialized after field 'mSocket' [clang-diagnostic-reorder-ctor]
 Framework/Core/src/FreePortFinder.cxx:34:3: warning: uninitialized record type: 'addr' [cppcoreguidelines-pro-type-member-init]
 Framework/Core/src/FreePortFinder.cxx:39:24: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 ```
@@ -80876,55 +81245,58 @@ Framework/Core/src/HTTPParser.cxx:35:5: warning: no header providing "memcpy" is
 Framework/Core/src/HTTPParser.cxx:41:13: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 Framework/Core/src/HTTPParser.cxx:48:35: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Framework/Core/src/HTTPParser.cxx:48:42: warning: no header providing "uv_buf_t" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:50:10: warning: variable 'headerSize' is not initialized [cppcoreguidelines-init-variables]
-Framework/Core/src/HTTPParser.cxx:59:21: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:59:28: warning: no header providing "malloc" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:60:7: warning: Potential leak of memory pointed to by 'chunk' [clang-analyzer-unix.Malloc]
-Framework/Core/src/HTTPParser.cxx:60:25: warning: no header providing "uv_buf_init" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:66:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:67:5: warning: no header providing "memset" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:73:21: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:74:7: warning: Potential leak of memory pointed to by 'chunk' [clang-analyzer-unix.Malloc]
-Framework/Core/src/HTTPParser.cxx:80:35: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:83:21: warning: no header providing "htons" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:88:14: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:89:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:92:21: warning: no header providing "htonll" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:97:32: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:102:7: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:106:1: warning: Potential leak of memory pointed to by 'header' [clang-analyzer-unix.Malloc]
-Framework/Core/src/HTTPParser.cxx:131:30: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:144:22: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/HTTPParser.cxx:145:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:148:26: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/HTTPParser.cxx:149:31: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/HTTPParser.cxx:50:9: warning: unused variable 'finalHeader' [clang-diagnostic-unused-variable]
+Framework/Core/src/HTTPParser.cxx:50:9: warning: variable 'finalHeader' is not initialized [cppcoreguidelines-init-variables]
+Framework/Core/src/HTTPParser.cxx:51:10: warning: variable 'headerSize' is not initialized [cppcoreguidelines-init-variables]
+Framework/Core/src/HTTPParser.cxx:60:21: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:60:28: warning: no header providing "malloc" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:61:7: warning: Potential leak of memory pointed to by 'chunk' [clang-analyzer-unix.Malloc]
+Framework/Core/src/HTTPParser.cxx:61:25: warning: no header providing "uv_buf_init" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:67:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:68:5: warning: no header providing "memset" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:74:21: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:75:7: warning: Potential leak of memory pointed to by 'chunk' [clang-analyzer-unix.Malloc]
+Framework/Core/src/HTTPParser.cxx:81:35: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:84:21: warning: no header providing "htons" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:89:14: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:90:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:93:21: warning: no header providing "htonll" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:98:32: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:103:7: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:107:1: warning: Potential leak of memory pointed to by 'header' [clang-analyzer-unix.Malloc]
+Framework/Core/src/HTTPParser.cxx:132:30: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:145:22: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/HTTPParser.cxx:146:34: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:149:26: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/src/HTTPParser.cxx:150:31: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/HTTPParser.cxx:162:42: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:163:21: warning: no header providing "ntohs" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:166:41: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:167:21: warning: no header providing "ntohll" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:179:7: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:179:23: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:188:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:189:65: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:201:40: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:203:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:212:27: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Framework/Core/src/HTTPParser.cxx:213:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:225:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:225:58: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:350:13: warning: no header providing "strncmp" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:375:28: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/HTTPParser.cxx:378:15: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Framework/Core/src/HTTPParser.cxx:378:15: warning: no header providing "strchr" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:387:13: warning: no header providing "memcmp" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:387:36: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Framework/Core/src/HTTPParser.cxx:387:36: warning: no header providing "strlen" is directly included [misc-include-cleaner]
-Framework/Core/src/HTTPParser.cxx:396:28: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/HTTPParser.cxx:399:15: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Framework/Core/src/HTTPParser.cxx:410:22: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
-Framework/Core/src/HTTPParser.cxx:410:48: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Framework/Core/src/HTTPParser.cxx:461:30: warning: no header providing "std::stoul" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:151:31: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/HTTPParser.cxx:163:42: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:164:21: warning: no header providing "ntohs" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:167:41: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:168:21: warning: no header providing "ntohll" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:180:7: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:180:23: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:189:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:190:65: warning: no header providing "std::pair" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:202:40: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:204:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:213:27: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Core/src/HTTPParser.cxx:214:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:226:15: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:226:58: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:231:18: warning: unused variable 'state' [clang-diagnostic-unused-variable]
+Framework/Core/src/HTTPParser.cxx:352:13: warning: no header providing "strncmp" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:377:28: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/HTTPParser.cxx:380:15: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/HTTPParser.cxx:380:15: warning: no header providing "strchr" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:389:13: warning: no header providing "memcmp" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:389:36: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/HTTPParser.cxx:389:36: warning: no header providing "strlen" is directly included [misc-include-cleaner]
+Framework/Core/src/HTTPParser.cxx:398:28: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/HTTPParser.cxx:401:15: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/HTTPParser.cxx:412:22: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
+Framework/Core/src/HTTPParser.cxx:412:48: warning: comparison of integers of different signs: 'long' and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/Core/src/HTTPParser.cxx:463:30: warning: no header providing "std::stoul" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/Core/src/HTTPParser.h`
@@ -81245,6 +81617,7 @@ Framework/Core/src/LifetimeHelpers.cxx:114:8: warning: no header providing "std:
 Framework/Core/src/LifetimeHelpers.cxx:114:46: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
 Framework/Core/src/LifetimeHelpers.cxx:134:45: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
 Framework/Core/src/LifetimeHelpers.cxx:153:41: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'rep' (aka 'long') [clang-diagnostic-sign-compare]
+Framework/Core/src/LifetimeHelpers.cxx:195:10: warning: unused variable 'newOldest' [clang-diagnostic-unused-variable]
 Framework/Core/src/LifetimeHelpers.cxx:211:73: warning: no header providing "o2::framework::InputRoute" is directly included [misc-include-cleaner]
 Framework/Core/src/LifetimeHelpers.cxx:222:35: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 Framework/Core/src/LifetimeHelpers.cxx:311:20: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
@@ -81275,6 +81648,8 @@ Framework/Core/src/LocalRootFileService.cxx:26:6: warning: no header providing "
 Framework/Core/src/LocalRootFileService.cxx:26:17: warning: no header providing "TFile" is directly included [misc-include-cleaner]
 Framework/Core/src/LocalRootFileService.cxx:28:15: warning: no header providing "PATH_MAX" is directly included [misc-include-cleaner]
 Framework/Core/src/LocalRootFileService.cxx:33:15: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+Framework/Core/src/LocalRootFileService.cxx:43:10: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/src/LocalRootFileService.cxx:43:15: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 ```
 
 #### `Framework/Core/src/LogParsingHelpers.cxx`
@@ -81869,6 +82244,7 @@ Framework/Core/src/StringContext.cxx:23:23: warning: moving a temporary object p
 Framework/Core/src/StringContext.cxx:23:28: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/src/StringContext.cxx:23:49: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/src/StringContext.cxx:24:49: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/StringContext.cxx:33:14: warning: unused variable 'm' [clang-diagnostic-unused-variable]
 ```
 
 #### `Framework/Core/src/TMessageSerializer.cxx`
@@ -81961,6 +82337,7 @@ Framework/Core/src/TimesliceIndex.cxx:15:1: warning: do not use C-style cast to 
 Framework/Core/src/TimesliceIndex.cxx:20:32: warning: no header providing "size_t" is directly included [misc-include-cleaner]
 Framework/Core/src/TimesliceIndex.cxx:20:54: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
 Framework/Core/src/TimesliceIndex.cxx:20:61: warning: no header providing "o2::framework::InputChannelInfo" is directly included [misc-include-cleaner]
+Framework/Core/src/TimesliceIndex.cxx:21:5: warning: field 'mMaxLanes' will be initialized after field 'mChannels' [clang-diagnostic-reorder-ctor]
 Framework/Core/src/TimesliceIndex.cxx:33:32: warning: no header providing "o2::framework::TimesliceId" is directly included [misc-include-cleaner]
 Framework/Core/src/TimesliceIndex.cxx:33:55: warning: no header providing "o2::framework::TimesliceSlot" is directly included [misc-include-cleaner]
 Framework/Core/src/TimesliceIndex.cxx:35:3: warning: no header providing "assert" is directly included [misc-include-cleaner]
@@ -82237,6 +82614,8 @@ Framework/Core/src/WorkflowSerializationHelpers.cxx:354:11: warning: no header p
 Framework/Core/src/WorkflowSerializationHelpers.cxx:361:29: warning: no header providing "std::get_if" is directly included [misc-include-cleaner]
 Framework/Core/src/WorkflowSerializationHelpers.cxx:372:74: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/src/WorkflowSerializationHelpers.cxx:378:39: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/src/WorkflowSerializationHelpers.cxx:380:13: warning: Value stored to 'matcher' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Framework/Core/src/WorkflowSerializationHelpers.cxx:380:13: warning: unused variable 'matcher' [clang-diagnostic-unused-variable]
 Framework/Core/src/WorkflowSerializationHelpers.cxx:387:32: warning: no header providing "std::get_if" is directly included [misc-include-cleaner]
 Framework/Core/src/WorkflowSerializationHelpers.cxx:440:23: warning: no header providing "o2::framework::ConfigParamSpec" is directly included [misc-include-cleaner]
 Framework/Core/src/WorkflowSerializationHelpers.cxx:443:12: warning: no header providing "std::stringstream" is directly included [misc-include-cleaner]
@@ -82349,6 +82728,8 @@ Framework/Core/src/runDataProcessing.cxx:200:64: warning: function 'strcmp' is c
 Framework/Core/src/runDataProcessing.cxx:200:64: warning: Null pointer passed to 1st parameter expecting 'nonnull' [clang-analyzer-core.NonNullParamChecker]
 Framework/Core/src/runDataProcessing.cxx:219:19: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
 Framework/Core/src/runDataProcessing.cxx:241:7: warning: variable 'bytes_read' is not initialized [cppcoreguidelines-init-variables]
+Framework/Core/src/runDataProcessing.cxx:244:11: warning: unused variable 'total_bytes_read' [clang-diagnostic-unused-variable]
+Framework/Core/src/runDataProcessing.cxx:245:11: warning: variable 'count' set but not used [clang-diagnostic-unused-but-set-variable]
 Framework/Core/src/runDataProcessing.cxx:258:5: warning: no header providing "assert" is directly included [misc-include-cleaner]
 Framework/Core/src/runDataProcessing.cxx:286:7: warning: no header providing "kill" is directly included [misc-include-cleaner]
 Framework/Core/src/runDataProcessing.cxx:342:13: warning: no header providing "errno" is directly included [misc-include-cleaner]
@@ -82783,6 +83164,8 @@ Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:358:28: warning: n
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:364:52: warning: comparison of integers of different signs: 'rep' (aka 'long') and 'size_t' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:375:23: warning: no header providing "o2::framework::InputChannelState" is directly included [misc-include-cleaner]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:376:41: warning: no header providing "o2::pmr::getMessage" is directly included [misc-include-cleaner]
+Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:380:23: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:380:28: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:390:30: warning: comparison of integers of different signs: 'unsigned int' and 'int' [clang-diagnostic-sign-compare]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:391:65: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx:395:49: warning: no header providing "std::move" is directly included [misc-include-cleaner]
@@ -83697,6 +84080,8 @@ Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:194:31: warning: no he
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:198:9: warning: no header providing "memcpy" is directly included [misc-include-cleaner]
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:238:24: warning: comparison of integers of different signs: 'element_type' (aka 'unsigned long') and 'const int' [clang-diagnostic-sign-compare]
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:253:23: warning: no header providing "o2::framework::InputChannelState" is directly included [misc-include-cleaner]
+Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:258:23: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:258:28: warning: no header providing "std::move" is directly included [misc-include-cleaner]
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:268:82: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:275:21: warning: no header providing "strdup" is directly included [misc-include-cleaner]
 Framework/Core/test/test_ExternalFairMQDeviceWorkflow.cxx:283:58: warning: no header providing "std::unordered_map" is directly included [misc-include-cleaner]
@@ -83781,6 +84166,10 @@ Framework/Core/test/test_FairMQOptionsRetriever.cxx:60:38: warning: no header pr
 Framework/Core/test/test_FairMQResizableBuffer.cxx:13:1: warning: included header TableBuilder.h is not used directly [misc-include-cleaner]
 Framework/Core/test/test_FairMQResizableBuffer.cxx:23:21: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 Framework/Core/test/test_FairMQResizableBuffer.cxx:23:42: warning: no header providing "fair::mq::Message" is directly included [misc-include-cleaner]
+Framework/Core/test/test_FairMQResizableBuffer.cxx:31:12: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/test/test_FairMQResizableBuffer.cxx:31:17: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+Framework/Core/test/test_FairMQResizableBuffer.cxx:40:12: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+Framework/Core/test/test_FairMQResizableBuffer.cxx:84:12: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
 Framework/Core/test/test_FairMQResizableBuffer.cxx:94:8: warning: Value stored to 'old_ptr' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
 Framework/Core/test/test_FairMQResizableBuffer.cxx:94:8: warning: unused variable 'old_ptr' [clang-diagnostic-unused-variable]
 Framework/Core/test/test_FairMQResizableBuffer.cxx:96:3: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
@@ -84983,6 +85372,7 @@ Framework/DataInspector/src/DataInspectorService.cxx:102:8: warning: no header p
 Framework/DataInspector/src/DataInspectorService.cxx:102:65: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
 Framework/DataInspector/src/DataInspectorService.cxx:107:8: warning: no header providing "std::transform" is directly included [misc-include-cleaner]
 Framework/DataInspector/src/DataInspectorService.cxx:107:67: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Framework/DataInspector/src/DataInspectorService.cxx:123:82: warning: initializer order does not match the declaration order [clang-diagnostic-reorder-ctor]
 Framework/DataInspector/src/DataInspectorService.cxx:130:23: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
 Framework/DataInspector/src/DataInspectorService.cxx:131:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
 Framework/DataInspector/src/DataInspectorService.cxx:162:22: warning: no header providing "std::move" is directly included [misc-include-cleaner]
@@ -85246,9 +85636,14 @@ Framework/Foundation/src/o2Log.cxx:30:1: warning: included header getopt.h is no
 Framework/Foundation/src/o2Log.cxx:61:64: warning: parameter 'dsize' is unused [misc-unused-parameters]
 Framework/Foundation/src/o2Log.cxx:96:17: warning: no header providing "option" is directly included [misc-include-cleaner]
 Framework/Foundation/src/o2Log.cxx:97:13: warning: no header providing "required_argument" is directly included [misc-include-cleaner]
+Framework/Foundation/src/o2Log.cxx:101:7: warning: variable 'opt' is not initialized [cppcoreguidelines-init-variables]
+Framework/Foundation/src/o2Log.cxx:102:9: warning: variable 'pid' is not initialized [cppcoreguidelines-init-variables]
+Framework/Foundation/src/o2Log.cxx:104:9: warning: variable 'addr' is not initialized [cppcoreguidelines-init-variables]
 Framework/Foundation/src/o2Log.cxx:105:17: warning: no header providing "getopt_long" is directly included [misc-include-cleaner]
 Framework/Foundation/src/o2Log.cxx:108:20: warning: no header providing "optarg" is directly included [misc-include-cleaner]
 Framework/Foundation/src/o2Log.cxx:111:16: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Framework/Foundation/src/o2Log.cxx:121:3: warning: 1st function call argument is an uninitialized value [clang-analyzer-core.CallAndMessage]
+Framework/Foundation/src/o2Log.cxx:121:3: warning: 2nd function call argument is an uninitialized value [clang-analyzer-core.CallAndMessage]
 Framework/Foundation/src/o2Log.cxx:121:24: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
 ```
 
@@ -85500,6 +85895,7 @@ Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:248:31: warning: no header
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:256:32: warning: parameter 'name' is unused [misc-unused-parameters]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:257:34: warning: parameter 'offset' is unused [misc-unused-parameters]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:258:34: warning: parameter 'sizeHint' is unused [misc-unused-parameters]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:274:16: warning: unused variable 'pos' [clang-diagnostic-unused-variable]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:285:38: warning: no header providing "o2::framework::Metric2DViewIndex" is directly included [misc-include-cleaner]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:297:29: warning: parameter 'record' is unused [misc-unused-parameters]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:302:29: warning: parameter 'record' is unused [misc-unused-parameters]
@@ -85518,6 +85914,8 @@ Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:433:30: warning: compariso
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:437:33: warning: no header providing "strrchr" is directly included [misc-include-cleaner]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:470:26: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:490:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:666:8: warning: Value stored to 'fgDrawList' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:666:8: warning: unused variable 'fgDrawList' [clang-diagnostic-unused-variable]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:790:25: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:801:42: warning: parameter 'color' is unused [misc-unused-parameters]
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:808:25: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [clang-diagnostic-sign-compare]
@@ -85840,6 +86238,8 @@ Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:27:11: warning: no header pr
 Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:28:38: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:29:57: warning: no header providing "rand" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:38:56: warning: parameter 'specs' is unused [misc-unused-parameters]
+Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:48:16: warning: unused variable 'aData' [clang-diagnostic-unused-variable]
+Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:49:16: warning: unused variable 'bData' [clang-diagnostic-unused-variable]
 Framework/TestWorkflows/src/o2DataQueryWorkflow.cxx:68:1: warning: Potential memory leak [clang-analyzer-cplusplus.NewDeleteLeaks]
 ```
 
@@ -85871,12 +86271,15 @@ Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:42:44: warning: no header prov
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:63:5: warning: no header providing "srand" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:63:11: warning: no header providing "getpid" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:65:44: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:68:13: warning: unused variable 'bData' [clang-diagnostic-unused-variable]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:74:56: warning: parameter 'specs' is unused [misc-unused-parameters]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:76:3: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:81:52: warning: parameter 'device' is unused [misc-unused-parameters]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:81:79: warning: parameter 'context' is unused [misc-unused-parameters]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:81:88: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:81:107: warning: parameter 'pcx' is unused [misc-unused-parameters]
+Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:84:15: warning: unused variable 'aData' [clang-diagnostic-unused-variable]
+Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:85:15: warning: unused variable 'bData' [clang-diagnostic-unused-variable]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:87:54: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:91:44: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflow.cxx:103:28: warning: no header providing "o2::framework::InputRecord" is directly included [misc-include-cleaner]
@@ -85905,6 +86308,7 @@ Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:51:34: warning: no header
 Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:63:5: warning: no header providing "srand" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:63:11: warning: no header providing "getpid" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:65:44: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:67:13: warning: unused variable 'bData' [clang-diagnostic-unused-variable]
 Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:73:56: warning: parameter 'specs' is unused [misc-unused-parameters]
 Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:82:19: warning: no header providing "rand" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2DiamondWorkflowLeaky.cxx:90:44: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
@@ -86011,6 +86415,7 @@ Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:20:1: warning: included
 Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:31:56: warning: parameter 'specs' is unused [misc-unused-parameters]
 Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:38:11: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
 Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:39:20: warning: no header providing "rand" is directly included [misc-include-cleaner]
+Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:41:16: warning: unused variable 'aData' [clang-diagnostic-unused-variable]
 Framework/TestWorkflows/src/o2OutputWildcardWorkflow.cxx:49:10: warning: no header providing "o2::framework::DataRef" is directly included [misc-include-cleaner]
 ```
 
@@ -86616,8 +87021,13 @@ Framework/Utils/src/raw-parser.cxx:43:22: warning: no header providing "o2::fram
 Framework/Utils/src/raw-parser.cxx:45:42: warning: no header providing "o2::framework::InputRecord" is directly included [misc-include-cleaner]
 Framework/Utils/src/raw-parser.cxx:45:63: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
 Framework/Utils/src/raw-parser.cxx:45:78: warning: parameter 'outputs' is unused [misc-unused-parameters]
-Framework/Utils/src/raw-parser.cxx:51:70: warning: no header providing "o2::header::RAWDataHeaderV4" is directly included [misc-include-cleaner]
-Framework/Utils/src/raw-parser.cxx:57:30: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Framework/Utils/src/raw-parser.cxx:51:25: warning: unused variable 'rdh' [clang-diagnostic-unused-variable]
+Framework/Utils/src/raw-parser.cxx:51:53: warning: no header providing "o2::header::RAWDataHeaderV4" is directly included [misc-include-cleaner]
+Framework/Utils/src/raw-parser.cxx:53:25: warning: unused variable 'raw' [clang-diagnostic-unused-variable]
+Framework/Utils/src/raw-parser.cxx:55:25: warning: unused variable 'payload' [clang-diagnostic-unused-variable]
+Framework/Utils/src/raw-parser.cxx:57:13: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Framework/Utils/src/raw-parser.cxx:57:20: warning: unused variable 'payloadSize' [clang-diagnostic-unused-variable]
+Framework/Utils/src/raw-parser.cxx:59:20: warning: unused variable 'offset' [clang-diagnostic-unused-variable]
 Framework/Utils/src/raw-parser.cxx:71:39: warning: no header providing "fmt::format" is directly included [misc-include-cleaner]
 Framework/Utils/src/raw-parser.cxx:76:52: warning: no header providing "std::to_string" is directly included [misc-include-cleaner]
 Framework/Utils/src/raw-parser.cxx:87:39: warning: no header providing "std::endl" is directly included [misc-include-cleaner]
@@ -88660,7 +89070,7 @@ GPU/GPUTracking/DataTypes/ORTRootSerializer.h:32:44: warning: no header providin
 GPU/GPUTracking/DataTypes/TPCPadBitMap.cxx:22:1: warning: constructor does not initialize these fields: mPadOffsetPerRow [cppcoreguidelines-pro-type-member-init]
 GPU/GPUTracking/DataTypes/TPCPadBitMap.cxx:25:3: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
 GPU/GPUTracking/DataTypes/TPCPadBitMap.cxx:26:27: warning: no header providing "GPUCA_ROW_COUNT" is directly included [misc-include-cleaner]
-GPU/GPUTracking/DataTypes/TPCPadBitMap.cxx:43:29: warning: no header providing "TPC_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
+GPU/GPUTracking/DataTypes/TPCPadBitMap.cxx:43:29: warning: no header providing "TPC_REAL_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/GPUTracking/DataTypes/TPCPadBitMap.h`
@@ -88681,7 +89091,7 @@ GPU/GPUTracking/DataTypes/TPCPadBitMap.h:93:5: warning: no header providing "GPU
 GPU/GPUTracking/DataTypes/TPCPadGainCalib.cxx:22:1: warning: constructor does not initialize these fields: mPadOffsetPerRow [cppcoreguidelines-pro-type-member-init]
 GPU/GPUTracking/DataTypes/TPCPadGainCalib.cxx:25:3: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
 GPU/GPUTracking/DataTypes/TPCPadGainCalib.cxx:26:27: warning: no header providing "GPUCA_ROW_COUNT" is directly included [misc-include-cleaner]
-GPU/GPUTracking/DataTypes/TPCPadGainCalib.cxx:50:29: warning: no header providing "TPC_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
+GPU/GPUTracking/DataTypes/TPCPadGainCalib.cxx:50:29: warning: no header providing "TPC_REAL_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/GPUTracking/DataTypes/TPCPadGainCalib.h`
@@ -88801,11 +89211,11 @@ GPU/GPUTracking/Definitions/GPUSettingsList.h:24:2: error: Please include GPUSet
 #### `GPU/GPUTracking/Definitions/clusterFinderDefs.h`
 
 ```text
-GPU/GPUTracking/Definitions/clusterFinderDefs.h:60:15: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Definitions/clusterFinderDefs.h:61:17: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Definitions/clusterFinderDefs.h:62:25: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Definitions/clusterFinderDefs.h:63:13: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Definitions/clusterFinderDefs.h:71:16: warning: no header providing "short2" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Definitions/clusterFinderDefs.h:64:15: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Definitions/clusterFinderDefs.h:65:17: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Definitions/clusterFinderDefs.h:66:25: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Definitions/clusterFinderDefs.h:67:13: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Definitions/clusterFinderDefs.h:75:16: warning: no header providing "short2" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChain.cxx`
@@ -88878,14 +89288,13 @@ GPU/GPUTracking/Global/GPUChainITS.cxx:70:10: warning: no header providing "o2::
 #### `GPU/GPUTracking/Global/GPUChainITS.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainITS.h:22:11: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:34:16: warning: no header providing "o2::gpu::GPUReconstruction" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:38:3: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:45:19: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:47:12: warning: no header providing "o2::its::TrackerTraits" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:48:12: warning: no header providing "o2::its::VertexerTraits" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:49:12: warning: no header providing "o2::its::TimeFrame" is directly included [misc-include-cleaner]
-GPU/GPUTracking/Global/GPUChainITS.h:53:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:31:16: warning: no header providing "o2::gpu::GPUReconstruction" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:35:3: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:42:19: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:44:12: warning: no header providing "o2::its::TrackerTraits" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:45:12: warning: no header providing "o2::its::VertexerTraits" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:46:12: warning: no header providing "o2::its::TimeFrame" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainITS.h:50:8: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
@@ -89081,8 +89490,9 @@ GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:808:30: warning: no heade
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:818:31: warning: no header providing "GPUCA_MAX_STREAMS" is directly included [misc-include-cleaner]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:819:34: warning: no header providing "std::min" is directly included [misc-include-cleaner]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:844:34: warning: do not use const_cast to remove const qualifier [cppcoreguidelines-pro-type-const-cast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:864:120: warning: no header providing "TPC_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:864:120: warning: no header providing "TPC_CLUSTERER_STRIDED_PAD_COUNT" is directly included [misc-include-cleaner]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:907:257: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:968:90: warning: no header providing "TPC_REAL_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1015:162: warning: no header providing "GPUCA_ROW_COUNT" is directly included [misc-include-cleaner]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1038:237: warning: no header providing "std::ceil" is directly included [misc-include-cleaner]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1044:13: warning: no header providing "uint" is directly included [misc-include-cleaner]
@@ -91248,28 +91658,23 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCCFChargeMapFiller.h:58:135: warning: no h
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:21:1: warning: included header VcShim.h is not used directly [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:28:1: warning: no header providing "GPUd" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:28:49: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:99:64: warning: parameter 'nBlocks' is unused [misc-unused-parameters]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:99:81: warning: parameter 'nThreads' is unused [misc-unused-parameters]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:99:115: warning: parameter 'iThread' is unused [misc-unused-parameters]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:99:141: warning: parameter 'smem' is unused [misc-unused-parameters]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:102:9: warning: no header providing "o2::gpu::CfFragment" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:103:37: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:106:11: warning: variable 'padsPerRow' is not initialized [cppcoreguidelines-init-variables]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:101:64: warning: parameter 'nBlocks' is unused [misc-unused-parameters]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:101:81: warning: parameter 'nThreads' is unused [misc-unused-parameters]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:101:115: warning: parameter 'iThread' is unused [misc-unused-parameters]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:101:141: warning: parameter 'smem' is unused [misc-unused-parameters]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:104:9: warning: no header providing "o2::gpu::CfFragment" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:105:37: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:107:3: warning: no header providing "o2::gpu::CfChargePos" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:113:13: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:115:23: warning: no header providing "Vc_1::fixed_size_simd" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:115:39: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:118:28: warning: no header providing "Vc_1::Zero" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:126:39: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:130:89: warning: no header providing "Vc_1::Aligned" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:137:32: warning: no header providing "Vc_1::max" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:146:25: warning: no header providing "Vc_1::max" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:162:83: warning: no header providing "o2::gpu::GPUTPCClusterFinder" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:162:104: warning: parameter 'clusterer' is unused [misc-unused-parameters]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:164:13: warning: no header providing "o2::gpu::GPUTPCGeometry" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:167:23: warning: no header providing "GPUCA_ROW_COUNT" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:180:28: warning: no header providing "INVALID_TIME_BIN" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:183:79: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:109:13: warning: no header providing "o2::gpu::GPUTPCGeometry" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:114:13: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:116:23: warning: no header providing "Vc_1::fixed_size_simd" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:116:39: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:119:28: warning: no header providing "Vc_1::Zero" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:127:39: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:131:89: warning: no header providing "Vc_1::Aligned" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:138:32: warning: no header providing "Vc_1::max" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:147:25: warning: no header providing "Vc_1::max" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:162:76: warning: no header providing "o2::gpu::GPUTPCClusterFinder" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h`
@@ -91283,8 +91688,6 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h:54:3: warning: no he
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h:59:43: warning: no header providing "o2::gpu::gpudatatypes::RecoStep" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h:64:10: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h:71:3: warning: no header providing "GPUd" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h:78:17: warning: no header providing "o2::gpu::CfChargePos" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.h:81:5: warning: no header providing "int16_t" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFClusterizer.cxx`
@@ -91593,6 +91996,7 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:93:55: warning: paramete
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:93:72: warning: parameter 'nThreads' is unused [misc-unused-parameters]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:93:106: warning: parameter 'iThread' is unused [misc-unused-parameters]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:97:47: warning: no header providing "o2::gpu::tpccf::SizeT" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:99:70: warning: parameter 'gainCorrection' is unused [misc-unused-parameters]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:103:15: warning: no header providing "get_global_id" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:108:31: warning: no header providing "o2::gpu::CAMath" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:114:44: warning: no header providing "SCRATCH_PAD_SEARCH_N" is directly included [misc-include-cleaner]
@@ -91644,7 +92048,7 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:26:1: warning: included
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:34:28: warning: no header providing "o2::gpu::GPUTrackingInOutZS" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:51:67: warning: no header providing "o2::gpu::gpudatatypes::RecoStep" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:59:9: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:82:50: warning: no header providing "TPC_PADS_IN_SECTOR" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:82:50: warning: no header providing "TPC_CLUSTERER_STRIDED_PAD_COUNT" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:110:209: warning: no header providing "uint16_t" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:118:44: warning: no header providing "o2::gpu::GPUTrackingInOutPointers" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:124:5: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
@@ -91686,7 +92090,7 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:47:25: warning: no 
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:50:5: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:51:10: warning: no header providing "o2::gpu::tpccf::GlobalPad" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:51:27: warning: loop variable has narrower type 'GlobalPad' than iteration's upper bound 'int' [bugprone-too-small-loop-variable]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:51:31: warning: no header providing "TPC_NUM_OF_PADS" is directly included [misc-include-cleaner]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:51:31: warning: no header providing "TPC_CLUSTERER_STRIDED_PAD_COUNT" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:76:13: warning: no header providing "uint8_t" is directly included [misc-include-cleaner]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:87:27: warning: loop variable has narrower type 'GlobalPad' than iteration's upper bound 'int' [bugprone-too-small-loop-variable]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:111:8: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
@@ -95628,16 +96032,16 @@ GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:25:1: warning: included heade
 GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:29:1: warning: included header mutex is not used directly [misc-include-cleaner]
 GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:37:20: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
 GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:104:55: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:146:123: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:146:152: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:146:229: warning: no header providing "o2::framework::DataProcessingHeader" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:149:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:150:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:161:10: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:192:209: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:220:26: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:232:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:240:8: warning: no header providing "std::map" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:147:123: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:147:152: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:147:229: warning: no header providing "o2::framework::DataProcessingHeader" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:150:27: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:151:35: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:162:10: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:193:209: warning: no header providing "std::unique_ptr" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:221:26: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:233:3: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:241:8: warning: no header providing "std::map" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/Workflow/include/GPUWorkflow/O2GPUDPLDisplay.h`
@@ -95663,8 +96067,8 @@ GPU/Workflow/src/GPUWorkflowITS.cxx:39:15: warning: unused variable 'first' [cla
 GPU/Workflow/src/GPUWorkflowITS.cxx:48:58: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
 GPU/Workflow/src/GPUWorkflowITS.cxx:48:71: warning: parameter 'ic' is unused [misc-unused-parameters]
 GPU/Workflow/src/GPUWorkflowITS.cxx:54:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-GPU/Workflow/src/GPUWorkflowITS.cxx:60:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-GPU/Workflow/src/GPUWorkflowITS.cxx:71:58: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+GPU/Workflow/src/GPUWorkflowITS.cxx:59:34: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+GPU/Workflow/src/GPUWorkflowITS.cxx:74:58: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowInternal.h`
@@ -95841,10 +96245,10 @@ GPU/Workflow/src/GPUWorkflowSpec.cxx:1135:87: warning: no header providing "o2::
 GPU/Workflow/src/GPUWorkflowSpec.cxx:1146:1: warning: no header providing "o2::framework::Inputs" is directly included [misc-include-cleaner]
 GPU/Workflow/src/GPUWorkflowSpec.cxx:1167:114: warning: no header providing "o2::tpc::CDBTypeMap" is directly included [misc-include-cleaner]
 GPU/Workflow/src/GPUWorkflowSpec.cxx:1167:137: warning: no header providing "o2::tpc::CDBType" is directly included [misc-include-cleaner]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1267:10: warning: no header providing "std::map" is directly included [misc-include-cleaner]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1283:41: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1322:1: warning: no header providing "o2::framework::Outputs" is directly included [misc-include-cleaner]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1325:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1268:10: warning: no header providing "std::map" is directly included [misc-include-cleaner]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1284:41: warning: no header providing "o2::utils::Str" is directly included [misc-include-cleaner]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1323:1: warning: no header providing "o2::framework::Outputs" is directly included [misc-include-cleaner]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1326:15: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
@@ -95927,30 +96331,30 @@ GPU/Workflow/src/O2GPUDPLDisplay.cxx:27:1: warning: included header TPCFastTrans
 GPU/Workflow/src/O2GPUDPLDisplay.cxx:29:1: warning: included header CorrectionMapsHelper.h is not used directly [misc-include-cleaner]
 GPU/Workflow/src/O2GPUDPLDisplay.cxx:32:1: warning: included header WorkflowHelper.h is not used directly [misc-include-cleaner]
 GPU/Workflow/src/O2GPUDPLDisplay.cxx:33:1: warning: included header RecoInputContainer.h is not used directly [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:46:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:49:34: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:57:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:62:45: warning: parameter 'ic' is unused [misc-unused-parameters]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:70:20: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:70:25: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:71:23: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:72:26: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:84:19: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:101:74: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:131:74: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:131:99: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:140:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:158:39: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:158:59: warning: parameter 'ec' is unused [misc-unused-parameters]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:170:43: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:184:13: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:184:73: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:187:3: warning: no header providing "o2::dataformats::GlobalTrackID" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:192:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:192:51: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:200:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:202:22: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:206:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:47:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:50:34: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:58:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:63:45: warning: parameter 'ic' is unused [misc-unused-parameters]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:71:20: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:71:25: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:72:23: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:73:26: warning: moving a temporary object prevents copy elision [clang-diagnostic-pessimizing-move]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:85:19: warning: no header providing "std::make_unique" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:102:74: warning: no header providing "o2::detectors::DetID" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:132:74: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:132:99: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:141:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:159:39: warning: no header providing "o2::framework::EndOfStreamContext" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:159:59: warning: parameter 'ec' is unused [misc-unused-parameters]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:171:43: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:185:13: warning: no header providing "o2::conf::ConfigurableParam" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:185:73: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:188:3: warning: no header providing "o2::dataformats::GlobalTrackID" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:193:8: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:193:51: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:201:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:203:22: warning: no header providing "o2::framework::DataProcessorSpec" is directly included [misc-include-cleaner]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:207:19: warning: no header providing "o2::framework::adaptFromTask" is directly included [misc-include-cleaner]
 ```
 
 #### `GPU/Workflow/src/gpu-reco-workflow.cxx`
@@ -95960,26 +96364,26 @@ GPU/Workflow/src/gpu-reco-workflow.cxx:17:1: warning: included header Completion
 GPU/Workflow/src/gpu-reco-workflow.cxx:19:1: warning: included header ConcreteDataMatcher.h is not used directly [misc-include-cleaner]
 GPU/Workflow/src/gpu-reco-workflow.cxx:29:1: warning: included header InputHelper.h is not used directly [misc-include-cleaner]
 GPU/Workflow/src/gpu-reco-workflow.cxx:30:1: warning: included header GlobalTrackID.h is not used directly [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:39:35: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:41:18: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:42:13: warning: no header providing "std::function" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:43:13: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:54:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:69:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:76:61: warning: parameter 'spec' is unused [misc-unused-parameters]
-GPU/Workflow/src/gpu-reco-workflow.cxx:79:28: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:86:25: warning: parameter 'idstring' is unused [misc-unused-parameters]
-GPU/Workflow/src/gpu-reco-workflow.cxx:115:38: warning: no header providing "std::string" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:143:15: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:146:8: warning: unused local variable 'inputType' of type 'std::basic_string<char>' [bugprone-unused-local-non-trivial-variable]
-GPU/Workflow/src/gpu-reco-workflow.cxx:157:17: warning: no header providing "std::out_of_range" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:158:16: warning: no header providing "std::invalid_argument" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:197:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:199:20: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:201:8: warning: no header providing "std::move" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:201:52: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:208:19: warning: no header providing "o2::framework::adoptTask" is directly included [misc-include-cleaner]
-GPU/Workflow/src/gpu-reco-workflow.cxx:215:29: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:40:35: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:42:18: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:43:13: warning: no header providing "std::function" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:44:13: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:55:20: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:71:8: warning: no header providing "std::swap" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:78:61: warning: parameter 'spec' is unused [misc-unused-parameters]
+GPU/Workflow/src/gpu-reco-workflow.cxx:81:28: warning: no header providing "o2::framework::CompletionPolicy" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:88:25: warning: parameter 'idstring' is unused [misc-unused-parameters]
+GPU/Workflow/src/gpu-reco-workflow.cxx:117:38: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:145:15: warning: no header providing "int32_t" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:148:8: warning: unused local variable 'inputType' of type 'std::basic_string<char>' [bugprone-unused-local-non-trivial-variable]
+GPU/Workflow/src/gpu-reco-workflow.cxx:159:17: warning: no header providing "std::out_of_range" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:160:16: warning: no header providing "std::invalid_argument" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:200:25: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:202:20: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:204:8: warning: no header providing "std::move" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:204:52: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:211:19: warning: no header providing "o2::framework::adoptTask" is directly included [misc-include-cleaner]
+GPU/Workflow/src/gpu-reco-workflow.cxx:218:29: warning: no header providing "std::make_shared" is directly included [misc-include-cleaner]
 ```
 
 ### Generators
@@ -97338,48 +97742,50 @@ Steer/DigitizerWorkflow/src/ITS3DigitizerSpec.cxx:322:67: warning: no header pro
 #### `Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx`
 
 ```text
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:16:1: warning: included header DataRefUtils.h is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:29:1: warning: included header DetectorNameConf.h is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:40:1: warning: included header format is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:43:45: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:54:32: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:54:95: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:54:124: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:59:37: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:64:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:71:15: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:76:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:91:5: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:92:15: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:101:50: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:104:53: warning: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:115:72: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:120:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:125:34: warning: comparison of integers of different signs: 'value_type' (aka 'int') and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:126:56: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:150:13: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:152:35: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:183:19: warning: comparison of integers of different signs: 'const int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:188:15: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:190:32: warning: comparison of integers of different signs: 'int' and 'const size_t' (aka 'const unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:200:18: warning: unused variable 'prevEntry' [clang-diagnostic-unused-variable]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:209:13: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:228:91: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:249:21: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:253:30: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:258:18: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:263:46: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:286:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:286:49: warning: no header providing "o2::itsmft::AlpideSimResponse" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:290:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:314:67: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:354:17: warning: no header providing "o2::itsmft::GeometryTGeo" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:360:43: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:360:68: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:403:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:424:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:435:41: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:437:61: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:40:45: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:51:32: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:51:95: warning: no header providing "o2::header::gDataOriginITS" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:51:124: warning: no header providing "o2::header::gDataOriginMFT" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:55:37: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:68:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:75:15: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:80:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:95:5: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:96:10: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:96:38: warning: comparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int' [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:104:50: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:107:53: warning: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:118:14: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:118:72: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:121:14: warning: unused variable 'nROFRecsOld' [clang-diagnostic-unused-variable]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:123:27: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:129:14: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:129:80: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:133:97: warning: no header providing "std::format" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:141:13: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:143:35: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:173:19: warning: comparison of integers of different signs: 'const int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:178:15: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:178:40: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:180:32: warning: comparison of integers of different signs: 'int' and 'const size_t' (aka 'const unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:190:18: warning: unused variable 'prevEntry' [clang-diagnostic-unused-variable]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:194:13: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:226:91: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:247:21: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:251:30: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:256:18: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:261:46: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:284:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:284:49: warning: no header providing "o2::itsmft::AlpideSimResponse" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:288:36: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:312:67: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:350:17: warning: no header providing "o2::itsmft::GeometryTGeo" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:356:43: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:356:68: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:399:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:419:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:430:41: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/ITSMFTDigitizerSpec.cxx:432:61: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx`
@@ -97585,35 +97991,35 @@ Steer/DigitizerWorkflow/src/SimReaderSpec.h:26:127: warning: no header providing
 ```text
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:12:1: warning: included header program_options.hpp is not used directly [misc-include-cleaner]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:15:1: warning: included header RootSerializationSupport.h is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:119:1: warning: included header type_traits is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:132:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:148:27: warning: no header providing "std::max" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:151:34: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:230:43: warning: no header providing "o2::framework::DispatchPolicy" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:240:41: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:240:72: warning: no header providing "o2::framework::DataProcessingHeader" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:243:23: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:249:83: warning: no header providing "o2::constants::lhc::LHCOrbitMUS" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:252:43: warning: no header providing "o2::framework::CallbacksPolicy" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:256:41: warning: parameter 'spec' is unused [misc-unused-parameters]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:256:83: warning: parameter 'context' is unused [misc-unused-parameters]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:259:23: warning: no header providing "o2::framework::CallbackService" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:259:64: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:259:77: warning: parameter 'context' is unused [misc-unused-parameters]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:289:15: warning: no header providing "std::min" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:312:3: warning: no header providing "setenv" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:319:59: warning: no header providing "o2::tpc::CDBTypeMap" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:319:82: warning: no header providing "o2::tpc::CDBType" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:321:36: warning: no header providing "o2::tpc::CalPad" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:329:22: warning: unused variable 'ampl' [clang-diagnostic-unused-variable]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:351:6: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:418:23: warning: no header providing "std::find" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:492:34: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:625:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:682:21: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:694:10: warning: Value stored to 'timestamp' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:694:10: warning: unused variable 'timestamp' [clang-diagnostic-unused-variable]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:843:26: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:120:1: warning: included header type_traits is not used directly [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:133:21: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:149:27: warning: no header providing "std::max" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:152:34: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:232:43: warning: no header providing "o2::framework::DispatchPolicy" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:242:41: warning: no header providing "o2::header::DataHeader" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:242:72: warning: no header providing "o2::framework::DataProcessingHeader" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:245:23: warning: no header providing "int64_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:251:83: warning: no header providing "o2::constants::lhc::LHCOrbitMUS" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:254:43: warning: no header providing "o2::framework::CallbacksPolicy" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:258:41: warning: parameter 'spec' is unused [misc-unused-parameters]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:258:83: warning: parameter 'context' is unused [misc-unused-parameters]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:261:23: warning: no header providing "o2::framework::CallbackService" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:261:64: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:261:77: warning: parameter 'context' is unused [misc-unused-parameters]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:291:15: warning: no header providing "std::min" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:314:3: warning: no header providing "setenv" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:321:59: warning: no header providing "o2::tpc::CDBTypeMap" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:321:82: warning: no header providing "o2::tpc::CDBType" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:323:36: warning: no header providing "o2::tpc::CalPad" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:331:22: warning: unused variable 'ampl' [clang-diagnostic-unused-variable]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:353:6: warning: no header providing "std::shared_ptr" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:420:23: warning: no header providing "std::find" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:494:34: warning: no header providing "uint64_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:627:18: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:686:21: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:698:10: warning: Value stored to 'timestamp' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:698:10: warning: unused variable 'timestamp' [clang-diagnostic-unused-variable]
+Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:847:26: warning: no header providing "o2::framework::Lifetime" is directly included [misc-include-cleaner]
 ```
 
 #### `Steer/DigitizerWorkflow/src/TOFDigitizerSpec.cxx`
@@ -97743,37 +98149,39 @@ Steer/DigitizerWorkflow/src/TPCDigitizerSpec.h:25:66: warning: no header providi
 ```text
 Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:17:1: warning: included header DataRefUtils.h is not used directly [misc-include-cleaner]
 Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:20:1: warning: included header HitProcessingManager.h is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:32:1: warning: included header TRKBaseParam.h is not used directly [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:41:45: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:45:6: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:45:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:45:53: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:69:37: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:75:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:83:47: warning: no header providing "o2::steer::DigitizationContext" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:87:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:114:12: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:114:54: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:119:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:124:24: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:125:46: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:137:12: warning: no header providing "std::copy" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:137:62: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:152:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:187:89: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:211:46: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:211:65: warning: no header providing "o2::itsmft::AlpideSimResponse" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:223:45: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:223:70: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:233:69: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:266:21: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:283:50: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:299:52: warning: no header providing "o2::header::gDataOriginTRK" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:304:24: warning: no header providing "o2::trk::Hit" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:306:20: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:319:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:329:28: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:331:61: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:33:1: warning: included header TRKBaseParam.h is not used directly [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:43:45: warning: no header providing "o2::framework::DataAllocator" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:47:6: warning: no header providing "std::vector" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:47:13: warning: no header providing "o2::framework::OutputSpec" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:47:53: warning: no header providing "o2::header::DataOrigin" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:71:37: warning: no header providing "o2::framework::InitContext" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:77:23: warning: no header providing "o2::framework::ProcessingContext" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:83:15: warning: no header providing "o2::InteractionRecord" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:87:47: warning: no header providing "o2::steer::DigitizationContext" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:91:5: warning: no header providing "LOG" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:110:51: warning: no header providing "o2::constants::lhc::LHCMaxBunches" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:123:54: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:128:25: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:133:24: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:134:46: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [clang-diagnostic-sign-compare]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:146:62: warning: no header providing "std::back_inserter" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:161:10: warning: no header providing "size_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:214:9: warning: no header providing "LOGP" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:231:68: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:248:89: warning: no header providing "o2::MCCompLabel" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:272:40: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:272:59: warning: no header providing "o2::itsmft::AlpideSimResponse" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:284:45: warning: no header providing "o2::math_utils::bit2Mask" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:284:70: warning: no header providing "o2::math_utils::TransformType" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:291:67: warning: no header providing "o2::constants::lhc::LHCBunchSpacingNS" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:319:21: warning: no header providing "o2::framework::ConcreteDataMatcher" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:336:44: warning: do not use C-style cast to convert between unrelated types [cppcoreguidelines-pro-type-cstyle-cast]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:353:52: warning: no header providing "o2::header::gDataOriginTRK" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:358:24: warning: no header providing "o2::trk::Hit" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:360:20: warning: no header providing "o2::dataformats::MCTruthContainer" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:373:15: warning: no header providing "o2::framework::InputSpec" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:383:28: warning: no header providing "o2::framework::AlgorithmSpec" is directly included [misc-include-cleaner]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:385:61: warning: no header providing "o2::framework::VariantType" is directly included [misc-include-cleaner]
 ```
 
 #### `Steer/DigitizerWorkflow/src/ZDCDigitizerSpec.cxx`
@@ -101408,20 +101816,20 @@ macro/run_digi2raw_tof.C:47:7: warning: variable 'nwindowperorbit' is not initia
 #### `macro/run_rawdecoding_its.C`
 
 ```text
-macro/run_rawdecoding_its.C:6:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
-macro/run_rawdecoding_its.C:7:1: warning: included header vector is not used directly [misc-include-cleaner]
-macro/run_rawdecoding_its.C:10:10: error: 'ITSMFTReconstruction/ChipMappingITS.h' file not found [clang-diagnostic-error]
-macro/run_rawdecoding_its.C:44:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
-macro/run_rawdecoding_its.C:48:8: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
+macro/run_rawdecoding_its.C:17:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
+macro/run_rawdecoding_its.C:18:1: warning: included header vector is not used directly [misc-include-cleaner]
+macro/run_rawdecoding_its.C:21:10: error: 'ITSMFTReconstruction/ChipMappingITS.h' file not found [clang-diagnostic-error]
+macro/run_rawdecoding_its.C:55:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+macro/run_rawdecoding_its.C:59:8: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
 ```
 
 #### `macro/run_rawdecoding_mft.C`
 
 ```text
-macro/run_rawdecoding_mft.C:6:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
-macro/run_rawdecoding_mft.C:7:1: warning: included header vector is not used directly [misc-include-cleaner]
-macro/run_rawdecoding_mft.C:10:10: error: 'ITSMFTReconstruction/ChipMappingMFT.h' file not found [clang-diagnostic-error]
-macro/run_rawdecoding_mft.C:44:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
+macro/run_rawdecoding_mft.C:17:1: warning: included header Logger.h is not used directly [misc-include-cleaner]
+macro/run_rawdecoding_mft.C:18:1: warning: included header vector is not used directly [misc-include-cleaner]
+macro/run_rawdecoding_mft.C:21:10: error: 'ITSMFTReconstruction/ChipMappingMFT.h' file not found [clang-diagnostic-error]
+macro/run_rawdecoding_mft.C:55:3: warning: no header providing "uint32_t" is directly included [misc-include-cleaner]
 ```
 
 ### run
