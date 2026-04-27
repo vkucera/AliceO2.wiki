@@ -8,22 +8,22 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 116 |
-| total  | 116 |
+| `none` | 114 |
+| total  | 114 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 51 | 0.0874 |
-| [`Framework`](#framework) | 44 | 0.418 |
-| [`GPU`](#gpu)             | 10 | 0.12 |
-| [`Utilities`](#utilities) | 3 | 0.138 |
+| [`Detectors`](#detectors) | 51 | 0.0872 |
+| [`Framework`](#framework) | 44 | 0.417 |
+| [`GPU`](#gpu)             | 8 | 0.0955 |
+| [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.267 |
 | [`scripts`](#scripts)     | 1 | 9.01 |
-| total                     | 116 | 0.128 |
+| total                     | 114 | 0.125 |
 
 ## Issues
 
@@ -609,12 +609,6 @@ Framework/Utils/test/benchmark_RawParser.cxx
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx
 ```
 
-#### `GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx`
-
-```text
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx
-```
-
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx`
 
 ```text
@@ -649,12 +643,6 @@ GPU/GPUTracking/utils/qsem.cxx
 
 ```text
 GPU/GPUTracking/utils/threadserver.cxx
-```
-
-#### `GPU/TPCFastTransformation/TPCFastTransformManager.cxx`
-
-```text
-GPU/TPCFastTransformation/TPCFastTransformManager.cxx
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastTransformQA.cxx`

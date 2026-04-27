@@ -8,18 +8,18 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `include-iostream`    | 676 |
-| `logging`             | 3331 |
-| `magic-number`        | 7394 |
+| `include-iostream`    | 675 |
+| `logging`             | 3305 |
+| `magic-number`        | 7384 |
 | `name/o2-column`      | 170 |
 | `name/o2-task`        | 6 |
 | `pdg/explicit-code`   | 33 |
 | `pdg/explicit-mass`   | 106 |
 | `pdg/known-mass`      | 2 |
 | `root/lorentz-vector` | 107 |
-| `std-prefix`          | 622 |
+| `std-prefix`          | 632 |
 | `using-directive`     | 209 |
-| total                 | 12656 |
+| total                 | 12629 |
 
 ### Per directory, per line
 
@@ -29,18 +29,18 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 98 | 16.8 |
 | [`Common`](#common)                         | 381 | 16.9 |
 | [`DataFormats`](#dataformats)               | 849 | 16.5 |
-| [`Detectors`](#detectors)                   | 7653 | 13.1 |
+| [`Detectors`](#detectors)                   | 7652 | 13.1 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.13 |
 | [`Examples`](#examples)                     | 20 | 86.2 |
-| [`Framework`](#framework)                   | 1772 | 16.8 |
-| [`GPU`](#gpu)                               | 1503 | 18 |
+| [`Framework`](#framework)                   | 1775 | 16.8 |
+| [`GPU`](#gpu)                               | 1475 | 17.6 |
 | [`Generators`](#generators)                 | 71 | 9.2 |
 | [`Steer`](#steer)                           | 74 | 9.55 |
-| [`Utilities`](#utilities)                   | 139 | 6.41 |
-| [`macro`](#macro)                           | 13 | 3.22 |
-| [`run`](#run)                               | 24 | 6.41 |
+| [`Utilities`](#utilities)                   | 138 | 6.43 |
+| [`macro`](#macro)                           | 13 | 3.21 |
+| [`run`](#run)                               | 24 | 6.4 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 12656 | 13.9 |
+| total                                       | 12629 | 13.9 |
 
 ## Issues
 
@@ -487,10 +487,10 @@ Common/Field/src/MagFieldFact.cxx:19: error: Do not include iostream. Use O2 log
 #### `Common/Field/src/MagFieldFast.cxx`
 
 ```text
-Common/Field/src/MagFieldFast.cxx:52: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Field/src/MagFieldFast.cxx:84: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Field/src/MagFieldFast.cxx:87: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Common/Field/src/MagFieldFast.cxx:103: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Field/src/MagFieldFast.cxx:50: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Field/src/MagFieldFast.cxx:82: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Field/src/MagFieldFast.cxx:85: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Field/src/MagFieldFast.cxx:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Common/Field/src/MagneticField.cxx`
@@ -1730,8 +1730,8 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/VDriftCorrFact.h:68: error: Avo
 #### `DataFormats/Detectors/TPC/src/CalibdEdxCorrection.cxx`
 
 ```text
-DataFormats/Detectors/TPC/src/CalibdEdxCorrection.cxx:72: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/TPC/src/CalibdEdxCorrection.cxx:83: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/TPC/src/CalibdEdxCorrection.cxx:76: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/TPC/src/CalibdEdxCorrection.cxx:87: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx`
@@ -2380,7 +2380,7 @@ DataFormats/Reconstruction/src/Cascade.cxx:23: error: Avoid magic numbers in exp
 
 ```text
 DataFormats/Reconstruction/src/DCA.cxx:13: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-DataFormats/Reconstruction/src/DCA.cxx:35: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/Reconstruction/src/DCA.cxx:32: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `DataFormats/Reconstruction/src/Decay3Body.cxx`
@@ -2411,14 +2411,14 @@ DataFormats/Reconstruction/src/MatchInfoTOF.cxx:23: error: Use O2 logging (LOG, 
 
 ```text
 DataFormats/Reconstruction/src/PrimaryVertex.cxx:14: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-DataFormats/Reconstruction/src/PrimaryVertex.cxx:44: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/Reconstruction/src/PrimaryVertex.cxx:42: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `DataFormats/Reconstruction/src/PrimaryVertexExt.cxx`
 
 ```text
 DataFormats/Reconstruction/src/PrimaryVertexExt.cxx:14: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-DataFormats/Reconstruction/src/PrimaryVertexExt.cxx:45: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/Reconstruction/src/PrimaryVertexExt.cxx:43: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `DataFormats/Reconstruction/src/TrackCosmics.cxx`
@@ -2524,7 +2524,7 @@ DataFormats/Reconstruction/src/V0.cxx:62: error: Avoid magic numbers in expressi
 
 ```text
 DataFormats/Reconstruction/src/Vertex.cxx:14: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-DataFormats/Reconstruction/src/Vertex.cxx:40: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/Reconstruction/src/Vertex.cxx:38: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `DataFormats/Reconstruction/src/VtxTrackIndex.cxx`
@@ -2585,8 +2585,8 @@ DataFormats/common/src/BunchFilling.cxx:129: error: Avoid magic numbers in expre
 
 ```text
 DataFormats/common/src/InteractionRecord.cxx:12: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-DataFormats/common/src/InteractionRecord.cxx:44: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-DataFormats/common/src/InteractionRecord.cxx:49: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/common/src/InteractionRecord.cxx:42: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/common/src/InteractionRecord.cxx:47: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `DataFormats/common/test/testAbstractRefAccessor.cxx`
@@ -2808,35 +2808,29 @@ Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:44: error: D
 #### `Detectors/AOD/src/AODProducerWorkflowSpec.cxx`
 
 ```text
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2740: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2838: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2839: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3241: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2768: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2866: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2867: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3269: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:100: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:410: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1431: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2272: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2866: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3042: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3059: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2894: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3070: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3087: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Align/Workflow/include/AlignmentWorkflow/BarrelAlignmentSpec.h`
 
 ```text
 Detectors/Align/Workflow/include/AlignmentWorkflow/BarrelAlignmentSpec.h:20: error: Do not put using directives at global scope in headers. [using-directive]
-```
-
-#### `Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx`
-
-```text
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:154: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Align/include/Align/AlgTrcDbg.h`
@@ -3301,20 +3295,20 @@ Detectors/Base/src/bvh2_extra_kernels.h:66: error: Avoid magic numbers in expres
 #### `Detectors/Base/test/buildMatBudLUT.C`
 
 ```text
-Detectors/Base/test/buildMatBudLUT.C:207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:225: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:232: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:246: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:266: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:281: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:303: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:324: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:378: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:389: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:223: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:279: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:286: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:301: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:376: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:387: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Base/test/testStack.cxx`
@@ -5828,29 +5822,29 @@ Detectors/GlobalTracking/src/MatchITSTPCQC.cxx:847: error: Avoid magic numbers i
 #### `Detectors/GlobalTracking/src/MatchTOF.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchTOF.cxx:853: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:958: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1131: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:854: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:959: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1132: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1197: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1359: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1569: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1133: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1198: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1360: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1570: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1937: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1976: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:2025: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:2039: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTOF.cxx:301: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTOF.cxx:303: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTOF.cxx:306: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTOF.cxx:310: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTOF.cxx:312: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTOF.cxx:888: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1571: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1938: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1977: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:2026: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:2040: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTOF.cxx:302: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:304: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:307: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:311: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:313: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTOF.cxx:889: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTOF.cxx:890: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1292: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:891: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1293: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1294: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1295: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTOF.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -5860,87 +5854,87 @@ Detectors/GlobalTracking/src/MatchTOF.cxx:200: error: Avoid magic numbers in exp
 Detectors/GlobalTracking/src/MatchTOF.cxx:201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:203: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:709: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:868: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:710: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:839: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:869: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:878: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:882: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:928: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:945: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:948: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1071: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1096: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1098: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1106: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1286: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1301: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1492: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1497: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:870: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:879: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:883: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:894: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:929: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:946: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:949: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1072: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1097: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1099: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1107: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1344: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1348: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1498: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1499: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1532: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1540: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1611: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1689: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1787: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1791: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1968: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:1980: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:2007: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:2029: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:2062: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTOF.cxx:2085: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1500: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1533: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1535: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1543: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1690: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1788: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1942: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1969: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1981: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:2008: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:2030: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:2063: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTOF.cxx:2086: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTracking/src/MatchTPCITS.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:418: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:911: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1357: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2680: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1230: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1234: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1239: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1251: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1255: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1260: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1376: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:420: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:913: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1359: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2682: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1232: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1236: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1241: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1253: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1257: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1262: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1378: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1382: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1383: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1380: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1384: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1385: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1386: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1387: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1388: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1389: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1391: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1393: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1395: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1397: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1399: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1403: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1401: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1405: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:1407: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1410: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1415: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:279: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:558: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1350: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1701: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1409: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1412: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1417: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:560: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1352: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1703: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:2240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/helpers/include/GlobalTrackingWorkflowHelpers/NoInpDummyOutSpec.h`
@@ -6084,30 +6078,6 @@ Detectors/GlobalTrackingWorkflow/src/TOFEventTimeChecker.cxx:524: error: Avoid m
 Detectors/GlobalTrackingWorkflow/src/TOFEventTimeChecker.cxx:601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/src/tof-matcher-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/src/tof-matcher-workflow.cxx:172: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/src/tpcits-match-workflow.cxx:97: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx`
 
 ```text
@@ -6136,22 +6106,22 @@ Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:287: error: Avoid magic n
 #### `Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:200: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:203: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:178: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:990: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:770: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:281: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:413: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:786: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:825: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:826: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:969: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:749: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:252: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:260: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:392: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:765: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:804: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:805: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudyTypes.cxx`
@@ -6167,31 +6137,13 @@ Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudyTypes.cxx:84: error: Avoi
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:446: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:300: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:520: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:528: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:609: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/study/src/tpc-track-study-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/study/src/tpc-track-study-workflow.cxx:75: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx:75: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:425: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:279: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:499: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:579: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:588: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/include/TPCInterpolationWorkflow/TPCInterpolationSpec.h`
@@ -6842,6 +6794,28 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2300: error: Avoi
 Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2563: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
+#### `Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx`
+
+```text
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:307: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:466: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:520: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:572: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:607: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:617: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:619: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:626: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:627: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:642: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:645: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:648: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:651: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:654: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:657: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx`
 
 ```text
@@ -7103,21 +7077,11 @@ Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:418: error: Avoid magic numbers
 Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:454: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:64: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:66: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:68: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:71: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h:72: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-```
-
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:110: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:112: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:109: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:111: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/MathUtils.h`
@@ -7126,11 +7090,18 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:112: error: 
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/MathUtils.h:33: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ```
 
+#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h`
+
+```text
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx:73: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx:87: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx:72: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx:84: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx`
@@ -7193,18 +7164,15 @@ Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:371: error: Avoid magic numbers 
 #### `Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:78: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx`
 
 ```text
 Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:647: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:662: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:875: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:965: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:974: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:678: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
@@ -7216,9 +7184,9 @@ Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:132: error: Avoid magic 
 #### `Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:590: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:489: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:592: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx`
@@ -13417,12 +13385,6 @@ Detectors/TPC/calibration/include/TPCCalibration/CalibRawBase.h:596: error: Avoi
 Detectors/TPC/calibration/include/TPCCalibration/CalibRawBase.h:666: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/TPC/calibration/include/TPCCalibration/CorrectionMapsLoader.h`
-
-```text
-Detectors/TPC/calibration/include/TPCCalibration/CorrectionMapsLoader.h:49: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `Detectors/TPC/calibration/include/TPCCalibration/FastHisto.h`
 
 ```text
@@ -13499,8 +13461,8 @@ Detectors/TPC/calibration/src/CMVContainer.cxx:604: error: Avoid magic numbers i
 #### `Detectors/TPC/calibration/src/CalculatedEdx.cxx`
 
 ```text
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:63: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:540: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:65: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/calibration/src/CalibLaserTracks.cxx`
@@ -13558,20 +13520,11 @@ Detectors/TPC/calibration/src/CalibdEdx.cxx:122: error: Avoid magic numbers in e
 Detectors/TPC/calibration/src/CalibdEdx.cxx:401: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx`
+#### `Detectors/TPC/calibration/src/CorrectionMapsOptions.cxx`
 
 ```text
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:56: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:222: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:317: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:321: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:353: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CorrectionMapsOptions.cxx:24: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CorrectionMapsOptions.cxx:30: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/calibration/src/DigitDump.cxx`
@@ -13636,24 +13589,33 @@ Detectors/TPC/calibration/src/SACFactorization.cxx:249: error: Avoid magic numbe
 #### `Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx`
 
 ```text
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:358: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:363: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:361: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:366: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:372: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:487: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:589: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:678: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:488: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:358: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:372: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:409: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:413: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:487: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:616: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:645: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:758: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:762: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:369: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:375: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:645: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:649: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:654: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:660: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:661: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:662: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:670: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:671: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:672: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:726: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:902: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:361: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:425: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:453: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:666: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:706: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:765: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:1047: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:1061: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:1101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:1127: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/calibration/src/TPCVDriftTglCalibration.cxx`
@@ -13834,7 +13796,7 @@ Detectors/TPC/reconstruction/include/TPCReconstruction/SyncPatternMonitor.h:121:
 #### `Detectors/TPC/reconstruction/include/TPCReconstruction/TPCFastTransformHelperO2.h`
 
 ```text
-Detectors/TPC/reconstruction/include/TPCReconstruction/TPCFastTransformHelperO2.h:33: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/TPC/reconstruction/include/TPCReconstruction/TPCFastTransformHelperO2.h:32: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C`
@@ -13847,11 +13809,11 @@ Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:304: error: 
 Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:307: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:312: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:409: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:565: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:604: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:607: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:564: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:603: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/macro/createTPCSpaceChargeCorrection.C:606: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/reconstruction/macro/findKrBoxCluster.C`
@@ -14113,18 +14075,18 @@ Detectors/TPC/reconstruction/src/SyncPatternMonitor.cxx:16: error: Do not includ
 #### `Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx`
 
 ```text
-Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:225: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:230: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:233: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:239: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:225: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:198: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:203: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:206: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:212: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:198: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/src/TPCFastTransformHelperO2.cxx:212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/reconstruction/test/testGPUCATracking.cxx`
 
 ```text
-Detectors/TPC/reconstruction/test/testGPUCATracking.cxx:38: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+Detectors/TPC/reconstruction/test/testGPUCATracking.cxx:37: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `Detectors/TPC/reconstruction/test/testTPCAdcClockMonitor.cxx`
@@ -14144,29 +14106,29 @@ Detectors/TPC/reconstruction/test/testTPCAdcClockMonitor.cxx:111: error: Avoid m
 
 ```text
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:33: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:79: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:80: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:81: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:84: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:87: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:93: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:82: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:85: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:88: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:94: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:193: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:200: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:215: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:95: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:194: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:201: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:216: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:220: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:82: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:214: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:219: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:217: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:221: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:83: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:215: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:220: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:80: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:81: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:93: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:82: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:94: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:95: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:217: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/reconstruction/test/testTPCFastTransform.cxx:221: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/reconstruction/test/testTPCHwClusterer.cxx`
@@ -14521,8 +14483,8 @@ Detectors/TPC/workflow/include/TPCWorkflow/MIPTrackFilterSpec.h:23: error: Do no
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h`
 
 ```text
-Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h:36: error: Do not put using directives at global scope in headers. [using-directive]
-Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h:38: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h:35: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h:37: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadRawSpec.h`
@@ -14688,13 +14650,6 @@ Detectors/TPC/workflow/src/LinkZSToDigitsSpec.cxx:138: error: Avoid magic number
 Detectors/TPC/workflow/src/LinkZSToDigitsSpec.cxx:217: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/TPC/workflow/src/RecoWorkflow.cxx`
-
-```text
-Detectors/TPC/workflow/src/RecoWorkflow.cxx:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/workflow/src/RecoWorkflow.cxx:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `Detectors/TPC/workflow/src/SACProcessorSpec.cxx`
 
 ```text
@@ -14710,14 +14665,16 @@ Detectors/TPC/workflow/src/TPCIntegrateClusterSpec.cxx:161: error: Avoid magic n
 #### `Detectors/TPC/workflow/src/TPCRefitter.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCRefitter.cxx:346: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:349: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:700: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:709: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCScalerSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCScalerSpec.cxx:113: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/workflow/src/TPCScalerSpec.cxx:126: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx`
@@ -14747,18 +14704,6 @@ Detectors/TPC/workflow/src/TrackAndClusterFilterSpec.cxx:60: error: Avoid magic 
 ```text
 Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:272: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/TPC/workflow/src/tpc-calib-gainmap-tracks.cxx`
-
-```text
-Detectors/TPC/workflow/src/tpc-calib-gainmap-tracks.cxx:69: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/TPC/workflow/src/tpc-refitter-workflow.cxx`
-
-```text
-Detectors/TPC/workflow/src/tpc-refitter-workflow.cxx:82: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/workflow/test/test_TPCWorkflow.cxx`
@@ -15007,12 +14952,12 @@ Detectors/TRD/calibration/src/T0Fit.cxx:167: error: Avoid magic numbers in expre
 #### `Detectors/TRD/calibration/src/TrackBasedCalib.cxx`
 
 ```text
-Detectors/TRD/calibration/src/TrackBasedCalib.cxx:148: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TRD/calibration/src/TrackBasedCalib.cxx:155: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TRD/calibration/src/TrackBasedCalib.cxx:269: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TRD/calibration/src/TrackBasedCalib.cxx:321: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TRD/calibration/src/TrackBasedCalib.cxx:139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TRD/calibration/src/TrackBasedCalib.cxx:165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TRD/calibration/src/TrackBasedCalib.cxx:150: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TRD/calibration/src/TrackBasedCalib.cxx:157: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TRD/calibration/src/TrackBasedCalib.cxx:271: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TRD/calibration/src/TrackBasedCalib.cxx:323: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TRD/calibration/src/TrackBasedCalib.cxx:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TRD/calibration/src/TrackBasedCalib.cxx:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TRD/calibration/workflow/TRDDCSDataProcessorSpec.h`
@@ -15072,8 +15017,8 @@ Detectors/TRD/macros/convertRun2ToRun3Digits.C:253: error: Avoid magic numbers i
 #### `Detectors/TRD/pid/include/TRDPID/LQND.h`
 
 ```text
-Detectors/TRD/pid/include/TRDPID/LQND.h:77: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TRD/pid/include/TRDPID/LQND.h:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TRD/pid/include/TRDPID/LQND.h:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TRD/pid/include/TRDPID/LQND.h:116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TRD/pid/include/TRDPID/ML.h`
@@ -15460,7 +15405,7 @@ Detectors/TRD/workflow/src/TRDEventDisplayFeedSpec.cxx:166: error: Avoid magic n
 #### `Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:822: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:813: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ```
 
 #### `Detectors/TRD/workflow/src/TRDTrapSimulatorSpec.cxx`
@@ -15469,12 +15414,6 @@ Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:822: error: Use std:: prefi
 Detectors/TRD/workflow/src/TRDTrapSimulatorSpec.cxx:89: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TRD/workflow/src/TRDTrapSimulatorSpec.cxx:146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TRD/workflow/src/TRDTrapSimulatorSpec.cxx:262: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Detectors/TRD/workflow/src/trd-tracking-workflow.cxx`
-
-```text
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:119: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/AOD/include/UpgradesAODUtils/Run2LikeAO2D.h`
@@ -15720,8 +15659,8 @@ Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1188: error: Avoid magic
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:231: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C`
@@ -16053,19 +15992,19 @@ Detectors/Upgrades/ITS3/macros/test/CorrTracksClusters.C:595: error: Avoid magic
 #### `Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C`
 
 ```text
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:249: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:255: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:282: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:312: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:384: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:395: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:406: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:232: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:247: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:328: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:393: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/macros/test/buildMatBudLUT.C:404: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/reconstruction/src/BuildTopologyDictionary.cxx`
@@ -17209,7 +17148,7 @@ Framework/CCDBSupport/src/CCDBFetcherHelper.cxx:193: error: Avoid magic numbers 
 #### `Framework/CCDBSupport/src/CCDBHelpers.cxx`
 
 ```text
-Framework/CCDBSupport/src/CCDBHelpers.cxx:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/CCDBSupport/src/CCDBHelpers.cxx:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Framework/CCDBSupport/test/test_CCDBHelpers.cxx`
@@ -17229,21 +17168,19 @@ Framework/Core/include/Framework/ASoA.h:347: error: Avoid magic numbers in expre
 #### `Framework/Core/include/Framework/AnalysisDataModel.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisDataModel.h:333: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:352: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:429: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:439: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:449: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:836: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:1544: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:335: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:345: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:362: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:431: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:441: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:451: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/include/Framework/AnalysisDataModel.h:1548: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/include/Framework/AnalysisDataModel.h:1552: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/include/Framework/AnalysisDataModel.h:75: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:236: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1556: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/include/Framework/AnalysisDataModel.h:77: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:238: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:239: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:240: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:241: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:242: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -17258,39 +17195,39 @@ Framework/Core/include/Framework/AnalysisDataModel.h:250: error: Use UpperCamelC
 Framework/Core/include/Framework/AnalysisDataModel.h:251: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:252: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:253: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:254: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:255: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:256: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:257: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:269: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:275: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:281: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:287: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:293: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:299: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:305: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:311: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:317: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:330: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:340: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:349: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:358: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:374: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:384: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:417: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:258: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:259: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:271: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:277: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:283: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:289: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:295: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:301: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:307: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:313: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:319: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:332: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:342: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:351: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:360: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:376: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:386: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:419: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:421: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:423: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:425: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:435: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:445: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:455: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:461: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:467: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:473: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:476: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:479: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:696: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:697: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:427: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:437: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:447: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:457: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:463: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:469: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:475: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:478: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:481: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:698: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:699: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:700: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -17302,26 +17239,24 @@ Framework/Core/include/Framework/AnalysisDataModel.h:705: error: Use UpperCamelC
 Framework/Core/include/Framework/AnalysisDataModel.h:706: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:707: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:708: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:709: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:710: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:779: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:786: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:787: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:712: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:781: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:788: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:789: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:814: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:818: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:822: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:826: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:932: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1023: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1024: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1025: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1046: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1051: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1073: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1074: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1075: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1076: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:790: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:791: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:816: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:820: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:824: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:828: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:936: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1027: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1028: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1029: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1050: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1055: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1077: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1078: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1079: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -17329,59 +17264,59 @@ Framework/Core/include/Framework/AnalysisDataModel.h:1080: error: Use UpperCamel
 Framework/Core/include/Framework/AnalysisDataModel.h:1081: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1082: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1083: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1113: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1128: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1142: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1166: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1190: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1202: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1213: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1224: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1235: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1246: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1257: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1276: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1295: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1314: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1333: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1344: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1355: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1366: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1377: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1388: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1400: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1411: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1422: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1433: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1444: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1455: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1493: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1512: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1524: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1580: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1619: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1620: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1621: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1622: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1084: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1085: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1086: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1087: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1117: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1132: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1146: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1170: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1194: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1206: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1217: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1228: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1239: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1250: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1261: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1280: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1299: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1318: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1337: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1348: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1359: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1370: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1381: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1392: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1404: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1415: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1426: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1437: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1448: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1459: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1497: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1516: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1528: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1584: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1623: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1624: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1625: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1626: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1701: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1716: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1785: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1786: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1787: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1788: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1627: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1628: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1629: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1630: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1705: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1720: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1789: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1790: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1811: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1812: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1813: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1791: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1792: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1793: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1794: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1815: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1816: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1817: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1818: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1819: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1820: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1821: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1822: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1823: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
@@ -17392,13 +17327,17 @@ Framework/Core/include/Framework/AnalysisDataModel.h:1827: error: Use UpperCamel
 Framework/Core/include/Framework/AnalysisDataModel.h:1828: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1829: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:1830: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:1876: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:2182: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:2183: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:2185: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:2186: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
-Framework/Core/include/Framework/AnalysisDataModel.h:2187: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1831: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1832: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1833: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1834: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:1880: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 Framework/Core/include/Framework/AnalysisDataModel.h:2188: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:2189: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:2191: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:2192: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:2193: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/include/Framework/AnalysisDataModel.h:2194: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `Framework/Core/include/Framework/AsyncQueue.h`
@@ -19484,6 +19423,14 @@ Framework/Foundation/src/o2Log.cxx:71: error: Use O2 logging (LOG, LOGF, LOGP). 
 Framework/Foundation/src/o2Log.cxx:117: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
+#### `Framework/Foundation/test/test_BigEndian.cxx`
+
+```text
+Framework/Foundation/test/test_BigEndian.cxx:64: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Foundation/test/test_BigEndian.cxx:65: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Foundation/test/test_BigEndian.cxx:66: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `Framework/Foundation/test/test_CallbackRegistry.cxx`
 
 ```text
@@ -19806,10 +19753,8 @@ GPU/Common/GPUCommonArray.h:43: error: Use std:: prefix for names from the std n
 #### `GPU/Common/GPUCommonLogger.h`
 
 ```text
-GPU/Common/GPUCommonLogger.h:49: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/Common/GPUCommonLogger.h:43: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/Common/GPUCommonLogger.h:54: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/Common/GPUCommonLogger.h:58: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Common/GPUCommonLogger.h:71: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Common/GPUCommonLogger.h:37: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `GPU/Common/GPUCommonMath.h`
@@ -19883,10 +19828,16 @@ GPU/GPUTracking/Base/GPUParam.cxx:72: error: Avoid magic numbers in expressions.
 GPU/GPUTracking/Base/GPUParam.cxx:78: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUParam.cxx:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUParam.cxx:80: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUParam.cxx:125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUParam.cxx:150: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUParam.cxx:165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUParam.cxx:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUParam.cxx:103: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUParam.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUParam.cxx:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUParam.cxx:145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/GPUTracking/Base/GPUParam.h`
+
+```text
+GPU/GPUTracking/Base/GPUParam.h:82: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstruction.cxx`
@@ -19913,7 +19864,7 @@ GPU/GPUTracking/Base/GPUReconstruction.cxx:239: error: Avoid magic numbers in ex
 GPU/GPUTracking/Base/GPUReconstruction.cxx:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstruction.cxx:251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstruction.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstruction.cxx:271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstruction.cxx:277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstruction.cxx:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstruction.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
@@ -20030,8 +19981,8 @@ GPU/GPUTracking/Base/GPUReconstructionDeviceBase.cxx:195: error: Avoid magic num
 GPU/GPUTracking/Base/GPUReconstructionIO.h:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstructionIO.h:105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Base/GPUReconstructionIO.h:145: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionIncludes.h`
@@ -20059,34 +20010,35 @@ GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:91: error: Avoid magic numb
 #### `GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:255: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:292: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:66: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:99: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:254: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:291: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:65: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:98: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx`
 
 ```text
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:194: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:227: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:231: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:127: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:132: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:223: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:226: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:246: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:247: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:249: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:204: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:237: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:241: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:93: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:95: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:203: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:233: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:236: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:256: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:258: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:260: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
@@ -20113,7 +20065,7 @@ GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:527: error: Avoid magic num
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCLIncludesHost.h`
 
 ```text
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLIncludesHost.h:33: error: Do not put using directives at global scope in headers. [using-directive]
+GPU/GPUTracking/Base/opencl/GPUReconstructionOCLIncludesHost.h:36: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx`
@@ -20182,41 +20134,6 @@ GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:45: error: Avoid magi
 GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:48: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx`
-
-```text
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:23: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:594: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:610: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:244: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:248: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:253: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:268: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:343: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:346: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:349: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:368: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:486: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:554: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:581: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:592: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:673: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:676: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:677: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:678: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:679: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:696: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:699: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:309: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:311: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:313: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:367: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataCompression/standalone-cluster-dump-entropy-analysed.cxx:374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `GPU/GPUTracking/DataTypes/GPUConfigDump.cxx`
 
 ```text
@@ -20228,7 +20145,7 @@ GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:57: error: Use O2 logging (LOG, LOGF
 #### `GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:74: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:75: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUO2ConfigurableParam.cxx`
@@ -20241,62 +20158,62 @@ GPU/GPUTracking/DataTypes/GPUO2ConfigurableParam.cxx:113: error: Avoid magic num
 #### `GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:21: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:19: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:29: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:30: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:31: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:32: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:33: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:34: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:36: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:38: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:40: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:42: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:44: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:46: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:48: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:50: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:52: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:54: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:56: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:58: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:60: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:62: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:66: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:64: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:67: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:69: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:71: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:73: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:75: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:77: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:79: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:81: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:83: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:85: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:87: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:89: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:91: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:93: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:95: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:99: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:97: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:100: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:102: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:104: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:106: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:108: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:110: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:112: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:114: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:116: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:118: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:120: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:122: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:124: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:126: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/DataTypes/GPUTPCGMPolynomialField.cxx:128: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUTPCGeometry.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTPCGeometry.h:95: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataTypes/GPUTPCGeometry.h:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/DataTypes/GPUTPCGeometry.h:117: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/DataTypes/GPUTPCGeometry.h:124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:54: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:57: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:64: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:67: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx`
@@ -20329,13 +20246,6 @@ GPU/GPUTracking/Debug/GPUTPCClusterFilter.h:49: error: Avoid magic numbers in ex
 GPU/GPUTracking/Debug/GPUTPCClusterFilter.h:51: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h`
-
-```text
-GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h:33: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h:52: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `GPU/GPUTracking/Definitions/GPUGetConstexpr.h`
 
 ```text
@@ -20352,43 +20262,43 @@ GPU/GPUTracking/Definitions/GPULogging.h:59: error: Use O2 logging (LOG, LOGF, L
 
 ```text
 GPU/GPUTracking/Definitions/GPUSettingsList.h:30: error: Do not put using directives at global scope in headers. [using-directive]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:345: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:346: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:352: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:565: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:566: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:599: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:600: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:601: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:602: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:349: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:350: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:356: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:569: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:570: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/Definitions/GPUSettingsList.h:603: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:611: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:612: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:613: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:634: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:604: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:605: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:606: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:607: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:615: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:616: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:617: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:638: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/Definitions/GPUSettingsList.h:211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.cxx:335: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:338: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:340: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:344: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:269: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:384: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:711: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:713: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:771: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:871: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:883: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:929: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:935: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:1032: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:341: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:343: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:347: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:260: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:272: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:309: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:387: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:477: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:684: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:686: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:744: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:844: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:856: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:902: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:908: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:1005: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
@@ -20464,16 +20374,16 @@ GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:311: error: Avoid m
 #### `GPU/GPUTracking/Global/GPUChainTrackingIO.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:279: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:283: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:272: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:282: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:99: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:358: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:366: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx`
@@ -20535,85 +20445,82 @@ GPU/GPUTracking/Merger/GPUTPCGMBorderTrack.h:105: error: Avoid magic numbers in 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx`
 
 ```text
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:952: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:944: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:248: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:841: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1981: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:833: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1973: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2106: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2107: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2108: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2109: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2110: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2112: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2114: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2115: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2116: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2117: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2118: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2120: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2122: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2124: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2126: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:571: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:768: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:769: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:773: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:797: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:811: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:813: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:816: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:911: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:912: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:918: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:922: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:791: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:796: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:807: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:809: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:812: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:903: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:904: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:914: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:928: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:929: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:936: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:937: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1024: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1226: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1336: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1351: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1552: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1949: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1958: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2022: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2043: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2073: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2092: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1016: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1218: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1328: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1339: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1349: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1544: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1605: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1950: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2014: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2035: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2065: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2084: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMerger.h`
 
 ```text
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:30: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/GPUTracking/Merger/GPUTPCGMMerger.h:31: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx`
 
 ```text
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:326: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:328: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:330: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:333: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:336: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:331: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:334: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:50: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:246: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:263: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx`
 
 ```text
-GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx:80: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx:85: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMPhysicalTrackModel.cxx`
@@ -20690,44 +20597,44 @@ GPU/GPUTracking/Merger/GPUTPCGMSectorTrack.h:46: error: Avoid magic numbers in e
 #### `GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx`
 
 ```text
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:90: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:110: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:156: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:160: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:182: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:241: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:286: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:373: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:376: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:413: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:468: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:583: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:616: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:619: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:634: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:701: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:771: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:821: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:824: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:831: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:896: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:915: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:932: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:944: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:948: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1008: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:89: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:155: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:159: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:174: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:260: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:372: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:467: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:582: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:615: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:633: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:700: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:770: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:791: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:820: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:823: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:830: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:889: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:892: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:895: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:914: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:931: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:943: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1007: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMTrackParam.h`
@@ -20786,7 +20693,7 @@ GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:403: error: Avoid magic numbers in ex
 
 ```text
 GPU/GPUTracking/SectorTracker/GPUTPCNeighboursFinder.cxx:30: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/SectorTracker/GPUTPCNeighboursFinder.cxx:51: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/SectorTracker/GPUTPCNeighboursFinder.cxx:50: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/SectorTracker/GPUTPCTrackParam.cxx`
@@ -20825,7 +20732,7 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackParam.h:118: error: Avoid hard-coded pa
 #### `GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx`
 
 ```text
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:144: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/SectorTracker/GPUTPCTracker.h`
@@ -20895,88 +20802,89 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:471: error: Avoid ma
 #### `GPU/GPUTracking/Standalone/Benchmark/standalone.cxx`
 
 ```text
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:38: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:97: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:102: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:116: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:118: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:123: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:128: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:145: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:149: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:43: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:98: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:103: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:117: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:119: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:124: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:129: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:153: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:167: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:172: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:176: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:157: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:161: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:175: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:180: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:197: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:223: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:244: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:271: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:283: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:297: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:301: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:332: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:336: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:349: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:353: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:355: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:364: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:496: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:501: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:507: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:538: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:564: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:580: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:595: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:184: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:188: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:205: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:231: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:252: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:279: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:291: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:320: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:330: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:334: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:365: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:369: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:382: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:386: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:388: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:397: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:529: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:534: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:540: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:571: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:597: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:613: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:628: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:638: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:661: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:671: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:708: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:711: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:749: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:786: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:819: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:704: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:741: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:744: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:782: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:824: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:834: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:838: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:841: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:850: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:864: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:884: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:887: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:897: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:904: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:906: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:917: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:919: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:941: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:947: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:857: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:862: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:872: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:876: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:879: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:888: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:902: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:922: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:925: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:935: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:942: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:944: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:955: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:981: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:987: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:213: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:263: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:265: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:267: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:324: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:511: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:537: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:579: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:661: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:957: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:979: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:985: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:993: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:1019: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:1025: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:183: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:221: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:269: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:271: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:376: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:544: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:570: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:694: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:703: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:707: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:710: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:755: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:761: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:834: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:908: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:727: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:736: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:740: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:743: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:788: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:872: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:876: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:946: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h`
@@ -21003,6 +20911,12 @@ GPU/GPUTracking/Standalone/tools/dumpTRDClusterMatrices.C:87: error: Avoid magic
 ```text
 GPU/GPUTracking/TPCClusterFinder/ClusterAccumulator.cxx:84: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/TPCClusterFinder/ClusterAccumulator.cxx:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx`
+
+```text
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:46: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx`
@@ -21187,8 +21101,8 @@ GPU/GPUTracking/display/GPUDisplay.cxx:603: error: Avoid magic numbers in expres
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:113: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:170: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:171: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx`
@@ -21198,7 +21112,8 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:274: error: Use O2 l
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:279: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:290: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:295: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:51: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:48: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:303: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
@@ -21231,9 +21146,9 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1407: error: Avoid m
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:182: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx`
@@ -21364,12 +21279,6 @@ GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:189: error: Avoid magic 
 GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx`
-
-```text
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:46: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx`
 
 ```text
@@ -21402,16 +21311,16 @@ GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:173: error: Avoid magic number
 GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:514: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:535: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:574: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:619: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:630: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:639: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:650: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:690: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:708: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:732: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:859: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:575: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:620: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:631: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:640: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:651: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:691: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:709: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:733: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:860: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx`
@@ -21432,134 +21341,134 @@ GPU/GPUTracking/display/shaders/GPUDisplayShaders.h:412: error: Use std:: prefix
 #### `GPU/GPUTracking/qa/GPUQA.cxx`
 
 ```text
-GPU/GPUTracking/qa/GPUQA.cxx:750: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:753: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:756: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:759: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:762: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:879: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:2474: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:748: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:751: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:754: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:757: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:760: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:877: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/qa/GPUQA.cxx:2481: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/GPUQA.cxx:662: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:1865: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:1869: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:2010: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:2013: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:2015: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:2488: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/GPUQA.cxx:660: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:1872: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:1876: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/qa/GPUQA.cxx:2017: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:2100: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/GPUQA.cxx:108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2020: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:2022: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:2024: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:2107: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/GPUQA.cxx:107: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:442: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:444: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:445: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:446: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:447: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:449: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:474: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:497: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:498: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:501: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:510: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:538: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:551: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:661: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:824: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:892: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1301: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1313: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1317: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1371: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:468: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:469: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:472: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:495: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:499: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:508: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:536: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:549: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:659: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:822: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:939: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:983: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1123: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1218: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1291: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1299: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1304: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1311: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1370: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:1385: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:1397: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:1400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1453: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1479: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1480: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1481: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1445: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1458: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:1484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1790: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1843: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1846: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1854: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1873: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1934: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:1990: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2039: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2099: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1486: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1489: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1796: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1850: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1853: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1861: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1880: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:1997: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2046: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2106: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2161: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2190: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2200: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2237: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2144: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2206: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2235: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2258: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2283: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2318: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2321: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2324: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2265: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2304: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2325: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2326: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2328: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2358: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2380: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2420: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2424: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2335: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2336: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2365: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2387: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2427: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2428: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2431: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2434: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2450: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2455: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2463: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2464: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2465: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2441: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2462: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2472: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2489: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2527: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2533: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2538: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2496: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2514: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/GPUQA.cxx:2540: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2542: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2566: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2588: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2594: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2617: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2621: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2646: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2651: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2795: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2860: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2862: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2866: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2874: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2877: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2883: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:2958: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:3061: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/GPUQA.cxx:3140: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2545: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2547: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2549: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2573: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2595: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2624: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2628: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2653: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2658: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2801: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2802: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2867: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2869: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2873: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2881: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2884: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:2965: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:3068: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/GPUQA.cxx:3147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/qa/genEvents.cxx`
@@ -21569,21 +21478,21 @@ GPU/GPUTracking/qa/genEvents.cxx:15: error: Do not include iostream. Use O2 logg
 GPU/GPUTracking/qa/genEvents.cxx:27: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 GPU/GPUTracking/qa/genEvents.cxx:70: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/qa/genEvents.cxx:95: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/genEvents.cxx:202: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/qa/genEvents.cxx:162: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/genEvents.cxx:218: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/genEvents.cxx:233: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/genEvents.cxx:238: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/GPUTracking/qa/genEvents.cxx:248: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/genEvents.cxx:201: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/qa/genEvents.cxx:161: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/genEvents.cxx:217: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/genEvents.cxx:232: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/genEvents.cxx:237: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/qa/genEvents.cxx:247: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 GPU/GPUTracking/qa/genEvents.cxx:84: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/genEvents.cxx:95: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/genEvents.cxx:104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/genEvents.cxx:105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/genEvents.cxx:106: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/genEvents.cxx:124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/qa/genEvents.cxx:125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/genEvents.cxx:126: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/genEvents.cxx:132: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/genEvents.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/qa/genEvents.cxx:328: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/genEvents.cxx:131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/genEvents.cxx:277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/qa/genEvents.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/utils/VcShim.h`
@@ -21668,16 +21577,6 @@ GPU/GPUbenchmark/Shared/Utils.h:45: error: Use O2 logging (LOG, LOGF, LOGP). [lo
 GPU/GPUbenchmark/Shared/Utils.h:46: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
-#### `GPU/TPCFastTransformation/BandMatrixSolver.cxx`
-
-```text
-GPU/TPCFastTransformation/BandMatrixSolver.cxx:60: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/BandMatrixSolver.cxx:165: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/BandMatrixSolver.cxx:166: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/BandMatrixSolver.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/BandMatrixSolver.cxx:184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `GPU/TPCFastTransformation/ChebyshevFit1D.cxx`
 
 ```text
@@ -21688,233 +21587,80 @@ GPU/TPCFastTransformation/ChebyshevFit1D.cxx:79: error: Avoid magic numbers in e
 GPU/TPCFastTransformation/ChebyshevFit1D.cxx:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `GPU/TPCFastTransformation/CorrectionMapsHelper.cxx`
-
-```text
-GPU/TPCFastTransformation/CorrectionMapsHelper.cxx:104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
 #### `GPU/TPCFastTransformation/CorrectionMapsHelper.h`
 
 ```text
-GPU/TPCFastTransformation/CorrectionMapsHelper.h:161: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/Spline1DHelper.cxx`
-
-```text
-GPU/TPCFastTransformation/Spline1DHelper.cxx:34: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:738: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:739: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:740: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:172: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelper.cxx:748: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/Spline1DHelperOld.cxx`
-
-```text
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:33: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:1094: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:1095: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:1096: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:352: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:921: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DHelperOld.cxx:1102: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/Spline1DSpec.cxx`
-
-```text
-GPU/TPCFastTransformation/Spline1DSpec.cxx:20: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:152: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:153: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:154: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:155: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:156: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:158: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:160: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline1DSpec.cxx:43: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/Spline1DSpec.h`
-
-```text
-GPU/TPCFastTransformation/Spline1DSpec.h:108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DSpec.h:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline1DSpec.h:420: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/Spline2DHelper.cxx`
-
-```text
-GPU/TPCFastTransformation/Spline2DHelper.cxx:36: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:653: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:654: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:317: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:355: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:362: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:377: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:391: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:392: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:484: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/Spline2DHelper.cxx:661: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/Spline2DSpec.cxx`
-
-```text
-GPU/TPCFastTransformation/Spline2DSpec.cxx:24: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/Spline2DSpec.cxx:91: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline2DSpec.cxx:92: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/Spline2DSpec.cxx:94: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-```
-
-#### `GPU/TPCFastTransformation/Spline2DSpec.h`
-
-```text
-GPU/TPCFastTransformation/Spline2DSpec.h:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/SplineHelper.cxx`
-
-```text
-GPU/TPCFastTransformation/SplineHelper.cxx:34: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/SplineHelper.cxx:248: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:308: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:314: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:416: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:430: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:481: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:569: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:570: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineHelper.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `GPU/TPCFastTransformation/SplineSpec.cxx`
-
-```text
-GPU/TPCFastTransformation/SplineSpec.cxx:24: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/SplineSpec.cxx:90: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/TPCFastTransformation/SplineSpec.cxx:92: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-```
-
-#### `GPU/TPCFastTransformation/SplineSpec.h`
-
-```text
-GPU/TPCFastTransformation/SplineSpec.h:502: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineSpec.h:504: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineSpec.h:514: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineSpec.h:516: error: Use std:: prefix for names from the std namespace. [std-prefix]
-```
-
-#### `GPU/TPCFastTransformation/SplineUtil.h`
-
-```text
-GPU/TPCFastTransformation/SplineUtil.h:63: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineUtil.h:87: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SplineUtil.h:89: error: Use std:: prefix for names from the std namespace. [std-prefix]
-```
-
-#### `GPU/TPCFastTransformation/SymMatrixSolver.cxx`
-
-```text
-GPU/TPCFastTransformation/SymMatrixSolver.cxx:20: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/SymMatrixSolver.cxx:36: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SymMatrixSolver.cxx:108: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SymMatrixSolver.cxx:163: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/SymMatrixSolver.cxx:36: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/SymMatrixSolver.cxx:176: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/CorrectionMapsHelper.h:125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx`
 
 ```text
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:21: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:463: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:499: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:504: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:517: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:520: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:523: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:72: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:171: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:283: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:385: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:405: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:411: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:421: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:498: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:516: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:20: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:615: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:625: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:685: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:62: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:133: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:333: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:450: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:464: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:511: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:525: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:545: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:572: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:579: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:681: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:685: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx:697: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h`
 
 ```text
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:325: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:425: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:444: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:461: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:477: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.h:68: error: Use std:: prefix for names from the std namespace. [std-prefix]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastTransform.cxx`
 
 ```text
-GPU/TPCFastTransformation/TPCFastTransform.cxx:25: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/TPCFastTransformation/TPCFastTransform.cxx:24: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastTransform.h`
 
 ```text
-GPU/TPCFastTransformation/TPCFastTransform.h:470: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransform.h:482: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransform.h:498: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransform.h:809: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransform.h:816: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransform.h:850: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransform.h:858: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransform.h:412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransform.h:431: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransform.h:675: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransform.h:681: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransform.h:715: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransform.h:724: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastTransformGeo.cxx`
 
 ```text
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:23: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:35: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:36: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:108: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:170: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:178: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:195: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:203: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:170: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:178: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:203: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:22: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:31: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:32: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:84: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:139: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:149: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:139: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransformGeo.cxx:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `GPU/TPCFastTransformation/TPCFastTransformManager.cxx`
+#### `GPU/TPCFastTransformation/TPCFastTransformPOD.cxx`
 
 ```text
-GPU/TPCFastTransformation/TPCFastTransformManager.cxx:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransformPOD.cxx:69: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/TPCFastTransformPOD.cxx:162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastTransformQA.cxx`
@@ -21938,10 +21684,10 @@ GPU/TPCFastTransformation/devtools/ChebFitTest.C:63: error: Avoid magic numbers 
 #### `GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx`
 
 ```text
-GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:24: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:76: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:98: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:23: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:74: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:96: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/devtools/IrregularSpline1D.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/TPCFastTransformation/devtools/IrregularSpline1DTest.C`
@@ -21954,7 +21700,7 @@ GPU/TPCFastTransformation/devtools/IrregularSpline1DTest.C:53: error: Avoid magi
 #### `GPU/TPCFastTransformation/devtools/IrregularSpline2D3D.cxx`
 
 ```text
-GPU/TPCFastTransformation/devtools/IrregularSpline2D3D.cxx:21: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/TPCFastTransformation/devtools/IrregularSpline2D3D.cxx:20: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `GPU/TPCFastTransformation/devtools/IrregularSpline2D3D.h`
@@ -22079,12 +21825,20 @@ GPU/TPCFastTransformation/macro/SplineRecoveryDemo.C:103: error: Avoid magic num
 #### `GPU/TPCFastTransformation/macro/TPCFastTransformInit.C`
 
 ```text
-GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:223: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:316: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:222: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:249: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:324: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:325: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:326: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:336: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:337: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:338: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:419: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:423: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:470: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:619: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:469: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:545: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:618: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/TPCFastTransformation/macro/fastTransformQA.C`
@@ -22104,18 +21858,173 @@ GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx:209: error: Avoid mag
 GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
+#### `GPU/Utils/BandMatrixSolver.cxx`
+
+```text
+GPU/Utils/BandMatrixSolver.cxx:60: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/BandMatrixSolver.cxx:165: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/BandMatrixSolver.cxx:166: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/BandMatrixSolver.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/BandMatrixSolver.cxx:184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `GPU/Utils/FlatObject.h`
 
 ```text
-GPU/Utils/FlatObject.h:465: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/Utils/FlatObject.h:467: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-GPU/Utils/FlatObject.h:472: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/FlatObject.h:477: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/FlatObject.h:479: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/FlatObject.h:484: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `GPU/Utils/GPUCommonBitSet.h`
 
 ```text
 GPU/Utils/GPUCommonBitSet.h:36: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/Spline1DHelper.cxx`
+
+```text
+GPU/Utils/Spline1DHelper.cxx:34: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/Spline1DHelper.cxx:738: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline1DHelper.cxx:739: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline1DHelper.cxx:740: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline1DHelper.cxx:166: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:167: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:172: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:228: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:432: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:568: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelper.cxx:748: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/Spline1DHelperOld.cxx`
+
+```text
+GPU/Utils/Spline1DHelperOld.cxx:31: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/Spline1DHelperOld.cxx:1092: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline1DHelperOld.cxx:1093: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline1DHelperOld.cxx:1094: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline1DHelperOld.cxx:350: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelperOld.cxx:919: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DHelperOld.cxx:1100: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/Spline1DSpec.cxx`
+
+```text
+GPU/Utils/Spline1DSpec.cxx:19: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/Spline1DSpec.cxx:144: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:145: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:146: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:147: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:148: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:150: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:152: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline1DSpec.cxx:38: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/Spline1DSpec.h`
+
+```text
+GPU/Utils/Spline1DSpec.h:89: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DSpec.h:300: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline1DSpec.h:505: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/Spline2DHelper.cxx`
+
+```text
+GPU/Utils/Spline2DHelper.cxx:36: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/Spline2DHelper.cxx:659: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline2DHelper.cxx:660: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/Spline2DHelper.cxx:316: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:361: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:368: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:383: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:397: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:490: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DHelper.cxx:667: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/Spline2DSpec.cxx`
+
+```text
+GPU/Utils/Spline2DSpec.cxx:23: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/Spline2DSpec.cxx:90: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline2DSpec.cxx:91: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/Spline2DSpec.cxx:93: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+```
+
+#### `GPU/Utils/Spline2DSpec.h`
+
+```text
+GPU/Utils/Spline2DSpec.h:378: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DSpec.h:439: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DSpec.h:461: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DSpec.h:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DSpec.h:505: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/Spline2DSpec.h:580: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/SplineHelper.cxx`
+
+```text
+GPU/Utils/SplineHelper.cxx:34: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/SplineHelper.cxx:248: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:308: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:314: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:416: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:430: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:481: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:569: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:570: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineHelper.cxx:507: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `GPU/Utils/SplineSpec.cxx`
+
+```text
+GPU/Utils/SplineSpec.cxx:23: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/SplineSpec.cxx:88: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/Utils/SplineSpec.cxx:90: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+```
+
+#### `GPU/Utils/SplineSpec.h`
+
+```text
+GPU/Utils/SplineSpec.h:494: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineSpec.h:496: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineSpec.h:506: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineSpec.h:508: error: Use std:: prefix for names from the std namespace. [std-prefix]
+```
+
+#### `GPU/Utils/SplineUtil.h`
+
+```text
+GPU/Utils/SplineUtil.h:61: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineUtil.h:85: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SplineUtil.h:87: error: Use std:: prefix for names from the std namespace. [std-prefix]
+```
+
+#### `GPU/Utils/SymMatrixSolver.cxx`
+
+```text
+GPU/Utils/SymMatrixSolver.cxx:20: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+GPU/Utils/SymMatrixSolver.cxx:36: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SymMatrixSolver.cxx:108: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SymMatrixSolver.cxx:163: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/Utils/SymMatrixSolver.cxx:36: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Utils/SymMatrixSolver.cxx:176: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowPipeline.cxx`
@@ -22128,31 +22037,31 @@ GPU/Workflow/src/GPUWorkflowPipeline.cxx:252: error: Avoid magic numbers in expr
 #### `GPU/Workflow/src/GPUWorkflowSpec.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowSpec.cxx:160: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:171: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:250: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:475: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:514: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:576: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:597: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:820: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:867: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:872: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:883: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1111: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1170: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1245: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:1327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:247: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:278: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:321: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:376: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:469: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:508: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:570: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:591: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:814: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:861: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:866: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:877: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1105: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1156: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1161: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1237: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:1319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 ### Generators
@@ -22679,12 +22588,6 @@ Utilities/ShmManager/src/ShmManager.cxx:81: error: Avoid magic numbers in expres
 Utilities/ShmManager/src/ShmManager.cxx:92: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Utilities/ShmManager/src/ShmManager.cxx:124: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Utilities/ShmManager/src/ShmManager.cxx:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-```
-
-#### `Utilities/Tools/cpulimit/process_iterator.h`
-
-```text
-Utilities/Tools/cpulimit/process_iterator.h:33: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Utilities/rANS/benchmarks/bench_ransTPC.cxx`
