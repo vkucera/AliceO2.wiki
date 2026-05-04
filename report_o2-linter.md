@@ -8,9 +8,9 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `include-iostream`    | 675 |
-| `logging`             | 3305 |
-| `magic-number`        | 7384 |
+| `include-iostream`    | 676 |
+| `logging`             | 3303 |
+| `magic-number`        | 7402 |
 | `name/o2-column`      | 170 |
 | `name/o2-task`        | 6 |
 | `pdg/explicit-code`   | 33 |
@@ -18,8 +18,8 @@ To access the full raw file, add `.md` in the URL.
 | `pdg/known-mass`      | 2 |
 | `root/lorentz-vector` | 107 |
 | `std-prefix`          | 632 |
-| `using-directive`     | 209 |
-| total                 | 12629 |
+| `using-directive`     | 210 |
+| total                 | 12647 |
 
 ### Per directory, per line
 
@@ -29,18 +29,18 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 98 | 16.8 |
 | [`Common`](#common)                         | 381 | 16.9 |
 | [`DataFormats`](#dataformats)               | 849 | 16.5 |
-| [`Detectors`](#detectors)                   | 7652 | 13.1 |
+| [`Detectors`](#detectors)                   | 7669 | 13.1 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.13 |
 | [`Examples`](#examples)                     | 20 | 86.2 |
-| [`Framework`](#framework)                   | 1775 | 16.8 |
+| [`Framework`](#framework)                   | 1776 | 16.8 |
 | [`GPU`](#gpu)                               | 1475 | 17.6 |
 | [`Generators`](#generators)                 | 71 | 9.2 |
-| [`Steer`](#steer)                           | 74 | 9.55 |
+| [`Steer`](#steer)                           | 74 | 9.53 |
 | [`Utilities`](#utilities)                   | 138 | 6.43 |
 | [`macro`](#macro)                           | 13 | 3.21 |
 | [`run`](#run)                               | 24 | 6.4 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 12629 | 13.9 |
+| total                                       | 12647 | 13.9 |
 
 ## Issues
 
@@ -287,16 +287,12 @@ CCDB/test/testCcdbApi_alien.cxx:69: error: Use O2 logging (LOG, LOGF, LOGP). [lo
 #### `Common/Constants/include/CommonConstants/PhysicsConstants.h`
 
 ```text
-Common/Constants/include/CommonConstants/PhysicsConstants.h:108: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:109: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:129: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:110: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:111: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:131: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:180: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:181: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:193: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:194: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:195: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:196: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:133: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:184: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:185: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:197: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:198: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:199: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
@@ -307,6 +303,10 @@ Common/Constants/include/CommonConstants/PhysicsConstants.h:203: error: Avoid ha
 Common/Constants/include/CommonConstants/PhysicsConstants.h:204: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:205: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:206: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:207: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:208: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:209: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:210: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 ```
 
 #### `Common/DCAFitter/GPU/cuda/test/testDCAFitterNGPU.cxx`
@@ -6078,13 +6078,27 @@ Detectors/GlobalTrackingWorkflow/src/TOFEventTimeChecker.cxx:524: error: Avoid m
 Detectors/GlobalTrackingWorkflow/src/TOFEventTimeChecker.cxx:601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx`
+#### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx:320: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx:366: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx:375: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx:397: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:689: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:420: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:429: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:451: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:599: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:625: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:638: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:640: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:664: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:712: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:714: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:721: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:770: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:796: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -6092,6 +6106,12 @@ Detectors/GlobalTrackingWorkflow/study/src/CheckResid.cxx:397: error: Avoid magi
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:242: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `Detectors/GlobalTrackingWorkflow/study/src/HistoManager.cxx`
+
+```text
+Detectors/GlobalTrackingWorkflow/study/src/HistoManager.cxx:428: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx`
@@ -6656,16 +6676,16 @@ Detectors/ITSMFT/ITS/macros/test/CheckSeeding.C:354: error: Avoid magic numbers 
 #### `Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C`
 
 ```text
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:257: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:258: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:259: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:260: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:263: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:264: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:265: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:266: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:99: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:186: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:195: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:255: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:381: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:387: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/macros/test/CheckStaggering.C:413: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/macros/test/CheckTracks.C`
@@ -7093,8 +7113,9 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/MathUtils.h:33: error: Use std
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:74: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:112: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx`
@@ -7171,8 +7192,8 @@ Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:71: error: Avoid magic numbers in 
 
 ```text
 Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:678: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:669: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:684: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
@@ -7184,9 +7205,9 @@ Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:132: error: Avoid magic 
 #### `Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:485: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:489: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:592: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:493: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:596: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx`
@@ -7204,10 +7225,16 @@ Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:67: error: Avoid magi
 Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:70: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:96: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:393: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:395: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:500: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:521: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:154: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:182: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:183: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:465: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:467: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:572: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/test/testROFLookupTables.cxx:593: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/DCSAdaposParserSpec.h`
@@ -7314,7 +7341,7 @@ Detectors/ITSMFT/ITS/workflow/src/ThresholdCalibratorSpec.cxx:1902: error: Avoid
 #### `Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:106: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx:109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/MFT/alignment/src/AlignSensorHelper.cxx`
@@ -8160,9 +8187,10 @@ Detectors/MUON/MCH/Base/include/MCHBase/TrackBlock.h:20: error: Do not include i
 #### `Detectors/MUON/MCH/Base/src/Trackable.cxx`
 
 ```text
-Detectors/MUON/MCH/Base/src/Trackable.cxx:23: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/MUON/MCH/Base/src/Trackable.cxx:34: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/MUON/MCH/Base/src/Trackable.cxx:25: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/MUON/MCH/Base/src/Trackable.cxx:36: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/MUON/MCH/Base/src/Trackable.cxx:38: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/MUON/MCH/Base/src/Trackable.cxx:65: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/MUON/MCH/Calibration/src/BadChannelCalibrationDevice.cxx`
@@ -13445,17 +13473,18 @@ Detectors/TPC/calibration/src/CMVContainer.cxx:57: error: Avoid magic numbers in
 Detectors/TPC/calibration/src/CMVContainer.cxx:59: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/calibration/src/CMVContainer.cxx:61: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/calibration/src/CMVContainer.cxx:63: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:217: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:221: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:255: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:266: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:501: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:553: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/src/CMVContainer.cxx:604: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:226: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:252: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:510: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:562: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/src/CMVContainer.cxx:613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/calibration/src/CalculatedEdx.cxx`
@@ -14480,6 +14509,12 @@ Detectors/TPC/workflow/include/TPCWorkflow/LaserTracksCalibratorSpec.h:29: error
 Detectors/TPC/workflow/include/TPCWorkflow/MIPTrackFilterSpec.h:23: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
+#### `Detectors/TPC/workflow/include/TPCWorkflow/TPCAggregateCMVSpec.h`
+
+```text
+Detectors/TPC/workflow/include/TPCWorkflow/TPCAggregateCMVSpec.h:52: error: Do not put using directives at global scope in headers. [using-directive]
+```
+
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h`
 
 ```text
@@ -14498,8 +14533,8 @@ Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadRawSpec.h:84: error: Avoid
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h`
 
 ```text
-Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:43: error: Do not put using directives at global scope in headers. [using-directive]
-Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:45: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:39: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:41: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeIDCSpec.h`
@@ -15574,6 +15609,12 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:75
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:314: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ```
 
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Digitizer.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Digitizer.cxx:24: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+```
+
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx`
 
 ```text
@@ -15624,60 +15665,59 @@ Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/SegmentationChip.h:142: error
 #### `Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1102: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1103: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1104: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1105: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1106: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1107: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1108: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1109: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1110: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1111: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1112: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1113: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1114: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1115: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1116: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1117: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1118: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1119: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1120: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1121: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1153: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1155: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1157: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1160: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1161: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1131: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1163: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1165: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1168: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:222: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:312: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:337: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:364: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:388: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:431: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1052: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1056: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1167: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1170: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1171: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1173: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1175: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1178: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:232: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:347: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:441: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1062: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1066: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:1198: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:231: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckBandwidth.C:189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C:348: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C:354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C:359: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckClusters.C:365: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C`
+#### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigitsTRK.C`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:58: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:67: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:283: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigits.C:289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigitsTRK.C:58: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigitsTRK.C:67: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigitsTRK.C:173: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigitsTRK.C:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/macros/test/CheckDigitsTRK.C:254: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/macros/test/CheckTracksCA.C`
@@ -15726,20 +15766,16 @@ Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Detector.h:87: er
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:534: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:364: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:102: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:174: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:192: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:219: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:546: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:599: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:535: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:365: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:213: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:547: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Detector.cxx:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx`
@@ -15752,10 +15788,6 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:64: error: Use O2 lo
 Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:65: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:66: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:67: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:68: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:69: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:70: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:71: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx`
@@ -15763,8 +15795,8 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/DigiParams.cxx:71: error: Use O2 lo
 ```text
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:24: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:126: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:291: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:492: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:276: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/TRK/simulation/src/Digitizer.cxx:475: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKLayer.cxx`
@@ -15804,7 +15836,7 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:560: error: Avoid magic
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:26: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:30: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/src/TrackerSpec.cxx`
@@ -17139,6 +17171,12 @@ Framework/AnalysisSupport/test/test_DataInputDirector.cxx:56: error: Use O2 logg
 Framework/AnalysisSupport/test/test_DataInputDirector.cxx:101: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
+#### `Framework/AnalysisSupport/test/test_NavigateToLevel.cxx`
+
+```text
+Framework/AnalysisSupport/test/test_NavigateToLevel.cxx:45: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `Framework/CCDBSupport/src/CCDBFetcherHelper.cxx`
 
 ```text
@@ -17494,9 +17532,9 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:474: error: Avoid magic number
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:1570: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/DataProcessingDevice.cxx:1888: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/DataProcessingDevice.cxx:1937: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1595: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1913: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1962: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Framework/Core/src/DataProcessingStates.cxx`
@@ -22275,10 +22313,10 @@ Steer/include/Steer/O2RunSim.h:20: error: Do not include iostream. Use O2 loggin
 
 ```text
 Steer/src/CollisionContextTool.cxx:14: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Steer/src/CollisionContextTool.cxx:258: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Steer/src/CollisionContextTool.cxx:292: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Steer/src/CollisionContextTool.cxx:714: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Steer/src/CollisionContextTool.cxx:147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Steer/src/CollisionContextTool.cxx:259: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Steer/src/CollisionContextTool.cxx:293: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Steer/src/CollisionContextTool.cxx:719: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Steer/src/CollisionContextTool.cxx:148: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Steer/src/HitProcessingManager.cxx`

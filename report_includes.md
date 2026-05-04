@@ -8,13 +8,13 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `explicit-relative-path`   | 112 |
-| `incomplete-absolute-path` | 1315 |
+| `explicit-relative-path`   | 113 |
+| `incomplete-absolute-path` | 1313 |
 | `incomplete-relative-path` | 104 |
 | `not-found`                | 1 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 10 |
-| `wrong-format-external`    | 2902 |
+| `wrong-format-external`    | 2903 |
 | `wrong-format-local`       | 708 |
 | `wrong-relative-path`      | 4 |
 | total                      | 5165 |
@@ -27,10 +27,10 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 129 | 5.73 |
 | [`DataFormats`](#dataformats)               | 277 | 5.39 |
-| [`Detectors`](#detectors)                   | 2620 | 4.48 |
+| [`Detectors`](#detectors)                   | 2619 | 4.46 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
-| [`Framework`](#framework)                   | 184 | 1.74 |
+| [`Framework`](#framework)                   | 185 | 1.75 |
 | [`GPU`](#gpu)                               | 1383 | 16.5 |
 | [`Generators`](#generators)                 | 128 | 16.6 |
 | [`Steer`](#steer)                           | 94 | 12.1 |
@@ -39,7 +39,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 105 | 26 |
 | [`run`](#run)                               | 116 | 30.9 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5165 | 5.68 |
+| total                                       | 5165 | 5.67 |
 
 ## Issues
 
@@ -3882,6 +3882,12 @@ Detectors/GlobalTrackingWorkflow/src/hmp-matcher-workflow.cxx:33: Wrong include 
 Detectors/GlobalTrackingWorkflow/src/tof-matcher-workflow.cxx:33: Wrong include format for external header TSystem.h [wrong-format-external]
 ```
 
+#### `Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/HistoManager.h`
+
+```text
+Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/HistoManager.h:17: Wrong include format for external header TObjArray.h [wrong-format-external]
+```
+
 #### `Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx`
 
 ```text
@@ -4520,13 +4526,6 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:22: Incomplete absol
 
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:23: Incomplete absolute path GPUCommonRtypes.h to GPU/Common/GPUCommonRtypes.h [incomplete-absolute-path]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h:22: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Constants.h:23: Incomplete absolute path GPUCommonDefAPI.h to GPU/Common/GPUCommonDefAPI.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h`
@@ -8002,18 +8001,18 @@ Detectors/TPC/spacecharge/src/SpaceCharge.cxx:46: Wrong include format for exter
 Detectors/TPC/workflow/include/TPCWorkflow/CalibLaserTracksSpec.h:18: Wrong include format for external header TFile.h [wrong-format-external]
 ```
 
+#### `Detectors/TPC/workflow/include/TPCWorkflow/TPCAggregateCMVSpec.h`
+
+```text
+Detectors/TPC/workflow/include/TPCWorkflow/TPCAggregateCMVSpec.h:28: Wrong include format for external header TMemFile.h [wrong-format-external]
+Detectors/TPC/workflow/include/TPCWorkflow/TPCAggregateCMVSpec.h:29: Wrong include format for external header TParameter.h [wrong-format-external]
+```
+
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h`
 
 ```text
 Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h:29: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
 Detectors/TPC/workflow/include/TPCWorkflow/TPCCalibPadGainTracksSpec.h:31: Incomplete absolute path GPUO2InterfaceUtils.h to GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h [incomplete-absolute-path]
-```
-
-#### `Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h`
-
-```text
-Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:22: Wrong include format for external header TParameter.h [wrong-format-external]
-Detectors/TPC/workflow/include/TPCWorkflow/TPCDistributeCMVSpec.h:36: Wrong include format for external header TMemFile.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/TPCFLPCMVSpec.h`
@@ -9184,8 +9183,8 @@ Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:24: Wrong include forma
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:15: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:16: Wrong include format for external header TTree.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:17: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:18: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/RecoWorkflow.h`
@@ -9869,13 +9868,19 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:32: Wrong include format for
 
 ```text
 Framework/AnalysisSupport/src/DataInputDirector.h:14: Wrong include format for external header TFile.h [wrong-format-external]
-Framework/AnalysisSupport/src/DataInputDirector.h:24: Wrong include format for external header rapidjson/fwd.h [wrong-format-external]
+Framework/AnalysisSupport/src/DataInputDirector.h:25: Wrong include format for external header rapidjson/fwd.h [wrong-format-external]
 ```
 
 #### `Framework/AnalysisSupport/test/test_DataInputDirector.cxx`
 
 ```text
 Framework/AnalysisSupport/test/test_DataInputDirector.cxx:19: Explicit relative path ../src/DataInputDirector.h [explicit-relative-path]
+```
+
+#### `Framework/AnalysisSupport/test/test_NavigateToLevel.cxx`
+
+```text
+Framework/AnalysisSupport/test/test_NavigateToLevel.cxx:14: Explicit relative path ../src/DataInputDirector.h [explicit-relative-path]
 ```
 
 #### `Framework/CCDBSupport/test/test_CCDBHelpers.cxx`
@@ -14137,7 +14142,7 @@ Steer/include/Steer/O2RunSim.h:43: Wrong include format for project header Steer
 
 ```text
 Steer/src/CollisionContextTool.cxx:15: Wrong include format for project header Algorithm/RangeTokenizer.h [wrong-format-local]
-Steer/src/CollisionContextTool.cxx:28: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
+Steer/src/CollisionContextTool.cxx:29: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
 ```
 
 #### `Steer/src/MaterialBudgetMap.cxx`
