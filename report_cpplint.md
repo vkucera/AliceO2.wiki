@@ -10,17 +10,17 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `build/c++17`                   | 116 |
 | `build/explicit_make_pair`      | 6 |
-| `build/include`                 | 344 |
+| `build/include`                 | 343 |
 | `build/include_subdir`          | 54 |
-| `build/include_what_you_use`    | 6070 |
+| `build/include_what_you_use`    | 6073 |
 | `build/printf_format`           | 8 |
 | `build/storage_class`           | 79 |
 | `legal/copyright`               | 104 |
 | `readability/alt_tokens`        | 176 |
 | `readability/braces`            | 1245 |
-| `readability/casting`           | 4215 |
+| `readability/casting`           | 4222 |
 | `readability/check`             | 103 |
-| `readability/inheritance`       | 16 |
+| `readability/inheritance`       | 18 |
 | `readability/multiline_comment` | 6 |
 | `readability/multiline_string`  | 4 |
 | `readability/namespace`         | 61 |
@@ -41,9 +41,9 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/indent`             | 44 |
 | `whitespace/newline`            | 181 |
 | `whitespace/operators`          | 21 |
-| `whitespace/parens`             | 2070 |
+| `whitespace/parens`             | 2073 |
 | `whitespace/tab`                | 30 |
-| total                           | 26419 |
+| total                           | 26433 |
 
 ### Per directory, per line
 
@@ -52,11 +52,11 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 17 | 7.62 |
 | [`CCDB`](#ccdb)                             | 289 | 49.5 |
 | [`Common`](#common)                         | 380 | 16.9 |
-| [`DataFormats`](#dataformats)               | 1211 | 23.6 |
-| [`Detectors`](#detectors)                   | 17299 | 29.5 |
+| [`DataFormats`](#dataformats)               | 1214 | 23.6 |
+| [`Detectors`](#detectors)                   | 17310 | 29.4 |
 | [`EventVisualisation`](#eventvisualisation) | 234 | 31.2 |
 | [`Examples`](#examples)                     | 1 | 4.31 |
-| [`Framework`](#framework)                   | 4329 | 40.9 |
+| [`Framework`](#framework)                   | 4329 | 40.8 |
 | [`GPU`](#gpu)                               | 1533 | 18.3 |
 | [`Generators`](#generators)                 | 246 | 31.9 |
 | [`Steer`](#steer)                           | 134 | 17.3 |
@@ -65,7 +65,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 136 | 33.6 |
 | [`run`](#run)                               | 119 | 31.8 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 26419 | 29 |
+| total                                       | 26433 | 29 |
 
 ## Issues
 
@@ -973,12 +973,12 @@ Common/Utils/include/CommonUtils/DebugStreamer.h:171:  Add #include <memory> for
 #### `Common/Utils/include/CommonUtils/EnumFlags.h`
 
 ```text
-Common/Utils/include/CommonUtils/EnumFlags.h:715:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:727:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:730:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:741:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Common/Utils/include/CommonUtils/EnumFlags.h:741:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:741:  Controlled statements inside brackets of else if clause should be on a separate line  [whitespace/newline] [5]
+Common/Utils/include/CommonUtils/EnumFlags.h:736:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Common/Utils/include/CommonUtils/EnumFlags.h:748:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Common/Utils/include/CommonUtils/EnumFlags.h:751:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Common/Utils/include/CommonUtils/EnumFlags.h:762:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
+Common/Utils/include/CommonUtils/EnumFlags.h:762:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Common/Utils/include/CommonUtils/EnumFlags.h:762:  Controlled statements inside brackets of else if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `Common/Utils/include/CommonUtils/FIFO.h`
@@ -2313,6 +2313,9 @@ DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TimeEstBC.h:43:  Using C
 ```text
 DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:174:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:180:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:219:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:221:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:229:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h`
@@ -4299,14 +4302,14 @@ Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:119:  For C+
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:167:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:174:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:246:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:664:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:665:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:122:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:185:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:270:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:294:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:314:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:361:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:699:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:271:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:295:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:315:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:362:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h:700:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/AOD/src/AODMcProducerHelpers.cxx`
@@ -4379,29 +4382,29 @@ Detectors/AOD/src/AODProducerWorkflowSpec.cxx:442:  Using C-style cast.  Use sta
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:499:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:500:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:501:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1013:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1340:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1342:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1387:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1799:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2101:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2104:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2456:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2742:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2743:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2789:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2832:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2833:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3035:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3036:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3233:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3235:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3519:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3530:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1960:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2533:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3425:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3519:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1042:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1369:  Use operator && instead of and  [readability/alt_tokens] [2]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1371:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1416:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1828:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2131:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2134:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2486:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2772:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2773:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2819:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2862:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2863:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3065:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3066:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3263:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3265:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3549:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3561:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1990:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:2563:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3455:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/AOD/src/AODProducerWorkflowSpec.cxx:3549:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/AOD/src/StandaloneAODProducer.cxx`
@@ -11381,13 +11384,13 @@ Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/TrackMCStudyT
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:251:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:701:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:706:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:641:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:689:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:740:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:934:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:261:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:722:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:727:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:653:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:701:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:762:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:956:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -11507,8 +11510,8 @@ Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:734:  Add #include 
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:39:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:84:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:69:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:85:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx`
@@ -13074,6 +13077,8 @@ Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:425:  Add #include <unordered_m
 ```text
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:103:  "virtual" is redundant since function is already declared as "final"  [readability/inheritance] [4]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:106:  "virtual" is redundant since function is already declared as "final"  [readability/inheritance] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:107:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:107:  "override" is redundant since function is already declared as "final"  [readability/inheritance] [4]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:239:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:240:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
 ```
@@ -13327,7 +13332,7 @@ Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:318:  Add #include <vect
 ```text
 Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:60:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:36:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:107:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:106:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx`
@@ -13555,9 +13560,9 @@ Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:652:  Add #include <vector> 
 #### `Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:70:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:70:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:73:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:71:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:71:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/workflow/src/RecoWorkflow.cxx:74:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/ThresholdAggregatorSpec.cxx`
@@ -13760,7 +13765,7 @@ Detectors/ITSMFT/ITS/workflow/src/its-cluster-reader-workflow.cxx:61:  Add #incl
 #### `Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:42:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/workflow/src/its-cluster-writer-workflow.cxx:50:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/its-dcs-adapos-parser-workflow.cxx`
@@ -13784,8 +13789,8 @@ Detectors/ITSMFT/ITS/workflow/src/its-dcs-parser-workflow.cxx:24:  Add #include 
 #### `Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:82:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:112:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:84:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/workflow/src/its-reco-workflow.cxx:115:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/its-threshold-aggregator-workflow.cxx`
@@ -14479,7 +14484,7 @@ Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/MFTAssessmentSpec.h:42:  Add #
 #### `Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/RecoWorkflow.h`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/RecoWorkflow.h:38:  Namespace should be terminated with "// namespace reco_workflow"  [readability/namespace] [5]
+Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/RecoWorkflow.h:39:  Namespace should be terminated with "// namespace reco_workflow"  [readability/namespace] [5]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/TrackReaderSpec.h`
@@ -14559,8 +14564,8 @@ Detectors/ITSMFT/MFT/workflow/src/mft-assessment-workflow.cxx:48:  Add #include 
 
 ```text
 Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:36:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:58:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:90:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:59:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/MFT/workflow/src/mft-reco-workflow.cxx:93:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/mft-tracks2records-workflow.cxx`
@@ -14931,13 +14936,13 @@ Detectors/ITSMFT/common/reconstruction/src/RUInfo.cxx:33:  Add #include <string>
 ```text
 Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:23:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
 Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:195:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:284:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:350:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:541:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:546:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:251:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:457:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:580:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:275:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:341:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:532:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:537:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:242:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:448:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/src/RawPixelDecoder.cxx:571:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/src/TopologyFastSimulation.cxx`
@@ -15194,9 +15199,9 @@ Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx:165:  Add #include <
 #### `Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:92:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:105:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:109:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:103:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:116:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:120:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:172:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:208:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/common/workflow/src/STFDecoderSpec.cxx:234:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
@@ -26411,7 +26416,20 @@ Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/Detector.h:48:  S
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Layer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Layer.h:84:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Layer.h:85:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Module.h`
+
+```text
+Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3Module.h:81:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h`
+
+```text
+Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:162:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:206:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx`
@@ -26424,15 +26442,17 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:646:  Add #include <st
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:146:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:390:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:147:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:466:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:312:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:736:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:387:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:475:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:493:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1387:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/DataFormatsIOTOF/include/DataFormatsIOTOF/Digit.h`
@@ -26445,39 +26465,38 @@ Detectors/Upgrades/ALICE3/IOTOF/DataFormatsIOTOF/include/DataFormatsIOTOF/Digit.
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:25:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:108:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:116:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:27:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:128:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h:28:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/IOTOFBaseParam.h:46:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:22:  Static/global string variables are not permitted.  [runtime/string] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:25:  Static/global string variables are not permitted.  [runtime/string] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:23:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:26:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:27:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:28:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:29:  Static/global string variables are not permitted.  [runtime/string] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:32:  Static/global string variables are not permitted.  [runtime/string] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:30:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:33:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:34:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:35:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:36:  Static/global string variables are not permitted.  [runtime/string] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:39:  Static/global string variables are not permitted.  [runtime/string] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:37:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:40:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:41:  Static/global string variables are not permitted.  [runtime/string] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:44:  Static/global string variables are not permitted.  [runtime/string] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:42:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:45:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:46:  Static/global string variables are not permitted.  [runtime/string] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:46:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:79:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:47:  Static/global string variables are not permitted.  [runtime/string] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:109:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:292:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/src/IOTOFBaseParam.cxx`
@@ -26497,8 +26516,8 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Detector.h:80
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h:97:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h:111:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h:98:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h:114:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h`
@@ -26510,6 +26529,15 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:76:  
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:84:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:91:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:59:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Segmentation.h`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Segmentation.h:182:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Segmentation.h:183:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Segmentation.h:207:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Segmentation.h:208:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx`
@@ -26524,6 +26552,12 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:213:  Add #include <
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx:260:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx:428:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Segmentation.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Segmentation.cxx:30:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/MID/base/include/MI3Base/GeometryTGeo.h`
@@ -27691,15 +27725,15 @@ Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:352:  Add #in
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h`
 
 ```text
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:222:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:312:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:314:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:352:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:374:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:231:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:237:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:289:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:348:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:225:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:315:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:317:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:355:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:377:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:234:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:240:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:292:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:351:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexerHelpers.h`
@@ -35976,12 +36010,12 @@ Framework/AnalysisSupport/test/test_NavigateToLevel.cxx:134:  Consider using CHE
 #### `Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx`
 
 ```text
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:24:  "Framework/ConfigContext.h" already included at ./Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:23  [build/include] [4]
 Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:51:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:185:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:186:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:116:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:132:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:199:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:200:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:89:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:130:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:146:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/CCDBSupport/src/CCDBFetcherHelper.cxx`
@@ -36338,7 +36372,7 @@ Framework/Core/include/Framework/ConfigParamsHelper.h:19:  "string" already incl
 #### `Framework/Core/include/Framework/Configurable.h`
 
 ```text
-Framework/Core/include/Framework/Configurable.h:106:  Add #include <utility> for forward  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/Configurable.h:125:  Add #include <utility> for forward  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/ControlService.h`
@@ -37018,27 +37052,27 @@ Framework/Core/src/Array2D.cxx:70:  Add #include <vector> for vector<>  [build/i
 #### `Framework/Core/src/ArrowSupport.cxx`
 
 ```text
-Framework/Core/src/ArrowSupport.cxx:247:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:346:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:358:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:369:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:381:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:393:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:405:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:417:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:429:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:441:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:460:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:464:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:475:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:484:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:508:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:514:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-Framework/Core/src/ArrowSupport.cxx:552:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/ArrowSupport.cxx:248:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:347:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:359:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:370:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:382:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:394:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:406:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:418:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:430:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:442:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:461:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:465:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:476:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:485:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:509:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+Framework/Core/src/ArrowSupport.cxx:515:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 Framework/Core/src/ArrowSupport.cxx:553:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/ArrowSupport.cxx:331:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/Core/src/ArrowSupport.cxx:444:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Framework/Core/src/ArrowSupport.cxx:564:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/ArrowSupport.cxx:554:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/ArrowSupport.cxx:332:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/ArrowSupport.cxx:445:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Framework/Core/src/ArrowSupport.cxx:565:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/ArrowTableSlicingCache.cxx`
@@ -37170,53 +37204,46 @@ Framework/Core/src/CommonServices.cxx:223:  Did you mean "else if"? If not, star
 Framework/Core/src/CommonServices.cxx:240:  Using C-style cast.  Use reinterpret_cast<StreamContext*>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:288:  Consider using gmtime_r(...) instead of gmtime(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
 Framework/Core/src/CommonServices.cxx:581:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:656:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:686:  Using C-style cast.  Use reinterpret_cast<DecongestionService*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:731:  Missing space after ,  [whitespace/comma] [3]
-Framework/Core/src/CommonServices.cxx:780:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:791:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:804:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:805:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:807:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:808:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:848:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:850:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:853:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:855:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:858:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:860:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:925:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:931:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:936:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:940:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:944:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:948:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:952:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:956:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:960:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:965:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:969:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:975:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:980:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:984:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:991:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:998:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1006:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1013:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1020:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1027:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1034:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1040:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1041:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1042:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1043:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1046:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1054:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1062:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1070:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1078:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1086:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1094:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:696:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:726:  Using C-style cast.  Use reinterpret_cast<DecongestionService*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:787:  Missing space after ,  [whitespace/comma] [3]
+Framework/Core/src/CommonServices.cxx:836:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:847:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:860:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:861:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:863:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:864:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:904:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:906:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:909:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:911:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:914:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:916:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:981:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:987:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:992:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:996:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1000:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1004:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1008:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1012:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1016:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1021:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1025:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1031:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1036:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1040:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1047:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1054:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1062:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1069:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1076:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1083:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1090:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1096:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1097:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1098:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1099:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:1102:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:1110:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:1118:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
@@ -37229,30 +37256,37 @@ Framework/Core/src/CommonServices.cxx:1166:  Use int16_t/int64_t/etc, rather tha
 Framework/Core/src/CommonServices.cxx:1174:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:1182:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/CommonServices.cxx:1190:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1198:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1212:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1213:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1215:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1219:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1223:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1227:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1245:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/CommonServices.cxx:1250:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1253:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1256:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1259:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1275:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1276:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1277:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1278:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1288:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1292:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/CommonServices.cxx:1317:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1198:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1206:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1214:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1222:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1230:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1238:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1246:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1254:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1268:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1269:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1271:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1275:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1279:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1283:  Using C-style cast.  Use reinterpret_cast<DataProcessingStats*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1301:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/CommonServices.cxx:1306:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1309:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1312:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1315:  Using C-style cast.  Use reinterpret_cast<DataProcessingStates*>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1331:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1332:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1333:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1334:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1344:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1348:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/CommonServices.cxx:1373:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
 Framework/Core/src/CommonServices.cxx:103:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:656:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:866:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:1371:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/CommonServices.cxx:1401:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:696:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:922:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:1427:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/CommonServices.cxx:1457:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/CompletionPolicy.cxx`
@@ -37268,8 +37302,8 @@ Framework/Core/src/CompletionPolicy.cxx:29:  Add #include <string> for string  [
 ```text
 Framework/Core/src/CompletionPolicyHelpers.cxx:185:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Framework/Core/src/CompletionPolicyHelpers.cxx:39:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Framework/Core/src/CompletionPolicyHelpers.cxx:375:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/CompletionPolicyHelpers.cxx:385:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/CompletionPolicyHelpers.cxx:377:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/CompletionPolicyHelpers.cxx:387:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/ComputingQuotaEvaluator.cxx`
@@ -37412,10 +37446,10 @@ Framework/Core/src/DPLWebSocket.cxx:517:  Add #include <vector> for vector<>  [b
 Framework/Core/src/DataAllocator.cxx:64:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataAllocator.cxx:87:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Core/src/DataAllocator.cxx:101:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Core/src/DataAllocator.cxx:377:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
+Framework/Core/src/DataAllocator.cxx:390:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Core/src/DataAllocator.cxx:203:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataAllocator.cxx:310:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataAllocator.cxx:345:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataAllocator.cxx:323:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataAllocator.cxx:358:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataDescriptorMatcher.cxx`
@@ -37453,84 +37487,84 @@ Framework/Core/src/DataProcessingDevice.cxx:129:  Using C-style cast.  Use reint
 Framework/Core/src/DataProcessingDevice.cxx:141:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Framework/Core/src/DataProcessingDevice.cxx:178:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:196:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:220:  Using C-style cast.  Use reinterpret_cast<TaskStreamInfo*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:234:  Using C-style cast.  Use reinterpret_cast<TaskStreamInfo*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:253:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:219:  Using C-style cast.  Use reinterpret_cast<TaskStreamInfo*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:232:  Using C-style cast.  Use reinterpret_cast<TaskStreamInfo*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:251:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:252:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/DataProcessingDevice.cxx:254:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:256:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:257:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:255:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:260:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:261:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/DataProcessingDevice.cxx:262:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:263:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:264:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:296:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:333:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:427:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:442:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:512:  Using C-style cast.  Use reinterpret_cast<ServiceRegistry*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:547:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:650:  Using C-style cast.  Use reinterpret_cast<int*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:662:  Using C-style cast.  Use reinterpret_cast<DeviceState*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:709:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:716:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:763:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:771:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:790:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:809:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:813:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:819:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:822:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:826:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:841:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:846:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:853:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:857:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:862:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:896:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:932:  Using C-style cast.  Use reinterpret_cast<uv_signal_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:951:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1029:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1044:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1178:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1192:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1274:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1305:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1362:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1363:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:294:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:331:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:425:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:440:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:510:  Using C-style cast.  Use reinterpret_cast<ServiceRegistry*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:545:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:648:  Using C-style cast.  Use reinterpret_cast<int*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:660:  Using C-style cast.  Use reinterpret_cast<DeviceState*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:707:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:714:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:761:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:769:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:788:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:807:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:811:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:817:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:820:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:824:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:839:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:844:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:851:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:855:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:860:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:894:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:930:  Using C-style cast.  Use reinterpret_cast<uv_signal_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:949:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1027:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1042:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1176:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1190:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1272:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1303:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:1364:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1523:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1836:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1927:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2063:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2067:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2086:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2114:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2115:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2301:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataProcessingDevice.cxx:2307:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2307:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2308:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2313:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1365:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1366:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1525:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1838:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1929:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2065:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2069:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2088:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2116:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2117:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2303:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataProcessingDevice.cxx:2309:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2309:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2310:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2315:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2317:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2318:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2319:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2317:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2319:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2320:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2321:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2322:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2323:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2324:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2332:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataProcessingDevice.cxx:2338:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2338:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2353:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2354:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2460:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2497:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2503:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2511:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2576:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1419:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2098:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2332:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2588:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2326:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2334:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataProcessingDevice.cxx:2340:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2340:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2355:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2356:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2462:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2499:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2505:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2513:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2578:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1421:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2100:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2334:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2590:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
@@ -38356,13 +38390,13 @@ Framework/Core/src/WorkflowCustomizationHelpers.cxx:42:  Add #include <vector> f
 
 ```text
 Framework/Core/src/WorkflowHelpers.cxx:319:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/src/WorkflowHelpers.cxx:717:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/src/WorkflowHelpers.cxx:977:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/WorkflowHelpers.cxx:1055:  If you can, use sizeof(buf) instead of 63 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/WorkflowHelpers.cxx:734:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-Framework/Core/src/WorkflowHelpers.cxx:951:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/WorkflowHelpers.cxx:1003:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
-Framework/Core/src/WorkflowHelpers.cxx:1055:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/Core/src/WorkflowHelpers.cxx:720:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+Framework/Core/src/WorkflowHelpers.cxx:980:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/WorkflowHelpers.cxx:1058:  If you can, use sizeof(buf) instead of 63 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/WorkflowHelpers.cxx:737:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Framework/Core/src/WorkflowHelpers.cxx:954:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/WorkflowHelpers.cxx:1006:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+Framework/Core/src/WorkflowHelpers.cxx:1058:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/WorkflowHelpers.h`
@@ -41605,25 +41639,25 @@ Framework/Foundation/include/Framework/Pack.h:339:  Add #include <tuple> for tup
 #### `Framework/Foundation/include/Framework/Signpost.h`
 
 ```text
-Framework/Foundation/include/Framework/Signpost.h:90:  "os/log.h" already included at ./Framework/Foundation/include/Framework/Signpost.h:18  [build/include] [4]
-Framework/Foundation/include/Framework/Signpost.h:93:  Extra space before )  [whitespace/parens] [2]
+Framework/Foundation/include/Framework/Signpost.h:91:  "os/log.h" already included at ./Framework/Foundation/include/Framework/Signpost.h:19  [build/include] [4]
 Framework/Foundation/include/Framework/Signpost.h:94:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/include/Framework/Signpost.h:94:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Framework/Foundation/include/Framework/Signpost.h:95:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/include/Framework/Signpost.h:95:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Framework/Foundation/include/Framework/Signpost.h:96:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/include/Framework/Signpost.h:96:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/Signpost.h:147:  "atomic" already included at ./Framework/Foundation/include/Framework/Signpost.h:15  [build/include] [4]
-Framework/Foundation/include/Framework/Signpost.h:148:  "array" already included at ./Framework/Foundation/include/Framework/Signpost.h:16  [build/include] [4]
-Framework/Foundation/include/Framework/Signpost.h:235:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Foundation/include/Framework/Signpost.h:97:  Extra space before )  [whitespace/parens] [2]
+Framework/Foundation/include/Framework/Signpost.h:97:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Foundation/include/Framework/Signpost.h:148:  "atomic" already included at ./Framework/Foundation/include/Framework/Signpost.h:15  [build/include] [4]
+Framework/Foundation/include/Framework/Signpost.h:149:  "array" already included at ./Framework/Foundation/include/Framework/Signpost.h:16  [build/include] [4]
 Framework/Foundation/include/Framework/Signpost.h:236:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/Signpost.h:319:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/Signpost.h:385:  If you can, use sizeof(prebuffer) instead of 4096 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Foundation/include/Framework/Signpost.h:421:  If you can, use sizeof(prebuffer) instead of 4096 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Foundation/include/Framework/Signpost.h:450:  If you can, use sizeof(prebuffer) instead of 4096 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Foundation/include/Framework/Signpost.h:489:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/Signpost.h:491:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
+Framework/Foundation/include/Framework/Signpost.h:237:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Foundation/include/Framework/Signpost.h:320:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+Framework/Foundation/include/Framework/Signpost.h:386:  If you can, use sizeof(prebuffer) instead of 4096 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Foundation/include/Framework/Signpost.h:422:  If you can, use sizeof(prebuffer) instead of 4096 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Foundation/include/Framework/Signpost.h:451:  If you can, use sizeof(prebuffer) instead of 4096 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Foundation/include/Framework/Signpost.h:490:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
 Framework/Foundation/include/Framework/Signpost.h:492:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
+Framework/Foundation/include/Framework/Signpost.h:493:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
 ```
 
 #### `Framework/Foundation/include/Framework/StructToTuple.h`
@@ -41781,37 +41815,37 @@ Framework/GUISupport/src/FrameworkGUIDeviceInspector.cxx:447:  Add #include <str
 
 ```text
 Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:20:  "Framework/Logger.h" already included at ./Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:18  [build/include] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:75:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:76:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:77:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:78:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:79:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:80:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:81:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:82:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:83:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:84:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:85:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:86:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:87:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:90:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:91:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:92:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:93:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:94:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:95:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:97:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:98:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:99:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:100:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:220:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:227:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:475:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:494:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:395:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:399:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:404:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:845:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:104:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:105:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:106:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:107:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:108:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:109:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:110:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:111:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:112:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:113:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:114:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:115:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:116:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:119:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:120:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:121:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:122:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:123:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:124:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:126:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:127:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:128:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:129:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:249:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:256:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:504:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:523:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:424:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:428:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:433:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/GUISupport/src/FrameworkGUIDevicesGraph.cxx:881:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/GUISupport/src/Plugin.cxx`
@@ -42270,17 +42304,17 @@ GPU/Common/GPUCommonLogger.h:78:  Controlled statements inside brackets of if cl
 
 ```text
 GPU/Common/GPUCommonMath.h:101:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:213:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:262:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:297:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:214:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:263:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/Common/GPUCommonMath.h:298:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:529:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:535:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:537:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:541:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:547:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:549:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:351:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+GPU/Common/GPUCommonMath.h:299:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:544:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:550:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:552:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:556:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:562:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:564:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:366:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/Common/GPUCommonRtypes.h`
@@ -43240,7 +43274,7 @@ GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:120:  Add #include <utility> f
 #### `GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h`
 
 ```text
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h:70:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h:71:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx`

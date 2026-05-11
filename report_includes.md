@@ -13,9 +13,9 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-relative-path` | 104 |
 | `not-found`                | 1 |
 | `suspicious-suffix`        | 9 |
-| `unused`                   | 10 |
+| `unused`                   | 9 |
 | `wrong-format-external`    | 2903 |
-| `wrong-format-local`       | 708 |
+| `wrong-format-local`       | 709 |
 | `wrong-relative-path`      | 4 |
 | total                      | 5165 |
 
@@ -25,9 +25,9 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 9 | 4.03 |
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
-| [`Common`](#common)                         | 129 | 5.73 |
+| [`Common`](#common)                         | 129 | 5.72 |
 | [`DataFormats`](#dataformats)               | 277 | 5.39 |
-| [`Detectors`](#detectors)                   | 2619 | 4.46 |
+| [`Detectors`](#detectors)                   | 2619 | 4.45 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 185 | 1.75 |
@@ -39,7 +39,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 105 | 26 |
 | [`run`](#run)                               | 116 | 30.9 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5165 | 5.67 |
+| total                                       | 5165 | 5.66 |
 
 ## Issues
 
@@ -2747,7 +2747,7 @@ Detectors/EMCAL/reconstruction/include/EMCALReconstruction/RecoParam.h:18: Wrong
 #### `Detectors/EMCAL/reconstruction/include/EMCALReconstruction/TRUDataHandler.h`
 
 ```text
-Detectors/EMCAL/reconstruction/include/EMCALReconstruction/TRUDataHandler.h:21: Wrong include format for external header Rtypes.h [wrong-format-external]
+Detectors/EMCAL/reconstruction/include/EMCALReconstruction/TRUDataHandler.h:22: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
 #### `Detectors/EMCAL/reconstruction/macros/RawFitterTESTMulti.C`
@@ -5061,12 +5061,6 @@ Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx:25: Wrong include format for e
 
 ```text
 Detectors/ITSMFT/MFT/workflow/src/TracksToRecordsSpec.cxx:20: Wrong include format for external header TGeoGlobalMagField.h [wrong-format-external]
-```
-
-#### `Detectors/ITSMFT/common/base/include/ITSMFTBase/DPLAlpideParam.h`
-
-```text
-Detectors/ITSMFT/common/base/include/ITSMFTBase/DPLAlpideParam.h:0: Unused header [unused]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h`
@@ -9035,13 +9029,13 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:39: Wrong include form
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:27: Wrong include format for external header TMathBase.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:28: Wrong include format for external header TMathBase.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:21: Wrong include format for project header Framework/Logger.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:24: Wrong include format for project header Framework/Logger.h [wrong-format-local]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h`
@@ -9054,6 +9048,7 @@ Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:16: Wrong 
 
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:12: Wrong include format for project header IOTOFBase/GeometryTGeo.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:13: Wrong include format for project header IOTOFBase/IOTOFBaseParam.h [wrong-format-local]
 ```
 
 #### `Detectors/Upgrades/ALICE3/MID/base/include/MI3Base/GeometryTGeo.h`
@@ -9387,7 +9382,7 @@ Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/IndexTableUt
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h`
 
 ```text
-Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:35: Wrong include format for external header gsl/span [wrong-format-external]
+Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h:36: Wrong include format for external header gsl/span [wrong-format-external]
 ```
 
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexerHelpers.h`
