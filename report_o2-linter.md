@@ -8,9 +8,9 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `include-iostream`    | 677 |
-| `logging`             | 3315 |
-| `magic-number`        | 7430 |
+| `include-iostream`    | 676 |
+| `logging`             | 3317 |
+| `magic-number`        | 7444 |
 | `name/o2-column`      | 170 |
 | `name/o2-task`        | 7 |
 | `pdg/explicit-code`   | 33 |
@@ -19,7 +19,7 @@ To access the full raw file, add `.md` in the URL.
 | `root/lorentz-vector` | 107 |
 | `std-prefix`          | 633 |
 | `using-directive`     | 205 |
-| total                 | 12685 |
+| total                 | 12700 |
 
 ### Per directory, per line
 
@@ -29,18 +29,18 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 98 | 16.8 |
 | [`Common`](#common)                         | 381 | 16.9 |
 | [`DataFormats`](#dataformats)               | 849 | 16.5 |
-| [`Detectors`](#detectors)                   | 7705 | 13 |
+| [`Detectors`](#detectors)                   | 7711 | 13 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.13 |
 | [`Examples`](#examples)                     | 20 | 86.2 |
-| [`Framework`](#framework)                   | 1777 | 16.8 |
-| [`GPU`](#gpu)                               | 1476 | 17.6 |
+| [`Framework`](#framework)                   | 1778 | 16.7 |
+| [`GPU`](#gpu)                               | 1483 | 17.6 |
 | [`Generators`](#generators)                 | 71 | 9.2 |
-| [`Steer`](#steer)                           | 74 | 9.53 |
+| [`Steer`](#steer)                           | 75 | 9.59 |
 | [`Utilities`](#utilities)                   | 138 | 6.43 |
 | [`macro`](#macro)                           | 13 | 3.21 |
 | [`run`](#run)                               | 24 | 6.4 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 12685 | 13.9 |
+| total                                       | 12700 | 13.8 |
 
 ## Issues
 
@@ -287,18 +287,12 @@ CCDB/test/testCcdbApi_alien.cxx:69: error: Use O2 logging (LOG, LOGF, LOGP). [lo
 #### `Common/Constants/include/CommonConstants/PhysicsConstants.h`
 
 ```text
-Common/Constants/include/CommonConstants/PhysicsConstants.h:110: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:111: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:131: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:133: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:184: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:185: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:197: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:198: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:199: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:200: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:201: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
-Common/Constants/include/CommonConstants/PhysicsConstants.h:202: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:113: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:114: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:134: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:136: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:190: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:191: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:203: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:204: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:205: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
@@ -307,6 +301,12 @@ Common/Constants/include/CommonConstants/PhysicsConstants.h:207: error: Avoid ha
 Common/Constants/include/CommonConstants/PhysicsConstants.h:208: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:209: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Common/Constants/include/CommonConstants/PhysicsConstants.h:210: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:211: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:212: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:213: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:214: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:215: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Common/Constants/include/CommonConstants/PhysicsConstants.h:216: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 ```
 
 #### `Common/DCAFitter/GPU/cuda/test/testDCAFitterNGPU.cxx`
@@ -2379,8 +2379,8 @@ DataFormats/Reconstruction/src/Cascade.cxx:23: error: Avoid magic numbers in exp
 #### `DataFormats/Reconstruction/src/DCA.cxx`
 
 ```text
-DataFormats/Reconstruction/src/DCA.cxx:13: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-DataFormats/Reconstruction/src/DCA.cxx:32: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+DataFormats/Reconstruction/src/DCA.cxx:15: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+DataFormats/Reconstruction/src/DCA.cxx:44: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `DataFormats/Reconstruction/src/Decay3Body.cxx`
@@ -5767,7 +5767,7 @@ Detectors/GlobalTracking/include/GlobalTracking/MatchGlobalFwd.h:220: error: Avo
 #### `Detectors/GlobalTracking/src/MatchCosmics.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchCosmics.cxx:534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTracking/src/MatchCosmics.cxx:607: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTracking/src/MatchGlobalFwd.cxx`
@@ -7137,12 +7137,12 @@ Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:153: error: Avoid magic numbe
 #### `Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:186: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:224: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:225: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:243: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:235: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx`
@@ -7187,7 +7187,7 @@ Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:407: error: Avoid magic numbers 
 
 ```text
 Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:678: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:696: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
@@ -12030,12 +12030,12 @@ Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:544: error: Avoid magic numbers i
 #### `Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx`
 
 ```text
-Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:159: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:356: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:363: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:460: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:504: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:404: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx:456: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Raw/TFReaderDD/src/TFReaderSpec.cxx`
@@ -12223,19 +12223,21 @@ Detectors/TOF/base/src/Digit.cxx:82: error: Avoid magic numbers in expressions. 
 Detectors/TOF/base/src/EventTimeMaker.cxx:154: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TOF/base/src/EventTimeMaker.cxx:176: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/TOF/base/src/EventTimeMaker.cxx:259: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TOF/base/src/EventTimeMaker.cxx:444: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TOF/base/src/EventTimeMaker.cxx:458: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TOF/base/src/EventTimeMaker.cxx:427: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
+Detectors/TOF/base/src/EventTimeMaker.cxx:484: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TOF/base/src/EventTimeMaker.cxx:498: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TOF/base/src/EventTimeMaker.cxx:467: error: Avoid hard-coded particle masses. Use o2::constants::physics::Mass... instead. [pdg/explicit-mass]
 Detectors/TOF/base/src/EventTimeMaker.cxx:66: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TOF/base/src/EventTimeMaker.cxx:74: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TOF/base/src/EventTimeMaker.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TOF/base/src/EventTimeMaker.cxx:196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TOF/base/src/EventTimeMaker.cxx:277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TOF/base/src/EventTimeMaker.cxx:296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TOF/base/src/EventTimeMaker.cxx:360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TOF/base/src/EventTimeMaker.cxx:440: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TOF/base/src/EventTimeMaker.cxx:443: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TOF/base/src/EventTimeMaker.cxx:455: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:400: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:480: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:483: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TOF/base/src/EventTimeMaker.cxx:495: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TOF/base/src/Geo.cxx`
@@ -15560,7 +15562,7 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/Detector.cxx:342: error: Avoid magi
 #### `Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:286: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:290: error: Use std:: prefix for names from the std namespace. [std-prefix]
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:73: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
@@ -15568,28 +15570,28 @@ Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Layer.cxx:73: error: Avoid magic
 
 ```text
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:26: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:689: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:772: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:775: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:796: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:721: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:805: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:813: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:819: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:808: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:826: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:827: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:835: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:843: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:829: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:846: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:852: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:861: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:904: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:913: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1019: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:860: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:868: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:876: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:885: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:894: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:923: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:937: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:946: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1052: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ALICE3/FT3/simulation/src/FT3Module.cxx:1373: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ALICE3/GlobalReconstruction/macros/CheckTracksALICE3.C`
@@ -15922,7 +15924,8 @@ Detectors/Upgrades/ITS3/alignment/include/ITS3Align/TrackFit.h:167: error: Avoid
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentDOF.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentDOF.cxx:25: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentDOF.cxx:27: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentDOF.cxx:78: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx`
@@ -15936,6 +15939,7 @@ Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:549: error: Avoid m
 
 ```text
 Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx:26: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx:35: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSensors.cxx`
@@ -15948,16 +15952,22 @@ Detectors/Upgrades/ITS3/alignment/src/AlignmentSensors.cxx:107: error: Avoid mag
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:399: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:401: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:290: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:412: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:421: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:423: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:513: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:712: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:403: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:405: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:416: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:425: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:427: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:517: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:616: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `Detectors/Upgrades/ITS3/alignment/src/MisalignmentUtils.cxx`
+
+```text
+Detectors/Upgrades/ITS3/alignment/src/MisalignmentUtils.cxx:116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/base/include/ITS3Base/SpecsV2.h`
@@ -16094,7 +16104,7 @@ Detectors/Upgrades/ITS3/reconstruction/src/BuildTopologyDictionary.cxx:177: erro
 #### `Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:75: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:79: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/reconstruction/src/LookUp.cxx`
@@ -16144,8 +16154,8 @@ Detectors/Upgrades/ITS3/simulation/src/DigiParams.cxx:68: error: Use O2 logging 
 #### `Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:231: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:417: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/simulation/src/ITS3Layer.cxx`
@@ -16166,17 +16176,18 @@ Detectors/Upgrades/ITS3/study/macros/PlotDCA.C:145: error: Avoid magic numbers i
 #### `Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C`
 
 ```text
-Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:112: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:212: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:125: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/study/macros/PlotPulls.C`
 
 ```text
-Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:120: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:126: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:141: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:128: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:134: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/macros/PlotPulls.C:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/study/macros/PlotResiduals.C`
@@ -16188,12 +16199,12 @@ Detectors/Upgrades/ITS3/study/macros/PlotResiduals.C:39: error: Avoid magic numb
 #### `Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:772: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:772: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:913: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:974: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1091: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1094: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:781: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:781: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:922: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:989: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1112: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/ClustererSpec.h`
@@ -16205,13 +16216,13 @@ Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/ClustererSpec.h:23: error:
 #### `Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/DigitReaderSpec.h`
 
 ```text
-Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/DigitReaderSpec.h:28: error: Do not put using directives at global scope in headers. [using-directive]
+Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/DigitReaderSpec.h:31: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/TrackerSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/workflow/src/TrackerSpec.cxx:99: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Upgrades/ITS3/workflow/src/TrackerSpec.cxx:106: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h`
@@ -17424,6 +17435,12 @@ Framework/Core/include/Framework/AnalysisDataModel.h:2193: error: Use UpperCamel
 Framework/Core/include/Framework/AnalysisDataModel.h:2194: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
+#### `Framework/Core/include/Framework/AnalysisTask.h`
+
+```text
+Framework/Core/include/Framework/AnalysisTask.h:519: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `Framework/Core/include/Framework/AsyncQueue.h`
 
 ```text
@@ -17578,9 +17595,10 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:474: error: Avoid magic number
 #### `Framework/Core/src/DataProcessingDevice.cxx`
 
 ```text
-Framework/Core/src/DataProcessingDevice.cxx:1597: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/DataProcessingDevice.cxx:1915: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/DataProcessingDevice.cxx:1964: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1607: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1925: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/DataProcessingDevice.cxx:1974: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Framework/Core/src/DataProcessingStates.cxx`
@@ -17793,8 +17811,8 @@ Framework/Core/src/Variant.cxx:14: error: Do not include iostream. Use O2 loggin
 #### `Framework/Core/src/WSDriverClient.cxx`
 
 ```text
-Framework/Core/src/WSDriverClient.cxx:310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/WSDriverClient.cxx:319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/WSDriverClient.cxx:318: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/WSDriverClient.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Framework/Core/src/WorkflowSerializationHelpers.cxx`
@@ -18876,80 +18894,79 @@ Framework/Core/test/test_ForwardInputs.cxx:701: error: Avoid magic numbers in ex
 #### `Framework/Core/test/test_GroupSlicer.cxx`
 
 ```text
-Framework/Core/test/test_GroupSlicer.cxx:18: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Framework/Core/test/test_GroupSlicer.cxx:101: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:100: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:107: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:115: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:116: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:117: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:142: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:157: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:159: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:162: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:165: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:169: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:161: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:164: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:185: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:186: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:187: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:190: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:213: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:215: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:216: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:218: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:217: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:237: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:245: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:246: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:249: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:248: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:255: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:256: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:269: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:272: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:294: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:296: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:302: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:306: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:313: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:328: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:344: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:301: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:305: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:312: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:350: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:351: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:352: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:355: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:354: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:363: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:364: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:365: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:380: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:383: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:396: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:408: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:411: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:379: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:382: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:395: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:410: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:425: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:427: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:442: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:445: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:478: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:481: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:516: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:528: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:540: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:601: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:612: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:644: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:656: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:665: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:677: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:693: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:708: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:714: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:441: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:444: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:477: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:480: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:515: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:527: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:539: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:600: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:611: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:643: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:655: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:664: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:676: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:692: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:707: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:713: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:716: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:717: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/test/test_GroupSlicer.cxx:718: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:719: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:724: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:739: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/test/test_GroupSlicer.cxx:29: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
+Framework/Core/test/test_GroupSlicer.cxx:723: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:738: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/test/test_GroupSlicer.cxx:28: error: Use UpperCamelCase for names of O2 columns and matching lowerCamelCase names for their getters. [name/o2-column]
 ```
 
 #### `Framework/Core/test/test_HTTPParser.cxx`
@@ -20348,21 +20365,21 @@ GPU/GPUTracking/Definitions/GPULogging.h:59: error: Use O2 logging (LOG, LOGF, L
 
 ```text
 GPU/GPUTracking/Definitions/GPUSettingsList.h:30: error: Do not put using directives at global scope in headers. [using-directive]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:349: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:350: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:356: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:569: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:570: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:603: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:604: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:605: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:352: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:353: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:359: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:572: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:573: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/Definitions/GPUSettingsList.h:606: error: Use std:: prefix for names from the std namespace. [std-prefix]
 GPU/GPUTracking/Definitions/GPUSettingsList.h:607: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:615: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:616: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:617: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:638: error: Use std:: prefix for names from the std namespace. [std-prefix]
-GPU/GPUTracking/Definitions/GPUSettingsList.h:211: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:608: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:609: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:610: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:618: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:619: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:620: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:641: error: Use std:: prefix for names from the std namespace. [std-prefix]
+GPU/GPUTracking/Definitions/GPUSettingsList.h:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
@@ -20390,55 +20407,57 @@ GPU/GPUTracking/Global/GPUChainTracking.cxx:1005: error: Avoid magic numbers in 
 #### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:177: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:204: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:610: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:740: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:744: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:751: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:755: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:770: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:778: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:821: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1037: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1041: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1055: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1061: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1068: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1082: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1083: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1088: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1102: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1104: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1118: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1120: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1138: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1170: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1247: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:311: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:368: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:783: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:913: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:917: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:924: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:928: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:943: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:955: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:998: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1238: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1252: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1258: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1265: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1279: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1299: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1301: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1317: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1335: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1346: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1373: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1396: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1474: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:48: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:85: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:96: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:49: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:97: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:136: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:229: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:98: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:129: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:202: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:230: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:286: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:289: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:434: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingDebug.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingDebug.h:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/Global/GPUChainTrackingDebug.h:72: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx`
@@ -21002,14 +21021,19 @@ GPU/GPUTracking/TPCClusterFinder/ClusterAccumulator.cxx:86: error: Avoid magic n
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx`
 
 ```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:46: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:29: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:32: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:219: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:481: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:569: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx`
 
 ```text
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:97: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:683: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:481: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:686: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDeconvolution.cxx`
@@ -21022,8 +21046,8 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDeconvolution.cxx:148: error: Avoid mag
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx`
 
 ```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:113: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:138: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:112: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx`
@@ -22330,6 +22354,12 @@ Generators/test/test_GeneratorPythia8Param.cxx:21: error: Do not include iostrea
 ```text
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:22: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:154: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
+#### `Steer/DigitizerWorkflow/src/ITS3DigitizerSpec.cxx`
+
+```text
+Steer/DigitizerWorkflow/src/ITS3DigitizerSpec.cxx:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Steer/DigitizerWorkflow/src/MCTruthReaderSpec.h`
