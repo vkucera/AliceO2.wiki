@@ -25,15 +25,15 @@ To access the full raw file, add `.md` in the URL.
 | `compareValueOutOfTypeRangeError`     | 5 |
 | `comparisonOfFuncReturningBoolError`  | 1 |
 | `constParameter`                      | 6 |
-| `constParameterCallback`              | 47 |
+| `constParameterCallback`              | 48 |
 | `constParameterPointer`               | 35 |
 | `constParameterReference`             | 250 |
 | `constStatement`                      | 2 |
 | `constVariable`                       | 39 |
 | `constVariablePointer`                | 214 |
-| `constVariableReference`              | 627 |
+| `constVariableReference`              | 626 |
 | `containerOutOfBounds`                | 40 |
-| `cstyleCast`                          | 2053 |
+| `cstyleCast`                          | 2055 |
 | `ctunullpointer`                      | 2 |
 | `dangerousTypeCast`                   | 308 |
 | `danglingLifetime`                    | 3 |
@@ -80,7 +80,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 21 |
 | `noCopyConstructor`                   | 10 |
-| `noExplicitConstructor`               | 1077 |
+| `noExplicitConstructor`               | 1076 |
 | `noOperatorEq`                        | 10 |
 | `nullPointer`                         | 10 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -92,7 +92,7 @@ To access the full raw file, add `.md` in the URL.
 | `operatorEqVarError`                  | 56 |
 | `oppositeExpression`                  | 1 |
 | `overlappingStrcmp`                   | 2 |
-| `passedByValue`                       | 566 |
+| `passedByValue`                       | 567 |
 | `pointerSize`                         | 1 |
 | `postfixOperator`                     | 16 |
 | `preprocessorErrorDirective`          | 2 |
@@ -107,9 +107,9 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `selfAssignment`                      | 1 |
 | `shadowArgument`                      | 14 |
-| `shadowFunction`                      | 104 |
+| `shadowFunction`                      | 95 |
 | `shadowMember`                        | 31 |
-| `shadowVariable`                      | 345 |
+| `shadowVariable`                      | 344 |
 | `shiftNegativeLHS`                    | 1 |
 | `shiftTooManyBitsSigned`              | 15 |
 | `stlFindInsert`                       | 7 |
@@ -125,7 +125,7 @@ To access the full raw file, add `.md` in the URL.
 | `truncLongCastReturn`                 | 1 |
 | `unassignedVariable`                  | 2 |
 | `uninitMemberVar`                     | 1063 |
-| `uninitMemberVarNoCtor`               | 695 |
+| `uninitMemberVarNoCtor`               | 696 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 35 |
 | `unknownEvaluationOrder`              | 3 |
@@ -146,7 +146,7 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9477 |
+| total                                 | 9470 |
 
 ### Per directory, per line
 
@@ -154,19 +154,19 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 25 | 11.2 |
 | [`CCDB`](#ccdb)                             | 113 | 19.4 |
-| [`Common`](#common)                         | 267 | 11.8 |
-| [`DataFormats`](#dataformats)               | 492 | 9.56 |
-| [`Detectors`](#detectors)                   | 5065 | 8.56 |
+| [`Common`](#common)                         | 268 | 11.8 |
+| [`DataFormats`](#dataformats)               | 491 | 9.52 |
+| [`Detectors`](#detectors)                   | 5064 | 8.56 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1913 | 18 |
-| [`GPU`](#gpu)                               | 1032 | 12.2 |
-| [`Generators`](#generators)                 | 35 | 4.54 |
+| [`Framework`](#framework)                   | 1915 | 18 |
+| [`GPU`](#gpu)                               | 1024 | 12.1 |
+| [`Generators`](#generators)                 | 35 | 4.53 |
 | [`Steer`](#steer)                           | 80 | 10.2 |
 | [`Utilities`](#utilities)                   | 164 | 7.64 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
-| [`macro`](#macro)                           | 109 | 27 |
+| [`macro`](#macro)                           | 109 | 26.9 |
 | [`run`](#run)                               | 50 | 13.3 |
-| total                                       | 9477 | 10.3 |
+| total                                       | 9470 | 10.3 |
 
 ## Issues
 
@@ -529,7 +529,7 @@ Common/Field/src/MagFieldFact.cxx:36:15: style: C-style pointer casting [cstyleC
 #### `Common/Field/src/MagFieldFast.cxx`
 
 ```text
-Common/Field/src/MagFieldFast.cxx:71:7: style: Unused variable: valI [unusedVariable]
+Common/Field/src/MagFieldFast.cxx:74:7: style: Unused variable: valI [unusedVariable]
 ```
 
 #### `Common/Field/src/MagneticWrapperChebyshev.cxx`
@@ -587,8 +587,8 @@ Common/MathUtils/include/MathUtils/Chebyshev3D.h:189:12: warning: Potentially in
 #### `Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h`
 
 ```text
-Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:147:8: style: Virtual function 'Clear' is called from destructor '~Chebyshev3DCalc()' at line 52. Dynamic binding is not used. [virtualCallInConstructor]
-Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:47:3: style: Class 'Chebyshev3DCalc' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:148:8: style: Virtual function 'Clear' is called from destructor '~Chebyshev3DCalc()' at line 53. Dynamic binding is not used. [virtualCallInConstructor]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:48:3: style: Class 'Chebyshev3DCalc' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Common/MathUtils/include/MathUtils/LegendrePols.h`
@@ -637,6 +637,12 @@ Common/MathUtils/test/testCachingTF1.cxx:35:25: style: C-style pointer casting [
 ```text
 Common/MathUtils/test/testCartesian.cxx:89:24: style: C-style pointer casting [cstyleCast]
 Common/MathUtils/test/testCartesian.cxx:90:9: style: Variable 'pp' can be declared as pointer to const [constVariablePointer]
+```
+
+#### `Common/MathUtils/test/testChebyshev3D.cxx`
+
+```text
+Common/MathUtils/test/testChebyshev3D.cxx:38:28: style: Parameter 'in' can be declared as pointer to const. However it seems that 'referenceField' is a callback function, if 'in' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
 ```
 
 #### `Common/SimConfig/include/SimConfig/SimConfig.h`
@@ -1236,12 +1242,12 @@ DataFormats/Detectors/FIT/common/include/DataFormatsFIT/DCSDPValues.h:50:18: sty
 #### `DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h`
 
 ```text
-DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:79:12: warning: Member variable 'EntryPM::mEntryCRU' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:116:12: warning: Member variable 'EntryFEE::mEntryCRU' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:177:3: style: Class 'LookupTableBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:80:12: warning: Member variable 'EntryPM::mEntryCRU' has no initializer. [uninitMemberVarNoCtor]
+DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:117:12: warning: Member variable 'EntryFEE::mEntryCRU' has no initializer. [uninitMemberVarNoCtor]
 DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:178:3: style: Class 'LookupTableBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:426:3: style: Class 'SingleLUT' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:301:21: performance: Range variable 'entryFEE' should be declared as const reference. [iterateByValue]
+DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:179:3: style: Class 'LookupTableBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:429:3: style: Class 'SingleLUT' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+DataFormats/Detectors/FIT/common/include/DataFormatsFIT/LookUpTable.h:304:21: performance: Range variable 'entryFEE' should be declared as const reference. [iterateByValue]
 ```
 
 #### `DataFormats/Detectors/FIT/common/include/DataFormatsFIT/RawEventData.h`
@@ -1851,12 +1857,6 @@ DataFormats/Headers/include/Headers/NameHeader.h:51:5: warning: memset() called 
 ```text
 DataFormats/Headers/include/Headers/RDHAny.h:39:3: style: Struct 'RDHAny' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 DataFormats/Headers/include/Headers/RDHAny.h:42:3: style: Struct 'RDHAny' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `DataFormats/Headers/include/Headers/Stack.h`
-
-```text
-DataFormats/Headers/include/Headers/Stack.h:129:14: style: Local variable 'size' shadows outer function [shadowFunction]
 ```
 
 #### `DataFormats/Headers/include/Headers/TimeStamp.h`
@@ -5139,12 +5139,6 @@ Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:37:39: style: C-s
 Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:38:37: style: C-style pointer casting [cstyleCast]
 ```
 
-#### `Detectors/GlobalTracking/src/MatchCosmics.cxx`
-
-```text
-Detectors/GlobalTracking/src/MatchCosmics.cxx:593:16: style: Variable 's' can be declared as reference to const [constVariableReference]
-```
-
 #### `Detectors/GlobalTracking/src/MatchGlobalFwd.cxx`
 
 ```text
@@ -5452,7 +5446,7 @@ Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:178:32: style: C-sty
 #### `Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:107:11: style: Variable 'detParam' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:108:11: style: Variable 'detParam' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/HistoManager.h`
@@ -5472,13 +5466,13 @@ Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/TrackMCStudyT
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:721:20: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:726:19: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:932:50: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:933:17: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:939:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:443:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:518:12: style: Local variable 'itr' shadows outer variable [shadowVariable]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:330:59: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:770:20: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:775:19: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:981:50: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:982:17: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:988:16: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:477:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -5492,7 +5486,7 @@ Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:131:11: style: Variabl
 #### `Detectors/GlobalTrackingWorkflow/study/src/HistoManager.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/HistoManager.cxx:208:14: style: Variable 'hh' can be declared as pointer to const [constVariablePointer]
+Detectors/GlobalTrackingWorkflow/study/src/HistoManager.cxx:209:14: style: Variable 'hh' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/ITSOffsStudy.cxx`
@@ -6732,8 +6726,8 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/BoundedAllocator.h:63:3: style
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:772:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:779:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:771:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:778:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h`
@@ -6783,9 +6777,9 @@ Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:228:20: style: Variable 'trk
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:448:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:460:19: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:465:34: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:449:26: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:461:19: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:466:34: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/test/testBoundedMemoryResource.cxx`
@@ -7600,8 +7594,8 @@ Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:70:20: style: C-style p
 #### `Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:131:17: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:137:36: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:133:17: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx:139:36: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/EntropyEncoderSpec.cxx`
@@ -9919,10 +9913,10 @@ Detectors/Raw/TFReaderDD/src/BinFileOp.cxx:50:13: style: C-style pointer casting
 #### `Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx`
 
 ```text
-Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:163:3: performance: Variable 'mTriggerFilter' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
-Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:47:3: style: Class 'RawTFDump' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:254:33: style: Condition 'checkFreeSpace(pc)' is always true [knownConditionTrueFalse]
-Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:238:15: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
+Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:164:3: performance: Variable 'mTriggerFilter' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
+Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:48:3: style: Class 'RawTFDump' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:255:33: style: Condition 'checkFreeSpace(pc)' is always true [knownConditionTrueFalse]
+Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:239:15: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
 ```
 
 #### `Detectors/Raw/TFReaderDD/src/SubTimeFrameFileReader.cxx`
@@ -10164,7 +10158,7 @@ Detectors/TOF/calibration/src/TOFDCSProcessor.cxx:74:16: style: Variable 'it' ca
 #### `Detectors/TOF/calibration/src/TOFFEElightReader.cxx`
 
 ```text
-Detectors/TOF/calibration/src/TOFFEElightReader.cxx:109:20: style: Local variable 'index' shadows outer variable [shadowVariable]
+Detectors/TOF/calibration/src/TOFFEElightReader.cxx:111:20: style: Local variable 'index' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/TOF/calibration/testWorkflow/DataGeneratorSpec.h`
@@ -13886,7 +13880,7 @@ Detectors/Vertexing/src/SVertexer.cxx:196:13: style: Variable 'stcTrMCLab' can b
 #### `Detectors/Vertexing/src/VertexTrackMatcher.cxx`
 
 ```text
-Detectors/Vertexing/src/VertexTrackMatcher.cxx:141:57: style: Parameter '_tr' can be declared as reference to const [constParameterReference]
+Detectors/Vertexing/src/VertexTrackMatcher.cxx:171:57: style: Parameter '_tr' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Detectors/Vertexing/test/PVFromPool.C`
@@ -14916,37 +14910,38 @@ Framework/AnalysisSupport/src/AODWriterHelpers.cxx:142:24: style: Local variable
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:452:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:452:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:450:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:450:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:164:7: style: Condition '!mCurrentFilesystem.get()' is always false [knownConditionTrueFalse]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:171:20: style: C-style pointer casting [cstyleCast]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:182:24: style: C-style pointer casting [cstyleCast]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:201:30: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:216:29: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:217:29: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:297:25: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:302:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:290:93: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:486:119: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:551:10: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:52:48: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:290:93: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:589:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:216:37: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:217:37: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:298:25: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:303:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:290:109: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:484:119: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:549:10: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:52:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:290:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:587:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:73:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:191:12: style: Variable 'keyList' can be declared as pointer to const [constVariablePointer]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:528:11: style: Variable 'handle' can be declared as pointer to const [constVariablePointer]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:526:11: style: Variable 'handle' can be declared as pointer to const [constVariablePointer]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:206:23: performance: Searching before insertion is not necessary. [stlFindInsert]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:483:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:481:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:192:30: style: Unused variable: finalList [unusedVariable]
 ```
 
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.h:80:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:82:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:153:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:154:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:81:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:83:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:86:57: performance: Function parameter 'difnptr' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:154:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:155:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
 ```
 
 #### `Framework/AnalysisSupport/src/Plugin.cxx`
@@ -15094,52 +15089,52 @@ Framework/Core/include/Framework/ASoA.h:542:3: warning: Member variable 'ColumnI
 Framework/Core/include/Framework/ASoA.h:542:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:542:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:542:3: warning: Member variable 'ColumnIterator::mOffset' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:4213:35: warning: The struct 'IndexTable' defines member variable with name 'binding_origin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4214:45: warning: The struct 'IndexTable' defines member variable with name 'binding_origin_' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4039:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4044:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4145:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4152:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4160:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4165:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:4170:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3456:35: warning: The struct 'Join' defines member variable with name 'binding_origin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3457:45: warning: The struct 'Join' defines member variable with name 'binding_origin_' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3472:31: warning: The struct 'Join' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3473:31: warning: The struct 'Join' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3483:12: warning: The struct 'Join' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3488:18: warning: The struct 'Join' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3493:8: warning: The struct 'Join' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3498:8: warning: The struct 'Join' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3509:12: warning: The struct 'Join' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3516:12: warning: The struct 'Join' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3521:8: warning: The struct 'Join' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
-Framework/Core/include/Framework/ASoA.h:3526:8: warning: The struct 'Join' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4223:35: warning: The struct 'IndexTable' defines member variable with name 'binding_origin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4224:45: warning: The struct 'IndexTable' defines member variable with name 'binding_origin_' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4049:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4054:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4155:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4162:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4170:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4175:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4180:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3466:35: warning: The struct 'Join' defines member variable with name 'binding_origin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3467:45: warning: The struct 'Join' defines member variable with name 'binding_origin_' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3482:31: warning: The struct 'Join' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3483:31: warning: The struct 'Join' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3493:12: warning: The struct 'Join' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3498:18: warning: The struct 'Join' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3503:8: warning: The struct 'Join' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3508:8: warning: The struct 'Join' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3519:12: warning: The struct 'Join' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3526:12: warning: The struct 'Join' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3531:8: warning: The struct 'Join' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3536:8: warning: The struct 'Join' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:528:3: style: Class 'ColumnIterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/ASoA.h:696:3: style: Struct 'Column' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/ASoA.h:763:3: style: Struct 'Marker' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/ASoA.h:785:3: style: Struct 'Index' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/ASoA.h:1001:3: style: Struct 'DefaultIndexPolicy' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/ASoA.h:1120:3: style: Struct 'TableIterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:1539:3: style: Struct 'PresliceBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:2069:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:2089:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:2095:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:1951:5: style: Struct 'TableIteratorBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:3440:3: style: Struct 'Join' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:3447:3: style: Struct 'Join' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:3556:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:3561:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:4227:3: style: Struct 'IndexTable' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:4232:3: style: Struct 'IndexTable' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/ASoA.h:1783:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Core/include/Framework/ASoA.h:1544:3: style: Struct 'PresliceBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:2079:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:2099:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:2105:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1961:5: style: Struct 'TableIteratorBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3450:3: style: Struct 'Join' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3457:3: style: Struct 'Join' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3566:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3571:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:4237:3: style: Struct 'IndexTable' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:4242:3: style: Struct 'IndexTable' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1793:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 Framework/Core/include/Framework/ASoA.h:831:47: style: Argument 'offsets' shadows outer function [shadowFunction]
-Framework/Core/include/Framework/ASoA.h:2269:42: style: Argument 'end' shadows outer function [shadowFunction]
-Framework/Core/include/Framework/ASoA.h:3705:42: style: Argument 'end' shadows outer function [shadowFunction]
-Framework/Core/include/Framework/ASoA.h:4232:57: performance: Function parameter 'tables' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/ASoA.h:4052:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
-Framework/Core/include/Framework/ASoA.h:4060:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
-Framework/Core/include/Framework/ASoA.h:4068:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
+Framework/Core/include/Framework/ASoA.h:2279:42: style: Argument 'end' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/ASoA.h:3715:42: style: Argument 'end' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/ASoA.h:4242:57: performance: Function parameter 'tables' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/ASoA.h:4062:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
+Framework/Core/include/Framework/ASoA.h:4070:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
+Framework/Core/include/Framework/ASoA.h:4078:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
@@ -15191,12 +15186,12 @@ Framework/Core/include/Framework/AlgorithmSpec.h:174:45: style: Parameter 'ctx' 
 #### `Framework/Core/include/Framework/AnalysisHelpers.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisHelpers.h:35:12: warning: Member variable 'InputInfo::hash' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/include/Framework/AnalysisHelpers.h:47:7: warning: Member variable 'IndexRecord::pos' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/include/Framework/AnalysisHelpers.h:174:8: warning: Member variable 'Builder::exclusive' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/include/Framework/AnalysisHelpers.h:850:3: style: Struct 'OutputObj' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/AnalysisHelpers.h:859:3: style: Struct 'OutputObj' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/AnalysisHelpers.h:989:3: style: Struct 'Partition' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/AnalysisHelpers.h:36:12: warning: Member variable 'InputInfo::hash' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/include/Framework/AnalysisHelpers.h:48:7: warning: Member variable 'IndexRecord::pos' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/include/Framework/AnalysisHelpers.h:175:8: warning: Member variable 'Builder::exclusive' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/include/Framework/AnalysisHelpers.h:875:3: style: Struct 'OutputObj' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/AnalysisHelpers.h:884:3: style: Struct 'OutputObj' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/AnalysisHelpers.h:1014:3: style: Struct 'Partition' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/AnalysisManagers.h`
@@ -15609,7 +15604,7 @@ Framework/Core/include/Framework/InputRecord.h:118:12: warning: Member variable 
 Framework/Core/include/Framework/InputRecord.h:152:15: style: Class 'Deleter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/InputRecord.h:159:15: style: Class 'Deleter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/InputRecord.h:170:15: style: Class 'Deleter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/InputRecord.h:713:5: style: Class 'InputRecordIterator < const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/InputRecord.h:716:5: style: Class 'InputRecordIterator < const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/InputRecord.h:600:5: style: Class 'Iterator < InputRecord , const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/InputRecord.h:434:23: style: C-style pointer casting [cstyleCast]
 Framework/Core/include/Framework/InputRecord.h:435:65: style: C-style reference casting [cstyleCast]
@@ -15638,9 +15633,8 @@ Framework/Core/include/Framework/InputRoute.h:57:10: warning: Member variable 'I
 #### `Framework/Core/include/Framework/InputSpan.h`
 
 ```text
-Framework/Core/include/Framework/InputSpan.h:204:5: style: Class 'InputSpanIterator < const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/InputSpan.h:125:5: style: Class 'Iterator < PartRange , const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/include/Framework/InputSpan.h:125:5: style: Class 'Iterator < InputSpan , const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/InputSpan.h:125:5: style: Class 'Iterator < o2 :: framework :: InputSpan :: InputSpanIterator < const DataRef > , const DataRef >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/MessageContext.h`
@@ -15790,7 +15784,8 @@ Framework/Core/include/Framework/SimpleRawDeviceService.h:35:36: style: Argument
 #### `Framework/Core/include/Framework/StepTHn.h`
 
 ```text
-Framework/Core/include/Framework/StepTHn.h:106:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/include/Framework/StepTHn.h:91:21: warning: Member variable 'AxisLookup::edges' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/include/Framework/StepTHn.h:119:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `Framework/Core/include/Framework/StringContext.h`
@@ -15822,7 +15817,8 @@ Framework/Core/include/Framework/TableBuilder.h:296:27: style: C-style pointer c
 Framework/Core/include/Framework/TableBuilder.h:452:28: style: C-style pointer casting [cstyleCast]
 Framework/Core/include/Framework/TableBuilder.h:636:53: style: C-style pointer casting [cstyleCast]
 Framework/Core/include/Framework/TableBuilder.h:711:50: style: C-style pointer casting [cstyleCast]
-Framework/Core/include/Framework/TableBuilder.h:752:20: style: C-style pointer casting [cstyleCast]
+Framework/Core/include/Framework/TableBuilder.h:726:42: style: C-style pointer casting [cstyleCast]
+Framework/Core/include/Framework/TableBuilder.h:773:20: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Framework/Core/include/Framework/TimesliceSlot.h`
@@ -15853,9 +15849,9 @@ Framework/Core/include/Framework/runDataProcessing.h:220:9: style: Variable 'ids
 #### `Framework/Core/src/ASoA.cxx`
 
 ```text
-Framework/Core/src/ASoA.cxx:211:25: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/ASoA.cxx:246:38: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/ASoA.cxx:252:35: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/ASoA.cxx:217:25: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/ASoA.cxx:252:38: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/ASoA.cxx:258:35: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Framework/Core/src/AnalysisTask.cxx`
@@ -16568,9 +16564,9 @@ Framework/Core/src/StatusWebSocketHandler.h:79:28: style: Argument 'frame' shado
 #### `Framework/Core/src/StepTHn.cxx`
 
 ```text
-Framework/Core/src/StepTHn.cxx:139:4: style: C-style reference casting [cstyleCast]
-Framework/Core/src/StepTHn.cxx:185:6: style: C-style reference casting [cstyleCast]
-Framework/Core/src/StepTHn.cxx:195:21: style: C-style reference casting [cstyleCast]
+Framework/Core/src/StepTHn.cxx:142:4: style: C-style reference casting [cstyleCast]
+Framework/Core/src/StepTHn.cxx:189:6: style: C-style reference casting [cstyleCast]
+Framework/Core/src/StepTHn.cxx:199:21: style: C-style reference casting [cstyleCast]
 ```
 
 #### `Framework/Core/src/TMessageSerializer.cxx`
@@ -18155,7 +18151,7 @@ Framework/Utils/include/DPLUtils/DPLRawPageSequencer.h:75:67: performance: Funct
 
 ```text
 Framework/Utils/include/DPLUtils/DPLRawParser.h:74:3: style: Class 'DPLRawParser' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Utils/include/DPLUtils/DPLRawParser.h:218:7: style: Struct 'Fmt' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Utils/include/DPLUtils/DPLRawParser.h:216:7: style: Struct 'Fmt' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Utils/include/DPLUtils/DPLRawParser.h:293:33: style: Local variable 'raw' shadows outer function [shadowFunction]
 ```
 
@@ -18483,8 +18479,8 @@ GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernelsSpecialize.inc:19:130: st
 GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:53:12: warning: Class 'InternalNode' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:53:12: warning: Class 'InternalNode' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:41:3: style: Class 'INode' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:234:62: style: Parameter 'p' can be declared as reference to const [constParameterReference]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:262:77: performance: Prefer prefix ++/-- operators for non-primitive types. [postfixOperator]
+GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:236:62: style: Parameter 'p' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:264:77: performance: Prefer prefix ++/-- operators for non-primitive types. [postfixOperator]
 ```
 
 #### `GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h`
@@ -19674,14 +19670,7 @@ GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < std :: 
 GPU/GPUTracking/utils/qconfig.cxx:482:17: style: The if condition is the same as the previous if condition [duplicateCondition]
 GPU/GPUTracking/utils/qconfig.cxx:497:15: style: The comparison 'found == false' is always true because 'found' and 'false' represent the same value. [knownConditionTrueFalse]
 GPU/GPUTracking/utils/qconfig.cxx:500:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-GPU/GPUTracking/utils/qconfig.cxx:107:145: style: Argument 'def' shadows outer function [shadowFunction]
 GPU/GPUTracking/utils/qconfig.cxx:125:5: style: Local variable 'def' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:172:78: style: Argument 'set' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:178:78: style: Argument 'set' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:193:93: style: Argument 'def' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:206:20: style: Local variable 'def' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:226:20: style: Local variable 'def' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:244:88: style: Argument 'def' shadows outer function [shadowFunction]
 GPU/GPUTracking/utils/qconfig.cxx:309:128: style: Argument 'def' shadows outer function [shadowFunction]
 GPU/GPUTracking/utils/qconfig.cxx:309:128: performance: Function parameter 'def' should be passed by const reference. [passedByValue]
 GPU/GPUTracking/utils/qconfig.cxx:517:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
@@ -19914,7 +19903,6 @@ GPU/Utils/SplineUtil.h:100:1: style: The class 'Switch' does not declare a const
 #### `GPU/Utils/SymMatrixSolver.cxx`
 
 ```text
-GPU/Utils/SymMatrixSolver.cxx:100:12: style: Local variable 'A' shadows outer function [shadowFunction]
 GPU/Utils/SymMatrixSolver.cxx:53:13: style: Variable 'rowIb' can be declared as pointer to const [constVariablePointer]
 ```
 
@@ -21058,24 +21046,24 @@ macro/run_rawdecoding_mft.C:38:38: performance: Function parameter 'outDigName' 
 #### `run/O2HitMerger.h`
 
 ```text
-run/O2HitMerger.h:126:3: warning: Member variable 'O2HitMerger::mOutFile' is not initialized in the constructor. [uninitMemberVar]
-run/O2HitMerger.h:126:3: warning: Member variable 'O2HitMerger::mOutTree' is not initialized in the constructor. [uninitMemberVar]
-run/O2HitMerger.h:126:3: warning: Member variable 'O2HitMerger::mMCHeaderOnlyOutFile' is not initialized in the constructor. [uninitMemberVar]
-run/O2HitMerger.h:126:3: warning: Member variable 'O2HitMerger::mMCHeaderTree' is not initialized in the constructor. [uninitMemberVar]
-run/O2HitMerger.h:666:21: style: Condition 'canflush==true' is always true [knownConditionTrueFalse]
-run/O2HitMerger.h:227:7: style: Exception should be caught by reference. [catchExceptionByValue]
-run/O2HitMerger.h:299:18: style: C-style pointer casting [cstyleCast]
-run/O2HitMerger.h:547:28: style: C-style pointer casting [cstyleCast]
-run/O2HitMerger.h:550:28: style: C-style pointer casting [cstyleCast]
-run/O2HitMerger.h:909:8: style: Local variable 'isActivated' shadows outer function [shadowFunction]
-run/O2HitMerger.h:930:8: style: Local variable 'isActivated' shadows outer function [shadowFunction]
-run/O2HitMerger.h:566:42: performance: Function parameter 'brname' should be passed by const reference. [passedByValue]
-run/O2HitMerger.h:904:44: performance: Function parameter 'prefix' should be passed by const reference. [passedByValue]
-run/O2HitMerger.h:844:15: style: Variable 'det' can be declared as reference to const [constVariableReference]
-run/O2HitMerger.h:182:10: style: Variable 'pipeenv' can be declared as pointer to const [constVariablePointer]
-run/O2HitMerger.h:466:27: style: Variable 'mcTracksPerSubEvent' can be declared as pointer to const [constVariablePointer]
-run/O2HitMerger.h:163:5: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
-run/O2HitMerger.h:246:5: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
+run/O2HitMerger.h:128:3: warning: Member variable 'O2HitMerger::mOutFile' is not initialized in the constructor. [uninitMemberVar]
+run/O2HitMerger.h:128:3: warning: Member variable 'O2HitMerger::mOutTree' is not initialized in the constructor. [uninitMemberVar]
+run/O2HitMerger.h:128:3: warning: Member variable 'O2HitMerger::mMCHeaderOnlyOutFile' is not initialized in the constructor. [uninitMemberVar]
+run/O2HitMerger.h:128:3: warning: Member variable 'O2HitMerger::mMCHeaderTree' is not initialized in the constructor. [uninitMemberVar]
+run/O2HitMerger.h:668:21: style: Condition 'canflush==true' is always true [knownConditionTrueFalse]
+run/O2HitMerger.h:229:7: style: Exception should be caught by reference. [catchExceptionByValue]
+run/O2HitMerger.h:301:18: style: C-style pointer casting [cstyleCast]
+run/O2HitMerger.h:549:28: style: C-style pointer casting [cstyleCast]
+run/O2HitMerger.h:552:28: style: C-style pointer casting [cstyleCast]
+run/O2HitMerger.h:911:8: style: Local variable 'isActivated' shadows outer function [shadowFunction]
+run/O2HitMerger.h:932:8: style: Local variable 'isActivated' shadows outer function [shadowFunction]
+run/O2HitMerger.h:568:42: performance: Function parameter 'brname' should be passed by const reference. [passedByValue]
+run/O2HitMerger.h:906:44: performance: Function parameter 'prefix' should be passed by const reference. [passedByValue]
+run/O2HitMerger.h:846:15: style: Variable 'det' can be declared as reference to const [constVariableReference]
+run/O2HitMerger.h:184:10: style: Variable 'pipeenv' can be declared as pointer to const [constVariablePointer]
+run/O2HitMerger.h:468:27: style: Variable 'mcTracksPerSubEvent' can be declared as pointer to const [constVariablePointer]
+run/O2HitMerger.h:165:5: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
+run/O2HitMerger.h:248:5: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
 ```
 
 #### `run/O2HitMergerRunner.cxx`
