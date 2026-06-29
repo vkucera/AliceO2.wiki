@@ -28,25 +28,25 @@ To access the full raw file, add `.md` in the URL.
 | `-Wredundant-move`             | 3 |
 | `-Wreorder`                    | 829 |
 | `-Wsequence-point`             | 6 |
-| `-Wsign-compare`               | 1575 |
+| `-Wsign-compare`               | 1576 |
 | `-Wsizeof-pointer-div`         | 1 |
 | `-Wstrict-aliasing`            | 9 |
 | `-Wstringop-truncation`        | 8 |
 | `-Wtype-limits`                | 31 |
 | `-Wuninitialized`              | 3 |
 | `-Wunused-but-set-variable`    | 131 |
-| `-Wunused-variable`            | 1525 |
-| total                          | 5201 |
+| `-Wunused-variable`            | 1520 |
+| total                          | 5197 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Algorithm`](#algorithm)                   | 1 | 0.448 |
+| [`Algorithm`](#algorithm)                   | 1 | 1.69 |
 | [`CCDB`](#ccdb)                             | 22 | 3.77 |
-| [`Common`](#common)                         | 61 | 2.68 |
+| [`Common`](#common)                         | 59 | 2.5 |
 | [`DataFormats`](#dataformats)               | 218 | 4.22 |
-| [`Detectors`](#detectors)                   | 3894 | 6.56 |
+| [`Detectors`](#detectors)                   | 3892 | 6.54 |
 | [`EventVisualisation`](#eventvisualisation) | 27 | 3.6 |
 | [`Framework`](#framework)                   | 747 | 7.02 |
 | [`GPU`](#gpu)                               | 60 | 0.708 |
@@ -54,7 +54,7 @@ To access the full raw file, add `.md` in the URL.
 | [`Steer`](#steer)                           | 68 | 8.51 |
 | [`Utilities`](#utilities)                   | 49 | 2.28 |
 | [`run`](#run)                               | 19 | 5.06 |
-| total                                       | 5201 | 5.65 |
+| total                                       | 5197 | 5.65 |
 
 ## Issues
 
@@ -223,17 +223,15 @@ Common/Utils/src/CompStream.cxx:150:1: warning:   when initialized here [-Wreord
 #### `Common/Utils/src/ConfigurableParam.cxx`
 
 ```text
-Common/Utils/src/ConfigurableParam.cxx:635:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::__cxx11::basic_string<char> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Common/Utils/src/ConfigurableParam.cxx:660:21: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
-Common/Utils/src/ConfigurableParam.cxx:660:33: warning: division 'sizeof (char*) / sizeof (char)' does not compute the number of array elements [-Wsizeof-pointer-div]
+Common/Utils/src/ConfigurableParam.cxx:1080:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::__cxx11::basic_string<char> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Common/Utils/src/ConfigurableParam.cxx:1130:21: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+Common/Utils/src/ConfigurableParam.cxx:1130:33: warning: division 'sizeof (char*) / sizeof (char)' does not compute the number of array elements [-Wsizeof-pointer-div]
 ```
 
 #### `Common/Utils/src/ConfigurableParamHelper.cxx`
 
 ```text
-Common/Utils/src/ConfigurableParamHelper.cxx:374:21: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
-Common/Utils/src/ConfigurableParamHelper.cxx:389:10: warning: unused variable 'dt' [-Wunused-variable]
-Common/Utils/src/ConfigurableParamHelper.cxx:436:10: warning: unused variable 'dt' [-Wunused-variable]
+Common/Utils/src/ConfigurableParamHelper.cxx:420:21: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
 ```
 
 #### `Common/Utils/src/FileFetcher.cxx`
@@ -268,7 +266,7 @@ Common/Utils/src/TreeMergerTool.cxx:211:18: warning: unused variable 'size' [-Wu
 #### `Common/Utils/test/testConfigurableParam.cxx`
 
 ```text
-Common/Utils/test/testConfigurableParam.cxx:62:9: warning: unused variable 'param' [-Wunused-variable]
+Common/Utils/test/testConfigurableParam.cxx:69:9: warning: unused variable 'param' [-Wunused-variable]
 ```
 
 #### `Common/Utils/test/testRootSerializableKeyValueStore.cxx`
@@ -542,9 +540,9 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/LaserTrack.h:39:3: warning:   w
 #### `DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx`
 
 ```text
-DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx:66:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::tpc::ClusterNativeContainer>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx:80:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::tpc::ClusterNativeContainer>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx:90:20: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx:65:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::tpc::ClusterNativeContainer>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx:79:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::tpc::ClusterNativeContainer>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+DataFormats/Detectors/TPC/src/ClusterNativeHelper.cxx:89:20: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
 ```
 
 #### `DataFormats/Detectors/TPC/src/DCS.cxx`
@@ -993,15 +991,15 @@ Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of i
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::cpv::Hit>, std::default_delete<std::vector<o2::cpv::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::phos::Hit>, std::default_delete<std::vector<o2::phos::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mch::Hit>, std::default_delete<std::vector<o2::mch::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trd::Hit>, std::default_delete<std::vector<o2::trd::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::hmpid::HitType>, std::default_delete<std::vector<o2::hmpid::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fv0::Hit>, std::default_delete<std::vector<o2::fv0::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::ecal::Hit>, std::default_delete<std::vector<o2::ecal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::emcal::Hit>, std::default_delete<std::vector<o2::emcal::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::fd3::Hit>, std::default_delete<std::vector<o2::fd3::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::ft0::HitType>, std::default_delete<std::vector<o2::ft0::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::zdc::Hit>, std::default_delete<std::vector<o2::zdc::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::mid::Hit>, std::default_delete<std::vector<o2::mid::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::itsmft::Hit>, std::default_delete<std::vector<o2::itsmft::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > >, std::allocator<std::unique_ptr<std::vector<o2::trk::Hit>, std::default_delete<std::vector<o2::trk::Hit> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/Base/include/DetectorsBase/Detector.h:554:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::vector<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > > > >, std::allocator<std::vector<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > >, std::allocator<std::unique_ptr<std::vector<o2::tof::HitType>, std::default_delete<std::vector<o2::tof::HitType> > > > > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
@@ -1219,7 +1217,7 @@ Detectors/CTP/workflowScalers/src/ctp-qc-proxy.cxx:78:28: warning: comparison of
 #### `Detectors/Calibration/include/DetectorsCalibration/IntegratedClusterCalibrator.h`
 
 ```text
-Detectors/Calibration/include/DetectorsCalibration/IntegratedClusterCalibrator.h:723:55: warning: comparison of integer expressions of different signedness: 'const o2::calibration::TFType' {aka 'const unsigned int'} and 'int' [-Wsign-compare]
+Detectors/Calibration/include/DetectorsCalibration/IntegratedClusterCalibrator.h:724:55: warning: comparison of integer expressions of different signedness: 'const o2::calibration::TFType' {aka 'const unsigned int'} and 'int' [-Wsign-compare]
 ```
 
 #### `Detectors/Calibration/src/MeanVertexCalibrator.cxx`
@@ -1960,12 +1958,13 @@ Detectors/FIT/FT0/simulation/src/Detector.cxx:1409:13: warning: comparison of in
 #### `Detectors/FIT/FT0/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:193:46: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:210:29: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:216:47: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:351:18: warning: comparison of integer expressions of different signedness: 'int' and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:326:13: warning: variable 'tcmHash' set but not used [-Wunused-but-set-variable]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:424:16: warning: comparison of integer expressions of different signedness: 'Int_t' {aka 'int'} and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:194:46: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:211:29: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:217:47: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<float>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:352:18: warning: comparison of integer expressions of different signedness: 'int' and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:327:13: warning: variable 'tcmHash' set but not used [-Wunused-but-set-variable]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:385:25: warning: comparison of integer expressions of different signedness: 'int' and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:530:40: warning: comparison of integer expressions of different signedness: 'Int_t' {aka 'int'} and 'const std::size_t' {aka 'const long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/RecoQCworkflow.h`
@@ -3363,9 +3362,9 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:64:30: warni
 
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:490:29: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'unsigned int' [-Wsign-compare]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:403:32: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'const o2::its::LayerTiming::BCType' {aka 'const unsigned int'} [-Wsign-compare]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:837:36: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'const o2::its::LayerTiming::BCType' {aka 'const unsigned int'} [-Wsign-compare]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:314:27: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'unsigned int' [-Wsign-compare]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:403:32: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'const o2::its::LayerTiming::BCType' {aka 'const unsigned int'} [-Wsign-compare]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:531:27: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'unsigned int' [-Wsign-compare]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:549:29: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'unsigned int' [-Wsign-compare]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h:656:32: warning: comparison of integer expressions of different signedness: 'int32_t' {aka 'int'} and 'const o2::its::LayerTiming::BCType' {aka 'const unsigned int'} [-Wsign-compare]
@@ -5188,8 +5187,8 @@ Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoder.h:96:7: warning:   'int 
 #### `Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h`
 
 ```text
-Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h:27:22: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<o2::mch::raw::ElinkEncoder<o2::mch::raw::BareFormat, o2::mch::raw::ChargeSumMode, 0>, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h:27:22: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<o2::mch::raw::ElinkEncoder<o2::mch::raw::BareFormat, o2::mch::raw::SampleMode, 0>, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/MUON/MCH/Raw/Encoder/Payload/BareElinkEncoderMerger.h:27:22: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<o2::mch::raw::ElinkEncoder<o2::mch::raw::BareFormat, o2::mch::raw::ChargeSumMode, 0>, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/MUON/MCH/Raw/Encoder/Payload/BitSet.cxx`
@@ -6865,7 +6864,7 @@ Detectors/TPC/calibration/src/CorrectdEdxDistortions.cxx:120:15: warning: unused
 #### `Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx`
 
 ```text
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:220:19: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<std::__cxx11::basic_string<char>, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:233:19: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<std::__cxx11::basic_string<char>, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/TPC/calibration/src/IDCAverageGroup.cxx`
@@ -6955,7 +6954,7 @@ Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:956:29: war
 Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:957:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:963:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::gpu::TPCFastSpaceChargeCorrection*>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:918:15: warning: unused variable 'rowInfo' [-Wunused-variable]
-Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:1073:35: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<const o2::gpu::TPCFastSpaceChargeCorrection*, float> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx:1091:35: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<const o2::gpu::TPCFastSpaceChargeCorrection*, std::array<double, 36> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/TPC/calibration/src/TPCMShapeCorrection.cxx`
@@ -7225,10 +7224,10 @@ Detectors/TPC/reconstruction/test/testTPCHwClusterer.cxx:873:23: warning: compar
 #### `Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx`
 
 ```text
-Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:68:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:102:33: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:107:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:99:12: warning: unused variable 'res' [-Wunused-variable]
+Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:71:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:108:33: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:113:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<short int>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:105:12: warning: unused variable 'res' [-Wunused-variable]
 ```
 
 #### `Detectors/TPC/simulation/src/Detector.cxx`
@@ -7315,14 +7314,10 @@ Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceChargeHelpers.h:282:17: wa
 #### `Detectors/TPC/spacecharge/src/DataContainer3D.cxx`
 
 ```text
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:71:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:101:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:327:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:411:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:201:34: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:521:32: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:523:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:525:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:109:34: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:254:32: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:256:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:258:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
 ```
 
 #### `Detectors/TPC/spacecharge/src/PoissonSolver.cxx`
@@ -7335,39 +7330,48 @@ Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1513:24: warning: comparison of 
 #### `Detectors/TPC/spacecharge/src/SpaceCharge.cxx`
 
 ```text
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3573:35: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3696:15: warning: unused variable 'zMaxAbs' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:673:19: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:682:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:684:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:699:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:711:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:4041:48: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:4059:46: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:4155:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::reference_wrapper<const o2::tpc::DataContainer3D<double> >, std::allocator<std::reference_wrapper<const o2::tpc::DataContainer3D<double> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:4152:25: warning: unused variable 'side' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2665:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2802:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:4009:40: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3171:14: warning: unused variable 'lCorrdR' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3172:14: warning: unused variable 'lCorrdZ' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3173:14: warning: unused variable 'lCorrdRPhi' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3218:14: warning: unused variable 'lDistdR' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3219:14: warning: unused variable 'lDistdZ' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3220:14: warning: unused variable 'lDistdRPhi' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3235:14: warning: unused variable 'lVecDistdR' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3236:14: warning: unused variable 'lVecDistdZ' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3237:14: warning: unused variable 'lVecDistdRPhi' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2331:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<double, 3> >, std::allocator<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<double, 3> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:429:19: warning: unused variable 'phiLeft' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:430:19: warning: unused variable 'phiRight' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3622:37: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:964:15: warning: variable 'lastZ' set but not used [-Wunused-but-set-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:941:15: warning: unused variable 'scSCaleInterpolator' [-Wunused-variable]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1305:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1550:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:4155:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::reference_wrapper<const o2::tpc::DataContainer3D<float> >, std::allocator<std::reference_wrapper<const o2::tpc::DataContainer3D<float> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2331:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<float, 3> >, std::allocator<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<float, 3> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2882:35: warning: comparison of integer expressions of different signedness: 'int' and 'const unsigned int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3005:15: warning: unused variable 'zMaxAbs' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:672:19: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:681:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:683:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:698:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:710:28: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3350:48: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3368:46: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3464:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::reference_wrapper<const o2::tpc::DataContainer3D<double> >, std::allocator<std::reference_wrapper<const o2::tpc::DataContainer3D<double> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3461:25: warning: unused variable 'side' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3318:40: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2330:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<double, 3> >, std::allocator<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<double, 3> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:428:19: warning: unused variable 'phiLeft' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:429:19: warning: unused variable 'phiRight' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2931:37: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:963:15: warning: variable 'lastZ' set but not used [-Wunused-but-set-variable]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:940:15: warning: unused variable 'scSCaleInterpolator' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1304:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1549:30: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:3464:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::reference_wrapper<const o2::tpc::DataContainer3D<float> >, std::allocator<std::reference_wrapper<const o2::tpc::DataContainer3D<float> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceCharge.cxx:2330:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<float, 3> >, std::allocator<std::pair<std::vector<ROOT::Math::PositionVector3D<ROOT::Math::Cartesian3D<float>, ROOT::Math::DefaultCoordinateSystemTag> >, std::array<float, 3> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+```
+
+#### `Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx`
+
+```text
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:80:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:110:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:150:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:227:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:509:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:646:65: warning: comparison of integer expressions of different signedness: 'UInt_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:797:14: warning: unused variable 'lCorrdR' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:798:14: warning: unused variable 'lCorrdZ' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:799:14: warning: unused variable 'lCorrdRPhi' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:844:14: warning: unused variable 'lDistdR' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:845:14: warning: unused variable 'lDistdZ' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:846:14: warning: unused variable 'lDistdRPhi' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:861:14: warning: unused variable 'lVecDistdR' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:862:14: warning: unused variable 'lVecDistdZ' [-Wunused-variable]
+Detectors/TPC/spacecharge/src/SpaceChargeIO.cxx:863:14: warning: unused variable 'lVecDistdRPhi' [-Wunused-variable]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/LaserTracksCalibratorSpec.h`
@@ -7649,41 +7653,41 @@ Detectors/TPC/workflow/src/TPCRefitter.cxx:333:29: warning: comparison of intege
 #### `Detectors/TPC/workflow/src/TPCScalerSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCScalerSpec.cxx:154:68: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCScalerSpec.cxx:155:68: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:145:26: warning: comparison of integer expressions of different signedness: 'std::vector<std::array<o2::tpc::RobustAverage, 3> >::size_type' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:190:44: warning: comparison of integer expressions of different signedness: 'std::vector<unsigned int>::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:205:23: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::dataformats::TrackTPCITS, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:312:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:318:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:336:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 10>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:346:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:353:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:360:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:367:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:386:72: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:409:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:415:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:425:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:431:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:435:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:439:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:443:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:394:17: warning: unused variable 'firstIdx' [-Wunused-variable]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:451:17: warning: unused variable 'resMem' [-Wunused-variable]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:504:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::TPCTimeSeries::FillVals, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:507:27: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:606:25: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:772:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:781:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1180:15: warning: unused variable 'nBins' [-Wunused-variable]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1188:15: warning: unused variable 'sector' [-Wunused-variable]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1694:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 4>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1698:29: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::dataformats::PrimaryVertex, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:150:26: warning: comparison of integer expressions of different signedness: 'std::vector<std::array<o2::tpc::RobustAverage, 3> >::size_type' {aka 'long unsigned int'} and 'const int' [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:195:44: warning: comparison of integer expressions of different signedness: 'std::vector<unsigned int>::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:210:23: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::dataformats::TrackTPCITS, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:317:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:323:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:341:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 10>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:351:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:358:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:365:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:372:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:391:72: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:414:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:420:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:430:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:436:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:440:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:444:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:448:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:399:17: warning: unused variable 'firstIdx' [-Wunused-variable]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:456:17: warning: unused variable 'resMem' [-Wunused-variable]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:509:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::TPCTimeSeries::FillVals, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:512:27: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:611:25: warning: comparison of integer expressions of different signedness: 'int' and 'const long unsigned int' [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:777:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 3>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:786:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 2>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1191:15: warning: unused variable 'nBins' [-Wunused-variable]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1199:15: warning: unused variable 'sector' [-Wunused-variable]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1705:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::array<o2::tpc::RobustAverage, 4>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1709:29: warning: comparison of integer expressions of different signedness: 'int' and 'gsl::span<const o2::dataformats::PrimaryVertex, 18446744073709551615>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/TPC/workflow/src/TrackReaderWorkflow.cxx`
@@ -7695,24 +7699,24 @@ Detectors/TPC/workflow/src/TrackReaderWorkflow.cxx:108:19: warning: moving a loc
 #### `Detectors/TPC/workflow/src/ZSSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/ZSSpec.cxx:100:13: warning: unused variable 'verbosity' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:82:11: warning: unused variable 'zsoutput' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:84:11: warning: unused variable 'verify' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:85:11: warning: unused variable 'sizes' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:86:11: warning: unused variable 'verbosity' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:184:21: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-Detectors/TPC/workflow/src/ZSSpec.cxx:202:21: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
-Detectors/TPC/workflow/src/ZSSpec.cxx:273:39: warning: unused variable 'dh' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:279:30: warning: variable 'FEEID' set but not used [-Wunused-but-set-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:280:16: warning: unused variable 'totalSize' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:297:25: warning: comparison of integer expressions of different signedness: 'int' and 'const size_t' {aka 'const long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/ZSSpec.cxx:258:55: warning: unused variable 'sizes' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:263:13: warning: unused variable 'verbosity' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:248:11: warning: unused variable 'outDigits' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:251:11: warning: unused variable 'verbosity' [-Wunused-variable]
-Detectors/TPC/workflow/src/ZSSpec.cxx:310:21: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
-Detectors/TPC/workflow/src/ZSSpec.cxx:317:23: warning: comparison of integer expressions of different signedness: 'int' and 'const size_t' {aka 'const long unsigned int'} [-Wsign-compare]
-Detectors/TPC/workflow/src/ZSSpec.cxx:320:21: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+Detectors/TPC/workflow/src/ZSSpec.cxx:99:13: warning: unused variable 'verbosity' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:81:11: warning: unused variable 'zsoutput' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:83:11: warning: unused variable 'verify' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:84:11: warning: unused variable 'sizes' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:85:11: warning: unused variable 'verbosity' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:183:21: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
+Detectors/TPC/workflow/src/ZSSpec.cxx:201:21: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+Detectors/TPC/workflow/src/ZSSpec.cxx:272:39: warning: unused variable 'dh' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:278:30: warning: variable 'FEEID' set but not used [-Wunused-but-set-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:279:16: warning: unused variable 'totalSize' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:296:25: warning: comparison of integer expressions of different signedness: 'int' and 'const size_t' {aka 'const long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/ZSSpec.cxx:257:55: warning: unused variable 'sizes' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:262:13: warning: unused variable 'verbosity' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:247:11: warning: unused variable 'outDigits' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:250:11: warning: unused variable 'verbosity' [-Wunused-variable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:309:21: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
+Detectors/TPC/workflow/src/ZSSpec.cxx:316:23: warning: comparison of integer expressions of different signedness: 'int' and 'const size_t' {aka 'const long unsigned int'} [-Wsign-compare]
+Detectors/TPC/workflow/src/ZSSpec.cxx:319:21: warning: moving a local object in a return statement prevents copy elision [-Wpessimizing-move]
 ```
 
 #### `Detectors/TPC/workflow/src/tpc-calib-pad-raw.cxx`
@@ -8211,16 +8215,16 @@ Detectors/Upgrades/ALICE3/GlobalReconstruction/workflow/src/TrackerSpec.cxx:342:
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:37:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:45:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:53:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:59:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:42:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:50:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:58:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:64:3: warning: type qualifiers ignored on function return type [-Wignored-qualifiers]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:291:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
+Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:312:23: warning: comparison of integer expressions of different signedness: 'int' and 'size_t' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h`
@@ -8235,14 +8239,6 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Layer.h:54:9:
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:386:22: warning: unused variable 'p' [-Wunused-variable]
 Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:306:7: warning: unused variable 'volID' [-Wunused-variable]
-```
-
-#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Digitizer.cxx`
-
-```text
-Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Digitizer.cxx:125:10: warning: unused variable 'smearedTime' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Digitizer.cxx:129:12: warning: unused variable 'chipIndex' [-Wunused-variable]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Digitizer.cxx:149:7: warning: unused variable 'digID' [-Wunused-variable]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Layer.cxx`
@@ -9670,11 +9666,11 @@ Framework/Core/src/HTTPParser.cxx:231:18: warning: unused variable 'state' [-Wun
 #### `Framework/Core/src/HistogramRegistry.cxx`
 
 ```text
-Framework/Core/src/HistogramRegistry.cxx:222:27: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HistogramRegistry.cxx:224:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HistogramRegistry.cxx:271:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HistogramRegistry.cxx:273:13: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
-Framework/Core/src/HistogramRegistry.cxx:58:10: warning: 'char* strncpy(char*, const char*, size_t)' specified bound 128 equals destination size [-Wstringop-truncation]
+Framework/Core/src/HistogramRegistry.cxx:223:27: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HistogramRegistry.cxx:225:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HistogramRegistry.cxx:272:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HistogramRegistry.cxx:274:13: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Framework/Core/src/HistogramRegistry.cxx:59:10: warning: 'char* strncpy(char*, const char*, size_t)' specified bound 128 equals destination size [-Wstringop-truncation]
 ```
 
 #### `Framework/Core/src/InputRecord.cxx`
@@ -10547,8 +10543,8 @@ GPU/Utils/Spline2D.h:108:7: warning: implicitly-declared 'o2::gpu::Spline2DBase<
 #### `GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h`
 
 ```text
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:228:12: warning: 'o2::gpu::GPURecoWorkflowSpec::mTPCSectorMask' will be initialized after [-Wreorder]
-GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:221:24: warning:   'std::vector<int> o2::gpu::GPURecoWorkflowSpec::mTPCSectors' [-Wreorder]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:227:12: warning: 'o2::gpu::GPURecoWorkflowSpec::mTPCSectorMask' will be initialized after [-Wreorder]
+GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h:220:24: warning:   'std::vector<int> o2::gpu::GPURecoWorkflowSpec::mTPCSectors' [-Wreorder]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowITS.cxx`
@@ -10560,18 +10556,18 @@ GPU/Workflow/src/GPUWorkflowITS.cxx:39:15: warning: unused variable 'first' [-Wu
 #### `GPU/Workflow/src/GPUWorkflowSpec.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowSpec.cxx:112:1: warning:   when initialized here [-Wreorder]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:598:28: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:598:51: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:804:25: warning: comparison of integer expressions of different signedness: 'const uint32_t' {aka 'const unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:804:100: warning: comparison of integer expressions of different signedness: 'const uint32_t' {aka 'const unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:846:35: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:111:1: warning:   when initialized here [-Wreorder]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:597:28: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:597:51: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int' [-Wsign-compare]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:803:25: warning: comparison of integer expressions of different signedness: 'const uint32_t' {aka 'const unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:803:100: warning: comparison of integer expressions of different signedness: 'const uint32_t' {aka 'const unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:845:35: warning: comparison of integer expressions of different signedness: 'uint32_t' {aka 'unsigned int'} and 'int32_t' {aka 'int'} [-Wsign-compare]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowTPC.cxx:190:32: warning: unused variable 'config' [-Wunused-variable]
+GPU/Workflow/src/GPUWorkflowTPC.cxx:189:32: warning: unused variable 'config' [-Wunused-variable]
 ```
 
 ### Generators
@@ -10693,7 +10689,7 @@ Steer/DigitizerWorkflow/src/HMPIDDigitizerSpec.cxx:104:33: warning: comparison o
 #### `Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx`
 
 ```text
-Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:101:33: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::InteractionTimeRecord>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:102:33: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<o2::InteractionTimeRecord>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
 ```
 
 #### `Steer/DigitizerWorkflow/src/ITS3DigitizerSpec.cxx`

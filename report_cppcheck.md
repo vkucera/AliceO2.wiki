@@ -8,7 +8,7 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `CastIntegerToAddressAtReturn`        | 5 |
+| `CastIntegerToAddressAtReturn`        | 4 |
 | `accessMoved`                         | 2 |
 | `arrayIndexOutOfBounds`               | 2 |
 | `arrayIndexThenCheck`                 | 1 |
@@ -26,21 +26,21 @@ To access the full raw file, add `.md` in the URL.
 | `comparisonOfFuncReturningBoolError`  | 1 |
 | `constParameter`                      | 6 |
 | `constParameterCallback`              | 48 |
-| `constParameterPointer`               | 36 |
+| `constParameterPointer`               | 35 |
 | `constParameterReference`             | 253 |
 | `constStatement`                      | 2 |
-| `constVariable`                       | 39 |
+| `constVariable`                       | 38 |
 | `constVariablePointer`                | 210 |
-| `constVariableReference`              | 626 |
-| `containerOutOfBounds`                | 40 |
-| `cstyleCast`                          | 2058 |
+| `constVariableReference`              | 627 |
+| `containerOutOfBounds`                | 48 |
+| `cstyleCast`                          | 2074 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 308 |
+| `dangerousTypeCast`                   | 306 |
 | `danglingLifetime`                    | 3 |
 | `danglingTempReference`               | 27 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
 | `doubleFree`                          | 1 |
-| `duplInheritedMember`                 | 98 |
+| `duplInheritedMember`                 | 97 |
 | `duplicateAssignExpression`           | 4 |
 | `duplicateBreak`                      | 89 |
 | `duplicateCondition`                  | 14 |
@@ -58,13 +58,14 @@ To access the full raw file, add `.md` in the URL.
 | `intToPointerCast`                    | 3 |
 | `internalAstError`                    | 10 |
 | `invalidContainer`                    | 2 |
+| `invalidFunctionArg`                  | 1 |
 | `invalidPointerCast`                  | 17 |
 | `invalidPrintfArgType_float`          | 1 |
 | `invalidPrintfArgType_sint`           | 31 |
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 193 |
+| `knownConditionTrueFalse`             | 188 |
 | `knownEmptyContainer`                 | 7 |
 | `leakReturnValNotUsed`                | 6 |
 | `legacyUninitvar`                     | 8 |
@@ -80,7 +81,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 20 |
 | `noCopyConstructor`                   | 11 |
-| `noExplicitConstructor`               | 1080 |
+| `noExplicitConstructor`               | 1074 |
 | `noOperatorEq`                        | 11 |
 | `nullPointer`                         | 10 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -91,8 +92,7 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerRedundantCheck`           | 45 |
 | `operatorEqVarError`                  | 56 |
 | `oppositeExpression`                  | 1 |
-| `overlappingStrcmp`                   | 2 |
-| `passedByValue`                       | 568 |
+| `passedByValue`                       | 570 |
 | `pointerSize`                         | 1 |
 | `postfixOperator`                     | 16 |
 | `preprocessorErrorDirective`          | 2 |
@@ -109,7 +109,7 @@ To access the full raw file, add `.md` in the URL.
 | `shadowArgument`                      | 14 |
 | `shadowFunction`                      | 95 |
 | `shadowMember`                        | 31 |
-| `shadowVariable`                      | 345 |
+| `shadowVariable`                      | 346 |
 | `shiftNegativeLHS`                    | 1 |
 | `shiftTooManyBitsSigned`              | 15 |
 | `stlFindInsert`                       | 7 |
@@ -125,9 +125,9 @@ To access the full raw file, add `.md` in the URL.
 | `truncLongCastReturn`                 | 1 |
 | `unassignedVariable`                  | 2 |
 | `uninitMemberVar`                     | 1066 |
-| `uninitMemberVarNoCtor`               | 696 |
+| `uninitMemberVarNoCtor`               | 695 |
 | `uninitMemberVarPrivate`              | 48 |
-| `uninitvar`                           | 35 |
+| `uninitvar`                           | 30 |
 | `unknownEvaluationOrder`              | 3 |
 | `unpreciseMathCall`                   | 6 |
 | `unreachableCode`                     | 20 |
@@ -141,89 +141,42 @@ To access the full raw file, add `.md` in the URL.
 | `useInitializationList`               | 49 |
 | `uselessAssignmentArg`                | 1 |
 | `uselessAssignmentPtrArg`             | 3 |
-| `uselessCallsSubstr`                  | 13 |
+| `uselessCallsSubstr`                  | 14 |
 | `uselessOverride`                     | 26 |
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9482 |
+| total                                 | 9487 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Algorithm`](#algorithm)                   | 25 | 11.2 |
+| [`Algorithm`](#algorithm)                   | 3 | 5.08 |
 | [`CCDB`](#ccdb)                             | 113 | 19.4 |
-| [`Common`](#common)                         | 264 | 11.6 |
-| [`DataFormats`](#dataformats)               | 491 | 9.51 |
-| [`Detectors`](#detectors)                   | 5077 | 8.55 |
+| [`Common`](#common)                         | 263 | 11.1 |
+| [`DataFormats`](#dataformats)               | 490 | 9.48 |
+| [`Detectors`](#detectors)                   | 5105 | 8.58 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
 | [`Framework`](#framework)                   | 1916 | 18 |
 | [`GPU`](#gpu)                               | 1023 | 12.1 |
 | [`Generators`](#generators)                 | 35 | 4.52 |
-| [`Steer`](#steer)                           | 83 | 10.4 |
-| [`Utilities`](#utilities)                   | 164 | 7.64 |
+| [`Steer`](#steer)                           | 84 | 10.5 |
+| [`Utilities`](#utilities)                   | 164 | 7.63 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 109 | 26.9 |
 | [`run`](#run)                               | 50 | 13.3 |
-| total                                       | 9482 | 10.3 |
+| total                                       | 9487 | 10.3 |
 
 ## Issues
 
 ### Algorithm
-
-#### `Algorithm/include/Algorithm/PageParser.h`
-
-```text
-Algorithm/include/Algorithm/PageParser.h:214:5: style: Class 'Iterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Algorithm/include/Algorithm/PageParser.h:336:24: style: Condition 'std::is_void<T>::value' is always false [knownConditionTrueFalse]
-Algorithm/include/Algorithm/PageParser.h:355:9: style: Condition '!std::is_void<GroupType>::value' is always true [knownConditionTrueFalse]
-Algorithm/include/Algorithm/PageParser.h:270:7: portability: Returning an integer in a function with pointer return type is not portable. [CastIntegerToAddressAtReturn]
-Algorithm/include/Algorithm/PageParser.h:214:5: style: Class 'Iterator < const ClusterData >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Algorithm/include/Algorithm/PageParser.h:214:5: style: Class 'Iterator < ClusterData >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Algorithm/include/Algorithm/PageParser.h:355:9: style: Condition '!std::is_void<void>::value' is always false [knownConditionTrueFalse]
-```
 
 #### `Algorithm/include/Algorithm/RangeTokenizer.h`
 
 ```text
 Algorithm/include/Algorithm/RangeTokenizer.h:80:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
 Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
-```
-
-#### `Algorithm/include/Algorithm/TableView.h`
-
-```text
-Algorithm/include/Algorithm/TableView.h:67:14: warning: Member variable 'FrameIndex::row' has no initializer. [uninitMemberVarNoCtor]
-Algorithm/include/Algorithm/TableView.h:273:16: warning: The class 'outerIterator' defines member function with name 'operator++' also defined in its parent class 'iterator'. [duplInheritedMember]
-Algorithm/include/Algorithm/TableView.h:122:49: style: C-style pointer casting [cstyleCast]
-Algorithm/include/Algorithm/TableView.h:122:49: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Algorithm/include/Algorithm/TableView.h:98:49: style: Parameter 'seqData' can be declared as pointer to const [constParameterPointer]
-```
-
-#### `Algorithm/test/pageparser.cxx`
-
-```text
-Algorithm/test/pageparser.cxx:32:3: style: Struct 'PageHeader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Algorithm/test/pageparser.cxx:74:27: style: Condition 'std::is_void<int>::value' is always false [knownConditionTrueFalse]
-Algorithm/test/pageparser.cxx:113:9: style: Condition '!std::is_void<int>::value' is always true [knownConditionTrueFalse]
-Algorithm/test/pageparser.cxx:142:7: style: Condition '!std::is_void<int>::value' is always true [knownConditionTrueFalse]
-```
-
-#### `Algorithm/test/parser.cxx`
-
-```text
-Algorithm/test/parser.cxx:32:3: style: Struct 'Header' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Algorithm/test/parser.cxx:40:3: style: Struct 'Trailer' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `Algorithm/test/tableview.cxx`
-
-```text
-Algorithm/test/tableview.cxx:82:29: style: C-style pointer casting [cstyleCast]
-Algorithm/test/tableview.cxx:83:29: style: C-style pointer casting [cstyleCast]
-Algorithm/test/tableview.cxx:149:28: style: C-style pointer casting [cstyleCast]
-Algorithm/test/tableview.cxx:102:12: style: Variable 'requiredNofRowsInColumn' can be declared as const array [constVariable]
 ```
 
 #### `Algorithm/test/test_mpl_tools.cxx`
@@ -460,8 +413,6 @@ Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:846:58: style: Argument 'mCur
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:901:52: style: Argument 'mCurHyp' shadows outer member [shadowMember]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1010:54: style: Argument 'mCurHyp' shadows outer member [shadowMember]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:841:22: warning: Uninitialized variable: finalZ [uninitvar]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:986:9: warning: Uninitialized variable: posX [uninitvar]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:994:9: warning: Uninitialized variable: posY [uninitvar]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:743:10: style: Unused variable: Z [unusedVariable]
 ```
 
@@ -613,6 +564,7 @@ Common/MathUtils/include/MathUtils/RandomRing.h:61:3: style: Class 'RandomRing' 
 
 ```text
 Common/MathUtils/include/MathUtils/fit.h:818:3: style: Struct 'RollingStats' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Common/MathUtils/include/MathUtils/fit.h:386:25: warning: Either the condition 'v<0' is redundant or std::log() argument nr 1 can have invalid value. The value is 0 but the valid values are '4.94066e-324:'. [invalidFunctionArg]
 Common/MathUtils/include/MathUtils/fit.h:735:11: style: Local variable 'mid' shadows outer variable [shadowVariable]
 Common/MathUtils/include/MathUtils/fit.h:735:32: style: Local variable 'i' shadows outer variable [shadowVariable]
 Common/MathUtils/include/MathUtils/fit.h:782:9: style: Local variable 'median' shadows outer function [shadowFunction]
@@ -708,28 +660,28 @@ Common/Utils/include/CommonUtils/CompStream.h:108:3: style: Class 'ocomp_stream'
 #### `Common/Utils/include/CommonUtils/ConfigurableParam.h`
 
 ```text
-Common/Utils/include/CommonUtils/ConfigurableParam.h:217:78: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParam.h:95:16: style: Variable 'v' can be declared as reference to const [constVariableReference]
-Common/Utils/include/CommonUtils/ConfigurableParam.h:105:16: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Common/Utils/include/CommonUtils/ConfigurableParam.h:434:78: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParam.h:104:16: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Common/Utils/include/CommonUtils/ConfigurableParam.h:114:16: style: Variable 'v' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Common/Utils/include/CommonUtils/ConfigurableParamHelper.h`
 
 ```text
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:148:60: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:161:52: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:174:76: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:174:89: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:192:79: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:192:92: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:201:26: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:288:60: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:301:52: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:314:79: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:314:92: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:332:82: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:332:95: style: C-style pointer casting [cstyleCast]
-Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:341:26: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:185:60: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:198:52: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:211:76: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:211:89: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:229:79: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:229:92: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:238:26: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:325:60: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:338:52: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:351:79: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:351:92: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:369:82: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:369:95: style: C-style pointer casting [cstyleCast]
+Common/Utils/include/CommonUtils/ConfigurableParamHelper.h:378:26: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Common/Utils/include/CommonUtils/ConfigurationMacroHelper.h`
@@ -798,69 +750,69 @@ Common/Utils/include/CommonUtils/ValueMonitor.h:48:3: style: Class 'ValueMonitor
 #### `Common/Utils/src/ConfigurableParam.cxx`
 
 ```text
-Common/Utils/src/ConfigurableParam.cxx:119:16: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:826:27: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:846:45: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:847:29: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:862:54: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:863:29: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:815:42: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:816:29: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:661:10: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:661:32: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParam.cxx:704:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:708:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:712:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:716:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:720:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:724:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:728:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:732:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:736:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:740:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:744:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:752:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:756:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:760:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:780:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:892:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:896:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:900:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:904:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:908:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:912:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:916:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:920:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:924:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:928:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:932:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:940:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:944:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:948:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Common/Utils/src/ConfigurableParam.cxx:182:18: style: Variable 'pair' can be declared as reference to const [constVariableReference]
-Common/Utils/src/ConfigurableParam.cxx:522:16: style: Variable 'token' can be declared as reference to const [constVariableReference]
-Common/Utils/src/ConfigurableParam.cxx:578:34: style: Parameter 'el' can be declared as reference to const [constParameterReference]
+Common/Utils/src/ConfigurableParam.cxx:508:16: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1296:27: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1316:45: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1317:29: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1332:54: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1333:29: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1285:42: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1286:29: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1131:10: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1131:32: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParam.cxx:1174:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1178:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1182:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1186:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1190:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1194:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1198:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1202:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1206:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1210:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1214:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1222:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1226:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1230:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1250:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1362:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1366:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1370:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1374:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1378:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1382:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1386:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1390:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1394:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1398:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1402:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1410:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1414:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:1418:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Common/Utils/src/ConfigurableParam.cxx:700:14: style: Local variable 'iter' shadows outer variable [shadowVariable]
+Common/Utils/src/ConfigurableParam.cxx:571:18: style: Variable 'pair' can be declared as reference to const [constVariableReference]
+Common/Utils/src/ConfigurableParam.cxx:961:16: style: Variable 'token' can be declared as reference to const [constVariableReference]
+Common/Utils/src/ConfigurableParam.cxx:1017:34: style: Parameter 'el' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Common/Utils/src/ConfigurableParamHelper.cxx`
 
 ```text
-Common/Utils/src/ConfigurableParamHelper.cxx:84:15: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:177:26: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:207:22: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:300:22: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:391:24: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:392:26: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:438:24: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:439:26: style: C-style pointer casting [cstyleCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:190:13: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:410:30: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:411:36: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:455:30: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:456:36: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Common/Utils/src/ConfigurableParamHelper.cxx:342:13: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
-Common/Utils/src/ConfigurableParamHelper.cxx:141:47: warning: The expression 'strcmp(tname,"std::string") != 0' is suspicious. It overlaps 'strcmp(tname,"string") == 0'. [overlappingStrcmp]
-Common/Utils/src/ConfigurableParamHelper.cxx:282:45: warning: The expression 'strcmp(tname,"std::string") != 0' is suspicious. It overlaps 'strcmp(tname,"string") == 0'. [overlappingStrcmp]
+Common/Utils/src/ConfigurableParamHelper.cxx:96:15: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:198:26: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:231:22: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:325:22: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:330:18: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:436:24: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:437:26: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:491:24: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:492:26: style: C-style pointer casting [cstyleCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:211:13: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:464:30: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:465:36: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:514:30: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:515:36: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Common/Utils/src/ConfigurableParamHelper.cxx:388:13: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
 ```
 
 #### `Common/Utils/src/DebugStreamer.cxx`
@@ -933,7 +885,7 @@ Common/Utils/src/TreeStreamRedirector.cxx:167:23: style: C-style pointer casting
 #### `Common/Utils/test/testConfigurableParam.cxx`
 
 ```text
-Common/Utils/test/testConfigurableParam.cxx:62:9: style: Variable 'param' can be declared as reference to const [constVariableReference]
+Common/Utils/test/testConfigurableParam.cxx:69:9: style: Variable 'param' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Common/Utils/test/testMemFileHelper.cxx`
@@ -959,12 +911,6 @@ Common/Utils/test/testTreeStream.cxx:179:15: style: Variable 'pvecSparse1' can b
 ```
 
 ### DataFormats
-
-#### `DataFormats/Calibration/include/DataFormatsCalibration/MeanVertexObject.h`
-
-```text
-DataFormats/Calibration/include/DataFormatsCalibration/MeanVertexObject.h:93:12: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-```
 
 #### `DataFormats/Detectors/CPV/include/DataFormatsCPV/BadChannelMap.h`
 
@@ -3452,6 +3398,7 @@ Detectors/EMCAL/base/include/EMCALBase/TriggerMappingErrors.h:282:3: style: Clas
 
 ```text
 Detectors/EMCAL/base/include/EMCALBase/TriggerMappingV2.h:77:3: style: Class 'TriggerMappingV2' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/EMCAL/base/include/EMCALBase/TriggerMappingV2.h:442:23: style: Condition 'supermoduleID<20' is always true [knownConditionTrueFalse]
 ```
 
 #### `Detectors/EMCAL/base/src/Mapper.cxx`
@@ -3739,7 +3686,6 @@ Detectors/EMCAL/calibration/run/runCalibOffline.cxx:259:28: style: C-style point
 
 ```text
 Detectors/EMCAL/calibration/src/EMCALCalibExtractor.cxx:76:11: warning: Uninitialized variable: vecCol [uninitvar]
-Detectors/EMCAL/calibration/src/EMCALCalibExtractor.cxx:85:11: warning: Uninitialized variable: vecRow [uninitvar]
 ```
 
 #### `Detectors/EMCAL/calibration/src/EMCALChannelData.cxx`
@@ -5239,6 +5185,8 @@ Detectors/GlobalTracking/src/MatchTOF.cxx:1405:17: error: Out of bounds access i
 Detectors/GlobalTracking/src/MatchTOF.cxx:1405:58: error: Out of bounds access in expression 'nStepsInsideSameStrip[ibc]' because 'nStepsInsideSameStrip' is empty. [containerOutOfBounds]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1406:17: error: Out of bounds access in expression 'deltaPos[ibc]' because 'deltaPos' is empty. [containerOutOfBounds]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1406:58: error: Out of bounds access in expression 'nStepsInsideSameStrip[ibc]' because 'nStepsInsideSameStrip' is empty. [containerOutOfBounds]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1432:20: error: Out of bounds access in expression 'detId[ibc]' because 'detId' is empty. [containerOutOfBounds]
+Detectors/GlobalTracking/src/MatchTOF.cxx:1432:65: error: Out of bounds access in expression 'detId[ibc]' because 'detId' is empty. [containerOutOfBounds]
 Detectors/GlobalTracking/src/MatchTOF.cxx:172:15: style: Unused variable: trkType [unusedVariable]
 Detectors/GlobalTracking/src/MatchTOF.cxx:832:24: style: Unused variable: posBeforeProp [unusedVariable]
 Detectors/GlobalTracking/src/MatchTOF.cxx:1063:11: style: Unused variable: trackIdTOF [unusedVariable]
@@ -6168,6 +6116,21 @@ Detectors/ITSMFT/ITS/macros/test/CheckDigits.C:38:143: performance: Function par
 Detectors/ITSMFT/ITS/macros/test/CheckDuplicates.C:36:20: style: C-style pointer casting [cstyleCast]
 Detectors/ITSMFT/ITS/macros/test/CheckDuplicates.C:232:11: style: Local variable 'output' shadows outer argument [shadowArgument]
 Detectors/ITSMFT/ITS/macros/test/CheckDuplicates.C:35:10: style: Variable 'file1' can be declared as pointer to const [constVariablePointer]
+```
+
+#### `Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C`
+
+```text
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:89:16: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:94:17: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:97:29: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:101:21: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:113:21: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:130:22: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:145:22: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:157:21: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:178:21: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/macros/test/CheckITSTracksVsROF.C:180:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/macros/test/CheckLUtime.C`
@@ -7946,13 +7909,6 @@ Detectors/MUON/MCH/Clustering/src/mathiesonFit.cxx:88:11: style: Variable 'cathM
 Detectors/MUON/MCH/Clustering/src/mathiesonFit.cxx:89:11: style: Variable 'zCathTotalCharge' can be declared as pointer to const [constVariablePointer]
 Detectors/MUON/MCH/Clustering/src/mathiesonFit.cxx:1101:11: style: Variable 'w' can be declared as pointer to const [constVariablePointer]
 Detectors/MUON/MCH/Clustering/src/mathiesonFit.cxx:200:23: error: Uninitialized variable: sumNormalizedZ[0] [legacyUninitvar]
-```
-
-#### `Detectors/MUON/MCH/Clustering/src/poissonEM.cxx`
-
-```text
-Detectors/MUON/MCH/Clustering/src/poissonEM.cxx:399:7: warning: Uninitialized variable: qPixCut [uninitvar]
-Detectors/MUON/MCH/Clustering/src/poissonEM.cxx:405:58: warning: Uninitialized variable: qPadPrediction [uninitvar]
 ```
 
 #### `Detectors/MUON/MCH/Conditions/include/MCHConditions/Cathode.h`
@@ -10749,6 +10705,11 @@ Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:985:14: style: 
 Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1048:60: style: Variable 'cmatD' can be declared as const array [constVariableReference]
 Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1462:61: style: Parameter 'x' can be declared as const array [constParameterReference]
 Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1462:100: style: Parameter 'y' can be declared as const array [constParameterReference]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:901:18: error: Out of bounds access in expression 'currVox[nbOK]' because 'currVox' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:902:20: error: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxX]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:903:20: error: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxF]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:904:20: error: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxZ]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:905:20: error: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxV]' because 'currCache' is empty. [containerOutOfBounds]
 Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:890:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
 Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:891:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
 Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:892:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
@@ -11085,8 +11046,10 @@ Detectors/TPC/calibration/src/CalibdEdx.cxx:514:24: style: Local variable 'i' sh
 #### `Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx`
 
 ```text
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:140:16: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:169:19: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:153:16: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:182:19: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:242:27: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx:249:36: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/calibration/src/IDCAverageGroup.cxx`
@@ -11147,6 +11110,12 @@ Detectors/TPC/calibration/src/SACDrawHelper.cxx:120:7: style: Consecutive return
 Detectors/TPC/calibration/src/SACDrawHelper.cxx:124:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
 Detectors/TPC/calibration/src/SACDrawHelper.cxx:131:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
 Detectors/TPC/calibration/src/SACDrawHelper.cxx:135:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+```
+
+#### `Detectors/TPC/calibration/src/SectorEdgeFluctuations.cxx`
+
+```text
+Detectors/TPC/calibration/src/SectorEdgeFluctuations.cxx:138:21: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
 ```
 
 #### `Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx`
@@ -11730,8 +11699,8 @@ Detectors/TPC/spacecharge/macro/createSCHistosFromHits.C:480:15: performance: Pa
 #### `Detectors/TPC/spacecharge/src/DataContainer3D.cxx`
 
 ```text
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:500:17: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:234:83: style: Parameter 'val' can be declared as reference to const [constParameterReference]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:233:17: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:130:83: style: Parameter 'val' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Detectors/TPC/workflow/include/TPCWorkflow/CalibLaserTracksSpec.h`
@@ -12028,16 +11997,17 @@ Detectors/TPC/workflow/src/TPCRefitter.cxx:656:13: style: Local variable 'chi2re
 #### `Detectors/TPC/workflow/src/TPCScalerSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCScalerSpec.cxx:242:32: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/workflow/src/TPCScalerSpec.cxx:258:25: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/workflow/src/TPCScalerSpec.cxx:268:38: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/src/TPCScalerSpec.cxx:264:32: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/src/TPCScalerSpec.cxx:280:25: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/src/TPCScalerSpec.cxx:290:38: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1339:19: style: Local variable 'nClITS' shadows outer variable [shadowVariable]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1340:19: style: Local variable 'chi2ITS' shadows outer variable [shadowVariable]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:885:38: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1350:19: style: Local variable 'nClITS' shadows outer variable [shadowVariable]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1351:19: style: Local variable 'chi2ITS' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCVDriftTglCalibSpec.cxx`
@@ -12056,21 +12026,21 @@ Detectors/TPC/workflow/src/TrackAndClusterFilterSpec.cxx:122:66: performance: Fu
 #### `Detectors/TPC/workflow/src/ZSSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/ZSSpec.cxx:283:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/TPC/workflow/src/ZSSpec.cxx:191:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Detectors/TPC/workflow/src/ZSSpec.cxx:80:72: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:82:11: style: Variable 'zsoutput' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:84:11: style: Variable 'verify' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:85:11: style: Variable 'sizes' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:86:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:100:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:245:49: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:248:11: style: Variable 'outDigits' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:251:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:263:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:219:38: style: struct member 'ProcessAttributes::zsinput' is never used. [unusedStructMember]
-Detectors/TPC/workflow/src/ZSSpec.cxx:220:31: style: struct member 'ProcessAttributes::sizes' is never used. [unusedStructMember]
-Detectors/TPC/workflow/src/ZSSpec.cxx:258:55: style: Unused variable: sizes [unusedVariable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:282:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/TPC/workflow/src/ZSSpec.cxx:190:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Detectors/TPC/workflow/src/ZSSpec.cxx:79:72: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:81:11: style: Variable 'zsoutput' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:83:11: style: Variable 'verify' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:84:11: style: Variable 'sizes' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:85:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:99:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:244:49: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:247:11: style: Variable 'outDigits' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:250:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:262:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:218:38: style: struct member 'ProcessAttributes::zsinput' is never used. [unusedStructMember]
+Detectors/TPC/workflow/src/ZSSpec.cxx:219:31: style: struct member 'ProcessAttributes::sizes' is never used. [unusedStructMember]
+Detectors/TPC/workflow/src/ZSSpec.cxx:257:55: style: Unused variable: sizes [unusedVariable]
 ```
 
 #### `Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx`
@@ -13127,7 +13097,21 @@ Detectors/Upgrades/ALICE3/IOTOF/DataFormatsIOTOF/include/DataFormatsIOTOF/Digit.
 #### `Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:28:3: style: Class 'GeometryTGeo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Upgrades/ALICE3/IOTOF/base/include/IOTOFBase/GeometryTGeo.h:33:3: style: Class 'GeometryTGeo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:110:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:118:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:264:12: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:270:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:283:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:289:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:78:35: performance: Function parameter 'digifile' should be passed by const reference. [passedByValue]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:78:76: performance: Function parameter 'hitfile' should be passed by const reference. [passedByValue]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:97:9: style: Variable 'iotofPars' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Chip.h`
@@ -15602,9 +15586,9 @@ Framework/Core/include/Framework/GuiCallbackContext.h:39:12: warning: Member var
 #### `Framework/Core/include/Framework/HistogramRegistry.h`
 
 ```text
-Framework/Core/include/Framework/HistogramRegistry.h:149:3: style: Class 'HistogramRegistry' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/HistogramRegistry.h:137:15: style: Struct 'HistName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/HistogramRegistry.h:145:15: style: Struct 'HistName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramRegistry.h:145:3: style: Class 'HistogramRegistry' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramRegistry.h:133:15: style: Struct 'HistName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramRegistry.h:141:15: style: Struct 'HistName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/HistogramSpec.h`
@@ -16418,9 +16402,9 @@ Framework/Core/src/HTTPParser.h:166:36: style: Argument 'frame' shadows outer fu
 #### `Framework/Core/src/HistogramRegistry.cxx`
 
 ```text
-Framework/Core/src/HistogramRegistry.cxx:138:29: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/HistogramRegistry.cxx:302:54: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/HistogramRegistry.cxx:332:14: style: Variable 'step' can be declared as reference to const [constVariableReference]
+Framework/Core/src/HistogramRegistry.cxx:139:29: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/HistogramRegistry.cxx:303:54: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/HistogramRegistry.cxx:333:14: style: Variable 'step' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/Core/src/IndexJSONHelpers.cxx`
@@ -19963,25 +19947,25 @@ GPU/Workflow/src/GPUWorkflowPipeline.cxx:177:23: style: Local variable 'lk' shad
 #### `GPU/Workflow/src/GPUWorkflowSpec.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowSpec.cxx:574:120: style: Boolean result is used in bitwise operation. Clarify expression with parentheses. [clarifyCondition]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:496:27: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:751:41: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:816:12: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:816:35: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:927:44: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:927:91: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:940:41: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:940:87: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:625:98: style: Redundant pointer operation on 'ptrEp' - it's already a variable. [redundantPointerOp]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:540:38: style: Unused variable: inputs [unusedVariable]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:611:72: style: Variable 'trdInputContainer' is not assigned a value. [unassignedVariable]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:573:120: style: Boolean result is used in bitwise operation. Clarify expression with parentheses. [clarifyCondition]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:495:27: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:750:41: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:815:12: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:815:35: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:926:44: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:926:91: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:939:41: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:939:87: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:624:98: style: Redundant pointer operation on 'ptrEp' - it's already a variable. [redundantPointerOp]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:539:38: style: Unused variable: inputs [unusedVariable]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:610:72: style: Variable 'trdInputContainer' is not assigned a value. [unassignedVariable]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowTPC.cxx:404:10: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowTPC.cxx:404:51: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowTPC.cxx:403:10: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowTPC.cxx:403:51: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/Workflow/src/O2GPUDPLDisplay.cxx`
@@ -20159,8 +20143,8 @@ Steer/DigitizerWorkflow/src/GRPUpdaterSpec.cxx:52:37: style: Parameter 'ic' can 
 
 ```text
 Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:51:3: style: Class 'IOTOFDPLDigitizerTask' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:97:11: style: Variable 'eventParts' can be declared as reference to const [constVariableReference]
-Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:172:33: style: class member 'IOTOFDPLDigitizerTask::mHitsP' is never used. [unusedStructMember]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:98:11: style: Variable 'eventParts' can be declared as reference to const [constVariableReference]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:173:33: style: class member 'IOTOFDPLDigitizerTask::mHitsP' is never used. [unusedStructMember]
 ```
 
 #### `Steer/DigitizerWorkflow/src/ITS3DigitizerSpec.cxx`
@@ -20272,6 +20256,7 @@ Steer/include/Steer/MCKinematicsReader.h:49:3: style: Class 'MCKinematicsReader'
 Steer/include/Steer/MCKinematicsReader.h:59:3: style: Class 'MCKinematicsReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Steer/include/Steer/MCKinematicsReader.h:170:26: warning: Either the condition 'mTracks[source][event]==nullptr' is redundant or there is possible null pointer dereference: mTracks[source][event]. [nullPointerRedundantCheck]
 Steer/include/Steer/MCKinematicsReader.h:167:22: warning: Either the condition 'mTracks[source].size()==0' is redundant or expression 'mTracks[source][event]' causes access out of bounds. [containerOutOfBounds]
+Steer/include/Steer/MCKinematicsReader.h:170:26: warning: Either the condition 'mTracks[source].size()==0' is redundant or expression 'mTracks[source][event]' causes access out of bounds. [containerOutOfBounds]
 ```
 
 #### `Steer/include/Steer/O2MCApplication.h`
@@ -20447,7 +20432,7 @@ Utilities/Mergers/src/FullHistoryMerger.cxx:152:12: style: C-style pointer casti
 #### `Utilities/Mergers/src/MergerAlgorithm.cxx`
 
 ```text
-Utilities/Mergers/src/MergerAlgorithm.cxx:85:100: performance: Function parameter 'otherObjects' should be passed by const reference. [passedByValue]
+Utilities/Mergers/src/MergerAlgorithm.cxx:86:100: performance: Function parameter 'otherObjects' should be passed by const reference. [passedByValue]
 ```
 
 #### `Utilities/Mergers/src/ObjectStore.cxx`
