@@ -138,7 +138,7 @@ To access the full raw file, add `.md` in the URL.
 | `unusedPrivateFunction`               | 2 |
 | `unusedScopedObject`                  | 4 |
 | `unusedStructMember`                  | 101 |
-| `unusedVariable`                      | 213 |
+| `unusedVariable`                      | 211 |
 | `useInitializationList`               | 49 |
 | `uselessAssignmentArg`                | 1 |
 | `uselessAssignmentPtrArg`             | 3 |
@@ -147,7 +147,7 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9509 |
+| total                                 | 9507 |
 
 ### Per directory, per line
 
@@ -157,7 +157,7 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 113 | 19.4 |
 | [`Common`](#common)                         | 263 | 11.1 |
 | [`DataFormats`](#dataformats)               | 490 | 9.48 |
-| [`Detectors`](#detectors)                   | 5120 | 8.6 |
+| [`Detectors`](#detectors)                   | 5118 | 8.6 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
 | [`Framework`](#framework)                   | 1914 | 18 |
 | [`GPU`](#gpu)                               | 1027 | 12.1 |
@@ -167,7 +167,7 @@ To access the full raw file, add `.md` in the URL.
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 110 | 27.2 |
 | [`run`](#run)                               | 51 | 13.6 |
-| total                                       | 9509 | 10.3 |
+| total                                       | 9507 | 10.3 |
 
 ## Issues
 
@@ -176,8 +176,8 @@ To access the full raw file, add `.md` in the URL.
 #### `Algorithm/include/Algorithm/RangeTokenizer.h`
 
 ```text
-Algorithm/include/Algorithm/RangeTokenizer.h:80:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
 Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+Algorithm/include/Algorithm/RangeTokenizer.h:80:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
 ```
 
 #### `Algorithm/test/test_mpl_tools.cxx`
@@ -441,13 +441,13 @@ Common/Field/include/Field/MagFieldParam.h:48:3: style: Class 'MagFieldParam' ha
 #### `Common/Field/include/Field/MagneticField.h`
 
 ```text
-Common/Field/include/Field/MagneticField.h:65:3: style: Class 'MagneticField' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Common/Field/include/Field/MagneticField.h:93:12: style: Variable 'xyz' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:101:12: style: Variable 'xyz' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:109:12: style: Variable 'xyz' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:119:12: style: Variable 'xyzd' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:128:12: style: Variable 'xyzd' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:139:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:66:3: style: Class 'MagneticField' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Common/Field/include/Field/MagneticField.h:94:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:102:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:110:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:120:12: style: Variable 'xyzd' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:129:12: style: Variable 'xyzd' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:140:12: style: Variable 'xyz' can be declared as const array [constVariable]
 ```
 
 #### `Common/Field/include/Field/MagneticWrapperChebyshev.h`
@@ -10682,11 +10682,11 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:1
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:159:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:159:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:159:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:249:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:249:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:160:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:160:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:160:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:250:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:250:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C`
@@ -10704,9 +10704,7 @@ Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:127:35: performan
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1179:18: style: Local variable 'iCl' shadows outer variable [shadowVariable]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:513:14: style: Unused variable: clusterIndexInRow [unusedVariable]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:985:14: style: Unused variable: clusterIndexInRow [unusedVariable]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1195:18: style: Local variable 'iCl' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
@@ -20095,11 +20093,11 @@ Generators/src/GeneratorFactory.cxx:281:11: style: Variable 'hybridparam' can be
 #### `Generators/src/GeneratorFromFile.cxx`
 
 ```text
-Generators/src/GeneratorFromFile.cxx:140:11: style: Condition 'wanttracking' is always true [knownConditionTrueFalse]
-Generators/src/GeneratorFromFile.cxx:278:21: warning: Either the condition 'tracks' is redundant or there is possible null pointer dereference: tracks. [nullPointerRedundantCheck]
-Generators/src/GeneratorFromFile.cxx:105:19: style: C-style pointer casting [cstyleCast]
-Generators/src/GeneratorFromFile.cxx:194:15: style: C-style pointer casting [cstyleCast]
-Generators/src/GeneratorFromFile.cxx:462:14: style: Variable 'fn' can be declared as reference to const [constVariableReference]
+Generators/src/GeneratorFromFile.cxx:141:11: style: Condition 'wanttracking' is always true [knownConditionTrueFalse]
+Generators/src/GeneratorFromFile.cxx:279:21: warning: Either the condition 'tracks' is redundant or there is possible null pointer dereference: tracks. [nullPointerRedundantCheck]
+Generators/src/GeneratorFromFile.cxx:106:19: style: C-style pointer casting [cstyleCast]
+Generators/src/GeneratorFromFile.cxx:195:15: style: C-style pointer casting [cstyleCast]
+Generators/src/GeneratorFromFile.cxx:465:14: style: Variable 'fn' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Generators/src/GeneratorHybrid.cxx`

@@ -27,7 +27,7 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 8 | 13.5 |
 | [`CCDB`](#ccdb)                             | 98 | 16.8 |
-| [`Common`](#common)                         | 387 | 16.4 |
+| [`Common`](#common)                         | 387 | 16.3 |
 | [`DataFormats`](#dataformats)               | 854 | 16.5 |
 | [`Detectors`](#detectors)                   | 7722 | 13 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.13 |
@@ -458,7 +458,7 @@ Common/Field/src/MagFieldFast.cxx:104: error: Avoid magic numbers in expressions
 #### `Common/Field/src/MagneticField.cxx`
 
 ```text
-Common/Field/src/MagneticField.cxx:191: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Common/Field/src/MagneticField.cxx:201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Common/Field/src/MagneticWrapperChebyshev.cxx`
@@ -13348,9 +13348,9 @@ Detectors/TPC/baserecsim/src/TPCFlagsMemberCustomStreamer.cxx:16: error: Do not 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:97: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:98: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:99: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:100: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C`
@@ -13372,19 +13372,19 @@ Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:313: error: Avo
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:914: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1287: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1288: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1300: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1301: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1318: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1386: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1387: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1395: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1330: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1564: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:922: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1303: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1304: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1316: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1317: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1334: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1402: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1403: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1411: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1338: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1346: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1580: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`

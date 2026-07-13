@@ -12,7 +12,7 @@ To access the full raw file, add `.md` in the URL.
 | `build/explicit_make_pair`      | 6 |
 | `build/include`                 | 343 |
 | `build/include_subdir`          | 54 |
-| `build/include_what_you_use`    | 6116 |
+| `build/include_what_you_use`    | 6117 |
 | `build/printf_format`           | 8 |
 | `build/storage_class`           | 79 |
 | `legal/copyright`               | 104 |
@@ -28,7 +28,7 @@ To access the full raw file, add `.md` in the URL.
 | `runtime/arrays`                | 184 |
 | `runtime/casting`               | 1 |
 | `runtime/explicit`              | 807 |
-| `runtime/int`                   | 3562 |
+| `runtime/int`                   | 3564 |
 | `runtime/operator`              | 3 |
 | `runtime/printf`                | 171 |
 | `runtime/string`                | 145 |
@@ -43,7 +43,7 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/operators`          | 21 |
 | `whitespace/parens`             | 2073 |
 | `whitespace/tab`                | 30 |
-| total                           | 26562 |
+| total                           | 26565 |
 
 ### Per directory, per line
 
@@ -53,10 +53,10 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 289 | 49.5 |
 | [`Common`](#common)                         | 407 | 17.2 |
 | [`DataFormats`](#dataformats)               | 1220 | 23.6 |
-| [`Detectors`](#detectors)                   | 17383 | 29.2 |
+| [`Detectors`](#detectors)                   | 17385 | 29.2 |
 | [`EventVisualisation`](#eventvisualisation) | 234 | 31.2 |
 | [`Examples`](#examples)                     | 1 | 4.31 |
-| [`Framework`](#framework)                   | 4336 | 40.8 |
+| [`Framework`](#framework)                   | 4337 | 40.8 |
 | [`GPU`](#gpu)                               | 1555 | 18.4 |
 | [`Generators`](#generators)                 | 246 | 31.8 |
 | [`Steer`](#steer)                           | 139 | 17.4 |
@@ -65,7 +65,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 136 | 33.6 |
 | [`run`](#run)                               | 119 | 31.7 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 26562 | 28.8 |
+| total                                       | 26565 | 28.8 |
 
 ## Issues
 
@@ -578,10 +578,10 @@ Common/Field/include/Field/MagFieldParam.h:48:  Constructors callable with one a
 #### `Common/Field/include/Field/MagneticField.h`
 
 ```text
-Common/Field/include/Field/MagneticField.h:65:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Common/Field/include/Field/MagneticField.h:217:  Using C-style cast.  Use reinterpret_cast<Char_t*>(...) instead  [readability/casting] [4]
-Common/Field/include/Field/MagneticField.h:219:  Using C-style cast.  Use reinterpret_cast<Char_t*>(...) instead  [readability/casting] [4]
-Common/Field/include/Field/MagneticField.h:243:  Add #include <string> for string  [build/include_what_you_use] [4]
+Common/Field/include/Field/MagneticField.h:66:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Common/Field/include/Field/MagneticField.h:218:  Using C-style cast.  Use reinterpret_cast<Char_t*>(...) instead  [readability/casting] [4]
+Common/Field/include/Field/MagneticField.h:220:  Using C-style cast.  Use reinterpret_cast<Char_t*>(...) instead  [readability/casting] [4]
+Common/Field/include/Field/MagneticField.h:244:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Common/Field/include/Field/MagneticWrapperChebyshev.h`
@@ -632,17 +632,17 @@ Common/Field/src/MagFieldParam.cxx:101:  Do not use variable-length arrays.  Use
 #### `Common/Field/src/MagneticField.cxx`
 
 ```text
-Common/Field/src/MagneticField.cxx:158:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Common/Field/src/MagneticField.cxx:177:  You don't need a ; after a }  [readability/braces] [4]
-Common/Field/src/MagneticField.cxx:410:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Common/Field/src/MagneticField.cxx:661:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Common/Field/src/MagneticField.cxx:661:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Common/Field/src/MagneticField.cxx:661:  If you can, use sizeof(ttl) instead of 79 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Common/Field/src/MagneticField.cxx:662:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Common/Field/src/MagneticField.cxx:662:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Common/Field/src/MagneticField.cxx:638:  Add #include <string> for string  [build/include_what_you_use] [4]
-Common/Field/src/MagneticField.cxx:661:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Common/Field/src/MagneticField.cxx:725:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Common/Field/src/MagneticField.cxx:168:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Common/Field/src/MagneticField.cxx:187:  You don't need a ; after a }  [readability/braces] [4]
+Common/Field/src/MagneticField.cxx:420:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
+Common/Field/src/MagneticField.cxx:671:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Common/Field/src/MagneticField.cxx:671:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Common/Field/src/MagneticField.cxx:671:  If you can, use sizeof(ttl) instead of 79 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Common/Field/src/MagneticField.cxx:672:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Common/Field/src/MagneticField.cxx:672:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Common/Field/src/MagneticField.cxx:648:  Add #include <string> for string  [build/include_what_you_use] [4]
+Common/Field/src/MagneticField.cxx:671:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Common/Field/src/MagneticField.cxx:735:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
 ```
 
 #### `Common/Field/src/MagneticWrapperChebyshev.cxx`
@@ -21724,28 +21724,28 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/SpacePointsCalibConfPa
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:77:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:78:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:79:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:80:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:81:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:86:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:82:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:87:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:88:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:89:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:90:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:93:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:106:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:213:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:91:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:94:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:107:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:214:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:215:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:216:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:217:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:222:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:276:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:461:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:481:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:488:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:218:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:223:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:277:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:463:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:485:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:492:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackResiduals.h`
@@ -21787,23 +21787,25 @@ Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:374:  Add #incl
 ```text
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:99:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:247:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:510:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:525:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:653:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:695:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:775:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:859:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:978:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:979:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:982:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1021:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1123:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1139:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1214:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:511:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:532:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:660:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:702:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:727:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:783:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:867:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:986:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:987:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:990:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1035:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1078:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1139:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1155:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1230:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:159:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:956:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1235:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1425:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:964:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1251:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1441:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
@@ -38382,6 +38384,12 @@ Framework/Core/src/RateLimiter.cxx:148:  Use int16_t/int64_t/etc, rather than th
 Framework/Core/src/RateLimiter.cxx:155:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Framework/Core/src/ResourcePolicyHelpers.cxx`
+
+```text
+Framework/Core/src/ResourcePolicyHelpers.cxx:47:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Framework/Core/src/ResourcesMonitoringHelper.cxx`
 
 ```text
@@ -45602,13 +45610,13 @@ Generators/src/GeneratorFileOrCmd.cxx:265:  Add #include <string> for string  [b
 
 ```text
 Generators/src/GeneratorFromFile.cxx:25:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-Generators/src/GeneratorFromFile.cxx:105:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorFromFile.cxx:194:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorFromFile.cxx:364:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Generators/src/GeneratorFromFile.cxx:370:  Add #include <cstdio> for fgets  [build/include_what_you_use] [4]
-Generators/src/GeneratorFromFile.cxx:451:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
-Generators/src/GeneratorFromFile.cxx:520:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Generators/src/GeneratorFromFile.cxx:546:  Add #include <string> for string  [build/include_what_you_use] [4]
+Generators/src/GeneratorFromFile.cxx:106:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
+Generators/src/GeneratorFromFile.cxx:195:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
+Generators/src/GeneratorFromFile.cxx:365:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Generators/src/GeneratorFromFile.cxx:371:  Add #include <cstdio> for fgets  [build/include_what_you_use] [4]
+Generators/src/GeneratorFromFile.cxx:454:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
+Generators/src/GeneratorFromFile.cxx:523:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Generators/src/GeneratorFromFile.cxx:549:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Generators/src/GeneratorHepMC.cxx`
