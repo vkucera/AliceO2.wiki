@@ -31,8 +31,8 @@ To access the full raw file, add `.md` in the URL.
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 185 | 1.74 |
-| [`GPU`](#gpu)                               | 1389 | 16.4 |
-| [`Generators`](#generators)                 | 132 | 17 |
+| [`GPU`](#gpu)                               | 1389 | 16.3 |
+| [`Generators`](#generators)                 | 132 | 17.1 |
 | [`Steer`](#steer)                           | 94 | 11.8 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |

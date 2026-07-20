@@ -18,7 +18,7 @@ To access the full raw file, add `.md` in the URL.
 | `legal/copyright`               | 104 |
 | `readability/alt_tokens`        | 176 |
 | `readability/braces`            | 1243 |
-| `readability/casting`           | 4275 |
+| `readability/casting`           | 4283 |
 | `readability/check`             | 103 |
 | `readability/inheritance`       | 18 |
 | `readability/multiline_comment` | 6 |
@@ -27,8 +27,8 @@ To access the full raw file, add `.md` in the URL.
 | `readability/nolint`            | 2 |
 | `runtime/arrays`                | 184 |
 | `runtime/casting`               | 1 |
-| `runtime/explicit`              | 807 |
-| `runtime/int`                   | 3564 |
+| `runtime/explicit`              | 808 |
+| `runtime/int`                   | 3563 |
 | `runtime/operator`              | 3 |
 | `runtime/printf`                | 171 |
 | `runtime/string`                | 145 |
@@ -43,7 +43,7 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/operators`          | 21 |
 | `whitespace/parens`             | 2073 |
 | `whitespace/tab`                | 30 |
-| total                           | 26565 |
+| total                           | 26573 |
 
 ### Per directory, per line
 
@@ -53,11 +53,11 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 289 | 49.5 |
 | [`Common`](#common)                         | 407 | 17.2 |
 | [`DataFormats`](#dataformats)               | 1220 | 23.6 |
-| [`Detectors`](#detectors)                   | 17385 | 29.2 |
+| [`Detectors`](#detectors)                   | 17386 | 29.2 |
 | [`EventVisualisation`](#eventvisualisation) | 234 | 31.2 |
 | [`Examples`](#examples)                     | 1 | 4.31 |
 | [`Framework`](#framework)                   | 4337 | 40.8 |
-| [`GPU`](#gpu)                               | 1555 | 18.4 |
+| [`GPU`](#gpu)                               | 1562 | 18.4 |
 | [`Generators`](#generators)                 | 246 | 31.8 |
 | [`Steer`](#steer)                           | 139 | 17.4 |
 | [`Utilities`](#utilities)                   | 488 | 22.7 |
@@ -65,7 +65,7 @@ To access the full raw file, add `.md` in the URL.
 | [`macro`](#macro)                           | 136 | 33.6 |
 | [`run`](#run)                               | 119 | 31.7 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 26565 | 28.8 |
+| total                                       | 26573 | 28.8 |
 
 ## Issues
 
@@ -1683,7 +1683,7 @@ DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/internal/Packer.
 ```text
 DataFormats/Detectors/Common/src/AlignParam.cxx:247:  Using C-style cast.  Use reinterpret_cast<TGeoPhysicalNode*>(...) instead  [readability/casting] [4]
 DataFormats/Detectors/Common/src/AlignParam.cxx:299:  Using C-style cast.  Use reinterpret_cast<TGeoPhysicalNode*>(...) instead  [readability/casting] [4]
-DataFormats/Detectors/Common/src/AlignParam.cxx:361:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+DataFormats/Detectors/Common/src/AlignParam.cxx:371:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Detectors/Common/src/CTFDictHeader.cxx`
@@ -3793,7 +3793,7 @@ DataFormats/Reconstruction/include/ReconstructionDataFormats/PrimaryVertex.h:47:
 #### `DataFormats/Reconstruction/include/ReconstructionDataFormats/PrimaryVertexExt.h`
 
 ```text
-DataFormats/Reconstruction/include/ReconstructionDataFormats/PrimaryVertexExt.h:41:  Add #include <string> for string  [build/include_what_you_use] [4]
+DataFormats/Reconstruction/include/ReconstructionDataFormats/PrimaryVertexExt.h:43:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Reconstruction/include/ReconstructionDataFormats/TrackHMP.h`
@@ -11486,16 +11486,16 @@ Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1370:  Add #include 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:40:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:26  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:170:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:392:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:541:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:552:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:568:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:573:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:603:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:395:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:544:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:555:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:571:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:576:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:606:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:145:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:170:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:608:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:734:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:611:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:740:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx`
@@ -15041,8 +15041,9 @@ Detectors/ITSMFT/common/simulation/src/DigiParams.cxx:69:  Using C-style cast.  
 #### `Detectors/ITSMFT/common/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/ITSMFT/common/simulation/src/Digitizer.cxx:293:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/simulation/src/Digitizer.cxx:335:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/simulation/src/Digitizer.cxx:167:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/simulation/src/Digitizer.cxx:291:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/simulation/src/Digitizer.cxx:333:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/simulation/src/Hit.cxx`
@@ -23574,7 +23575,6 @@ Detectors/TPC/simulation/include/TPCSimulation/IDCSim.h:102:  Add #include <stri
 
 ```text
 Detectors/TPC/simulation/include/TPCSimulation/Point.h:105:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/TPC/simulation/include/TPCSimulation/Point.h:120:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/simulation/include/TPCSimulation/Point.h:228:  Add #include <memory> for allocator<>  [build/include_what_you_use] [4]
 ```
 
@@ -24531,10 +24531,10 @@ Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1136:  Use int16_t/int64_t/etc,
 Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:120:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:230:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:238:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1639:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1672:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1851:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1865:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1649:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1682:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1861:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:1875:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCVDriftTglCalibSpec.cxx`
@@ -27753,8 +27753,9 @@ Detectors/Upgrades/ITS3/simulation/src/DigiParams.cxx:78:  Add #include <memory>
 #### `Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:254:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:324:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:131:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:252:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/simulation/src/Digitizer.cxx:322:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/simulation/src/ITS3DPLDigitizerParam.cxx`
@@ -43315,38 +43316,38 @@ GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1014:  Use operator ! ins
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1073:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1077:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1078:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1239:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1241:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1268:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1269:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1269:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1283:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1283:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1289:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1289:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1303:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1303:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1305:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1305:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1319:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1319:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1345:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1404:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1439:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1442:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1454:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1468:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1470:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1474:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1477:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1545:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1545:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1571:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1654:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1235:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1237:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1264:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1265:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1265:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1279:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1279:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1285:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1285:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1299:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1299:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1301:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1301:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1315:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1315:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1341:  Missing space before ( in if(  [whitespace/parens] [5]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1400:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1435:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1438:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1450:  Use operator ! instead of not  [readability/alt_tokens] [2]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1464:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1466:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1470:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1473:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1541:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1541:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1567:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1650:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:401:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1631:  Add #include <utility> for move  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1633:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1649:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1627:  Add #include <utility> for move  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1629:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1645:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx`
@@ -43817,14 +43818,14 @@ GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:334:  Using C-style cast.  U
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:373:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:587:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:588:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:817:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:906:  If you can, use sizeof(fname) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:929:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:968:  If you can, use sizeof(stat) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:973:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:816:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:905:  If you can, use sizeof(fname) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:928:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:967:  If you can, use sizeof(stat) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:972:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:627:  Add #include <utility> for move  [build/include_what_you_use] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:758:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:810:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:757:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:809:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h`
@@ -43858,22 +43859,28 @@ GPU/GPUTracking/TPCClusterFinder/CfUtils.h:160:  Using deprecated casting style.
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx`
 
 ```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:59:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:65:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:89:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:92:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:98:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:111:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:60:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:66:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:90:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:93:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:99:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:112:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:222:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:387:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:410:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:453:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:458:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:510:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:516:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:539:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:34:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:113:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:223:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:378:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:445:  Use operator ! instead of not  [readability/alt_tokens] [2]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:556:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:557:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:558:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:611:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:612:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:613:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:658:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:663:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:722:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:728:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:751:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:35:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx`
@@ -44566,6 +44573,12 @@ GPU/GPUTracking/qa/genEvents.h:30:  Single-parameter constructors should be mark
 GPU/GPUTracking/qa/genEvents.h:35:  You don't need a ; after a }  [readability/braces] [4]
 GPU/GPUTracking/qa/genEvents.h:43:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 GPU/GPUTracking/qa/genEvents.h:48:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `GPU/GPUTracking/utils/VcShim.h`
+
+```text
+GPU/GPUTracking/utils/VcShim.h:151:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
 #### `GPU/GPUTracking/utils/bitfield.h`
@@ -45744,11 +45757,11 @@ Generators/src/PrimaryGenerator.cxx:381:  Add #include <string> for string  [bui
 
 ```text
 Generators/src/TPCLoopers.cxx:19:  <filesystem> is an unapproved C++17 header.  [build/c++17] [5]
-Generators/src/TPCLoopers.cxx:444:  Using C-style cast.  Use reinterpret_cast<TF1*>(...) instead  [readability/casting] [4]
+Generators/src/TPCLoopers.cxx:443:  Using C-style cast.  Use reinterpret_cast<TF1*>(...) instead  [readability/casting] [4]
 Generators/src/TPCLoopers.cxx:189:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Generators/src/TPCLoopers.cxx:400:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Generators/src/TPCLoopers.cxx:435:  Add #include <string> for string  [build/include_what_you_use] [4]
-Generators/src/TPCLoopers.cxx:486:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Generators/src/TPCLoopers.cxx:399:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Generators/src/TPCLoopers.cxx:434:  Add #include <string> for string  [build/include_what_you_use] [4]
+Generators/src/TPCLoopers.cxx:485:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Generators/src/TriggerParticle.cxx`
