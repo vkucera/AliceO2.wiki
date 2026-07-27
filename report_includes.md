@@ -15,9 +15,9 @@ To access the full raw file, add `.md` in the URL.
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 9 |
 | `wrong-format-external`    | 2906 |
-| `wrong-format-local`       | 720 |
+| `wrong-format-local`       | 721 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5188 |
+| total                      | 5189 |
 
 ### Per directory, per line
 
@@ -25,21 +25,21 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
-| [`Common`](#common)                         | 128 | 5.41 |
+| [`Common`](#common)                         | 128 | 5.38 |
 | [`DataFormats`](#dataformats)               | 278 | 5.38 |
-| [`Detectors`](#detectors)                   | 2644 | 4.44 |
+| [`Detectors`](#detectors)                   | 2644 | 4.43 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
-| [`Framework`](#framework)                   | 185 | 1.74 |
+| [`Framework`](#framework)                   | 186 | 1.74 |
 | [`GPU`](#gpu)                               | 1389 | 16.3 |
-| [`Generators`](#generators)                 | 132 | 17.1 |
+| [`Generators`](#generators)                 | 132 | 16.9 |
 | [`Steer`](#steer)                           | 94 | 11.8 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 102 | 25.2 |
 | [`run`](#run)                               | 112 | 29.9 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5188 | 5.63 |
+| total                                       | 5189 | 5.62 |
 
 ## Issues
 
@@ -9957,7 +9957,13 @@ Framework/CCDBSupport/test/test_CCDBHelpers.cxx:13: Explicit relative path ../sr
 #### `Framework/Core/include/Framework/ArrowTypes.h`
 
 ```text
-Framework/Core/include/Framework/ArrowTypes.h:15: Wrong include format for external header arrow/type_fwd.h [wrong-format-external]
+Framework/Core/include/Framework/ArrowTypes.h:16: Wrong include format for external header arrow/type_fwd.h [wrong-format-external]
+```
+
+#### `Framework/Core/include/Framework/Concepts.h`
+
+```text
+Framework/Core/include/Framework/Concepts.h:15: Wrong include format for project header Framework/Traits.h [wrong-format-local]
 ```
 
 #### `Framework/Core/include/Framework/DataDescriptorMatcher.h`
@@ -10765,7 +10771,7 @@ GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu:31: Incomplete relative path 
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu:42: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu:60: Incomplete relative path GPUReconstructionIncludesITS.h to GPU/GPUTracking/Base/GPUReconstructionIncludesITS.h [incomplete-relative-path]
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu:351: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu:618: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu:622: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h`
