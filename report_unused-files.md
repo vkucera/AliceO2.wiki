@@ -8,22 +8,22 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 116 |
-| total  | 116 |
+| `none` | 115 |
+| total  | 115 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 53 | 0.0885 |
-| [`Framework`](#framework) | 44 | 0.412 |
+| [`Detectors`](#detectors) | 53 | 0.0882 |
+| [`Framework`](#framework) | 43 | 0.402 |
 | [`GPU`](#gpu)             | 8 | 0.0934 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
-| [`run`](#run)             | 1 | 0.267 |
+| [`run`](#run)             | 1 | 0.264 |
 | [`scripts`](#scripts)     | 1 | 9.01 |
-| total                     | 116 | 0.125 |
+| total                     | 115 | 0.124 |
 
 ## Issues
 
@@ -449,12 +449,6 @@ Framework/Core/test/test_DanglingInputs.cxx
 
 ```text
 Framework/Core/test/test_DanglingOutputs.cxx
-```
-
-#### `Framework/Core/test/test_DataAllocator.cxx`
-
-```text
-Framework/Core/test/test_DataAllocator.cxx
 ```
 
 #### `Framework/Core/test/test_DataDescriptorMatcherWorkflow.cxx`

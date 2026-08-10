@@ -14,10 +14,10 @@ To access the full raw file, add `.md` in the URL.
 | `not-found`                | 1 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 9 |
-| `wrong-format-external`    | 2910 |
-| `wrong-format-local`       | 718 |
+| `wrong-format-external`    | 2943 |
+| `wrong-format-local`       | 723 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5193 |
+| total                      | 5231 |
 
 ### Per directory, per line
 
@@ -26,20 +26,20 @@ To access the full raw file, add `.md` in the URL.
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
 | [`Common`](#common)                         | 128 | 5.36 |
-| [`DataFormats`](#dataformats)               | 278 | 5.38 |
-| [`Detectors`](#detectors)                   | 2642 | 4.41 |
+| [`DataFormats`](#dataformats)               | 281 | 5.42 |
+| [`Detectors`](#detectors)                   | 2673 | 4.45 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 186 | 1.74 |
 | [`GPU`](#gpu)                               | 1397 | 16.3 |
 | [`Generators`](#generators)                 | 132 | 16.9 |
-| [`Steer`](#steer)                           | 94 | 11.8 |
+| [`Steer`](#steer)                           | 94 | 11.6 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
-| [`macro`](#macro)                           | 101 | 25 |
-| [`run`](#run)                               | 111 | 29.6 |
+| [`macro`](#macro)                           | 103 | 25.4 |
+| [`run`](#run)                               | 113 | 29.8 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5193 | 5.6 |
+| total                                       | 5231 | 5.63 |
 
 ## Issues
 
@@ -1358,6 +1358,19 @@ DataFormats/Detectors/Upgrades/ALICE3/FD3/include/DataFormatsFD3/Hit.h:20: Wrong
 DataFormats/Detectors/Upgrades/ALICE3/FD3/include/DataFormatsFD3/Hit.h:21: Wrong include format for external header TVector3.h [wrong-format-external]
 ```
 
+#### `DataFormats/Detectors/Upgrades/ALICE3/TRKFT3/common/include/DataFormatsTRKFT3/Digit.h`
+
+```text
+DataFormats/Detectors/Upgrades/ALICE3/TRKFT3/common/include/DataFormatsTRKFT3/Digit.h:15: Wrong include format for external header Rtypes.h [wrong-format-external]
+```
+
+#### `DataFormats/Detectors/Upgrades/ALICE3/TRKFT3/common/include/DataFormatsTRKFT3/Hit.h`
+
+```text
+DataFormats/Detectors/Upgrades/ALICE3/TRKFT3/common/include/DataFormatsTRKFT3/Hit.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
+DataFormats/Detectors/Upgrades/ALICE3/TRKFT3/common/include/DataFormatsTRKFT3/Hit.h:21: Wrong include format for external header TVector3.h [wrong-format-external]
+```
+
 #### `DataFormats/Detectors/ZDC/src/RecEventFlat.cxx`
 
 ```text
@@ -1891,9 +1904,9 @@ Detectors/Base/include/DetectorsBase/MatCell.h:19: Incomplete absolute path GPUC
 
 ```text
 Detectors/Base/include/DetectorsBase/MatLayerCyl.h:22: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-Detectors/Base/include/DetectorsBase/MatLayerCyl.h:23: Incomplete absolute path FlatObject.h to GPU/Utils/FlatObject.h [incomplete-absolute-path]
-Detectors/Base/include/DetectorsBase/MatLayerCyl.h:24: Incomplete absolute path GPUCommonRtypes.h to GPU/Common/GPUCommonRtypes.h [incomplete-absolute-path]
-Detectors/Base/include/DetectorsBase/MatLayerCyl.h:25: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
+Detectors/Base/include/DetectorsBase/MatLayerCyl.h:26: Incomplete absolute path FlatObject.h to GPU/Utils/FlatObject.h [incomplete-absolute-path]
+Detectors/Base/include/DetectorsBase/MatLayerCyl.h:27: Incomplete absolute path GPUCommonRtypes.h to GPU/Common/GPUCommonRtypes.h [incomplete-absolute-path]
+Detectors/Base/include/DetectorsBase/MatLayerCyl.h:28: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/Base/include/DetectorsBase/MatLayerCylSet.h`
@@ -1951,11 +1964,23 @@ Detectors/Base/src/BaseDPLDigitizer.cxx:15: Wrong include format for project hea
 Detectors/Base/src/BaseDPLDigitizer.cxx:16: Wrong include format for project header DetectorsBase/Propagator.h [wrong-format-local]
 ```
 
+#### `Detectors/Base/src/CADGeometryUtils.cxx`
+
+```text
+Detectors/Base/src/CADGeometryUtils.cxx:14: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
+```
+
 #### `Detectors/Base/src/Detector.cxx`
 
 ```text
 Detectors/Base/src/Detector.cxx:21: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/Base/src/Detector.cxx:22: Wrong include format for external header TGeoManager.h [wrong-format-external]
+```
+
+#### `Detectors/Base/src/GeometryManager.cxx`
+
+```text
+Detectors/Base/src/GeometryManager.cxx:34: Wrong include format for external header TGeo2VecGeom/RootGeoManager.h [wrong-format-external]
 ```
 
 #### `Detectors/Base/src/MatLayerCyl.cxx`
@@ -2050,7 +2075,7 @@ Detectors/Base/src/VMCSeederService.cxx:15: Wrong include format for project hea
 #### `Detectors/Base/test/compareMatBudLUT.C`
 
 ```text
-Detectors/Base/test/compareMatBudLUT.C:21: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
+Detectors/Base/test/compareMatBudLUT.C:23: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/Base/test/testMatBudLUT.cxx`
@@ -3055,6 +3080,20 @@ Detectors/EMCAL/workflow/src/emc-channel-data-producer.cxx:18: Wrong include for
 Detectors/EMCAL/workflow/src/emc-channel-data-producer.cxx:29: Wrong include format for external header TFile.h [wrong-format-external]
 Detectors/EMCAL/workflow/src/emc-channel-data-producer.cxx:30: Wrong include format for external header TH2.h [wrong-format-external]
 Detectors/EMCAL/workflow/src/emc-channel-data-producer.cxx:31: Wrong include format for external header TH1.h [wrong-format-external]
+```
+
+#### `Detectors/External/include/ExternalDetectors/ExternalDetector.h`
+
+```text
+Detectors/External/include/ExternalDetectors/ExternalDetector.h:39: Wrong include format for external header Rtypes.h [wrong-format-external]
+Detectors/External/include/ExternalDetectors/ExternalDetector.h:40: Wrong include format for external header TLorentzVector.h [wrong-format-external]
+```
+
+#### `Detectors/External/include/ExternalDetectors/Hit.h`
+
+```text
+Detectors/External/include/ExternalDetectors/Hit.h:31: Wrong include format for external header Rtypes.h [wrong-format-external]
+Detectors/External/include/ExternalDetectors/Hit.h:32: Wrong include format for external header TVector3.h [wrong-format-external]
 ```
 
 #### `Detectors/FIT/FDD/dcsmonitoring/macros/makeFDDCCDBEntryForDCS.C`
@@ -6269,9 +6308,8 @@ Detectors/Passive/src/Dipole.cxx:14: Wrong include format for project header Det
 
 ```text
 Detectors/Passive/src/ExternalModule.cxx:14: Wrong include format for project header DetectorsPassive/ExternalModule.h [wrong-format-local]
-Detectors/Passive/src/ExternalModule.cxx:15: Wrong include format for project header CommonUtils/ConfigurationMacroHelper.h [wrong-format-local]
+Detectors/Passive/src/ExternalModule.cxx:15: Wrong include format for project header DetectorsBase/CADGeometryUtils.h [wrong-format-local]
 Detectors/Passive/src/ExternalModule.cxx:17: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
-Detectors/Passive/src/ExternalModule.cxx:24: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
 ```
 
 #### `Detectors/Passive/src/Hall.cxx`
@@ -8219,7 +8257,7 @@ Detectors/TPC/workflow/src/TPCScalerSpec.cxx:26: Wrong include format for extern
 #### `Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:44: Wrong include format for external header TROOT.h [wrong-format-external]
+Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx:47: Wrong include format for external header TROOT.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/workflow/src/TrackAndClusterFilterSpec.cxx`
@@ -8251,7 +8289,7 @@ Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:45: Incomplete absolute path
 #### `Detectors/TPC/workflow/src/tpc-time-series.cxx`
 
 ```text
-Detectors/TPC/workflow/src/tpc-time-series.cxx:20: Incomplete absolute path GPUDebugStreamer.h to GPU/Common/GPUDebugStreamer.h [incomplete-absolute-path]
+Detectors/TPC/workflow/src/tpc-time-series.cxx:25: Incomplete absolute path GPUDebugStreamer.h to GPU/Common/GPUDebugStreamer.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/TPC/workflow/test/test_ft_EPN_Aggregator.cxx`
@@ -9210,82 +9248,123 @@ Detectors/Upgrades/ALICE3/RICH/base/include/RICHBase/GeometryTGeo.h:15: Wrong in
 Detectors/Upgrades/ALICE3/RICH/base/src/GeometryTGeo.cxx:12: Wrong include format for project header RICHBase/GeometryTGeo.h [wrong-format-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/GeometryTGeo.h`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/base/include/TRKBase/GeometryTGeo.h:16: Wrong include format for project header DetectorsCommonDataFormats/DetMatrixCache.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:13: Wrong include format for project header FT3Base/GeometryTGeo.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:24: Wrong include format for external header TClass.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:25: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:26: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:27: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:28: Wrong include format for external header TMathBase.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:29: Wrong include format for external header TObjArray.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:30: Wrong include format for external header TObject.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/base/src/GeometryTGeo.cxx:12: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h:18: Wrong include format for external header Rtypes.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h:25: Wrong include format for external header TArrayD.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h:26: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h:27: Wrong include format for external header TLorentzVector.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h:28: Wrong include format for external header TVector3.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h:21: Wrong include format for external header Rtypes.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/Digitizer.h:22: Wrong include format for external header TObject.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h:19: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/FT3Layer.h`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/include/TRKSimulation/FT3Layer.h:19: Wrong include format for external header Rtypes.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:25: Wrong include format for external header FairDetector.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:26: Wrong include format for external header FairRootManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:27: Wrong include format for external header FairRootManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:28: Wrong include format for external header FairRun.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:29: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:30: Wrong include format for external header FairVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:32: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:33: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:36: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:37: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:38: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/src/FT3Layer.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/FT3Layer.cxx:28: Wrong include format for external header TMathBase.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:28: Wrong include format for external header TMathBase.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/src/FT3Module.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/FT3Module.cxx:24: Wrong include format for project header Framework/Logger.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:24: Wrong include format for project header Framework/Logger.h [wrong-format-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:12: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:13: Wrong include format for project header Framework/Logger.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:20: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:21: Wrong include format for project header TRKBase/TRKBaseParam.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/TRKServices.cxx:22: Wrong include format for project header TRKSimulation/TRKServices.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h:16: Wrong include format for project header DetectorsCommonDataFormats/DetMatrixCache.h [wrong-format-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:20: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDGeometryBuilder.cxx:21: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:12: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:18: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:19: Wrong include format for external header TGeoBBox.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:20: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:21: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:22: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/simulation/src/VDLayer.cxx:24: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:12: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:13: Wrong include format for project header Framework/Logger.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:20: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:21: Wrong include format for project header TRKBase/TRKBaseParam.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:22: Wrong include format for project header TRKSimulation/TRKServices.h [wrong-format-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:17: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRK/workflow/include/TRKWorkflow/DigitReaderSpec.h:18: Wrong include format for external header TTree.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:20: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:21: Wrong include format for external header TGeoManager.h [wrong-format-external]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRK/workflow/src/DigitReaderSpec.cxx`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRK/workflow/src/DigitReaderSpec.cxx:14: Wrong include format for external header TTree.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:18: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:19: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:20: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:21: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:22: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:24: Wrong include format for external header TMath.h [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:22: Wrong include format for external header Rtypes.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:23: Wrong include format for external header TObject.h [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h:17: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h:18: Wrong include format for external header TTree.h [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:14: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ITS3/base/include/ITS3Base/SpecsV2.h`
@@ -14265,7 +14344,7 @@ Steer/src/O2MCApplication.cxx:28: Wrong include format for project header Simula
 Steer/src/O2MCApplication.cxx:32: Wrong include format for project header CommonUtils/NameConf.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:33: Wrong include format for project header CommonUtils/ConfigurationMacroHelper.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:36: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
-Steer/src/O2MCApplication.cxx:43: Wrong include format for project header DetectorsBase/O2Tessellated.h [wrong-format-local]
+Steer/src/O2MCApplication.cxx:46: Wrong include format for project header DetectorsBase/O2Tessellated.h [wrong-format-local]
 ```
 
 #### `Steer/src/O2MCApplicationEvalMat.cxx`
@@ -14481,21 +14560,23 @@ macro/build_geometry.C:37: Wrong include format for project header PHOSSimulatio
 macro/build_geometry.C:38: Wrong include format for project header CPVSimulation/Detector.h [wrong-format-local]
 macro/build_geometry.C:39: Wrong include format for project header ZDCSimulation/Detector.h [wrong-format-local]
 macro/build_geometry.C:40: Wrong include format for project header FOCALSimulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:41: Wrong include format for project header DetectorsPassive/Cave.h [wrong-format-local]
-macro/build_geometry.C:42: Wrong include format for project header DetectorsPassive/FrameStructure.h [wrong-format-local]
-macro/build_geometry.C:43: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
-macro/build_geometry.C:49: Wrong include format for project header DetectorsBase/SimFieldUtils.h [wrong-format-local]
-macro/build_geometry.C:50: Wrong include format for project header SimConfig/SimDLLoader.h [wrong-format-local]
-macro/build_geometry.C:54: Wrong include format for project header FCTSimulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:55: Wrong include format for project header IOTOFSimulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:56: Wrong include format for project header RICHSimulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:57: Wrong include format for project header ECalSimulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:58: Wrong include format for project header FD3Simulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:59: Wrong include format for project header MI3Simulation/Detector.h [wrong-format-local]
-macro/build_geometry.C:60: Wrong include format for project header Alice3DetectorsPassive/Pipe.h [wrong-format-local]
-macro/build_geometry.C:61: Wrong include format for project header Alice3DetectorsPassive/Absorber.h [wrong-format-local]
-macro/build_geometry.C:62: Wrong include format for project header Alice3DetectorsPassive/Magnet.h [wrong-format-local]
-macro/build_geometry.C:65: Wrong include format for project header DetectorsPassive/ExternalModule.h [wrong-format-local]
+macro/build_geometry.C:41: Wrong include format for project header ExternalDetectors/ExternalDetector.h [wrong-format-local]
+macro/build_geometry.C:42: Wrong include format for project header DetectorsPassive/Cave.h [wrong-format-local]
+macro/build_geometry.C:43: Wrong include format for project header DetectorsPassive/FrameStructure.h [wrong-format-local]
+macro/build_geometry.C:44: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+macro/build_geometry.C:50: Wrong include format for project header DetectorsBase/SimFieldUtils.h [wrong-format-local]
+macro/build_geometry.C:51: Wrong include format for project header SimConfig/SimDLLoader.h [wrong-format-local]
+macro/build_geometry.C:55: Wrong include format for project header FCTSimulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:56: Wrong include format for project header IOTOFSimulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:57: Wrong include format for project header RICHSimulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:58: Wrong include format for project header ECalSimulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:59: Wrong include format for project header FT3Simulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:60: Wrong include format for project header FD3Simulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:61: Wrong include format for project header MI3Simulation/Detector.h [wrong-format-local]
+macro/build_geometry.C:62: Wrong include format for project header Alice3DetectorsPassive/Pipe.h [wrong-format-local]
+macro/build_geometry.C:63: Wrong include format for project header Alice3DetectorsPassive/Absorber.h [wrong-format-local]
+macro/build_geometry.C:64: Wrong include format for project header Alice3DetectorsPassive/Magnet.h [wrong-format-local]
+macro/build_geometry.C:67: Wrong include format for project header DetectorsPassive/ExternalModule.h [wrong-format-local]
 ```
 
 #### `macro/checkTOFMatching.C`
@@ -14631,14 +14712,16 @@ run/O2HitMerger.h:58: Wrong include format for project header MCHSimulation/Dete
 run/O2HitMerger.h:59: Wrong include format for project header MIDSimulation/Detector.h [wrong-format-local]
 run/O2HitMerger.h:60: Wrong include format for project header ZDCSimulation/Detector.h [wrong-format-local]
 run/O2HitMerger.h:61: Wrong include format for project header FOCALSimulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:75: Wrong include format for project header TRKSimulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:76: Wrong include format for project header FCTSimulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:77: Wrong include format for project header ITS3Simulation/DescriptorInnerBarrelITS3.h [wrong-format-local]
-run/O2HitMerger.h:78: Wrong include format for project header IOTOFSimulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:79: Wrong include format for project header RICHSimulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:80: Wrong include format for project header ECalSimulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:81: Wrong include format for project header MI3Simulation/Detector.h [wrong-format-local]
-run/O2HitMerger.h:82: Wrong include format for project header FD3Simulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:62: Wrong include format for project header ExternalDetectors/ExternalDetector.h [wrong-format-local]
+run/O2HitMerger.h:76: Wrong include format for project header TRKSimulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:77: Wrong include format for project header FT3Simulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:78: Wrong include format for project header FCTSimulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:79: Wrong include format for project header ITS3Simulation/DescriptorInnerBarrelITS3.h [wrong-format-local]
+run/O2HitMerger.h:80: Wrong include format for project header IOTOFSimulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:81: Wrong include format for project header RICHSimulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:82: Wrong include format for project header ECalSimulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:83: Wrong include format for project header MI3Simulation/Detector.h [wrong-format-local]
+run/O2HitMerger.h:84: Wrong include format for project header FD3Simulation/Detector.h [wrong-format-local]
 ```
 
 #### `run/O2PrimaryServerDevice.h`
