@@ -25,9 +25,9 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.26 |
-| [`Common`](#common)                         | 128 | 5.36 |
+| [`Common`](#common)                         | 128 | 5.35 |
 | [`DataFormats`](#dataformats)               | 281 | 5.42 |
-| [`Detectors`](#detectors)                   | 2673 | 4.45 |
+| [`Detectors`](#detectors)                   | 2673 | 4.44 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 186 | 1.74 |
