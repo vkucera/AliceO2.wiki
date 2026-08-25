@@ -15,15 +15,15 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 53 | 0.0881 |
+| [`Detectors`](#detectors) | 53 | 0.0878 |
 | [`Framework`](#framework) | 43 | 0.401 |
 | [`GPU`](#gpu)             | 8 | 0.0934 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
-| [`run`](#run)             | 1 | 0.264 |
+| [`run`](#run)             | 1 | 0.191 |
 | [`scripts`](#scripts)     | 1 | 9.01 |
-| total                     | 115 | 0.124 |
+| total                     | 115 | 0.123 |
 
 ## Issues
 
