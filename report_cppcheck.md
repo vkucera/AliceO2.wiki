@@ -13,6 +13,7 @@ To access the full raw file, add `.md` in the URL.
 | `arrayIndexOutOfBounds`               | 2 |
 | `arrayIndexThenCheck`                 | 2 |
 | `asctimeCalled`                       | 4 |
+| `assertWithSideEffect`                | 1 |
 | `badBitmaskCheck`                     | 5 |
 | `bitwiseOnBoolean`                    | 48 |
 | `bufferAccessOutOfBounds`             | 6 |
@@ -29,21 +30,21 @@ To access the full raw file, add `.md` in the URL.
 | `constParameterReference`             | 254 |
 | `constStatement`                      | 3 |
 | `constVariable`                       | 39 |
-| `constVariablePointer`                | 212 |
-| `constVariableReference`              | 619 |
+| `constVariablePointer`                | 214 |
+| `constVariableReference`              | 622 |
 | `containerOutOfBounds`                | 49 |
-| `cstyleCast`                          | 2080 |
-| `ctunullpointer`                      | 1 |
+| `cstyleCast`                          | 2081 |
+| `ctunullpointer`                      | 2 |
 | `dangerousTypeCast`                   | 306 |
 | `danglingLifetime`                    | 3 |
 | `danglingTempReference`               | 32 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
 | `doubleFree`                          | 1 |
-| `duplInheritedMember`                 | 76 |
+| `duplInheritedMember`                 | 97 |
 | `duplicateAssignExpression`           | 4 |
 | `duplicateBreak`                      | 89 |
 | `duplicateCondition`                  | 14 |
-| `duplicateConditionalAssign`          | 12 |
+| `duplicateConditionalAssign`          | 15 |
 | `duplicateExpression`                 | 34 |
 | `duplicateExpressionTernary`          | 7 |
 | `exceptRethrowCopy`                   | 3 |
@@ -51,10 +52,11 @@ To access the full raw file, add `.md` in the URL.
 | `identicalConditionAfterEarlyExit`    | 4 |
 | `identicalInnerCondition`             | 7 |
 | `ignoredReturnValue`                  | 4 |
+| `incorrectCharBooleanError`           | 1 |
 | `incorrectLogicOperator`              | 2 |
 | `incorrectStringBooleanError`         | 1 |
 | `intToPointerCast`                    | 3 |
-| `internalAstError`                    | 14 |
+| `internalAstError`                    | 12 |
 | `invalidContainer`                    | 2 |
 | `invalidFunctionArg`                  | 1 |
 | `invalidPointerCast`                  | 17 |
@@ -63,51 +65,51 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 173 |
+| `knownConditionTrueFalse`             | 193 |
 | `knownEmptyContainer`                 | 8 |
 | `leakReturnValNotUsed`                | 6 |
-| `legacyUninitvar`                     | 7 |
+| `legacyUninitvar`                     | 8 |
 | `memleak`                             | 1 |
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
 | `mismatchAllocDealloc`                | 1 |
 | `missingOverride`                     | 4 |
-| `missingReturn`                       | 2 |
+| `missingReturn`                       | 6 |
 | `moduloofone`                         | 2 |
 | `multiCondition`                      | 6 |
 | `negativeContainerIndex`              | 4 |
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 20 |
 | `noCopyConstructor`                   | 11 |
-| `noExplicitConstructor`               | 956 |
+| `noExplicitConstructor`               | 1083 |
 | `noOperatorEq`                        | 11 |
-| `nullPointer`                         | 10 |
+| `nullPointer`                         | 12 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
 | `nullPointerArithmeticRedundantCheck` | 2 |
 | `nullPointerDefaultArg`               | 1 |
 | `nullPointerOutOfMemory`              | 72 |
 | `nullPointerOutOfResources`           | 35 |
-| `nullPointerRedundantCheck`           | 45 |
+| `nullPointerRedundantCheck`           | 46 |
 | `objectIndex`                         | 2 |
 | `operatorEqVarError`                  | 56 |
 | `oppositeExpression`                  | 2 |
-| `passedByValue`                       | 569 |
+| `passedByValue`                       | 576 |
 | `passedByValueCallback`               | 2 |
 | `pointerSize`                         | 1 |
 | `postfixOperator`                     | 16 |
 | `preprocessorErrorDirective`          | 2 |
 | `redundantAssignInSwitch`             | 3 |
-| `redundantAssignment`                 | 62 |
+| `redundantAssignment`                 | 64 |
 | `redundantCondition`                  | 2 |
 | `redundantContinue`                   | 1 |
-| `redundantInitialization`             | 27 |
+| `redundantInitialization`             | 28 |
 | `redundantPointerOp`                  | 1 |
-| `returnByReference`                   | 112 |
+| `returnByReference`                   | 113 |
 | `returnStdMoveLocal`                  | 14 |
 | `sameIteratorExpression`              | 1 |
 | `selfAssignment`                      | 1 |
 | `shadowArgument`                      | 14 |
-| `shadowFunction`                      | 122 |
+| `shadowFunction`                      | 135 |
 | `shadowMember`                        | 31 |
 | `shadowVariable`                      | 360 |
 | `shiftNegativeLHS`                    | 1 |
@@ -124,49 +126,49 @@ To access the full raw file, add `.md` in the URL.
 | `truncLongCastAssignment`             | 26 |
 | `truncLongCastReturn`                 | 1 |
 | `unassignedVariable`                  | 2 |
-| `uninitMemberVar`                     | 1006 |
-| `uninitMemberVarNoCtor`               | 685 |
+| `uninitMemberVar`                     | 1054 |
+| `uninitMemberVarNoCtor`               | 707 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 27 |
 | `unknownEvaluationOrder`              | 3 |
 | `unpreciseMathCall`                   | 6 |
 | `unreachableCode`                     | 20 |
-| `unsafeClassCanLeak`                  | 1 |
+| `unsafeClassCanLeak`                  | 2 |
 | `unsignedLessThanZero`                | 8 |
 | `unsignedPositive`                    | 7 |
-| `unusedPrivateFunction`               | 1 |
+| `unusedPrivateFunction`               | 2 |
 | `unusedScopedObject`                  | 4 |
-| `unusedStructMember`                  | 60 |
-| `unusedVariable`                      | 208 |
+| `unusedStructMember`                  | 61 |
+| `unusedVariable`                      | 210 |
 | `useInitializationList`               | 49 |
 | `uselessAssignmentArg`                | 1 |
 | `uselessAssignmentPtrArg`             | 3 |
-| `uselessCallsSubstr`                  | 8 |
-| `uselessOverride`                     | 24 |
+| `uselessCallsSubstr`                  | 14 |
+| `uselessOverride`                     | 26 |
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9266 |
+| total                                 | 9559 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 5.08 |
-| [`CCDB`](#ccdb)                             | 113 | 19.3 |
+| [`CCDB`](#ccdb)                             | 112 | 18.9 |
 | [`Common`](#common)                         | 265 | 11.1 |
-| [`DataFormats`](#dataformats)               | 496 | 9.55 |
-| [`Detectors`](#detectors)                   | 5148 | 8.53 |
+| [`DataFormats`](#dataformats)               | 497 | 9.55 |
+| [`Detectors`](#detectors)                   | 5151 | 8.52 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1621 | 15.1 |
+| [`Framework`](#framework)                   | 1910 | 17.8 |
 | [`GPU`](#gpu)                               | 1035 | 12.1 |
-| [`Generators`](#generators)                 | 33 | 4.19 |
-| [`Steer`](#steer)                           | 85 | 10.4 |
+| [`Generators`](#generators)                 | 33 | 4.18 |
+| [`Steer`](#steer)                           | 86 | 10.5 |
 | [`Utilities`](#utilities)                   | 163 | 7.59 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 108 | 26.6 |
 | [`run`](#run)                               | 64 | 12.2 |
-| total                                       | 9266 | 9.93 |
+| total                                       | 9559 | 10.2 |
 
 ## Issues
 
@@ -175,8 +177,8 @@ To access the full raw file, add `.md` in the URL.
 #### `Algorithm/include/Algorithm/RangeTokenizer.h`
 
 ```text
-Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 Algorithm/include/Algorithm/RangeTokenizer.h:80:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `Algorithm/test/test_mpl_tools.cxx`
@@ -199,17 +201,16 @@ CCDB/include/CCDB/BasicCCDBManager.h:396:3: style: Class 'BasicCCDBManager' has 
 ```text
 CCDB/include/CCDB/CCDBDownloader.h:52:8: warning: Member variable 'DownloaderRequestData::timestamp' has no initializer. [uninitMemberVarNoCtor]
 CCDB/include/CCDB/CCDBDownloader.h:54:39: warning: Member variable 'DownloaderRequestData::headers' has no initializer. [uninitMemberVarNoCtor]
-CCDB/include/CCDB/CCDBDownloader.h:56:15: warning: Member variable 'DownloaderRequestData::optionsList' has no initializer. [uninitMemberVarNoCtor]
-CCDB/include/CCDB/CCDBDownloader.h:281:16: warning: Member variable 'curl_context_s::poll_handle' has no initializer. [uninitMemberVarNoCtor]
-CCDB/include/CCDB/CCDBDownloader.h:152:3: style: Class 'CCDBDownloader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+CCDB/include/CCDB/CCDBDownloader.h:286:16: warning: Member variable 'curl_context_s::poll_handle' has no initializer. [uninitMemberVarNoCtor]
+CCDB/include/CCDB/CCDBDownloader.h:157:3: style: Class 'CCDBDownloader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `CCDB/include/CCDB/CcdbApi.h`
 
 ```text
-CCDB/include/CCDB/CcdbApi.h:368:5: warning: Member variable 'RequestContext::timestamp' is not initialized in the constructor. [uninitMemberVar]
-CCDB/include/CCDB/CcdbApi.h:368:5: warning: Member variable 'RequestContext::considerSnapshot' is not initialized in the constructor. [uninitMemberVar]
-CCDB/include/CCDB/CcdbApi.h:71:21: performance: Function 'getUniqueAgentID()' should return member 'mUniqueAgentID' by const reference. [returnByReference]
+CCDB/include/CCDB/CcdbApi.h:369:5: warning: Member variable 'RequestContext::timestamp' is not initialized in the constructor. [uninitMemberVar]
+CCDB/include/CCDB/CcdbApi.h:369:5: warning: Member variable 'RequestContext::considerSnapshot' is not initialized in the constructor. [uninitMemberVar]
+CCDB/include/CCDB/CcdbApi.h:72:21: performance: Function 'getUniqueAgentID()' should return member 'mUniqueAgentID' by const reference. [returnByReference]
 ```
 
 #### `CCDB/include/CCDB/CcdbObjectInfo.h`
@@ -235,8 +236,8 @@ CCDB/include/CCDB/TObjectWrapper.h:44:3: style: Class 'TObjectWrapper' has a con
 #### `CCDB/src/CCDBDownloader.cxx`
 
 ```text
-CCDB/src/CCDBDownloader.cxx:522:48: style: Condition 'httpCode<400' is always true [knownConditionTrueFalse]
-CCDB/src/CCDBDownloader.cxx:524:24: style: Condition '200<=httpCode' is always true [knownConditionTrueFalse]
+CCDB/src/CCDBDownloader.cxx:530:48: style: Condition 'httpCode<400' is always true [knownConditionTrueFalse]
+CCDB/src/CCDBDownloader.cxx:532:24: style: Condition '200<=httpCode' is always true [knownConditionTrueFalse]
 CCDB/src/CCDBDownloader.cxx:338:3: warning: If memory allocation fails, then there is a possible null pointer dereference: context [nullPointerOutOfMemory]
 CCDB/src/CCDBDownloader.cxx:339:3: warning: If memory allocation fails, then there is a possible null pointer dereference: context [nullPointerOutOfMemory]
 CCDB/src/CCDBDownloader.cxx:340:3: warning: If memory allocation fails, then there is a possible null pointer dereference: context [nullPointerOutOfMemory]
@@ -264,50 +265,50 @@ CCDB/src/CCDBDownloader.cxx:340:26: style: C-style pointer casting [cstyleCast]
 CCDB/src/CCDBDownloader.cxx:343:14: style: C-style pointer casting [cstyleCast]
 CCDB/src/CCDBDownloader.cxx:351:19: style: C-style pointer casting [cstyleCast]
 CCDB/src/CCDBDownloader.cxx:358:12: style: C-style pointer casting [cstyleCast]
-CCDB/src/CCDBDownloader.cxx:612:18: style: C-style pointer casting [cstyleCast]
-CCDB/src/CCDBDownloader.cxx:500:20: style: Variable 'p' can be declared as reference to const [constVariableReference]
+CCDB/src/CCDBDownloader.cxx:622:18: style: C-style pointer casting [cstyleCast]
+CCDB/src/CCDBDownloader.cxx:508:20: style: Variable 'p' can be declared as reference to const [constVariableReference]
 ```
 
 #### `CCDB/src/CcdbApi.cxx`
 
 ```text
-CCDB/src/CcdbApi.cxx:2219:5: warning: Class 'CCDBSemaphore' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-CCDB/src/CcdbApi.cxx:2219:5: warning: Class 'CCDBSemaphore' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
-CCDB/src/CcdbApi.cxx:876:5: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:1792:7: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:1837:5: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:2220:5: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:826:12: error: Return value of allocation function 'malloc' is not stored. [leakReturnValNotUsed]
-CCDB/src/CcdbApi.cxx:589:15: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:591:17: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:630:19: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:763:24: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:763:136: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:770:24: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:770:131: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:826:5: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:831:30: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:839:14: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:956:38: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:962:35: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1075:22: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1076:43: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1080:53: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1242:13: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1242:30: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1790:21: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1815:43: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1817:53: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1818:50: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:2136:23: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1682:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-CCDB/src/CcdbApi.cxx:529:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:556:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:1090:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:1661:16: style: Variable 'sub' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:1709:18: style: Variable 'kv' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:586:41: style: Parameter 'contents' can be declared as pointer to const. However it seems that 'WriteMemoryCallback' is a callback function, if 'contents' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
-CCDB/src/CcdbApi.cxx:615:41: style: Parameter 'ptr' can be declared as pointer to const. However it seems that 'WriteToFileCallback' is a callback function, if 'ptr' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
+CCDB/src/CcdbApi.cxx:2298:5: warning: Class 'CCDBSemaphore' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+CCDB/src/CcdbApi.cxx:2298:5: warning: Class 'CCDBSemaphore' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+CCDB/src/CcdbApi.cxx:926:5: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:1853:7: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:1916:5: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:2299:5: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:876:12: error: Return value of allocation function 'malloc' is not stored. [leakReturnValNotUsed]
+CCDB/src/CcdbApi.cxx:638:15: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:640:17: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:679:19: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:812:24: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:812:136: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:819:24: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:819:131: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:876:5: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:881:30: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:889:14: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1006:38: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1012:35: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1125:22: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1126:43: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1130:53: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1296:13: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1296:30: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1851:21: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1894:43: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1896:53: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1897:50: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:2215:23: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1742:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+CCDB/src/CcdbApi.cxx:578:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:605:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:1140:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:1721:16: style: Variable 'sub' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:1767:18: style: Variable 'kv' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:635:41: style: Parameter 'contents' can be declared as pointer to const. However it seems that 'WriteMemoryCallback' is a callback function, if 'contents' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
+CCDB/src/CcdbApi.cxx:664:41: style: Parameter 'ptr' can be declared as pointer to const. However it seems that 'WriteToFileCallback' is a callback function, if 'ptr' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
 ```
 
 #### `CCDB/src/IdPath.cxx`
@@ -1077,8 +1078,8 @@ DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:48:5: sty
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/CellLabel.h`
 
 ```text
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/CellLabel.h:61:24: performance: Function 'GetLabels()' should return member 'mLabels' by const reference. [returnByReference]
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/CellLabel.h:68:22: performance: Function 'GetAmplitudeFractions()' should return member 'mAmplitudeFraction' by const reference. [returnByReference]
+DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/CellLabel.h:58:38: performance: Function 'GetLabels()' should return member 'mLabels' by const reference. [returnByReference]
+DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/CellLabel.h:65:36: performance: Function 'GetAmplitudeFractions()' should return member 'mAmplitudeFraction' by const reference. [returnByReference]
 ```
 
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/Constants.h`
@@ -1104,6 +1105,12 @@ DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ErrorTypeFEE.h:66:3: warnin
 
 ```text
 DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EventData.h:44:12: warning: Member variable 'EventData::mTriggerBits' has no initializer. [uninitMemberVarNoCtor]
+```
+
+#### `DataFormats/Detectors/EMCAL/src/Cell.cxx`
+
+```text
+DataFormats/Detectors/EMCAL/src/Cell.cxx:72:12: style: struct member 'CellDataPacked::mZerod' is never used. [unusedStructMember]
 ```
 
 #### `DataFormats/Detectors/EMCAL/src/ClusterLabel.cxx`
@@ -2125,18 +2132,18 @@ DataFormats/simulation/include/SimulationDataFormat/TrackReference.h:36:3: style
 #### `DataFormats/simulation/src/DigitizationContext.cxx`
 
 ```text
-DataFormats/simulation/src/DigitizationContext.cxx:535:51: style: Condition 'collCount<maxColl' is always true [knownConditionTrueFalse]
-DataFormats/simulation/src/DigitizationContext.cxx:537:11: style: Condition '!keep' is always false [knownConditionTrueFalse]
+DataFormats/simulation/src/DigitizationContext.cxx:553:51: style: Condition 'collCount<maxColl' is always true [knownConditionTrueFalse]
+DataFormats/simulation/src/DigitizationContext.cxx:555:11: style: Condition '!keep' is always false [knownConditionTrueFalse]
 DataFormats/simulation/src/DigitizationContext.cxx:348:14: style: C-style pointer casting [cstyleCast]
 DataFormats/simulation/src/DigitizationContext.cxx:329:13: style: Variable 't' is reassigned a value before the old one has been used. [redundantAssignment]
 DataFormats/simulation/src/DigitizationContext.cxx:45:18: style: Variable 'e' can be declared as reference to const [constVariableReference]
 DataFormats/simulation/src/DigitizationContext.cxx:79:18: style: Variable 'e' can be declared as reference to const [constVariableReference]
 DataFormats/simulation/src/DigitizationContext.cxx:219:20: style: Variable 'p' can be declared as reference to const [constVariableReference]
 DataFormats/simulation/src/DigitizationContext.cxx:357:14: style: Variable 'tmp' can be declared as reference to const [constVariableReference]
-DataFormats/simulation/src/DigitizationContext.cxx:451:13: style: Variable 'prev_tf_range' can be declared as reference to const [constVariableReference]
-DataFormats/simulation/src/DigitizationContext.cxx:604:16: style: Variable 'eventpart' can be declared as reference to const [constVariableReference]
-DataFormats/simulation/src/DigitizationContext.cxx:725:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
-DataFormats/simulation/src/DigitizationContext.cxx:563:33: performance: Searching before insertion is not necessary. Instead of 'currMaxId[source]=0' consider using 'currMaxId.try_emplace(source, 0);'. [stlFindInsert]
+DataFormats/simulation/src/DigitizationContext.cxx:468:13: style: Variable 'prev_tf_range' can be declared as reference to const [constVariableReference]
+DataFormats/simulation/src/DigitizationContext.cxx:630:16: style: Variable 'eventpart' can be declared as reference to const [constVariableReference]
+DataFormats/simulation/src/DigitizationContext.cxx:756:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
+DataFormats/simulation/src/DigitizationContext.cxx:581:33: performance: Searching before insertion is not necessary. Instead of 'currMaxId[source]=0' consider using 'currMaxId.try_emplace(source, 0);'. [stlFindInsert]
 ```
 
 #### `DataFormats/simulation/src/MCEventHeader.cxx`
@@ -2492,9 +2499,9 @@ Detectors/Base/src/MatLayerCyl.cxx:257:69: portability: Casting between char * a
 #### `Detectors/Base/src/MatLayerCylSet.cxx`
 
 ```text
-Detectors/Base/src/MatLayerCylSet.cxx:657:80: style: C-style pointer casting [cstyleCast]
-Detectors/Base/src/MatLayerCylSet.cxx:666:84: style: C-style pointer casting [cstyleCast]
-Detectors/Base/src/MatLayerCylSet.cxx:670:78: style: C-style pointer casting [cstyleCast]
+Detectors/Base/src/MatLayerCylSet.cxx:678:80: style: C-style pointer casting [cstyleCast]
+Detectors/Base/src/MatLayerCylSet.cxx:688:84: style: C-style pointer casting [cstyleCast]
+Detectors/Base/src/MatLayerCylSet.cxx:692:94: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Base/src/MaterialManager.cxx`
@@ -2546,11 +2553,11 @@ Detectors/Base/src/TGeoGeometryUtils.cxx:124:14: style: Variable 't' can be decl
 #### `Detectors/Base/test/buildMatBudLUT.C`
 
 ```text
-Detectors/Base/test/buildMatBudLUT.C:46:3: style: Struct 'LrData' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/Base/test/buildMatBudLUT.C:144:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/Base/test/buildMatBudLUT.C:168:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/Base/test/buildMatBudLUT.C:338:13: style: Variable 'rphiBin' is reassigned a value before the old one has been used. [redundantAssignment]
-Detectors/Base/test/buildMatBudLUT.C:401:11: style: Variable 'rphiBin' is reassigned a value before the old one has been used. [redundantAssignment]
+Detectors/Base/test/buildMatBudLUT.C:52:3: style: Struct 'LrData' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Base/test/buildMatBudLUT.C:150:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/Base/test/buildMatBudLUT.C:174:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/Base/test/buildMatBudLUT.C:399:13: style: Variable 'rphiBin' is reassigned a value before the old one has been used. [redundantAssignment]
+Detectors/Base/test/buildMatBudLUT.C:462:11: style: Variable 'rphiBin' is reassigned a value before the old one has been used. [redundantAssignment]
 ```
 
 #### `Detectors/Base/test/extractLUTLayers.C`
@@ -2798,13 +2805,13 @@ Detectors/CPV/workflow/include/CPVWorkflow/EntropyEncoderSpec.h:31:3: style: Cla
 #### `Detectors/CPV/workflow/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/CPV/workflow/src/ClusterReaderSpec.cxx:64:15: style: C-style pointer casting [cstyleCast]
+Detectors/CPV/workflow/src/ClusterReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/CPV/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/CPV/workflow/src/DigitReaderSpec.cxx:64:15: style: C-style pointer casting [cstyleCast]
+Detectors/CPV/workflow/src/DigitReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/CPV/workflow/src/RawToDigitConverterSpec.cxx`
@@ -3128,7 +3135,21 @@ Detectors/CTP/workflow/src/RawDecoderSpec.cxx:109:45: style: Unused variable: di
 
 ```text
 Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:42:3: style: Class 'DigitReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:145:15: style: C-style pointer casting [cstyleCast]
+Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:154:15: style: C-style pointer casting [cstyleCast]
+```
+
+#### `Detectors/CTP/workflowLumi/include/CTPWorkflowLumi/RawDecoderSpec.h`
+
+```text
+Detectors/CTP/workflowLumi/include/CTPWorkflowLumi/RawDecoderSpec.h:135:13: warning: Member variable 'PendingTF::unixTimeStart' has no initializer. [uninitMemberVarNoCtor]
+Detectors/CTP/workflowLumi/include/CTPWorkflowLumi/RawDecoderSpec.h:136:14: warning: Member variable 'PendingTF::nOrbitsThisTF' has no initializer. [uninitMemberVarNoCtor]
+```
+
+#### `Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx`
+
+```text
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:463:12: style: Variable 'tm' can be declared as pointer to const [constVariablePointer]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:164:45: style: Unused variable: digits [unusedVariable]
 ```
 
 #### `Detectors/CTP/workflowScalers/include/CTPWorkflowScalers/RunManager.h`
@@ -3356,28 +3377,21 @@ Detectors/DCS/testWorkflow/src/DCStoDPLconverter.h:74:41: style: C-style pointer
 Detectors/DCS/testWorkflow/src/DCStoDPLconverter.h:56:232: style: Parameter 'stop' can be declared as reference to const [constParameterReference]
 ```
 
-#### `Detectors/EMCAL/base/include/EMCALBase/ClusterFactory.h`
-
-```text
-Detectors/EMCAL/base/include/EMCALBase/ClusterFactory.h:194:3: warning: Member variable 'ClusterFactory::mLoolUpTowerToIndex' is not initialized in the constructor. [uninitMemberVar]
-```
-
 #### `Detectors/EMCAL/base/include/EMCALBase/Geometry.h`
 
 ```text
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:47:3: warning: Member variable 'Geometry::SMODULEMATRIX' is not initialized in the constructor. [uninitMemberVar]
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:542:28: performance: Function 'GetEMCSystem()' should return member 'mEMCSMSystem' by const reference. [returnByReference]
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:544:25: performance: Function 'GetCentersOfCellsEtaDir()' should return member 'mCentersOfCellsEtaDir' by const reference. [returnByReference]
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:548:25: performance: Function 'GetCentersOfCellsXDir()' should return member 'mCentersOfCellsXDir' by const reference. [returnByReference]
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:552:25: performance: Function 'GetCentersOfCellsPhiDir()' should return member 'mCentersOfCellsPhiDir' by const reference. [returnByReference]
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:557:25: performance: Function 'GetEtaCentersOfCells()' should return member 'mEtaCentersOfCells' by const reference. [returnByReference]
-Detectors/EMCAL/base/include/EMCALBase/Geometry.h:561:25: performance: Function 'GetPhiCentersOfCells()' should return member 'mPhiCentersOfCells' by const reference. [returnByReference]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:540:28: performance: Function 'GetEMCSystem()' should return member 'mEMCSMSystem' by const reference. [returnByReference]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:542:25: performance: Function 'GetCentersOfCellsEtaDir()' should return member 'mCentersOfCellsEtaDir' by const reference. [returnByReference]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:546:25: performance: Function 'GetCentersOfCellsXDir()' should return member 'mCentersOfCellsXDir' by const reference. [returnByReference]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:550:25: performance: Function 'GetCentersOfCellsPhiDir()' should return member 'mCentersOfCellsPhiDir' by const reference. [returnByReference]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:555:25: performance: Function 'GetEtaCentersOfCells()' should return member 'mEtaCentersOfCells' by const reference. [returnByReference]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:559:25: performance: Function 'GetPhiCentersOfCells()' should return member 'mPhiCentersOfCells' by const reference. [returnByReference]
 ```
 
 #### `Detectors/EMCAL/base/include/EMCALBase/GeometryBase.h`
 
 ```text
-Detectors/EMCAL/base/include/EMCALBase/GeometryBase.h:135:3: style: Class 'InvalidCellIDException' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/EMCAL/base/include/EMCALBase/GeometryBase.h:131:3: style: Class 'InvalidCellIDException' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/EMCAL/base/include/EMCALBase/Mapper.h`
@@ -4223,7 +4237,7 @@ Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:50:15: style: C-style pointer
 #### `Detectors/FIT/FDD/workflow/src/RecPointReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FDD/workflow/src/RecPointReaderSpec.cxx:66:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FDD/workflow/src/RecPointReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FT0/calibration/include/FT0Calibration/FT0TimeOffsetSlotContainer.h`
@@ -4384,7 +4398,7 @@ Detectors/FIT/FT0/workflow/src/FT0DigitWriterSpec.cxx:36:20: style: C-style poin
 #### `Detectors/FIT/FT0/workflow/src/RecPointReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FT0/workflow/src/RecPointReaderSpec.cxx:66:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FT0/workflow/src/RecPointReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/ReconstructionSpec.cxx`
@@ -4524,7 +4538,7 @@ Detectors/FIT/FV0/workflow/src/FV0DigitWriterSpec.cxx:36:20: style: C-style poin
 #### `Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx:66:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx`
@@ -4847,7 +4861,7 @@ Detectors/FOCAL/simulation/src/Detector.cxx:1232:18: style: Unused variable: zp 
 #### `Detectors/Filtering/src/FilteredTFReaderSpec.cxx`
 
 ```text
-Detectors/Filtering/src/FilteredTFReaderSpec.cxx:69:15: style: C-style pointer casting [cstyleCast]
+Detectors/Filtering/src/FilteredTFReaderSpec.cxx:78:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Filtering/src/FilteredTFReaderSpec.h`
@@ -5289,61 +5303,61 @@ Detectors/GlobalTrackingWorkflow/readers/include/GlobalTrackingWorkflowReaders/T
 
 ```text
 Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:39:3: style: Class 'GlobalFwdTrackReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:84:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:93:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:89:27: style: Unused variable: outputSpec [unusedVariable]
+Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:88:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:98:27: style: Unused variable: outputSpec [unusedVariable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:39:3: style: Class 'MatchMCHMIDReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:84:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:93:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:39:3: style: Class 'MatchMFTMCHReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:81:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:90:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:45:3: style: Class 'PrimaryVertexReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:154:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:163:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/SecondaryVertexReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/SecondaryVertexReaderSpec.cxx:118:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/SecondaryVertexReaderSpec.cxx:127:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:41:3: style: Class 'StrangenessTrackingReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:99:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:108:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx:60:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx:69:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:39:3: style: Class 'TrackTPCITSReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:90:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:99:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx`
@@ -5866,10 +5880,10 @@ Detectors/HMPID/workflow/include/HMPIDWorkflow/WriteRawFileSpec.h:32:3: warning:
 #### `Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx`
 
 ```text
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:102:7: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:103:17: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:104:14: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:105:17: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:111:7: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:112:17: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:113:14: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:114:17: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/HMPID/workflow/src/DataDecoderSpec.cxx`
@@ -6830,13 +6844,13 @@ Detectors/ITSMFT/ITS/workflow/src/ThresholdCalibratorSpec.cxx:35:37: style: Para
 #### `Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:61:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:70:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx:58:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx:67:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/MFT/alignment/include/MFTAlignment/AlignPointHelper.h`
@@ -7321,7 +7335,7 @@ Detectors/ITSMFT/MFT/workflow/src/RecoWorkflow.cxx:51:11: style: Variable 'track
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx:66:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx`
@@ -7567,7 +7581,7 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:98:3: 
 #### `Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:93:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:108:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx`
@@ -7579,13 +7593,14 @@ Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:260:33: style: C-style po
 #### `Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:219:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:247:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:70:20: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:71:20: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx:87:28: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/EntropyDecoderSpec.cxx`
@@ -8310,7 +8325,7 @@ Detectors/MUON/MCH/GlobalMapping/src/global-mapper.cxx:168:8: style: Local varia
 #### `Detectors/MUON/MCH/IO/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/MUON/MCH/IO/src/DigitReaderSpec.cxx:57:3: style: Class 'DigitsReaderDeviceDPL' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/MUON/MCH/IO/src/DigitReaderSpec.cxx:58:3: style: Class 'DigitsReaderDeviceDPL' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/MUON/MCH/IO/src/PreClusterReaderSpec.cxx`
@@ -9256,7 +9271,7 @@ Detectors/MUON/MID/Workflow/src/ClusterizerSpec.cxx:53:3: style: Class 'Clusteri
 #### `Detectors/MUON/MID/Workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/MUON/MID/Workflow/src/DigitReaderSpec.cxx:53:3: style: Class 'DigitsReaderDeviceDPL' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/MUON/MID/Workflow/src/DigitReaderSpec.cxx:54:3: style: Class 'DigitsReaderDeviceDPL' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/MUON/MID/Workflow/src/FilteringBCSpec.cxx`
@@ -9720,13 +9735,13 @@ Detectors/PHOS/workflow/include/PHOSWorkflow/RawToCellConverterSpec.h:43:3: styl
 #### `Detectors/PHOS/workflow/src/CellReaderSpec.cxx`
 
 ```text
-Detectors/PHOS/workflow/src/CellReaderSpec.cxx:64:15: style: C-style pointer casting [cstyleCast]
+Detectors/PHOS/workflow/src/CellReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/PHOS/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/PHOS/workflow/src/DigitReaderSpec.cxx:64:15: style: C-style pointer casting [cstyleCast]
+Detectors/PHOS/workflow/src/DigitReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/PHOS/workflow/src/RawToCellConverterSpec.cxx`
@@ -10529,7 +10544,7 @@ Detectors/TOF/workflowIO/include/TOFWorkflowIO/TOFDigitWriterSplitterSpec.h:46:3
 #### `Detectors/TOF/workflowIO/src/CalibClusReaderSpec.cxx`
 
 ```text
-Detectors/TOF/workflowIO/src/CalibClusReaderSpec.cxx:62:15: style: C-style pointer casting [cstyleCast]
+Detectors/TOF/workflowIO/src/CalibClusReaderSpec.cxx:71:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TOF/workflowIO/src/CalibInfoReaderSpec.cxx`
@@ -10542,7 +10557,7 @@ Detectors/TOF/workflowIO/src/CalibInfoReaderSpec.cxx:60:15: style: C-style point
 #### `Detectors/TOF/workflowIO/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/TOF/workflowIO/src/ClusterReaderSpec.cxx:64:15: style: C-style pointer casting [cstyleCast]
+Detectors/TOF/workflowIO/src/ClusterReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TOF/workflowIO/src/DigitReaderSpec.cxx`
@@ -10695,7 +10710,7 @@ Detectors/TPC/base/src/ZeroSuppress.cxx:65:44: style: C-style pointer casting [c
 #### `Detectors/TPC/baserecsim/src/DeadChannelMapCreator.cxx`
 
 ```text
-Detectors/TPC/baserecsim/src/DeadChannelMapCreator.cxx:104:11: style: Variable 'rocDeadMap' can be declared as reference to const [constVariableReference]
+Detectors/TPC/baserecsim/src/DeadChannelMapCreator.cxx:106:11: style: Variable 'rocDeadMap' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/TPC/baserecsim/src/Painter.cxx`
@@ -11723,7 +11738,7 @@ Detectors/TPC/simworkflow/src/ChunkedDigitPublisher.cxx:300:37: style: Parameter
 #### `Detectors/TPC/simworkflow/src/TPCDigitRootWriterSpec.cxx`
 
 ```text
-Detectors/TPC/simworkflow/src/TPCDigitRootWriterSpec.cxx:119:50: performance: Function parameter 'base' should be passed by const reference. [passedByValue]
+Detectors/TPC/simworkflow/src/TPCDigitRootWriterSpec.cxx:132:50: performance: Function parameter 'base' should be passed by const reference. [passedByValue]
 ```
 
 #### `Detectors/TPC/spacecharge/include/TPCSpaceCharge/PoissonSolver.h`
@@ -11885,7 +11900,7 @@ Detectors/TPC/workflow/readers/src/PublisherSpec.cxx:104:13: style: Variable 'se
 #### `Detectors/TPC/workflow/readers/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/readers/src/TrackReaderSpec.cxx:129:15: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/readers/src/TrackReaderSpec.cxx:137:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/workflow/readers/src/TriggerReaderSpec.cxx`
@@ -12925,7 +12940,7 @@ Detectors/TRD/workflow/io/src/TRDPHReaderSpec.cxx:44:15: style: C-style pointer 
 #### `Detectors/TRD/workflow/io/src/TRDTrackReaderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/io/src/TRDTrackReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDTrackReaderSpec.cxx:88:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/workflow/io/src/TRDTrackletReaderSpec.cxx`
@@ -13596,7 +13611,7 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClusterWriterSpec.cxx:68:33
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:96:15: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:115:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitWriterSpec.cxx`
@@ -13917,7 +13932,7 @@ Detectors/Upgrades/ITS3/workflow/src/ClustererSpec.cxx:240:33: style: C-style po
 #### `Detectors/Upgrades/ITS3/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/workflow/src/DigitReaderSpec.cxx:91:15: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/workflow/src/DigitReaderSpec.cxx:109:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/DigitWriterSpec.cxx`
@@ -13996,7 +14011,7 @@ Detectors/Vertexing/src/PVertexerHelpers.cxx:26:24: style: Unused variable: rmsT
 #### `Detectors/Vertexing/src/SVertexer.cxx`
 
 ```text
-Detectors/Vertexing/src/SVertexer.cxx:778:16: style: Local variable 'v0XYZ' shadows outer variable [shadowVariable]
+Detectors/Vertexing/src/SVertexer.cxx:780:16: style: Local variable 'v0XYZ' shadows outer variable [shadowVariable]
 Detectors/Vertexing/src/SVertexer.cxx:195:13: style: Variable 'strClust' can be declared as reference to const [constVariableReference]
 Detectors/Vertexing/src/SVertexer.cxx:196:13: style: Variable 'stcTrMCLab' can be declared as reference to const [constVariableReference]
 ```
@@ -14643,7 +14658,7 @@ Detectors/ZDC/workflow/src/DigitRecoSpec.cxx:244:63: performance: Prefer prefix 
 #### `Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx`
 
 ```text
-Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx:69:15: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx:86:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ZDC/workflow/src/RecoReaderSpec.cxx`
@@ -15019,8 +15034,8 @@ Framework/AnalysisSupport/include/Framework/TableTreeHelpers.h:42:7: warning: Me
 #### `Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx`
 
 ```text
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:61:3: style: Struct 'RuntimeWatchdog' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:73:22: style: Checking if unsigned expression 'runTimeLimit' is less than zero. [unsignedLessThanZero]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:73:3: style: Struct 'RuntimeWatchdog' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:85:22: style: Checking if unsigned expression 'runTimeLimit' is less than zero. [unsignedLessThanZero]
 ```
 
 #### `Framework/AnalysisSupport/src/AODWriterHelpers.cxx`
@@ -15034,38 +15049,38 @@ Framework/AnalysisSupport/src/AODWriterHelpers.cxx:142:24: style: Local variable
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:450:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:450:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:164:7: style: Condition '!mCurrentFilesystem.get()' is always false [knownConditionTrueFalse]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:171:20: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:182:24: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:201:30: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:216:37: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:460:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:460:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:165:7: style: Condition '!mCurrentFilesystem.get()' is always false [knownConditionTrueFalse]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:172:20: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:183:24: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:202:30: style: C-style pointer casting [cstyleCast]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:217:37: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:298:25: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:303:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:290:109: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:484:119: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:549:10: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:52:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:290:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:587:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:73:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:191:12: style: Variable 'keyList' can be declared as pointer to const [constVariablePointer]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:526:11: style: Variable 'handle' can be declared as pointer to const [constVariablePointer]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:206:23: performance: Searching before insertion is not necessary. [stlFindInsert]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:481:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:192:30: style: Unused variable: finalList [unusedVariable]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:218:37: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:308:25: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:313:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:300:109: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:494:119: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:556:12: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:53:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:300:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:610:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:74:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:192:12: style: Variable 'keyList' can be declared as pointer to const [constVariablePointer]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:536:11: style: Variable 'handle' can be declared as pointer to const [constVariablePointer]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:207:23: performance: Searching before insertion is not necessary. [stlFindInsert]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:491:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:193:30: style: Unused variable: finalList [unusedVariable]
 ```
 
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.h:81:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:83:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:86:57: performance: Function parameter 'difnptr' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:154:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:155:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:89:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:91:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:94:57: performance: Function parameter 'difnptr' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:163:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:164:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
 ```
 
 #### `Framework/AnalysisSupport/src/Plugin.cxx`
@@ -15199,7 +15214,61 @@ Framework/CCDBSupport/src/CCDBHelpers.cxx:53:17: style: struct member 'RemapTarg
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
-Framework/Core/include/Framework/ASoA.h:581:15: error: Syntax Error: AST broken, '!' doesn't have an operand. [internalAstError]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mCurrent' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mCurrentPos' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mGlobalOffset' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mLast' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mColumn' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
+Framework/Core/include/Framework/ASoA.h:3934:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3939:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3998:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4005:8: warning: The class 'Filtered' defines member function with name 'rawSlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4013:8: warning: The class 'Filtered' defines member function with name 'emptySlice' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4018:8: warning: The class 'Filtered' defines member function with name 'sliceByCached' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4023:8: warning: The class 'Filtered' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3380:35: warning: The struct 'Join' defines member variable with name 'binding_origin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3381:45: warning: The struct 'Join' defines member variable with name 'binding_origin_' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3396:31: warning: The struct 'Join' defines member variable with name 'originals' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3397:31: warning: The struct 'Join' defines member variable with name 'originalLabels' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3407:12: warning: The struct 'Join' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3412:18: warning: The struct 'Join' defines member function with name 'begin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3417:8: warning: The struct 'Join' defines member function with name 'sliceByCached' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3422:8: warning: The struct 'Join' defines member function with name 'sliceByCachedUnsorted' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3433:12: warning: The struct 'Join' defines member function with name 'rawIteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3440:12: warning: The struct 'Join' defines member function with name 'iteratorAt' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3445:8: warning: The struct 'Join' defines member function with name 'rawSlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:3450:8: warning: The struct 'Join' defines member function with name 'emptySlice' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4067:35: warning: The struct 'IndexTable' defines member variable with name 'binding_origin' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:4068:45: warning: The struct 'IndexTable' defines member variable with name 'binding_origin_' also defined in its parent class 'Table'. [duplInheritedMember]
+Framework/Core/include/Framework/ASoA.h:508:3: style: Class 'ColumnIterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:672:3: style: Struct 'Column' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:742:3: style: Struct 'Marker' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:764:3: style: Struct 'Index' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:960:3: style: Struct 'DefaultIndexPolicy' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1066:3: style: Struct 'TableIterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1453:3: style: Struct 'PresliceBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1951:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1970:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1975:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1981:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1987:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1993:3: style: Class 'Table' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:1842:5: style: Struct 'TableIteratorBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3370:3: style: Struct 'Join' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3478:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3484:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3489:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:3494:3: style: Struct 'Concat' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:4081:3: style: Struct 'IndexTable' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:4086:3: style: Struct 'IndexTable' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/ASoA.h:553:28: style: Condition 'mCurrentChunk!=chunk' is always true [knownConditionTrueFalse]
+Framework/Core/include/Framework/ASoA.h:1669:1: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Core/include/Framework/ASoA.h:810:47: style: Argument 'offsets' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/ASoA.h:2177:42: style: Argument 'end' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/ASoA.h:3617:42: style: Argument 'end' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/ASoA.h:3947:16: style: Variable 'table' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/Core/include/Framework/ASoAHelpers.h`
@@ -16016,17 +16085,17 @@ Framework/Core/src/CommonServices.cxx:189:22: style: C-style pointer casting [cs
 Framework/Core/src/CommonServices.cxx:201:22: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/CommonServices.cxx:263:22: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/CommonServices.cxx:749:28: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1291:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1294:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1298:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1302:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1306:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1329:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1332:23: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1335:23: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1338:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1396:69: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1470:19: style: Redundant initialization for 'loadablePlugins'. The initialized value is overwritten before it is read. [redundantInitialization]
+Framework/Core/src/CommonServices.cxx:1298:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1301:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1305:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1309:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1313:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1336:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1339:23: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1342:23: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1345:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1403:69: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1477:19: style: Redundant initialization for 'loadablePlugins'. The initialized value is overwritten before it is read. [redundantInitialization]
 Framework/Core/src/CommonServices.cxx:382:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 Framework/Core/src/CommonServices.cxx:403:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 Framework/Core/src/CommonServices.cxx:416:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
@@ -16039,10 +16108,10 @@ Framework/Core/src/CommonServices.cxx:666:18: style: Variable 'input' can be dec
 Framework/Core/src/CommonServices.cxx:722:17: style: Variable 'state' can be declared as reference to const [constVariableReference]
 Framework/Core/src/CommonServices.cxx:825:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 Framework/Core/src/CommonServices.cxx:854:9: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/CommonServices.cxx:1290:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
-Framework/Core/src/CommonServices.cxx:1317:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
-Framework/Core/src/CommonServices.cxx:1328:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
-Framework/Core/src/CommonServices.cxx:1350:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1297:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1324:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1335:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1357:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Framework/Core/src/CompletionPolicyHelpers.cxx`
@@ -16766,63 +16835,63 @@ Framework/Core/src/o2NullSink.cxx:53:41: style: Parameter 'ctx' can be declared 
 
 ```text
 Framework/Core/src/runDataProcessing.cxx:530:7: warning: Member variable 'StreamConfigContext::fd' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/src/runDataProcessing.cxx:2466:13: warning: Member variable 'PipelineSpec::pipeline' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/src/runDataProcessing.cxx:2467:13: warning: Member variable 'PipelineSpec::pipeline' has no initializer. [uninitMemberVarNoCtor]
 Framework/Core/src/runDataProcessing.cxx:252:9: style: The statement 'if (!once) once=true' is logically equivalent to 'once=true'. [duplicateConditionalAssign]
-Framework/Core/src/runDataProcessing.cxx:1955:11: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/src/runDataProcessing.cxx:1956:11: style: Exception should be caught by reference. [catchExceptionByValue]
 Framework/Core/src/runDataProcessing.cxx:614:5: warning: If memory allocation fails, then there is a possible null pointer dereference: req [nullPointerOutOfMemory]
-Framework/Core/src/runDataProcessing.cxx:1549:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
+Framework/Core/src/runDataProcessing.cxx:1550:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
 Framework/Core/src/runDataProcessing.cxx:465:19: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:502:15: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:518:18: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:535:19: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:613:17: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:630:25: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1266:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1430:59: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1485:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1548:38: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1551:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2803:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2804:97: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2811:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2812:26: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2830:99: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1267:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1431:59: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1486:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1549:38: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1552:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2804:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2805:97: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2812:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2813:26: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2831:99: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:474:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:484:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:520:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:521:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:522:19: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:524:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:1955:49: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:1973:28: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2089:50: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2133:23: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:1302:95: performance: Function parameter 'frameworkId' should be passed by const reference. [passedByValue]
+Framework/Core/src/runDataProcessing.cxx:1956:49: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:1974:28: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2090:50: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2134:23: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:1303:95: performance: Function parameter 'frameworkId' should be passed by const reference. [passedByValue]
 Framework/Core/src/runDataProcessing.cxx:272:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
 Framework/Core/src/runDataProcessing.cxx:294:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
 Framework/Core/src/runDataProcessing.cxx:750:16: style: Variable 'env' can be declared as reference to const [constVariableReference]
 Framework/Core/src/runDataProcessing.cxx:845:40: style: Parameter 'driverInfo' can be declared as reference to const [constParameterReference]
 Framework/Core/src/runDataProcessing.cxx:928:55: style: Parameter 'specs' can be declared as reference to const [constParameterReference]
-Framework/Core/src/runDataProcessing.cxx:1297:14: style: Variable 'summary' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1625:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1987:22: style: Variable 'processor' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1990:22: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2073:22: style: Variable 'option' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2121:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2145:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2338:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2439:37: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2553:14: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2756:14: style: Variable 'edge' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2776:14: style: Variable 'ti' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2788:14: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2791:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2864:14: style: Variable 'extra' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2814:11: style: Variable 'last' can be declared as pointer to const [constVariablePointer]
-Framework/Core/src/runDataProcessing.cxx:1828:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:1841:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:1854:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:2903:27: style: Unused variable: plugins [unusedVariable]
+Framework/Core/src/runDataProcessing.cxx:1298:14: style: Variable 'summary' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1626:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1988:22: style: Variable 'processor' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1991:22: style: Variable 'spec' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2074:22: style: Variable 'option' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2122:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2146:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2339:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2440:37: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2554:14: style: Variable 'spec' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2757:14: style: Variable 'edge' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2777:14: style: Variable 'ti' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2789:14: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2792:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2865:14: style: Variable 'extra' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2815:11: style: Variable 'last' can be declared as pointer to const [constVariablePointer]
+Framework/Core/src/runDataProcessing.cxx:1829:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:1842:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:1855:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:2904:27: style: Unused variable: plugins [unusedVariable]
 ```
 
 #### `Framework/Core/test/TestClasses.h`
@@ -17540,10 +17609,250 @@ Framework/DataInspector/src/DataInspectorService.cxx:202:88: style: Parameter 'o
 Framework/DataTakingSupport/src/Plugin.cxx:181:40: performance: Function parameter 'in' should be passed by const reference. [passedByValue]
 ```
 
+#### `Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx`
+
+```text
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3206:53: warning: Assert statement calls a function which may have desired side effects: 'stream'. If there are no side effects, consider declaring the method const. [assertWithSideEffect]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:598:26: warning: Member variable 'bazelShardingOptions::shardIndex' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:598:38: warning: Member variable 'bazelShardingOptions::shardCount' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8459:17: warning: Member variable 'ColumnInfo::width' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8460:19: warning: Member variable 'ColumnInfo::justification' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3461:19: style: Unused private function: 'Context::createContext' [unusedPrivateFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3257:13: style: Class 'NoColourImpl' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3341:9: style: Class 'ANSIColourImpl' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4185:13: style: Class 'FileStream' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6568:13: style: Class 'TestInvokerAsFunction' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8910:13: style: Struct 'BySectionInfo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8693:9: style: The statement 'if (m_headerPrinted) m_headerPrinted=false' is logically equivalent to 'm_headerPrinted=false'. [duplicateConditionalAssign]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:846:14: style: Condition '!uncaught_exceptions()' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:914:14: style: Condition '!uncaught_exceptions()' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1809:24: style: Condition 'value' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1879:33: style: Condition 'Endianness::which()==Endianness::Little' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5791:37: style: Condition 'uncaught_exceptions()' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7284:27: style: Condition '0x80<=value' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3767:17: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5179:34: warning: Either the condition 'parent' is redundant or there is possible null pointer dereference: parent. [nullPointerRedundantCheck]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:137:66: style: Argument 'mean' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:368:22: style: Local variable 'mean' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1245:52: style: Argument 'configData' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1726:17: style: Local variable 'matches' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1876:68: style: Argument 'size' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5676:20: style: Local variable 'isOk' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5733:20: style: Local variable 'isOk' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:137:66: performance: Function parameter 'mean' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:138:66: performance: Function parameter 'stddev' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2260:44: performance: Function parameter 'customOptions' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5000:44: performance: Function parameter 'customOptions' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8546:61: performance: Function parameter 'columnInfos' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4348:24: style: Variable 'tagc' can be declared as reference to const [constVariableReference]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1828:21: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5965:19: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use replace() instead. [uselessCallsSubstr]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6077:37: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use replace() instead. [uselessCallsSubstr]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6772:21: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use replace() instead. [uselessCallsSubstr]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7107:25: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7385:20: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9951:42: warning: Conversion of char literal '1' to bool always evaluates to true. [incorrectCharBooleanError]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1880:17: error: Uninitialized variable: end [legacyUninitvar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5943:32: style: Unused variable: end [unusedVariable]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3275:9: style: Class 'Win32ColourImpl' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:685:35: style: Condition 'enableBazelEnvSupport()' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3895:47: warning: Member variable 'SignalDefs::name' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3358:38: style: Condition '!isDebuggerActive()' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:593:51: style: Return value 'Detail::getEnv("BAZEL_TEST")!=nullptr' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:609:17: style: Condition 'bazelShardIndex' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:609:36: style: Condition 'bazelShardTotal' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:609:55: style: Condition 'bazelShardInfoFile' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:610:18: style: Condition '!has_all' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:618:22: style: Condition '!bazelShardIndex' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:621:22: style: Condition '!bazelShardTotal' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:624:22: style: Condition '!bazelShardInfoFile' is always true [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:685:35: style: Condition 'enableBazelEnvSupport()' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:787:14: style: Condition 'bazelOutputFile' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:793:14: style: Condition 'bazelTestSpec' is always false [knownConditionTrueFalse]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:42: error: Null pointer dereference [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:42: error: Null pointer dereference [nullPointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3808:13: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9436:22: style: Redundant initialization for 'timeInfo'. The initialized value is overwritten before it is read. [redundantInitialization]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4621:30: error: Null pointer dereference: input [ctunullpointer]
+```
+
 #### `Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp`
 
 ```text
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2671:13: error: Syntax Error: AST broken, '!' doesn't have an operand. [internalAstError]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1299:16: warning: Member variable 'BenchmarkInfo::estimatedDuration' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1300:13: warning: Member variable 'BenchmarkInfo::iterations' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1301:22: warning: Member variable 'BenchmarkInfo::samples' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1302:22: warning: Member variable 'BenchmarkInfo::resamples' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1303:16: warning: Member variable 'BenchmarkInfo::clockResolution' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1304:16: warning: Member variable 'BenchmarkInfo::clockCost' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1798:17: warning: Member variable 'Timing::iterations' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1876:17: warning: Member variable 'ExecutionPlan::iterations_per_sample' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1880:17: warning: Member variable 'ExecutionPlan::warmup_iterations' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2167:20: warning: Member variable 'SampleAnalysis::outlier_variance' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3417:34: warning: Member variable 'AssertionInfo::resultDisposition' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4031:20: warning: Member variable 'ProcessedReporterSpec::colourMode' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4421:16: warning: Member variable 'SectionEndInfo::durationInSeconds' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4531:27: warning: Member variable 'Token::type' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:5414:9: warning: Member variable 'ITransientExpression::m_isBinaryExpression' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:5414:9: warning: Member variable 'ITransientExpression::m_result' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < ColourMode >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < ColourMode >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < ColourMode >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < ColourMode >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < ColourMode >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < std :: string >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < std :: string >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < std :: string >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < std :: string >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < std :: string >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < ReporterSpec >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < ReporterSpec >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < ReporterSpec >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < ReporterSpec >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < ReporterSpec >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < unsigned int >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < unsigned int >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < unsigned int >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < unsigned int >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < unsigned int >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < AssertionResult >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < AssertionResult >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < AssertionResult >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < AssertionResult >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < AssertionResult >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < AssertionStats >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < AssertionStats >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < AssertionStats >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < AssertionStats >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < AssertionStats >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3683:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3702:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the copy constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3704:9: warning: Member variable 'Optional < bazelShardingOptions >::storage' is not initialized in the move constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1309:23: warning: Member variable 'BenchmarkStats < std :: chrono :: duration < double , std :: nano > >::info' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1315:16: warning: Member variable 'BenchmarkStats < std :: chrono :: duration < double , std :: nano > >::outlierVariance' has no initializer. [uninitMemberVarNoCtor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4602:17: warning: Member variable 'ResultValueBase < ParseResultType >::m_value' is not initialized in the constructor. [uninitMemberVar]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:699:9: style: Class 'StringRef' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:706:9: style: Class 'StringRef' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1649:17: style: Struct 'BenchmarkFunction' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1657:21: style: Struct 'BenchmarkFunction' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2266:13: style: Struct 'Benchmark' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3447:9: style: Class 'LazyExpression' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4092:9: style: Class 'Config' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:5104:13: style: Struct 'Help' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:5968:9: style: Class 'Section' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:6097:5: style: Class 'TestInvokerAsMethod' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:6113:15: style: Struct 'NameAndTags' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7132:19: style: Struct 'Tag' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7302:9: style: Class 'ExceptionTranslatorRegistrar' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7276:13: style: Class 'ExceptionTranslator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7415:9: style: Class 'GeneratorException' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7558:9: style: Class 'GeneratorWrapper' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7560:9: style: Class 'GeneratorWrapper' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7576:9: style: Class 'SingleValueGenerator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7579:9: style: Class 'SingleValueGenerator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:8263:19: style: Struct 'TestRunInfo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:8977:9: style: Class 'FatalConditionHandlerGuard' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:10113:9: style: Class 'TestCaseInfoHasher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:10208:9: style: Class 'TestSpecParser' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:10473:9: style: Class 'XmlEncode' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:10521:9: style: Class 'XmlWriter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11026:13: style: Class 'MatchAllOfGeneric' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11081:13: style: Class 'MatchAnyOfGeneric' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11327:13: style: Class 'ContainsMatcherMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11391:5: style: Class 'ExceptionMessageMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11409:5: style: Class 'ExceptionMessageMatchesMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11585:13: style: Class 'AllMatchMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11609:13: style: Class 'NoneMatchMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11633:13: style: Class 'AnyMatchMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11900:9: style: Class 'StringEqualsMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11905:9: style: Class 'StringContainsMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11910:9: style: Class 'StartsWithMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11915:9: style: Class 'EndsWithMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11960:9: style: Class 'VectorContainsElementMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:11983:9: style: Class 'ContainsMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12015:9: style: Class 'EqualsMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12041:9: style: Class 'ApproxMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12078:9: style: Class 'UnorderedEqualsMatcher' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12196:9: style: Class 'ReporterBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12243:9: style: Class 'StreamingReporterBase' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12304:9: style: Class 'AutomakeReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12368:9: style: Class 'ConsoleReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12435:13: style: Class 'AssertionOrBenchmarkResult' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12436:13: style: Class 'AssertionOrBenchmarkResult' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12636:19: style: Struct 'lineOfChars' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12708:9: style: Class 'JunitReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12899:9: style: Class 'ListenerRegistrar' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12882:13: style: Class 'TypedListenerFactory' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12944:9: style: Class 'SonarQubeReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12996:9: style: Class 'TAPReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:13039:9: style: Class 'TeamCityReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:13092:9: style: Class 'XmlReporter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < ColourMode >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < ColourMode >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < ReporterSpec >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < ReporterSpec >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < unsigned int >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < unsigned int >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < AssertionResult >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < AssertionResult >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < AssertionStats >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < AssertionStats >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < BenchmarkStats < std :: chrono :: duration < double , std :: nano > > >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3686:9: style: Class 'Optional < bazelShardingOptions >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3688:9: style: Class 'Optional < bazelShardingOptions >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1626:21: style: Struct 'model < do_nothing >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1627:21: style: Struct 'model < do_nothing >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < GeneratorUntypedBase >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < IReporterFactory >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < EventListenerFactory >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < TestCaseInfo >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < ITestInvoker >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < IExceptionTranslator >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < callable >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < Pattern >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < ColourImpl >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < Config >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < IExceptionTranslator const >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < IStream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < IEventListener >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < EnumInfo >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < ReporterRegistryImpl >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < TestCaseTracking :: ITracker >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < TablePrinter >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < SectionNode >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < Node < TestRunStats , Node < TestCaseStats , SectionNode > > >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < Node < TestCaseStats , SectionNode > >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < StreamBufImpl < OutputDebugWriter , 256 > >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < std :: ostringstream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:864:9: style: Class 'unique_ptr < CumulativeReporterBase :: SectionNode >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4602:17: style: Class 'ResultValueBase < ParseResultType >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4602:17: style: Class 'ResultValueBase < ParseState >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:12375:14: style: The function 'assertionStarting' overrides a function in a base class but is identical to the overridden function [uselessOverride]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:13110:14: style: The function 'assertionStarting' overrides a function in a base class but is identical to the overridden function [uselessOverride]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3496:19: performance: Function 'getMessage()' should return member 'message' by const reference. [returnByReference]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:9064:43: style: Assignment 'lhs=positive_zero' is redundant with condition 'lhs==positive_zero'. [duplicateConditionalAssign]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:9065:43: style: Assignment 'rhs=positive_zero' is redundant with condition 'rhs==positive_zero'. [duplicateConditionalAssign]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1680:53: style: Class 'BenchmarkFunction' is unsafe, 'BenchmarkFunction::f' can leak by wrong usage. [unsafeClassCanLeak]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:9064:39: style: Variable 'lhs' is assigned an expression that holds the same value. [redundantAssignment]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:9065:39: style: Variable 'rhs' is assigned an expression that holds the same value. [redundantAssignment]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2087:96: style: Argument 'resolution' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2131:22: style: Local variable 'resolution' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2232:30: style: Local variable 'mean' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1888:105: performance: Function parameter 'env' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2274:111: performance: Function parameter 'env' should be passed by const reference. [passedByValue]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3219:22: style: Variable 'timeInfo' can be declared as pointer to const [constVariablePointer]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:6160:13: style: Struct 'DummyUse' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:7284:25: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 ```
 
 #### `Framework/Foundation/3rdparty/include/Framework/SHA1.h`
@@ -18007,9 +18316,9 @@ Framework/Utils/include/DPLUtils/RawParser.h:126:12: style: Instance of 'std::ru
 Framework/Utils/include/DPLUtils/RootTreeReader.h:53:3: style: Struct 'DefaultKey' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Utils/include/DPLUtils/RootTreeReader.h:203:5: style: Class 'BranchConfigurationInterface' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Utils/include/DPLUtils/RootTreeReader.h:229:5: style: Class 'BranchConfigurationElement' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:515:58: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:521:60: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:536:41: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Framework/Utils/include/DPLUtils/RootTreeReader.h:544:58: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Framework/Utils/include/DPLUtils/RootTreeReader.h:550:60: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Framework/Utils/include/DPLUtils/RootTreeReader.h:565:41: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
 ```
 
 #### `Framework/Utils/include/DPLUtils/RootTreeWriter.h`
@@ -19934,8 +20243,8 @@ Generators/src/PrimaryGenerator.cxx:353:16: style: C-style pointer casting [csty
 
 ```text
 Generators/src/TPCLoopers.cxx:445:42: style: C-style pointer casting [cstyleCast]
-Generators/src/TPCLoopers.cxx:490:14: style: C-style pointer casting [cstyleCast]
-Generators/src/TPCLoopers.cxx:502:25: style: C-style pointer casting [cstyleCast]
+Generators/src/TPCLoopers.cxx:502:14: style: C-style pointer casting [cstyleCast]
+Generators/src/TPCLoopers.cxx:514:25: style: C-style pointer casting [cstyleCast]
 ```
 
 ### Steer
@@ -20116,15 +20425,16 @@ Steer/include/Steer/O2MCApplicationEvalMat.h:39:3: warning: Member variable 'O2M
 #### `Steer/src/CollisionContextTool.cxx`
 
 ```text
-Steer/src/CollisionContextTool.cxx:49:7: warning: Member variable 'Options::orbits' has no initializer. [uninitMemberVarNoCtor]
-Steer/src/CollisionContextTool.cxx:50:8: warning: Member variable 'Options::seed' has no initializer. [uninitMemberVarNoCtor]
-Steer/src/CollisionContextTool.cxx:55:10: warning: Member variable 'Options::firstFractionalOrbit' has no initializer. [uninitMemberVarNoCtor]
-Steer/src/CollisionContextTool.cxx:106:9: warning: Member variable 'InteractionSpec::interactionRate' has no initializer. [uninitMemberVarNoCtor]
-Steer/src/CollisionContextTool.cxx:209:7: style: Exception should be caught by reference. [catchExceptionByValue]
-Steer/src/CollisionContextTool.cxx:470:29: style: C-style pointer casting [cstyleCast]
-Steer/src/CollisionContextTool.cxx:483:27: style: C-style pointer casting [cstyleCast]
-Steer/src/CollisionContextTool.cxx:409:14: style: Variable 'i' can be declared as reference to const [constVariableReference]
-Steer/src/CollisionContextTool.cxx:594:20: style: Variable 'eventPart' can be declared as reference to const [constVariableReference]
+Steer/src/CollisionContextTool.cxx:50:7: warning: Member variable 'Options::orbits' has no initializer. [uninitMemberVarNoCtor]
+Steer/src/CollisionContextTool.cxx:51:8: warning: Member variable 'Options::seed' has no initializer. [uninitMemberVarNoCtor]
+Steer/src/CollisionContextTool.cxx:56:10: warning: Member variable 'Options::firstFractionalOrbit' has no initializer. [uninitMemberVarNoCtor]
+Steer/src/CollisionContextTool.cxx:108:9: warning: Member variable 'InteractionSpec::interactionRate' has no initializer. [uninitMemberVarNoCtor]
+Steer/src/CollisionContextTool.cxx:211:7: style: Exception should be caught by reference. [catchExceptionByValue]
+Steer/src/CollisionContextTool.cxx:473:29: style: C-style pointer casting [cstyleCast]
+Steer/src/CollisionContextTool.cxx:486:27: style: C-style pointer casting [cstyleCast]
+Steer/src/CollisionContextTool.cxx:412:14: style: Variable 'i' can be declared as reference to const [constVariableReference]
+Steer/src/CollisionContextTool.cxx:597:20: style: Variable 'eventPart' can be declared as reference to const [constVariableReference]
+Steer/src/CollisionContextTool.cxx:736:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Steer/src/HitProcessingManager.cxx`

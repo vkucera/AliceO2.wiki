@@ -9,8 +9,8 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `include-iostream`    | 675 |
-| `logging`             | 3307 |
-| `magic-number`        | 7671 |
+| `logging`             | 3310 |
+| `magic-number`        | 7676 |
 | `name/o2-column`      | 176 |
 | `name/o2-task`        | 7 |
 | `pdg/explicit-code`   | 34 |
@@ -19,28 +19,28 @@ To access the full raw file, add `.md` in the URL.
 | `root/lorentz-vector` | 115 |
 | `std-prefix`          | 647 |
 | `using-directive`     | 205 |
-| total                 | 12945 |
+| total                 | 12953 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 8 | 13.5 |
-| [`CCDB`](#ccdb)                             | 98 | 16.7 |
+| [`CCDB`](#ccdb)                             | 98 | 16.5 |
 | [`Common`](#common)                         | 386 | 16.1 |
-| [`DataFormats`](#dataformats)               | 860 | 16.6 |
-| [`Detectors`](#detectors)                   | 7883 | 13.1 |
+| [`DataFormats`](#dataformats)               | 860 | 16.5 |
+| [`Detectors`](#detectors)                   | 7891 | 13.1 |
 | [`EventVisualisation`](#eventvisualisation) | 31 | 4.13 |
 | [`Examples`](#examples)                     | 20 | 86.2 |
-| [`Framework`](#framework)                   | 1810 | 16.9 |
+| [`Framework`](#framework)                   | 1810 | 16.8 |
 | [`GPU`](#gpu)                               | 1500 | 17.5 |
-| [`Generators`](#generators)                 | 71 | 9.01 |
-| [`Steer`](#steer)                           | 77 | 9.41 |
+| [`Generators`](#generators)                 | 71 | 9 |
+| [`Steer`](#steer)                           | 77 | 9.36 |
 | [`Utilities`](#utilities)                   | 139 | 6.47 |
 | [`macro`](#macro)                           | 13 | 3.21 |
 | [`run`](#run)                               | 47 | 8.99 |
 | [`scripts`](#scripts)                       | 2 | 18 |
-| total                                       | 12945 | 13.9 |
+| total                                       | 12953 | 13.9 |
 
 ## Issues
 
@@ -75,10 +75,10 @@ CCDB/include/CCDB/CCDBDownloader.h:23: error: Do not include iostream. Use O2 lo
 #### `CCDB/src/CCDBDownloader.cxx`
 
 ```text
-CCDB/src/CCDBDownloader.cxx:517: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CCDBDownloader.cxx:519: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CCDBDownloader.cxx:522: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CCDBDownloader.cxx:524: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CCDBDownloader.cxx:525: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CCDBDownloader.cxx:527: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CCDBDownloader.cxx:530: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CCDBDownloader.cxx:532: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `CCDB/src/CCDBQuery.cxx`
@@ -96,21 +96,21 @@ CCDB/src/CCDBQuery.cxx:25: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 
 ```text
 CCDB/src/CcdbApi.cxx:43: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-CCDB/src/CcdbApi.cxx:593: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-CCDB/src/CcdbApi.cxx:1859: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-CCDB/src/CcdbApi.cxx:1863: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-CCDB/src/CcdbApi.cxx:1888: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-CCDB/src/CcdbApi.cxx:792: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:802: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1094: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1100: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1108: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1146: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1530: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1541: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1613: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:1893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-CCDB/src/CcdbApi.cxx:2051: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:642: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+CCDB/src/CcdbApi.cxx:1938: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+CCDB/src/CcdbApi.cxx:1942: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+CCDB/src/CcdbApi.cxx:1967: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+CCDB/src/CcdbApi.cxx:838: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:852: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1144: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1150: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1588: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1599: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1671: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:1972: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+CCDB/src/CcdbApi.cxx:2130: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `CCDB/src/CleanCCDBSemaphores.cxx`
@@ -943,13 +943,13 @@ DataFormats/Detectors/CTP/include/DataFormatsCTP/Configuration.h:115: error: Use
 #### `DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx`
 
 ```text
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:32: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:42: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:46: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:143: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:153: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:219: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:47: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:57: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:61: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:158: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:168: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:220: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+DataFormats/Detectors/CTP/src/CTPRateFetcher.cxx:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `DataFormats/Detectors/CTP/src/Configuration.cxx`
@@ -1111,8 +1111,8 @@ DataFormats/Detectors/DCS/include/DataFormatsDCS/DCSConfigObject.h:79: error: Us
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h`
 
 ```text
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:20: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:192: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:18: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:189: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ```
 
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ErrorTypeFEE.h`
@@ -1124,21 +1124,21 @@ DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ErrorTypeFEE.h:15: error: D
 #### `DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx`
 
 ```text
-DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx:17: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx:32: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
-DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx:35: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx:15: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx:34: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
+DataFormats/Detectors/EMCAL/src/AnalysisCluster.cxx:37: error: Do not use the TLorentzVector legacy class. Use std::array with RecoDecay methods or the ROOT::Math::LorentzVector template instead. [root/lorentz-vector]
 ```
 
 #### `DataFormats/Detectors/EMCAL/src/Cell.cxx`
 
 ```text
-DataFormats/Detectors/EMCAL/src/Cell.cxx:14: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+DataFormats/Detectors/EMCAL/src/Cell.cxx:17: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `DataFormats/Detectors/EMCAL/src/Cluster.cxx`
 
 ```text
-DataFormats/Detectors/EMCAL/src/Cluster.cxx:13: error: Do not include iostream. Use O2 logging instead. [include-iostream]
+DataFormats/Detectors/EMCAL/src/Cluster.cxx:15: error: Do not include iostream. Use O2 logging instead. [include-iostream]
 ```
 
 #### `DataFormats/Detectors/EMCAL/src/CompressedTriggerData.cxx`
@@ -3203,13 +3203,13 @@ Detectors/Base/src/MatLayerCyl.cxx:48: error: Avoid magic numbers in expressions
 #### `Detectors/Base/src/MatLayerCylSet.cxx`
 
 ```text
-Detectors/Base/src/MatLayerCylSet.cxx:378: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Base/src/MatLayerCylSet.cxx:385: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Base/src/MatLayerCylSet.cxx:381: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/Base/src/MatLayerCylSet.cxx:388: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Base/src/MatLayerCylSet.cxx:496: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Base/src/MatLayerCylSet.cxx:523: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Base/src/MatLayerCylSet.cxx:543: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Detectors/Base/src/MatLayerCylSet.cxx:566: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Base/src/MatLayerCylSet.cxx:391: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Base/src/MatLayerCylSet.cxx:504: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Base/src/MatLayerCylSet.cxx:531: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Base/src/MatLayerCylSet.cxx:551: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/Base/src/MatLayerCylSet.cxx:574: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 ```
 
 #### `Detectors/Base/src/MaterialManager.cxx`
@@ -3290,20 +3290,21 @@ Detectors/Base/src/bvh2_extra_kernels.h:66: error: Avoid magic numbers in expres
 #### `Detectors/Base/test/buildMatBudLUT.C`
 
 ```text
-Detectors/Base/test/buildMatBudLUT.C:214: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:232: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:239: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:247: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:253: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:280: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:288: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:295: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:310: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:385: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:396: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Base/test/buildMatBudLUT.C:407: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:233: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:275: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:293: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:300: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:308: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:314: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:334: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:349: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:356: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:371: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:392: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:446: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Base/test/buildMatBudLUT.C:468: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/Base/test/testStack.cxx`
@@ -3749,6 +3750,20 @@ Detectors/CTP/workflow/src/RawDecoderSpec.cxx:77: error: Avoid magic numbers in 
 Detectors/CTP/workflowIO/include/CTPWorkflowIO/DigitWriterSpec.h:20: error: Do not put using directives at global scope in headers. [using-directive]
 ```
 
+#### `Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx`
+
+```text
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:83: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:87: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:94: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:86: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:433: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:434: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:435: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:451: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+```
+
 #### `Detectors/CTP/workflowScalers/include/CTPWorkflowScalers/RunManager.h`
 
 ```text
@@ -3981,76 +3996,74 @@ Detectors/EMCAL/base/include/EMCALBase/TriggerMappingV2.h:454: error: Avoid magi
 #### `Detectors/EMCAL/base/src/ClusterFactory.cxx`
 
 ```text
-Detectors/EMCAL/base/src/ClusterFactory.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:268: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:285: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:340: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:357: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:394: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:405: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:422: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:454: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:455: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/ClusterFactory.cxx:868: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:287: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:343: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:360: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:398: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:409: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:426: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:458: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:459: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/ClusterFactory.cxx:870: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/EMCAL/base/src/Geometry.cxx`
 
 ```text
-Detectors/EMCAL/base/src/Geometry.cxx:1567: error: Use std:: prefix for names from the std namespace. [std-prefix]
-Detectors/EMCAL/base/src/Geometry.cxx:249: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:277: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:318: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:320: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:322: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:325: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:327: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:329: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:515: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:520: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:525: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:534: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:551: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:624: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:695: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:839: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:859: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:882: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:889: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:890: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1132: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1135: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1144: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1147: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1175: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1192: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1197: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1203: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1208: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1244: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1268: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1273: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1279: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1284: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1339: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1341: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1369: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1374: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1488: error: Use std:: prefix for names from the std namespace. [std-prefix]
+Detectors/EMCAL/base/src/Geometry.cxx:189: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:205: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:219: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:259: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:261: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:263: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:266: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:268: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:270: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:457: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:462: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:471: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:488: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:559: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:630: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:773: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:777: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:793: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:816: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:823: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:824: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1067: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1070: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1079: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1082: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1109: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1114: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1126: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1172: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1196: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1201: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1207: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1262: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1264: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1292: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1297: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1623: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1648: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1652: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Detectors/EMCAL/base/src/Geometry.cxx:1703: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1728: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1732: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1783: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1865: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1874: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1889: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1891: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1893: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1895: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1898: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1941: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/base/src/Geometry.cxx:1942: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1785: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1794: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1809: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1811: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1814: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1857: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/base/src/Geometry.cxx:1858: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/EMCAL/base/src/Mapper.cxx`
@@ -4715,8 +4728,8 @@ Detectors/EMCAL/simulation/src/Detector.cxx:934: error: Avoid magic numbers in e
 
 ```text
 Detectors/EMCAL/simulation/src/Digitizer.cxx:70: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/simulation/src/Digitizer.cxx:180: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/simulation/src/Digitizer.cxx:256: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/simulation/src/Digitizer.cxx:181: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/simulation/src/Digitizer.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/EMCAL/simulation/src/DigitizerTRU.cxx`
@@ -4865,10 +4878,10 @@ Detectors/EMCAL/workflow/src/DigitsPrinterSpec.cxx:61: error: Use O2 logging (LO
 #### `Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx`
 
 ```text
-Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:441: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:445: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:144: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:316: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:319: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/EMCAL/workflow/src/EMCALDigitizerSpec.cxx:320: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/EMCAL/workflow/src/OfflineCalibSpec.cxx`
@@ -6074,8 +6087,8 @@ Detectors/GlobalTrackingWorkflow/readers/include/GlobalTrackingWorkflowReaders/T
 #### `Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:122: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:128: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:131: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:137: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/ReaderDriverSpec.cxx`
@@ -16515,12 +16528,12 @@ Detectors/Vertexing/src/SVertexHypothesis.cxx:55: error: Avoid magic numbers in 
 
 ```text
 Detectors/Vertexing/src/SVertexer.cxx:71: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Vertexing/src/SVertexer.cxx:467: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Vertexing/src/SVertexer.cxx:506: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Vertexing/src/SVertexer.cxx:564: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Vertexing/src/SVertexer.cxx:702: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Vertexing/src/SVertexer.cxx:713: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Detectors/Vertexing/src/SVertexer.cxx:1068: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Vertexing/src/SVertexer.cxx:469: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Vertexing/src/SVertexer.cxx:508: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Vertexing/src/SVertexer.cxx:566: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Vertexing/src/SVertexer.cxx:704: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Vertexing/src/SVertexer.cxx:715: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Detectors/Vertexing/src/SVertexer.cxx:1070: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Detectors/ZDC/base/src/FragmentParam.cxx`
@@ -18069,13 +18082,13 @@ Framework/Core/src/WorkflowSerializationHelpers.cxx:411: error: Avoid magic numb
 
 ```text
 Framework/Core/src/runDataProcessing.cxx:114: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Framework/Core/src/runDataProcessing.cxx:2386: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Framework/Core/src/runDataProcessing.cxx:2387: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
 Framework/Core/src/runDataProcessing.cxx:1184: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/src/runDataProcessing.cxx:1209: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Framework/Core/src/runDataProcessing.cxx:1221: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/runDataProcessing.cxx:1315: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/runDataProcessing.cxx:1331: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Framework/Core/src/runDataProcessing.cxx:1352: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/runDataProcessing.cxx:1316: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/runDataProcessing.cxx:1332: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Framework/Core/src/runDataProcessing.cxx:1353: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Framework/Core/test/Mocking.h`
@@ -22592,33 +22605,33 @@ Generators/src/GeneratorHybrid.cxx:439: error: Avoid magic numbers in expression
 
 ```text
 Generators/src/GeneratorPythia8.cxx:37: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Generators/src/GeneratorPythia8.cxx:985: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
+Generators/src/GeneratorPythia8.cxx:991: error: Avoid hard-coded PDG codes. Use named values from PDG_t or o2::constants::physics::Pdg instead. [pdg/explicit-code]
 Generators/src/GeneratorPythia8.cxx:24: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:182: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:193: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:251: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:446: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:728: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:739: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:779: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:836: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:853: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:881: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:910: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:924: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:945: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:947: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:955: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:957: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:982: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:985: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:1009: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:1021: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:1042: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:1050: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:188: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:199: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:240: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:257: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:452: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:734: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:745: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:785: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:842: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:859: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:887: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:916: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:930: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:951: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:953: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:961: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:963: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:988: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:991: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:1015: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:1027: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:1048: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 Generators/src/GeneratorPythia8.cxx:1056: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Generators/src/GeneratorPythia8.cxx:1064: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:1062: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Generators/src/GeneratorPythia8.cxx:1070: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Generators/src/PrimaryGenerator.cxx`
@@ -22671,7 +22684,7 @@ Steer/DigitizerWorkflow/src/MCTruthReaderSpec.h:30: error: Do not put using dire
 
 ```text
 Steer/DigitizerWorkflow/src/TPCDigitizerSpec.cxx:234: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
-Steer/DigitizerWorkflow/src/TPCDigitizerSpec.cxx:558: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Steer/DigitizerWorkflow/src/TPCDigitizerSpec.cxx:561: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Steer/include/Steer/O2MCApplication.h`
@@ -22690,10 +22703,10 @@ Steer/include/Steer/O2RunSim.h:20: error: Do not include iostream. Use O2 loggin
 
 ```text
 Steer/src/CollisionContextTool.cxx:14: error: Do not include iostream. Use O2 logging instead. [include-iostream]
-Steer/src/CollisionContextTool.cxx:279: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Steer/src/CollisionContextTool.cxx:313: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Steer/src/CollisionContextTool.cxx:743: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
-Steer/src/CollisionContextTool.cxx:149: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
+Steer/src/CollisionContextTool.cxx:282: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Steer/src/CollisionContextTool.cxx:316: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Steer/src/CollisionContextTool.cxx:788: error: Use O2 logging (LOG, LOGF, LOGP). [logging]
+Steer/src/CollisionContextTool.cxx:151: error: Avoid magic numbers in expressions. Assign the value to a clearly named variable or constant. [magic-number]
 ```
 
 #### `Steer/src/HitProcessingManager.cxx`

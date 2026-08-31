@@ -9,37 +9,37 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `explicit-relative-path`   | 108 |
-| `incomplete-absolute-path` | 1328 |
+| `incomplete-absolute-path` | 1329 |
 | `incomplete-relative-path` | 108 |
 | `not-found`                | 1 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 9 |
-| `wrong-format-external`    | 2951 |
-| `wrong-format-local`       | 723 |
+| `wrong-format-external`    | 2944 |
+| `wrong-format-local`       | 724 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5241 |
+| total                      | 5236 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
-| [`CCDB`](#ccdb)                             | 19 | 3.24 |
+| [`CCDB`](#ccdb)                             | 19 | 3.21 |
 | [`Common`](#common)                         | 128 | 5.35 |
-| [`DataFormats`](#dataformats)               | 281 | 5.41 |
-| [`Detectors`](#detectors)                   | 2683 | 4.45 |
+| [`DataFormats`](#dataformats)               | 277 | 5.32 |
+| [`Detectors`](#detectors)                   | 2682 | 4.44 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 12.9 |
 | [`Framework`](#framework)                   | 186 | 1.73 |
 | [`GPU`](#gpu)                               | 1397 | 16.3 |
-| [`Generators`](#generators)                 | 132 | 16.8 |
-| [`Steer`](#steer)                           | 94 | 11.5 |
+| [`Generators`](#generators)                 | 132 | 16.7 |
+| [`Steer`](#steer)                           | 94 | 11.4 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 103 | 25.4 |
 | [`run`](#run)                               | 113 | 21.6 |
 | [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5241 | 5.61 |
+| total                                       | 5236 | 5.6 |
 
 ## Issues
 
@@ -80,7 +80,7 @@ CCDB/include/CCDB/CCDBQuery.h:22: Wrong include format for external header Rtype
 #### `CCDB/include/CCDB/CcdbApi.h`
 
 ```text
-CCDB/include/CCDB/CcdbApi.h:27: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
+CCDB/include/CCDB/CcdbApi.h:28: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
 ```
 
 #### `CCDB/include/CCDB/IdPath.h`
@@ -105,9 +105,9 @@ CCDB/src/CCDBQuery.cxx:12: Wrong include format for project header CCDB/CCDBQuer
 
 ```text
 CCDB/src/CcdbApi.cxx:39: Wrong include format for project header CCDB/CCDBTimeStampUtils.h [wrong-format-local]
-CCDB/src/CcdbApi.cxx:51: Wrong include format for external header rapidjson/document.h [wrong-format-external]
-CCDB/src/CcdbApi.cxx:52: Wrong include format for external header rapidjson/writer.h [wrong-format-external]
-CCDB/src/CcdbApi.cxx:53: Wrong include format for external header rapidjson/stringbuffer.h [wrong-format-external]
+CCDB/src/CcdbApi.cxx:53: Wrong include format for external header rapidjson/document.h [wrong-format-external]
+CCDB/src/CcdbApi.cxx:54: Wrong include format for external header rapidjson/writer.h [wrong-format-external]
+CCDB/src/CcdbApi.cxx:55: Wrong include format for external header rapidjson/stringbuffer.h [wrong-format-external]
 ```
 
 #### `CCDB/src/DownloadCCDBFile.cxx`
@@ -611,19 +611,6 @@ DataFormats/Detectors/Common/src/FileMetaData.cxx:17: Wrong include format for p
 DataFormats/Detectors/EMCAL/doxymodules.h:0: Unused header [unused]
 ```
 
-#### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h`
-
-```text
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:18: Wrong include format for external header Rtypes.h [wrong-format-external]
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/AnalysisCluster.h:20: Wrong include format for external header TLorentzVector.h [wrong-format-external]
-```
-
-#### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ClusterLabel.h`
-
-```text
-DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/ClusterLabel.h:18: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
 #### `DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/Digit.h`
 
 ```text
@@ -647,12 +634,6 @@ DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/EventHandler.h:20: Wrong in
 
 ```text
 DataFormats/Detectors/EMCAL/include/DataFormatsEMCAL/TriggerRecord.h:17: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
-#### `DataFormats/Detectors/EMCAL/src/CellLabel.cxx`
-
-```text
-DataFormats/Detectors/EMCAL/src/CellLabel.cxx:15: Wrong include format for external header fairlogger/Logger.h [wrong-format-external]
 ```
 
 #### `DataFormats/Detectors/FIT/FDD/include/DataFormatsFDD/ChannelData.h`
@@ -2414,6 +2395,12 @@ Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:14: Wrong include format for ex
 Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:15: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
+#### `Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx`
+
+```text
+Detectors/CTP/workflowLumi/src/RawDecoderSpec.cxx:25: Wrong include format for project header DataFormatsParameters/GRPLHCIFData.h [wrong-format-local]
+```
+
 #### `Detectors/CTP/workflowScalers/include/CTPWorkflowScalers/RunManager.h`
 
 ```text
@@ -2489,11 +2476,10 @@ Detectors/DCS/testWorkflow/macros/makeCCDBEntryForDCS.C:14: Wrong include format
 Detectors/DCS/testWorkflow/src/DCSDataReplaySpec.cxx:21: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
-#### `Detectors/EMCAL/base/include/EMCALBase/ClusterFactory.h`
+#### `Detectors/EMCAL/base/include/EMCALBase/Geometry.h`
 
 ```text
-Detectors/EMCAL/base/include/EMCALBase/ClusterFactory.h:17: Wrong include format for external header Rtypes.h [wrong-format-external]
-Detectors/EMCAL/base/include/EMCALBase/ClusterFactory.h:18: Wrong include format for external header fmt/format.h [wrong-format-external]
+Detectors/EMCAL/base/include/EMCALBase/Geometry.h:17: Incomplete absolute path GPUROOTCartesianFwd.h to GPU/Common/GPUROOTCartesianFwd.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/EMCAL/base/include/EMCALBase/Mapper.h`
@@ -2504,16 +2490,10 @@ Detectors/EMCAL/base/include/EMCALBase/Mapper.h:25: Wrong include format for ext
 Detectors/EMCAL/base/include/EMCALBase/Mapper.h:26: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
-#### `Detectors/EMCAL/base/src/ClusterFactory.cxx`
-
-```text
-Detectors/EMCAL/base/src/ClusterFactory.cxx:15: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
 #### `Detectors/EMCAL/base/src/Geometry.cxx`
 
 ```text
-Detectors/EMCAL/base/src/Geometry.cxx:44: Incomplete absolute path GPUROOTCartesianFwd.h to GPU/Common/GPUROOTCartesianFwd.h [incomplete-absolute-path]
+Detectors/EMCAL/base/src/Geometry.cxx:17: Incomplete absolute path GPUROOTCartesianFwd.h to GPU/Common/GPUROOTCartesianFwd.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/EMCAL/base/src/ShishKebabTrd1Module.cxx`
@@ -6988,8 +6968,8 @@ Detectors/TPC/baserecsim/src/TPCFlagsMemberCustomStreamer.cxx:15: Wrong include 
 #### `Detectors/TPC/baserecsim/test/testTPCCalDet.cxx`
 
 ```text
-Detectors/TPC/baserecsim/test/testTPCCalDet.cxx:21: Wrong include format for external header TMath.h [wrong-format-external]
-Detectors/TPC/baserecsim/test/testTPCCalDet.cxx:25: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/TPC/baserecsim/test/testTPCCalDet.cxx:22: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/TPC/baserecsim/test/testTPCCalDet.cxx:26: Wrong include format for external header TFile.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h`
@@ -10040,7 +10020,7 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:32: Wrong include format for
 
 ```text
 Framework/AnalysisSupport/src/DataInputDirector.h:14: Wrong include format for external header TFile.h [wrong-format-external]
-Framework/AnalysisSupport/src/DataInputDirector.h:25: Wrong include format for external header rapidjson/fwd.h [wrong-format-external]
+Framework/AnalysisSupport/src/DataInputDirector.h:26: Wrong include format for external header rapidjson/fwd.h [wrong-format-external]
 ```
 
 #### `Framework/AnalysisSupport/test/test_DataInputDirector.cxx`
@@ -14209,9 +14189,9 @@ Steer/DigitizerWorkflow/src/HMPIDDigitizerSpec.cxx:32: Wrong include format for 
 #### `Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx`
 
 ```text
-Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:30: Wrong include format for external header TChain.h [wrong-format-external]
-Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:31: Wrong include format for project header SimulationDataFormat/MCCompLabel.h [wrong-format-local]
-Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:32: Wrong include format for project header SimulationDataFormat/MCTruthContainer.h [wrong-format-local]
+Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:31: Wrong include format for external header TChain.h [wrong-format-external]
+Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:32: Wrong include format for project header SimulationDataFormat/MCCompLabel.h [wrong-format-local]
+Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:33: Wrong include format for project header SimulationDataFormat/MCTruthContainer.h [wrong-format-local]
 ```
 
 #### `Steer/DigitizerWorkflow/src/MCTruthReaderSpec.h`
@@ -14348,7 +14328,7 @@ Steer/include/Steer/O2RunSim.h:43: Wrong include format for project header Steer
 
 ```text
 Steer/src/CollisionContextTool.cxx:15: Wrong include format for project header Algorithm/RangeTokenizer.h [wrong-format-local]
-Steer/src/CollisionContextTool.cxx:30: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
+Steer/src/CollisionContextTool.cxx:31: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
 ```
 
 #### `Steer/src/MaterialBudgetMap.cxx`
