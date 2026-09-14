@@ -8,16 +8,16 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `explicit-relative-path`   | 108 |
-| `incomplete-absolute-path` | 1329 |
+| `explicit-relative-path`   | 109 |
+| `incomplete-absolute-path` | 1335 |
 | `incomplete-relative-path` | 108 |
 | `not-found`                | 1 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 9 |
-| `wrong-format-external`    | 2957 |
-| `wrong-format-local`       | 726 |
+| `wrong-format-external`    | 3041 |
+| `wrong-format-local`       | 730 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5251 |
+| total                      | 5346 |
 
 ### Per directory, per line
 
@@ -25,21 +25,20 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.21 |
-| [`Common`](#common)                         | 128 | 5.38 |
+| [`Common`](#common)                         | 128 | 5.37 |
 | [`DataFormats`](#dataformats)               | 277 | 5.41 |
-| [`Detectors`](#detectors)                   | 2696 | 4.47 |
+| [`Detectors`](#detectors)                   | 2788 | 4.46 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.75 |
 | [`Examples`](#examples)                     | 3 | 13.6 |
-| [`Framework`](#framework)                   | 187 | 1.73 |
+| [`Framework`](#framework)                   | 187 | 1.72 |
 | [`GPU`](#gpu)                               | 1397 | 16.3 |
-| [`Generators`](#generators)                 | 132 | 16.3 |
-| [`Steer`](#steer)                           | 94 | 11.4 |
+| [`Generators`](#generators)                 | 139 | 16.2 |
+| [`Steer`](#steer)                           | 94 | 11.5 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 103 | 25.4 |
 | [`run`](#run)                               | 113 | 20.1 |
-| [`scripts`](#scripts)                       | 4 | 36 |
-| total                                       | 5251 | 5.62 |
+| total                                       | 5346 | 5.59 |
 
 ## Issues
 
@@ -1379,10 +1378,10 @@ DataFormats/Parameters/src/GRPMagField.cxx:16: Wrong include format for project 
 #### `DataFormats/Parameters/src/GRPTool.cxx`
 
 ```text
-DataFormats/Parameters/src/GRPTool.cxx:20: Wrong include format for project header CommonUtils/NameConf.h [wrong-format-local]
-DataFormats/Parameters/src/GRPTool.cxx:21: Wrong include format for project header DetectorsCommonDataFormats/DetID.h [wrong-format-local]
-DataFormats/Parameters/src/GRPTool.cxx:22: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
-DataFormats/Parameters/src/GRPTool.cxx:23: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+DataFormats/Parameters/src/GRPTool.cxx:21: Wrong include format for project header CommonUtils/NameConf.h [wrong-format-local]
+DataFormats/Parameters/src/GRPTool.cxx:22: Wrong include format for project header DetectorsCommonDataFormats/DetID.h [wrong-format-local]
+DataFormats/Parameters/src/GRPTool.cxx:23: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
+DataFormats/Parameters/src/GRPTool.cxx:24: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 ```
 
 #### `DataFormats/QualityControl/include/DataFormatsQualityControl/QualityControlFlag.h`
@@ -1945,12 +1944,6 @@ Detectors/Base/src/BaseDPLDigitizer.cxx:15: Wrong include format for project hea
 Detectors/Base/src/BaseDPLDigitizer.cxx:16: Wrong include format for project header DetectorsBase/Propagator.h [wrong-format-local]
 ```
 
-#### `Detectors/Base/src/CADGeometryUtils.cxx`
-
-```text
-Detectors/Base/src/CADGeometryUtils.cxx:14: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
-```
-
 #### `Detectors/Base/src/Detector.cxx`
 
 ```text
@@ -2079,12 +2072,207 @@ Detectors/Base/test/testHalfSpaceBox.cxx:30: Wrong include format for external h
 Detectors/Base/test/testMatBudLUT.cxx:18: Wrong include format for external header buildMatBudLUT.C [wrong-format-external]
 ```
 
+#### `Detectors/Base/test/testO2Tessellated.cxx`
+
+```text
+Detectors/Base/test/testO2Tessellated.cxx:21: Wrong include format for external header TGeoShape.h [wrong-format-external]
+```
+
 #### `Detectors/Base/test/testStack.cxx`
 
 ```text
 Detectors/Base/test/testStack.cxx:19: Wrong include format for external header TFile.h [wrong-format-external]
 Detectors/Base/test/testStack.cxx:20: Wrong include format for external header TMCProcess.h [wrong-format-external]
 Detectors/Base/test/testStack.cxx:21: Wrong include format for external header TRefArray.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/include/CADSupport/O2BVHAssembly.h`
+
+```text
+Detectors/CADSupport/include/CADSupport/O2BVHAssembly.h:17: Wrong include format for external header TGeoShapeAssembly.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/include/CADSupport/O2BVHSurfaceSolid.h`
+
+```text
+Detectors/CADSupport/include/CADSupport/O2BVHSurfaceSolid.h:17: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/include/CADSupport/O2FlatCSG.h`
+
+```text
+Detectors/CADSupport/include/CADSupport/O2FlatCSG.h:17: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/include/CADSupport/O2SolidHarness.h`
+
+```text
+Detectors/CADSupport/include/CADSupport/O2SolidHarness.h:20: Wrong include format for external header TGeoShape.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/src/CADGeometryUtils.cxx`
+
+```text
+Detectors/CADSupport/src/CADGeometryUtils.cxx:16: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
+```
+
+#### `Detectors/CADSupport/src/O2BVHAssembly.cxx`
+
+```text
+Detectors/CADSupport/src/O2BVHAssembly.cxx:16: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHAssembly.cxx:17: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHAssembly.cxx:18: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHAssembly.cxx:19: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHAssembly.cxx:20: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHAssembly.cxx:23: Incomplete absolute path bvh2_third_party.h to Detectors/Base/src/bvh2_third_party.h [incomplete-absolute-path]
+Detectors/CADSupport/src/O2BVHAssembly.cxx:24: Incomplete absolute path bvh2_extra_kernels.h to Detectors/Base/src/bvh2_extra_kernels.h [incomplete-absolute-path]
+```
+
+#### `Detectors/CADSupport/src/O2BVHSurfaceSolid.cxx`
+
+```text
+Detectors/CADSupport/src/O2BVHSurfaceSolid.cxx:19: Incomplete absolute path bvh2_third_party.h to Detectors/Base/src/bvh2_third_party.h [incomplete-absolute-path]
+Detectors/CADSupport/src/O2BVHSurfaceSolid.cxx:20: Incomplete absolute path bvh2_extra_kernels.h to Detectors/Base/src/bvh2_extra_kernels.h [incomplete-absolute-path]
+Detectors/CADSupport/src/O2BVHSurfaceSolid.cxx:22: Wrong include format for external header TBuffer.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHSurfaceSolid.cxx:23: Wrong include format for external header TBuffer3D.h [wrong-format-external]
+Detectors/CADSupport/src/O2BVHSurfaceSolid.cxx:24: Wrong include format for external header TBuffer3DTypes.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/src/O2FlatCSG.cxx`
+
+```text
+Detectors/CADSupport/src/O2FlatCSG.cxx:19: Incomplete absolute path bvh2_third_party.h to Detectors/Base/src/bvh2_third_party.h [incomplete-absolute-path]
+Detectors/CADSupport/src/O2FlatCSG.cxx:20: Incomplete absolute path bvh2_extra_kernels.h to Detectors/Base/src/bvh2_extra_kernels.h [incomplete-absolute-path]
+Detectors/CADSupport/src/O2FlatCSG.cxx:22: Wrong include format for external header TGeoShape.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/src/O2OverlapCheck.cxx`
+
+```text
+Detectors/CADSupport/src/O2OverlapCheck.cxx:21: Wrong include format for external header TGeoShape.h [wrong-format-external]
+Detectors/CADSupport/src/O2OverlapCheck.cxx:22: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/src/O2OverlapCheck.cxx:23: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/src/O2OverlapCheck.cxx:24: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/CADSupport/src/O2OverlapCheck.cxx:25: Wrong include format for external header TGeoNode.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/src/O2SolidHarness.cxx`
+
+```text
+Detectors/CADSupport/src/O2SolidHarness.cxx:17: Wrong include format for external header TClass.h [wrong-format-external]
+Detectors/CADSupport/src/O2SolidHarness.cxx:18: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/CADSupport/src/O2SolidHarness.cxx:19: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/src/O2SolidHarness.cxx:20: Wrong include format for external header TKey.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/RepresentationBench.h`
+
+```text
+Detectors/CADSupport/test/RepresentationBench.h:47: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/RepresentationBench.h:48: Wrong include format for external header TGeoBoolNode.h [wrong-format-external]
+Detectors/CADSupport/test/RepresentationBench.h:49: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
+Detectors/CADSupport/test/RepresentationBench.h:50: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/test/RepresentationBench.h:51: Wrong include format for external header TGeoShape.h [wrong-format-external]
+Detectors/CADSupport/test/RepresentationBench.h:52: Wrong include format for external header TGeoTube.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/XRayTransport.h`
+
+```text
+Detectors/CADSupport/test/XRayTransport.h:32: Wrong include format for external header TGeoShape.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/runOverlapCensus.cxx`
+
+```text
+Detectors/CADSupport/test/runOverlapCensus.cxx:29: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/runOverlapCensus.cxx:30: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/CADSupport/test/runOverlapCensus.cxx:31: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/test/runOverlapCensus.cxx:32: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/CADSupport/test/runOverlapCensus.cxx:33: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/CADSupport/test/runOverlapCensus.cxx:34: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/CADSupport/test/runOverlapCensus.cxx:35: Wrong include format for external header TFile.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/runSolidHarness.cxx`
+
+```text
+Detectors/CADSupport/test/runSolidHarness.cxx:28: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/runSolidHarness.cxx:29: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
+Detectors/CADSupport/test/runSolidHarness.cxx:30: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/test/runSolidHarness.cxx:31: Wrong include format for external header TGeoScaledShape.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/runXRayBenchmark.cxx`
+
+```text
+Detectors/CADSupport/test/runXRayBenchmark.cxx:60: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:61: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:62: Wrong include format for external header TGeoMaterial.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:63: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:64: Wrong include format for external header TGeoMedium.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:65: Wrong include format for external header TGeoNavigator.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:66: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:67: Wrong include format for external header TGeoSphere.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:68: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/CADSupport/test/runXRayBenchmark.cxx:69: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/testBVHAssembly.cxx`
+
+```text
+Detectors/CADSupport/test/testBVHAssembly.cxx:21: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:22: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:23: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:24: Wrong include format for external header TGeoMaterial.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:25: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:26: Wrong include format for external header TGeoMedium.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:27: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:28: Wrong include format for external header TGeoShapeAssembly.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHAssembly.cxx:29: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/testBVHSurfaceSolid.cxx`
+
+```text
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:23: Explicit relative path ../src/BoundedSurface.h [explicit-relative-path]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:25: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:26: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:27: Wrong include format for external header TGeoBoolNode.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:28: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:29: Wrong include format for external header TGeoCone.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:30: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:31: Wrong include format for external header TGeoMaterial.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:32: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:33: Wrong include format for external header TGeoMedium.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:34: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:35: Wrong include format for external header TGeoShape.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:36: Wrong include format for external header TGeoSphere.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:37: Wrong include format for external header TGeoTorus.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:38: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:39: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:40: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/CADSupport/test/testBVHSurfaceSolid.cxx:41: Wrong include format for external header TNamed.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/test/testFlatCSG.cxx`
+
+```text
+Detectors/CADSupport/test/testFlatCSG.cxx:22: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/CADSupport/test/testFlatCSG.cxx:23: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/CADSupport/test/testFlatCSG.cxx:24: Wrong include format for external header TGeoShape.h [wrong-format-external]
+Detectors/CADSupport/test/testFlatCSG.cxx:25: Wrong include format for external header TGeoTorus.h [wrong-format-external]
+Detectors/CADSupport/test/testFlatCSG.cxx:26: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/CADSupport/test/testFlatCSG.cxx:27: Wrong include format for external header TMath.h [wrong-format-external]
+```
+
+#### `Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx`
+
+```text
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:22: Wrong include format for external header G4NistManager.hh [wrong-format-external]
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:23: Wrong include format for external header G4Material.hh [wrong-format-external]
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:24: Wrong include format for external header G4Element.hh [wrong-format-external]
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:25: Wrong include format for external header G4SystemOfUnits.hh [wrong-format-external]
 ```
 
 #### `Detectors/CPV/calib/CPVCalibWorkflow/include/CPVCalibWorkflow/CPVBadMapCalibDevice.h`
@@ -6338,7 +6526,7 @@ Detectors/Passive/src/Dipole.cxx:14: Wrong include format for project header Det
 
 ```text
 Detectors/Passive/src/ExternalModule.cxx:14: Wrong include format for project header DetectorsPassive/ExternalModule.h [wrong-format-local]
-Detectors/Passive/src/ExternalModule.cxx:15: Wrong include format for project header DetectorsBase/CADGeometryUtils.h [wrong-format-local]
+Detectors/Passive/src/ExternalModule.cxx:15: Wrong include format for project header CADSupport/CADGeometryUtils.h [wrong-format-local]
 Detectors/Passive/src/ExternalModule.cxx:17: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
 ```
 
@@ -9190,13 +9378,6 @@ Detectors/Upgrades/ALICE3/IOTOF/base/src/GeometryTGeo.cxx:14: Wrong include form
 
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Chip.h:23: Wrong include format for project header DataFormatsIOTOF/Digit.h [wrong-format-local]
-```
-
-#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h`
-
-```text
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h:26: Wrong include format for external header Rtypes.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Digitizer.h:27: Wrong include format for external header TObject.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/workflow/include/IOTOFWorkflow/DigitReaderSpec.h`
@@ -14086,13 +14267,16 @@ Generators/src/GeneratorFileOrCmd.cxx:29: Wrong include format for project heade
 
 ```text
 Generators/src/GeneratorHepMC.cxx:19: Wrong include format for external header HepMC3/ReaderFactory.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:20: Wrong include format for external header HepMC3/GenEvent.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:21: Wrong include format for external header HepMC3/GenParticle.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:22: Wrong include format for external header HepMC3/GenVertex.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:23: Wrong include format for external header HepMC3/FourVector.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:24: Wrong include format for external header HepMC3/Version.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:25: Wrong include format for external header TParticle.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:28: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:20: Wrong include format for external header HepMC3/ReaderAscii.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:21: Wrong include format for external header HepMC3/ReaderAsciiHepMC2.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:22: Wrong include format for external header HepMC3/GenEvent.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:23: Wrong include format for external header HepMC3/GenParticle.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:24: Wrong include format for external header HepMC3/GenVertex.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:25: Wrong include format for external header HepMC3/FourVector.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:26: Wrong include format for external header HepMC3/Version.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:27: Wrong include format for external header TParticle.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:28: Wrong include format for external header TRandom.h [wrong-format-external]
+Generators/src/GeneratorHepMC.cxx:31: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
 ```
 
 #### `Generators/src/GeneratorHybrid.cxx`
@@ -14162,6 +14346,15 @@ Generators/src/TriggerParticle.cxx:15: Wrong include format for external header 
 Generators/src/TriggerParticle.cxx:16: Wrong include format for external header TParticle.h [wrong-format-external]
 ```
 
+#### `Generators/test/test_GeneratorHepMCIndexed.cxx`
+
+```text
+Generators/test/test_GeneratorHepMCIndexed.cxx:29: Wrong include format for project header Generators/GeneratorService.h [wrong-format-local]
+Generators/test/test_GeneratorHepMCIndexed.cxx:30: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
+Generators/test/test_GeneratorHepMCIndexed.cxx:31: Wrong include format for project header SimulationDataFormat/MCEventHeader.h [wrong-format-local]
+Generators/test/test_GeneratorHepMCIndexed.cxx:32: Wrong include format for project header SimulationDataFormat/MCTrack.h [wrong-format-local]
+```
+
 #### `Generators/test/test_GeneratorPythia8Param.cxx`
 
 ```text
@@ -14219,9 +14412,9 @@ Steer/DigitizerWorkflow/src/HMPIDDigitizerSpec.cxx:32: Wrong include format for 
 #### `Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx`
 
 ```text
-Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:31: Wrong include format for external header TChain.h [wrong-format-external]
-Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:32: Wrong include format for project header SimulationDataFormat/MCCompLabel.h [wrong-format-local]
-Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:33: Wrong include format for project header SimulationDataFormat/MCTruthContainer.h [wrong-format-local]
+Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:30: Wrong include format for external header TChain.h [wrong-format-external]
+Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:31: Wrong include format for project header SimulationDataFormat/MCCompLabel.h [wrong-format-local]
+Steer/DigitizerWorkflow/src/MCHDigitizerSpec.cxx:32: Wrong include format for project header SimulationDataFormat/MCTruthContainer.h [wrong-format-local]
 ```
 
 #### `Steer/DigitizerWorkflow/src/MCTruthReaderSpec.h`
@@ -14923,15 +15116,4 @@ run/o2sim_parallel.cxx:35: Wrong include format for external header TTree.h [wro
 run/o2sim_parallel.cxx:39: Incomplete absolute path O2Version.h to version/O2Version.h [incomplete-absolute-path]
 run/o2sim_parallel.cxx:48: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
 run/o2sim_parallel.cxx:49: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
-```
-
-### scripts
-
-#### `scripts/geometry/g4_nist_database/nist_export_all.cxx`
-
-```text
-scripts/geometry/g4_nist_database/nist_export_all.cxx:9: Wrong include format for external header G4NistManager.hh [wrong-format-external]
-scripts/geometry/g4_nist_database/nist_export_all.cxx:10: Wrong include format for external header G4Material.hh [wrong-format-external]
-scripts/geometry/g4_nist_database/nist_export_all.cxx:11: Wrong include format for external header G4Element.hh [wrong-format-external]
-scripts/geometry/g4_nist_database/nist_export_all.cxx:12: Wrong include format for external header G4SystemOfUnits.hh [wrong-format-external]
 ```

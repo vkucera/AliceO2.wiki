@@ -15,19 +15,24 @@ To access the full raw file, add `.md` in the URL.
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 53 | 0.0878 |
-| [`Framework`](#framework) | 43 | 0.399 |
+| [`Detectors`](#detectors) | 54 | 0.0863 |
+| [`Framework`](#framework) | 43 | 0.395 |
 | [`GPU`](#gpu)             | 8 | 0.0935 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.178 |
-| [`scripts`](#scripts)     | 1 | 9.01 |
-| total                     | 115 | 0.123 |
+| total                     | 115 | 0.12 |
 
 ## Issues
 
 ### Detectors
+
+#### `Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx`
+
+```text
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx
+```
 
 #### `Detectors/EMCAL/calib/test/testBadChannelScaleFactors.cxx`
 
@@ -723,12 +728,4 @@ cmake/checks/cxx14-test-user-defined-literals.cxx
 
 ```text
 run/o2sim_mbudget.cxx
-```
-
-### scripts
-
-#### `scripts/geometry/g4_nist_database/nist_export_all.cxx`
-
-```text
-scripts/geometry/g4_nist_database/nist_export_all.cxx
 ```
