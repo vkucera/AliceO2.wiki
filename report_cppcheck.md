@@ -30,11 +30,11 @@ To access the full raw file, add `.md` in the URL.
 | `constStatement`                      | 3 |
 | `constVariable`                       | 39 |
 | `constVariablePointer`                | 218 |
-| `constVariableReference`              | 629 |
+| `constVariableReference`              | 632 |
 | `containerOutOfBounds`                | 49 |
-| `cstyleCast`                          | 2085 |
+| `cstyleCast`                          | 2086 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 308 |
+| `dangerousTypeCast`                   | 307 |
 | `danglingLifetime`                    | 3 |
 | `danglingTempReference`               | 32 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
@@ -65,7 +65,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 193 |
+| `knownConditionTrueFalse`             | 147 |
 | `knownEmptyContainer`                 | 8 |
 | `leakReturnValNotUsed`                | 6 |
 | `legacyUninitvar`                     | 8 |
@@ -124,10 +124,9 @@ To access the full raw file, add `.md` in the URL.
 | `throwInEntryPoint`                   | 17 |
 | `throwInNoexceptFunction`             | 5 |
 | `truncLongCastAssignment`             | 26 |
-| `truncLongCastReturn`                 | 1 |
 | `unassignedVariable`                  | 2 |
 | `uninitMemberVar`                     | 1052 |
-| `uninitMemberVarNoCtor`               | 717 |
+| `uninitMemberVarNoCtor`               | 705 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 27 |
 | `unknownEvaluationOrder`              | 3 |
@@ -148,7 +147,7 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9591 |
+| total                                 | 9535 |
 
 ### Per directory, per line
 
@@ -156,19 +155,19 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 5.08 |
 | [`CCDB`](#ccdb)                             | 112 | 18.9 |
-| [`Common`](#common)                         | 265 | 11.1 |
-| [`DataFormats`](#dataformats)               | 497 | 9.71 |
-| [`Detectors`](#detectors)                   | 5177 | 8.27 |
+| [`Common`](#common)                         | 266 | 11.1 |
+| [`DataFormats`](#dataformats)               | 482 | 9.42 |
+| [`Detectors`](#detectors)                   | 5174 | 8.26 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1914 | 17.6 |
-| [`GPU`](#gpu)                               | 1036 | 12.1 |
-| [`Generators`](#generators)                 | 34 | 3.97 |
+| [`Framework`](#framework)                   | 1881 | 17.3 |
+| [`GPU`](#gpu)                               | 1034 | 12.1 |
+| [`Generators`](#generators)                 | 34 | 3.98 |
 | [`Steer`](#steer)                           | 86 | 10.5 |
-| [`Utilities`](#utilities)                   | 163 | 7.59 |
+| [`Utilities`](#utilities)                   | 159 | 7.4 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 108 | 26.6 |
 | [`run`](#run)                               | 64 | 11.4 |
-| total                                       | 9591 | 10 |
+| total                                       | 9535 | 9.95 |
 
 ## Issues
 
@@ -177,8 +176,8 @@ To access the full raw file, add `.md` in the URL.
 #### `Algorithm/include/Algorithm/RangeTokenizer.h`
 
 ```text
-Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 Algorithm/include/Algorithm/RangeTokenizer.h:80:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `Algorithm/test/test_mpl_tools.cxx`
@@ -406,8 +405,6 @@ Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:104:3: warning: Member variab
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:105:3: warning: Member variable 'FwdDCAFitterN::mNIters' is not initialized in the constructor. [uninitMemberVar]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:105:3: warning: Member variable 'FwdDCAFitterN::mTrPropDone' is not initialized in the constructor. [uninitMemberVar]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:38:3: style: Struct 'FwdTrackCovI' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1141:9: style: Condition '!FwdcorrectTracks(dz)' is always false [knownConditionTrueFalse]
-Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:1214:9: style: Condition '!FwdcorrectTracks(dz)' is always false [knownConditionTrueFalse]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:726:48: style: Argument 'mCurHyp' shadows outer member [shadowMember]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:779:51: style: Argument 'mCurHyp' shadows outer member [shadowMember]
 Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:846:58: style: Argument 'mCurHyp' shadows outer member [shadowMember]
@@ -626,10 +623,18 @@ Common/SimConfig/include/SimConfig/SimConfig.h:168:15: performance: Function 'ge
 Common/SimConfig/include/SimConfig/SimConfig.h:182:15: performance: Function 'getExtGeomFilename()' should return member 'mExtGeomFile' by const reference. [returnByReference]
 ```
 
+#### `Common/SimConfig/src/G4ScoringMerger.cxx`
+
+```text
+Common/SimConfig/src/G4ScoringMerger.cxx:139:16: style: Variable 'line' can be declared as reference to const [constVariableReference]
+Common/SimConfig/src/G4ScoringMerger.cxx:142:16: style: Variable 'block' can be declared as reference to const [constVariableReference]
+Common/SimConfig/src/G4ScoringMerger.cxx:143:18: style: Variable 'line' can be declared as reference to const [constVariableReference]
+```
+
 #### `Common/SimConfig/src/SimConfig.cxx`
 
 ```text
-Common/SimConfig/src/SimConfig.cxx:478:18: style: Variable 'sp' can be declared as reference to const [constVariableReference]
+Common/SimConfig/src/SimConfig.cxx:479:18: style: Variable 'sp' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Common/SimConfig/test/TestConfig.cxx`
@@ -1565,7 +1570,7 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/DCS.h:53:5: warning: Member var
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/Defs.h`
 
 ```text
-DataFormats/Detectors/TPC/include/DataFormatsTPC/Defs.h:142:5: style: Class 'Iterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+DataFormats/Detectors/TPC/include/DataFormatsTPC/Defs.h:144:5: style: Class 'Iterator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/IDC.h`
@@ -1598,26 +1603,13 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/WorkflowHelper.h:159:13: style:
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h`
 
 ```text
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:45:17: warning: Member variable 'TPCZSHDR::version' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:50:17: warning: Member variable 'TPCZSHDR::nTimeBinSpan' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:51:18: warning: Member variable 'TPCZSHDR::cruID' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:52:18: warning: Member variable 'TPCZSHDR::timeOffset' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:53:18: warning: Member variable 'TPCZSHDR::nADCsamples' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:66:18: warning: Member variable 'TPCZSHDRV2::firstZSDataOffset' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:68:18: warning: Member variable 'TPCZSHDRV2::nTimebinHeaders' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:69:17: warning: Member variable 'TPCZSHDRV2::flags' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:70:17: warning: Member variable 'TPCZSHDRV2::reserved1' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:71:17: warning: Member variable 'TPCZSHDRV2::reserved2' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:72:17: warning: Member variable 'TPCZSHDRV2::magicWord' has no initializer. [uninitMemberVarNoCtor]
 DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppression.h:85:12: warning: Member variable 'ZeroSuppressedContainer::hdr' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppressionLinkBased.h`
 
 ```text
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppressionLinkBased.h:226:12: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppressionLinkBased.h:226:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ZeroSuppressionLinkBased.h:221:38: style: int result is returned as long value. If the return value is long to avoid loss of information, then you have loss of information. [truncLongCastReturn]
 ```
 
 #### `DataFormats/Detectors/TPC/src/CompressedClusters.cxx`
@@ -1856,7 +1848,6 @@ DataFormats/Headers/src/DataHeader.cxx:44:5: style: Consecutive return, break, c
 #### `DataFormats/Headers/test/test_RAWDataHeader.cxx`
 
 ```text
-DataFormats/Headers/test/test_RAWDataHeader.cxx:123:35: style: Condition 'defaultRDH.sourceID==dummySrc' is always true [knownConditionTrueFalse]
 DataFormats/Headers/test/test_RAWDataHeader.cxx:69:8: style: Variable 'rdh' can be declared as pointer to const [constVariablePointer]
 ```
 
@@ -1904,14 +1895,14 @@ DataFormats/Parameters/include/DataFormatsParameters/GRPObject.h:91:38: performa
 #### `DataFormats/Parameters/src/GRPTool.cxx`
 
 ```text
-DataFormats/Parameters/src/GRPTool.cxx:64:7: warning: Member variable 'Options::run' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Parameters/src/GRPTool.cxx:90:3: style: Class 'CCDBHelper' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-DataFormats/Parameters/src/GRPTool.cxx:222:5: style: Exception should be caught by reference. [catchExceptionByValue]
-DataFormats/Parameters/src/GRPTool.cxx:212:80: performance: Function parameter 'CCDBpath' should be passed by const reference. [passedByValue]
-DataFormats/Parameters/src/GRPTool.cxx:187:16: style: Variable 'detstr' can be declared as reference to const [constVariableReference]
-DataFormats/Parameters/src/GRPTool.cxx:196:16: style: Variable 'detstr' can be declared as reference to const [constVariableReference]
-DataFormats/Parameters/src/GRPTool.cxx:337:16: style: Variable 'detstr' can be declared as reference to const [constVariableReference]
-DataFormats/Parameters/src/GRPTool.cxx:112:39: style: Parameter 'argv' can be declared as const array [constParameter]
+DataFormats/Parameters/src/GRPTool.cxx:51:7: warning: Member variable 'Options::run' has no initializer. [uninitMemberVarNoCtor]
+DataFormats/Parameters/src/GRPTool.cxx:77:3: style: Class 'CCDBHelper' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+DataFormats/Parameters/src/GRPTool.cxx:209:5: style: Exception should be caught by reference. [catchExceptionByValue]
+DataFormats/Parameters/src/GRPTool.cxx:199:80: performance: Function parameter 'CCDBpath' should be passed by const reference. [passedByValue]
+DataFormats/Parameters/src/GRPTool.cxx:174:16: style: Variable 'detstr' can be declared as reference to const [constVariableReference]
+DataFormats/Parameters/src/GRPTool.cxx:183:16: style: Variable 'detstr' can be declared as reference to const [constVariableReference]
+DataFormats/Parameters/src/GRPTool.cxx:324:16: style: Variable 'detstr' can be declared as reference to const [constVariableReference]
+DataFormats/Parameters/src/GRPTool.cxx:99:39: style: Parameter 'argv' can be declared as const array [constParameter]
 ```
 
 #### `DataFormats/QualityControl/include/DataFormatsQualityControl/QualityControlFlagCollection.h`
@@ -2044,12 +2035,6 @@ DataFormats/common/include/CommonDataFormat/InteractionRecord.h:363:8: warning: 
 DataFormats/common/include/CommonDataFormat/InteractionRecord.h:364:15: warning: The struct 'InteractionTimeRecord' defines member function with name 'asString' also defined in its parent struct 'InteractionRecord'. [duplInheritedMember]
 DataFormats/common/include/CommonDataFormat/InteractionRecord.h:39:3: style: Struct 'InteractionRecord' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 DataFormats/common/include/CommonDataFormat/InteractionRecord.h:303:3: style: Struct 'InteractionTimeRecord' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `DataFormats/common/include/CommonDataFormat/TFIDInfo.h`
-
-```text
-DataFormats/common/include/CommonDataFormat/TFIDInfo.h:42:77: style: Condition 'creation==-1' is always false [knownConditionTrueFalse]
 ```
 
 #### `DataFormats/simulation/include/SimulationDataFormat/BaseHits.h`
@@ -2307,7 +2292,6 @@ Detectors/Align/include/Align/Mille.h:45:3: style: Class 'Mille' has a construct
 #### `Detectors/Align/macro/MPRec2Mille.C`
 
 ```text
-Detectors/Align/macro/MPRec2Mille.C:77:9: style: Condition '!processMPRec(mprec)' is always false [knownConditionTrueFalse]
 Detectors/Align/macro/MPRec2Mille.C:175:37: style: Parameter 'rec' can be declared as pointer to const [constParameterPointer]
 ```
 
@@ -3269,7 +3253,7 @@ Detectors/Calibration/src/MeanVertexCalibrator.cxx:458:36: style: C-style pointe
 #### `Detectors/Calibration/testMacros/getRunParameters.cxx`
 
 ```text
-Detectors/Calibration/testMacros/getRunParameters.cxx:80:37: performance: Function parameter 'detList' should be passed by const reference. [passedByValue]
+Detectors/Calibration/testMacros/getRunParameters.cxx:81:37: performance: Function parameter 'detList' should be passed by const reference. [passedByValue]
 ```
 
 #### `Detectors/Calibration/testMacros/populateCCDB.C`
@@ -5143,8 +5127,8 @@ Detectors/GRP/workflows/src/create-aligned-geometry.cxx:67:11: style: Variable '
 #### `Detectors/GRP/workflows/src/create-grp-ecs.cxx`
 
 ```text
-Detectors/GRP/workflows/src/create-grp-ecs.cxx:144:7: style: Exception should be caught by reference. [catchExceptionByValue]
-Detectors/GRP/workflows/src/create-grp-ecs.cxx:328:16: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+Detectors/GRP/workflows/src/create-grp-ecs.cxx:145:7: style: Exception should be caught by reference. [catchExceptionByValue]
+Detectors/GRP/workflows/src/create-grp-ecs.cxx:329:16: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
 ```
 
 #### `Detectors/GRP/workflows/src/gpr-lhc-if-file-workflow.cxx`
@@ -5214,9 +5198,9 @@ Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:38:37: style: C-s
 #### `Detectors/GlobalTracking/src/MatchGlobalFwd.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:895:25: style: Redundant assignment of 'mClosestBunchAbove[0]' to itself. [selfAssignment]
-Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:354:10: style: Local variable 'MFTROFId' shadows outer variable [shadowVariable]
-Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:508:16: style: Local variable 'score' shadows outer variable [shadowVariable]
+Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:896:25: style: Redundant assignment of 'mClosestBunchAbove[0]' to itself. [selfAssignment]
+Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:355:10: style: Local variable 'MFTROFId' shadows outer variable [shadowVariable]
+Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:509:16: style: Local variable 'score' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx`
@@ -7440,7 +7424,7 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:18
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:319:3: style: Struct 'GBTCableDiagnostic' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:331:3: style: Struct 'GBTCableStatus' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:342:3: style: Struct 'GBTCalibration' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:159:87: style: Return value 'isCableDiagnosticIB()' is always false [knownConditionTrueFalse]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:159:87: style: Condition 'isCableDiagnosticIB()' is always false [knownConditionTrueFalse]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/GBTWord.h:159:65: style: Same expression on both sides of '||'. [duplicateExpression]
 ```
 
@@ -7473,7 +7457,6 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelDeco
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:95:35: style: Condition 'i--' is always false [knownConditionTrueFalse]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:406:16: style: C-style pointer casting [cstyleCast]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:823:16: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/RawPixelReader.h:892:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
@@ -9977,7 +9960,6 @@ Detectors/Raw/TFReaderDD/src/BinFileOp.cxx:50:13: style: C-style pointer casting
 ```text
 Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:164:3: performance: Variable 'mTriggerFilter' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
 Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:48:3: style: Class 'RawTFDump' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:255:33: style: Condition 'checkFreeSpace(pc)' is always true [knownConditionTrueFalse]
 Detectors/Raw/TFReaderDD/src/RawTFDumpSpec.cxx:239:15: performance: Ineffective call of function 'substr' because a prefix of the string is assigned to itself. Use resize() or pop_back() instead. [uselessCallsSubstr]
 ```
 
@@ -10518,12 +10500,6 @@ Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyDecoderSpec.h:32:3: style
 
 ```text
 Detectors/TOF/workflow/include/TOFWorkflowUtils/EntropyEncoderSpec.h:32:3: style: Class 'EntropyEncoderSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `Detectors/TOF/workflow/src/CompressedDecodingTask.cxx`
-
-```text
-Detectors/TOF/workflow/src/CompressedDecodingTask.cxx:451:74: style: Condition 'norbitPerTF==-1' is always true [knownConditionTrueFalse]
 ```
 
 #### `Detectors/TOF/workflow/src/TOFClusterizerSpec.cxx`
@@ -11245,8 +11221,8 @@ Detectors/TPC/calibration/src/IDCFactorization.cxx:1193:10: error: Uninitialized
 #### `Detectors/TPC/calibration/src/PressureTemperatureHelper.cxx`
 
 ```text
-Detectors/TPC/calibration/src/PressureTemperatureHelper.cxx:37:29: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/PressureTemperatureHelper.cxx:45:18: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/PressureTemperatureHelper.cxx:59:29: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/PressureTemperatureHelper.cxx:67:18: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/calibration/src/SACDecoder.cxx`
@@ -11735,6 +11711,12 @@ Detectors/TPC/simulation/include/TPCSimulation/SAMPAProcessing.h:201:7: style: C
 Detectors/TPC/simulation/include/TPCSimulation/SAMPAProcessing.h:205:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
 ```
 
+#### `Detectors/TPC/simulation/macro/plotCluster.C`
+
+```text
+Detectors/TPC/simulation/macro/plotCluster.C:267:12: style: C-style pointer casting [cstyleCast]
+```
+
 #### `Detectors/TPC/simulation/macro/readMCtruth.C`
 
 ```text
@@ -11761,7 +11743,7 @@ Detectors/TPC/simulation/macro/toyCluster.C:675:11: performance: Prefer prefix +
 #### `Detectors/TPC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TPC/simulation/src/Detector.cxx:3212:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
+Detectors/TPC/simulation/src/Detector.cxx:3223:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
 Detectors/TPC/simulation/src/Detector.cxx:160:28: style: C-style pointer casting [cstyleCast]
 ```
 
@@ -13213,15 +13195,15 @@ Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:66:9: style: Variabl
 #### `Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:106:20: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:114:20: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:255:12: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:261:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:274:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:280:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:107:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:115:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:256:12: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:262:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:275:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:281:7: style: C-style pointer casting [cstyleCast]
 Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:78:35: performance: Function parameter 'digifile' should be passed by const reference. [passedByValue]
 Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:78:76: performance: Function parameter 'hitfile' should be passed by const reference. [passedByValue]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:97:9: style: Variable 'iotofPars' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:98:9: style: Variable 'iotofPars' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Chip.h`
@@ -13431,7 +13413,7 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/include/FT3Base/GeometryTGeo.h:41:3: s
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:278:34: style: Array index 'absStave' is used before limits check. [arrayIndexThenCheck]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:283:34: style: Array index 'absStave' is used before limits check. [arrayIndexThenCheck]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h`
@@ -15095,8 +15077,8 @@ Framework/AnalysisSupport/include/Framework/TableTreeHelpers.h:42:7: warning: Me
 #### `Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx`
 
 ```text
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:73:3: style: Struct 'RuntimeWatchdog' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:85:22: style: Checking if unsigned expression 'runTimeLimit' is less than zero. [unsignedLessThanZero]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:74:3: style: Struct 'RuntimeWatchdog' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:86:22: style: Checking if unsigned expression 'runTimeLimit' is less than zero. [unsignedLessThanZero]
 ```
 
 #### `Framework/AnalysisSupport/src/AODWriterHelpers.cxx`
@@ -15125,7 +15107,7 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:494:119: style: Argument 'tr
 Framework/AnalysisSupport/src/DataInputDirector.cxx:564:12: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:53:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:300:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:618:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:621:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:74:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:192:12: style: Variable 'keyList' can be declared as pointer to const [constVariablePointer]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:207:23: performance: Searching before insertion is not necessary. [stlFindInsert]
@@ -15201,31 +15183,31 @@ Framework/AnalysisSupport/src/RNTuplePlugin.cxx:849:19: style: Variable 'inPtr' 
 #### `Framework/AnalysisSupport/src/TTreePlugin.cxx`
 
 ```text
-Framework/AnalysisSupport/src/TTreePlugin.cxx:861:12: warning: Member variable 'BranchInfo::ptr' has no initializer. [uninitMemberVarNoCtor]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:862:8: warning: Member variable 'BranchInfo::mVLA' has no initializer. [uninitMemberVarNoCtor]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:324:3: style: Class 'TTreeFileWriteOptions' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:412:48: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:476:44: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:671:34: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:675:36: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:700:24: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:715:24: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1117:14: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1203:32: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1211:32: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:312:16: style: Redundant initialization for 'new_capacity'. The initialized value is overwritten before it is read. [redundantInitialization]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1068:11: style: Local variable 'valuesIdealBasketSize' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1142:26: style: Local variable 'i' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1146:22: style: Local variable 'ok' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1149:22: style: Local variable 'ok' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1170:24: style: Local variable 'i' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1174:20: style: Local variable 'ok' shadows outer variable [shadowVariable]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:1177:20: style: Local variable 'ok' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:882:12: warning: Member variable 'BranchInfo::ptr' has no initializer. [uninitMemberVarNoCtor]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:883:8: warning: Member variable 'BranchInfo::mVLA' has no initializer. [uninitMemberVarNoCtor]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:342:3: style: Class 'TTreeFileWriteOptions' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:430:48: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:494:44: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:692:34: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:696:36: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:721:24: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:736:24: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1144:14: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1230:32: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1238:32: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:330:16: style: Redundant initialization for 'new_capacity'. The initialized value is overwritten before it is read. [redundantInitialization]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1095:11: style: Local variable 'valuesIdealBasketSize' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1169:26: style: Local variable 'i' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1173:22: style: Local variable 'ok' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1176:22: style: Local variable 'ok' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1197:24: style: Local variable 'i' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1201:20: style: Local variable 'ok' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:1204:20: style: Local variable 'ok' shadows outer variable [shadowVariable]
 Framework/AnalysisSupport/src/TTreePlugin.cxx:155:73: performance: Function parameter 'ops' should be passed by const reference. [passedByValue]
 Framework/AnalysisSupport/src/TTreePlugin.cxx:146:25: style: Parameter 'ops' can be declared as reference to const [constParameterReference]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:795:15: style: Variable 'offsetOp' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:861:12: style: struct member 'BranchInfo::ptr' is never used. [unusedStructMember]
-Framework/AnalysisSupport/src/TTreePlugin.cxx:862:8: style: struct member 'BranchInfo::mVLA' is never used. [unusedStructMember]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:816:15: style: Variable 'offsetOp' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:882:12: style: struct member 'BranchInfo::ptr' is never used. [unusedStructMember]
+Framework/AnalysisSupport/src/TTreePlugin.cxx:883:8: style: struct member 'BranchInfo::mVLA' is never used. [unusedStructMember]
 ```
 
 #### `Framework/AnalysisSupport/src/TableTreeHelpers.cxx`
@@ -15402,7 +15384,6 @@ Framework/Core/include/Framework/AnalysisManagers.h:209:24: style: C-style point
 
 ```text
 Framework/Core/include/Framework/AnalysisTask.h:436:3: style: Struct 'TaskName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/AnalysisTask.h:642:68: style: Return value 'AnalysisDataProcessorBuilder::requestCacheFromArgs(x,bindingsKeys,bindingsKeysUnsorted)' is always false [knownConditionTrueFalse]
 Framework/Core/include/Framework/AnalysisTask.h:443:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
 Framework/Core/include/Framework/AnalysisTask.h:458:91: performance: Function parameter 'second' should be passed by const reference. [passedByValue]
 Framework/Core/include/Framework/AnalysisTask.h:489:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
@@ -17036,12 +17017,6 @@ Framework/Core/test/benchmark_DataRelayer.cxx:298:29: style: Unused variable: fo
 Framework/Core/test/benchmark_DataRelayer.cxx:359:29: style: Unused variable: forwards [unusedVariable]
 ```
 
-#### `Framework/Core/test/benchmark_DeviceMetricsInfo.cxx`
-
-```text
-Framework/Core/test/benchmark_DeviceMetricsInfo.cxx:28:37: style: Condition 'metric=="[METRIC] bkey,0 12 1789372894 hostname=test.cern.ch"' is always true [knownConditionTrueFalse]
-```
-
 #### `Framework/Core/test/benchmark_ExternalFairMQDeviceProxies.cxx`
 
 ```text
@@ -17086,7 +17061,6 @@ Framework/Core/test/o2AO2DToAO3D.cxx:77:16: style: Variable 'extra' can be decla
 #### `Framework/Core/test/test_ASoA.cxx`
 
 ```text
-Framework/Core/test/test_ASoA.cxx:113:14: style: Condition '*i==0' is always true [knownConditionTrueFalse]
 Framework/Core/test/test_ASoA.cxx:321:5: style: Exception should be caught by reference. [catchExceptionByValue]
 Framework/Core/test/test_ASoA.cxx:1325:7: style: Exception should be caught by reference. [catchExceptionByValue]
 Framework/Core/test/test_ASoA.cxx:1330:7: style: Exception should be caught by reference. [catchExceptionByValue]
@@ -17114,18 +17088,6 @@ Framework/Core/test/test_AlgorithmWrapper.cxx:31:7: style: struct member 'Summar
 #### `Framework/Core/test/test_AsyncQueue.cxx`
 
 ```text
-Framework/Core/test/test_AsyncQueue.cxx:32:17: style: Condition 'count==2' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:47:17: style: Condition 'count==10' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:64:17: style: Condition 'count==20' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:66:17: style: Condition 'count==20' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:68:17: style: Condition 'count==30' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:99:17: style: Condition 'count==0' is always true [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:102:17: style: Condition 'count==30' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:105:17: style: Condition 'count==40' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:139:17: style: Condition 'count==50' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:142:17: style: Condition 'count==60' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:176:17: style: Condition 'count==10' is always false [knownConditionTrueFalse]
-Framework/Core/test/test_AsyncQueue.cxx:179:17: style: Condition 'count==30' is always false [knownConditionTrueFalse]
 Framework/Core/test/test_AsyncQueue.cxx:136:17: style: The comparison 'count == 0' is always true. [knownConditionTrueFalse]
 Framework/Core/test/test_AsyncQueue.cxx:165:17: style: The comparison 'count == 0' is always true. [knownConditionTrueFalse]
 ```
@@ -17148,12 +17110,6 @@ Framework/Core/test/test_CallbackService.cxx:37:16: style: Variable 'out' can be
 ```text
 Framework/Core/test/test_ChannelSpecHelpers.cxx:58:8: warning: Member variable 'TestHandler::hasError' has no initializer. [uninitMemberVarNoCtor]
 Framework/Core/test/test_ChannelSpecHelpers.cxx:25:22: style: Unused variable: oss2 [unusedVariable]
-```
-
-#### `Framework/Core/test/test_CheckTypes.cxx`
-
-```text
-Framework/Core/test/test_CheckTypes.cxx:38:37: style: Condition 'shouldBeCalledOnUndefined==false' is always true [knownConditionTrueFalse]
 ```
 
 #### `Framework/Core/test/test_ConsumeWhenAllOrdered.cxx`
@@ -17275,12 +17231,6 @@ Framework/Core/test/test_FairMQResizableBuffer.cxx:108:19: style: C-style pointe
 Framework/Core/test/test_FairMQResizableBuffer.cxx:114:19: style: C-style pointer casting [cstyleCast]
 ```
 
-#### `Framework/Core/test/test_ForwardInputs.cxx`
-
-```text
-Framework/Core/test/test_ForwardInputs.cxx:493:37: style: Condition 'currentSetOfInputs.size()==2' is always true [knownConditionTrueFalse]
-```
-
 #### `Framework/Core/test/test_Forwarding.cxx`
 
 ```text
@@ -17398,9 +17348,6 @@ Framework/Core/test/test_MessageSet.cxx:352:13: error: Using reference to dangli
 Framework/Core/test/test_MessageSet.cxx:353:57: error: Using reference to dangling temporary. [danglingTempReference]
 Framework/Core/test/test_MessageSet.cxx:358:13: error: Using reference to dangling temporary. [danglingTempReference]
 Framework/Core/test/test_MessageSet.cxx:359:13: error: Using reference to dangling temporary. [danglingTempReference]
-Framework/Core/test/test_MessageSet.cxx:129:27: style: Condition 'messages.size()==2' is always true [knownConditionTrueFalse]
-Framework/Core/test/test_MessageSet.cxx:162:27: style: Condition 'messages.size()==7' is always true [knownConditionTrueFalse]
-Framework/Core/test/test_MessageSet.cxx:280:27: style: Condition 'messages.size()==6' is always true [knownConditionTrueFalse]
 ```
 
 #### `Framework/Core/test/test_O2DatabasePDG.cxx`
@@ -17609,7 +17556,6 @@ Framework/Core/test/test_Variants.cxx:351:19: style: Variable 'error' can be dec
 #### `Framework/Core/test/test_WorkflowHelpers.cxx`
 
 ```text
-Framework/Core/test/test_WorkflowHelpers.cxx:367:35: style: Condition 'expectedMatchers.size()==expectedLifetimes.size()' is always true [knownConditionTrueFalse]
 Framework/Core/test/test_WorkflowHelpers.cxx:73:59: error: Out of bounds access in expression 'edges0[0]' because 'edges0' is empty. [containerOutOfBounds]
 Framework/Core/test/test_WorkflowHelpers.cxx:74:59: error: Out of bounds access in expression 'edges0[0]' because 'edges0' is empty. [containerOutOfBounds]
 Framework/Core/test/test_WorkflowHelpers.cxx:177:9: style: struct member 'SlotEdge::slotIn' is never used. [unusedStructMember]
@@ -17695,11 +17641,7 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4185:13: style: Class
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6568:13: style: Class 'TestInvokerAsFunction' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8910:13: style: Struct 'BySectionInfo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8693:9: style: The statement 'if (m_headerPrinted) m_headerPrinted=false' is logically equivalent to 'm_headerPrinted=false'. [duplicateConditionalAssign]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:846:14: style: Condition '!uncaught_exceptions()' is always true [knownConditionTrueFalse]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:914:14: style: Condition '!uncaught_exceptions()' is always true [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1809:24: style: Condition 'value' is always true [knownConditionTrueFalse]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1879:33: style: Condition 'Endianness::which()==Endianness::Little' is always true [knownConditionTrueFalse]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5791:37: style: Condition 'uncaught_exceptions()' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7284:27: style: Condition '0x80<=value' is always true [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3767:17: error: Found an exit path from function with non-void return type that has missing return statement [missingReturn]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5179:34: warning: Either the condition 'parent' is redundant or there is possible null pointer dereference: parent. [nullPointerRedundantCheck]
@@ -17726,10 +17668,7 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9951:42: warning: Con
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1880:17: error: Uninitialized variable: end [legacyUninitvar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5943:32: style: Unused variable: end [unusedVariable]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3275:9: style: Class 'Win32ColourImpl' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:685:35: style: Condition 'enableBazelEnvSupport()' is always true [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3895:47: warning: Member variable 'SignalDefs::name' has no initializer. [uninitMemberVarNoCtor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3358:38: style: Condition '!isDebuggerActive()' is always true [knownConditionTrueFalse]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:593:51: style: Return value 'Detail::getEnv("BAZEL_TEST")!=nullptr' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:609:17: style: Condition 'bazelShardIndex' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:609:36: style: Condition 'bazelShardTotal' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:609:55: style: Condition 'bazelShardInfoFile' is always false [knownConditionTrueFalse]
@@ -17737,7 +17676,6 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:610:18: style: Condit
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:618:22: style: Condition '!bazelShardIndex' is always true [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:621:22: style: Condition '!bazelShardTotal' is always true [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:624:22: style: Condition '!bazelShardInfoFile' is always true [knownConditionTrueFalse]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:685:35: style: Condition 'enableBazelEnvSupport()' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:787:14: style: Condition 'bazelOutputFile' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:793:14: style: Condition 'bazelTestSpec' is always false [knownConditionTrueFalse]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:42: error: Null pointer dereference [nullPointer]
@@ -17962,15 +17900,6 @@ Framework/Foundation/include/Framework/Signpost.h:380:23: style: Variable 'activ
 
 ```text
 Framework/Foundation/src/BacktraceHelpers.cxx:90:28: style: Condition 'hasExe' is always false [knownConditionTrueFalse]
-```
-
-#### `Framework/Foundation/src/RuntimeError.cxx`
-
-```text
-Framework/Foundation/src/RuntimeError.cxx:77:44: style: Condition 'canDumpBacktrace()' is always false [knownConditionTrueFalse]
-Framework/Foundation/src/RuntimeError.cxx:96:44: style: Condition 'canDumpBacktrace()' is always false [knownConditionTrueFalse]
-Framework/Foundation/src/RuntimeError.cxx:77:44: style: Condition 'canDumpBacktrace()' is always true [knownConditionTrueFalse]
-Framework/Foundation/src/RuntimeError.cxx:96:44: style: Condition 'canDumpBacktrace()' is always true [knownConditionTrueFalse]
 ```
 
 #### `Framework/Foundation/src/o2Log.cxx`
@@ -18628,7 +18557,6 @@ GPU/GPUTracking/Base/GPUReconstructionProcessing.h:227:12: warning: Potentially 
 
 ```text
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:286:25: style: Condition 'nClusters<0' is always false [knownConditionTrueFalse]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:356:77: style: Condition 'ReadEventShifted(iEvent*config.nMerge+iEventInTimeframe,shift)<0' is always false [knownConditionTrueFalse]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:191:14: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:191:78: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:193:16: style: C-style pointer casting [cstyleCast]
@@ -18716,15 +18644,15 @@ GPU/GPUTracking/DataCompression/GPUTPCCompressionTrackModel.h:127:19: warning: M
 #### `GPU/GPUTracking/DataCompression/GPUTPCDecompression.h`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:56:12: warning: Member variable 'GPUTPCDecompression::mMaxNativeClustersPerBuffer' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:57:12: warning: Member variable 'GPUTPCDecompression::mNClusterNativeBeforeFiltering' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:58:13: warning: Member variable 'GPUTPCDecompression::mNativeClustersIndex' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:59:13: warning: Member variable 'GPUTPCDecompression::mUnattachedClustersOffsets' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:60:13: warning: Member variable 'GPUTPCDecompression::mAttachedClustersOffsets' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:61:13: warning: Member variable 'GPUTPCDecompression::mNClusterPerSectorRow' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:62:27: warning: Member variable 'GPUTPCDecompression::mTmpNativeClusters' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:63:27: warning: Member variable 'GPUTPCDecompression::mNativeClustersBuffer' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:64:33: warning: Member variable 'GPUTPCDecompression::mClusterNativeAccess' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:58:12: warning: Member variable 'GPUTPCDecompression::mMaxNativeClustersPerBuffer' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:59:12: warning: Member variable 'GPUTPCDecompression::mNClusterNativeBeforeFiltering' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:60:13: warning: Member variable 'GPUTPCDecompression::mNativeClustersIndex' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:61:13: warning: Member variable 'GPUTPCDecompression::mUnattachedClustersOffsets' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:62:13: warning: Member variable 'GPUTPCDecompression::mAttachedClustersOffsets' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:63:13: warning: Member variable 'GPUTPCDecompression::mNClusterPerSectorRow' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:64:27: warning: Member variable 'GPUTPCDecompression::mTmpNativeClusters' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:65:27: warning: Member variable 'GPUTPCDecompression::mNativeClustersBuffer' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCDecompression.h:66:33: warning: Member variable 'GPUTPCDecompression::mClusterNativeAccess' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx`
@@ -18743,13 +18671,7 @@ GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:53:3: style: Class 'Calibd
 #### `GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h`
 
 ```text
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:81:3: style: Class 'CalibdEdxTrackTopologySpline' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `GPU/GPUTracking/DataTypes/GPUDataTypesIO.h`
-
-```text
-GPU/GPUTracking/DataTypes/GPUDataTypesIO.h:154:28: warning: Member variable 'GPUTrackingInOutZS::sector' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:83:3: style: Class 'CalibdEdxTrackTopologySpline' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUOutputControl.h`
@@ -20289,7 +20211,7 @@ Generators/share/external/trigger_mpi.C:15:48: performance: Function parameter '
 #### `Generators/src/GeneratorFactory.cxx`
 
 ```text
-Generators/src/GeneratorFactory.cxx:281:11: style: Variable 'hybridparam' can be declared as reference to const [constVariableReference]
+Generators/src/GeneratorFactory.cxx:272:11: style: Variable 'hybridparam' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Generators/src/GeneratorFromFile.cxx`
@@ -20828,10 +20750,6 @@ Utilities/rANS/benchmarks/helpers.h:305:3: style: Struct 'DecodeBuffer < uint32_
 Utilities/rANS/benchmarks/helpers.h:288:3: style: Struct 'EncodeBuffer < uint32_t , uint32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Utilities/rANS/benchmarks/helpers.h:123:5: style: Class 'CurrentVector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Utilities/rANS/benchmarks/helpers.h:134:7: style: Struct 'VectorWrapper' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Utilities/rANS/benchmarks/helpers.h:148:38: style: Return value 'this->Uint(static_cast<unsigned int>(i))' is always true [knownConditionTrueFalse]
-Utilities/rANS/benchmarks/helpers.h:154:44: style: Return value 'this->Uint(static_cast<unsigned int>(i))' is always true [knownConditionTrueFalse]
-Utilities/rANS/benchmarks/helpers.h:155:46: style: Return value 'this->Uint(static_cast<unsigned int>(i))' is always true [knownConditionTrueFalse]
-Utilities/rANS/benchmarks/helpers.h:156:44: style: Return value 'this->Uint(static_cast<unsigned int>(d))' is always true [knownConditionTrueFalse]
 Utilities/rANS/benchmarks/helpers.h:233:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
 Utilities/rANS/benchmarks/helpers.h:288:3: style: Struct 'EncodeBuffer' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Utilities/rANS/benchmarks/helpers.h:305:3: style: Struct 'DecodeBuffer' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
@@ -21352,13 +21270,13 @@ run/O2SimDevice.h:84:35: style: Either there is a missing override/final keyword
 #### `run/O2SimDeviceRunner.cxx`
 
 ```text
-run/O2SimDeviceRunner.cxx:278:25: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
-run/O2SimDeviceRunner.cxx:79:49: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+run/O2SimDeviceRunner.cxx:279:25: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+run/O2SimDeviceRunner.cxx:80:49: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 run/O2SimDeviceRunner.cxx:42:47: style: Parameter 'signal_info' can be declared as pointer to const. However it seems that 'sigaction_handler' is a callback function, if 'signal_info' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
-run/O2SimDeviceRunner.cxx:83:26: style: Parameter 'data' can be declared as pointer to const [constParameterPointer]
-run/O2SimDeviceRunner.cxx:187:8: style: Variable 'affinity' can be declared as pointer to const [constVariablePointer]
-run/O2SimDeviceRunner.cxx:301:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
-run/O2SimDeviceRunner.cxx:378:10: style: Variable 'f' can be declared as pointer to const [constVariablePointer]
+run/O2SimDeviceRunner.cxx:84:26: style: Parameter 'data' can be declared as pointer to const [constParameterPointer]
+run/O2SimDeviceRunner.cxx:188:8: style: Variable 'affinity' can be declared as pointer to const [constVariablePointer]
+run/O2SimDeviceRunner.cxx:302:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
+run/O2SimDeviceRunner.cxx:379:10: style: Variable 'f' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `run/checkStack.cxx`
@@ -21400,8 +21318,8 @@ run/o2sim_geometry_doctor.cxx:1527:16: style: Variable 'global' can be declared 
 #### `run/o2sim_parallel.cxx`
 
 ```text
-run/o2sim_parallel.cxx:517:34: style: C-style pointer casting [cstyleCast]
-run/o2sim_parallel.cxx:596:34: style: C-style pointer casting [cstyleCast]
-run/o2sim_parallel.cxx:309:27: performance: Function parameter 'text' should be passed by const reference. [passedByValue]
-run/o2sim_parallel.cxx:636:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
+run/o2sim_parallel.cxx:518:34: style: C-style pointer casting [cstyleCast]
+run/o2sim_parallel.cxx:597:34: style: C-style pointer casting [cstyleCast]
+run/o2sim_parallel.cxx:310:27: performance: Function parameter 'text' should be passed by const reference. [passedByValue]
+run/o2sim_parallel.cxx:637:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
 ```
