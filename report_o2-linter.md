@@ -16,11 +16,11 @@ To access the full raw file, add `.md` in the URL.
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`DataFormats`](#dataformats) | 2 | 0.0391 |
-| [`Detectors`](#detectors)     | 197 | 0.314 |
+| [`Detectors`](#detectors)     | 197 | 0.304 |
 | [`Framework`](#framework)     | 2 | 0.0184 |
 | [`GPU`](#gpu)                 | 3 | 0.035 |
 | [`Steer`](#steer)             | 1 | 0.122 |
-| total                         | 205 | 0.214 |
+| total                         | 205 | 0.209 |
 
 ## Issues
 
