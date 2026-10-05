@@ -9,15 +9,15 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `explicit-relative-path`   | 109 |
-| `incomplete-absolute-path` | 1380 |
-| `incomplete-relative-path` | 108 |
+| `incomplete-absolute-path` | 1384 |
+| `incomplete-relative-path` | 111 |
 | `not-found`                | 1 |
 | `suspicious-suffix`        | 9 |
-| `unused`                   | 9 |
-| `wrong-format-external`    | 3059 |
-| `wrong-format-local`       | 746 |
+| `unused`                   | 10 |
+| `wrong-format-external`    | 3094 |
+| `wrong-format-local`       | 747 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5425 |
+| total                      | 5469 |
 
 ### Per directory, per line
 
@@ -25,20 +25,20 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.21 |
-| [`Common`](#common)                         | 132 | 5.49 |
-| [`DataFormats`](#dataformats)               | 282 | 5.51 |
-| [`Detectors`](#detectors)                   | 2834 | 4.38 |
-| [`EventVisualisation`](#eventvisualisation) | 43 | 5.75 |
+| [`Common`](#common)                         | 132 | 5.42 |
+| [`DataFormats`](#dataformats)               | 282 | 5.49 |
+| [`Detectors`](#detectors)                   | 2873 | 4.41 |
+| [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 13.6 |
 | [`Framework`](#framework)                   | 187 | 1.72 |
-| [`GPU`](#gpu)                               | 1407 | 16.4 |
+| [`GPU`](#gpu)                               | 1412 | 16.4 |
 | [`Generators`](#generators)                 | 139 | 16.2 |
 | [`Steer`](#steer)                           | 94 | 11.5 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 103 | 25.4 |
-| [`run`](#run)                               | 127 | 22.4 |
-| total                                       | 5425 | 5.54 |
+| [`run`](#run)                               | 127 | 22.3 |
+| total                                       | 5469 | 5.55 |
 
 ## Issues
 
@@ -3819,9 +3819,8 @@ Detectors/FastSim/include/FastSim/FastSimRegions.h:25: Wrong include format for 
 #### `Detectors/FastSim/include/FastSim/G4FastSimulation.h`
 
 ```text
-Detectors/FastSim/include/FastSim/G4FastSimulation.h:32: Wrong include format for external header TG4RunConfiguration.h [wrong-format-external]
-Detectors/FastSim/include/FastSim/G4FastSimulation.h:33: Wrong include format for external header TG4VUserFastSimulation.h [wrong-format-external]
-Detectors/FastSim/include/FastSim/G4FastSimulation.h:34: Wrong include format for external header TG4VUserPostDetConstruction.h [wrong-format-external]
+Detectors/FastSim/include/FastSim/G4FastSimulation.h:32: Wrong include format for external header TG4VUserFastSimulation.h [wrong-format-external]
+Detectors/FastSim/include/FastSim/G4FastSimulation.h:33: Wrong include format for external header TG4VUserPostDetConstruction.h [wrong-format-external]
 ```
 
 #### `Detectors/FastSim/src/FastSimRegions.cxx`
@@ -3928,9 +3927,10 @@ Detectors/GlobalTracking/include/GlobalTracking/MatchGlobalFwdAssessment.h:31: W
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:51: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:52: Incomplete absolute path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-absolute-path]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:57: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:37: Wrong include format for project header DetectorsCommonDataFormats/DetID.h [wrong-format-local]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:53: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:54: Incomplete absolute path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-absolute-path]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:60: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/GlobalTracking/include/GlobalTracking/TrackCuts.h`
@@ -4179,10 +4179,10 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:30: Incomplete abso
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:55: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:56: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:57: Wrong include format for external header GPUParam.inc [wrong-format-external]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:59: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:56: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:57: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:58: Wrong include format for external header GPUParam.inc [wrong-format-external]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:60: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx`
@@ -4614,10 +4614,10 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/ImpactParameter.cxx:47: Wrong in
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:31: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:32: Wrong include format for external header TH1D.h [wrong-format-external]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:33: Wrong include format for external header TH2D.h [wrong-format-external]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:34: Wrong include format for external header TEfficiency.h [wrong-format-external]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:32: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:33: Wrong include format for external header TH1D.h [wrong-format-external]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:34: Wrong include format for external header TH2D.h [wrong-format-external]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:35: Wrong include format for external header TEfficiency.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx`
@@ -4760,30 +4760,31 @@ Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:29: Incomplete absolute
 #### `Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:22: Incomplete relative path ITStrackingGPU/TimeFrameGPU.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:25: Incomplete relative path ITStrackingGPU/Utils.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:27: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:28: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:29: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:30: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:31: Incomplete absolute path utils/strtag.h to GPU/GPUTracking/utils/strtag.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:23: Incomplete relative path ITStrackingGPU/TimeFrameGPU.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:26: Incomplete relative path ITStrackingGPU/Utils.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:29: Incomplete relative path ITStrackingGPU/TrackingKernels.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:31: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:32: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:33: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:34: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu:35: Incomplete absolute path utils/strtag.h to GPU/GPUTracking/utils/strtag.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:15: Incomplete relative path ITStrackingGPU/TrackerTraitsGPU.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:16: Incomplete relative path ITStrackingGPU/TrackingKernels.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:17: Incomplete relative path ITStrackingGPU/LaunchGeometry.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/LaunchGeometry.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:22: Incomplete relative path ITStrackingGPU/TrackerTraitsGPU.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:23: Incomplete relative path ITStrackingGPU/TrackingKernels.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:24: Incomplete relative path ITStrackingGPU/LaunchGeometry.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/LaunchGeometry.h [incomplete-relative-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:35: Incomplete relative path ITStrackingGPU/LaunchGeometry.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/LaunchGeometry.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:43: Incomplete relative path ITStrackingGPU/TrackingKernels.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:44: Incomplete relative path ITStrackingGPU/Utils.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:46: Incomplete absolute path utils/strtag.h to GPU/GPUTracking/utils/strtag.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:44: Incomplete relative path ITStrackingGPU/LaunchGeometry.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/LaunchGeometry.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:52: Incomplete relative path ITStrackingGPU/TrackingKernels.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:53: Incomplete relative path ITStrackingGPU/Utils.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h [incomplete-relative-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:57: Incomplete absolute path utils/strtag.h to GPU/GPUTracking/utils/strtag.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h`
@@ -4802,7 +4803,8 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:23: Incomplete absol
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:23: Incomplete absolute path GPUCommonRtypes.h to GPU/Common/GPUCommonRtypes.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:24: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:25: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h`
@@ -4824,6 +4826,12 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/IndexTableUtils.h:25: Incomple
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/LayerMask.h:23: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/LayerMask.h:24: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
+```
+
+#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h`
+
+```text
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:19: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackExtensionHypothesis.h`
@@ -4885,7 +4893,7 @@ Detectors/ITSMFT/ITS/tracking/src/FastMultEstConfig.cxx:13: Wrong include format
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:32: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:35: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow-ca/include/ITSCAWorkflow/PublicationAdapter.h`
@@ -7353,7 +7361,7 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:3
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:42: Incomplete absolute path GPUTRDRecoParam.h to GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h [incomplete-absolute-path]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:43: Incomplete absolute path GPUTRDRecoParam.h to GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackResiduals.h`
@@ -9158,8 +9166,8 @@ Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:19: Wrong inc
 Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:21: Incomplete absolute path GPUO2ExternalUser.h to GPU/GPUTracking/DataTypes/GPUO2ExternalUser.h [incomplete-absolute-path]
 Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:22: Incomplete absolute path GPUTRDTracker.h to GPU/GPUTracking/TRDTracking/GPUTRDTracker.h [incomplete-absolute-path]
 Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:23: Incomplete absolute path GPUTRDRecoParam.h to GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h [incomplete-absolute-path]
-Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:35: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
-Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:36: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
+Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:36: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
+Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:37: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/TRD/workflow/io/include/TRDWorkflowIO/TRDCalibReaderSpec.h`
@@ -9692,31 +9700,31 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:25: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:26: Wrong include format for external header FairRootManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:26: Wrong include format for external header FairDetector.h [wrong-format-external]
 Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:27: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:28: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:29: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:30: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:32: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:33: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:36: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:37: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:38: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:28: Wrong include format for external header FairRootManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:29: Wrong include format for external header FairRun.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:30: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:31: Wrong include format for external header FairVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:33: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:36: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:37: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:38: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:39: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:28: Wrong include format for external header TMathBase.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:29: Wrong include format for external header TMathBase.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:26: Wrong include format for project header Framework/Logger.h [wrong-format-local]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:23: Wrong include format for project header Framework/Logger.h [wrong-format-local]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h`
@@ -10114,7 +10122,19 @@ Detectors/gconfig/g4Config.C:60: Wrong include format for external header TSyste
 Detectors/gconfig/g4Config.C:61: Wrong include format for external header TG4RunConfiguration.h [wrong-format-external]
 Detectors/gconfig/g4Config.C:65: Wrong include format for external header G4ScoringManager.hh [wrong-format-external]
 Detectors/gconfig/g4Config.C:66: Wrong include format for external header G4VScoringMesh.hh [wrong-format-external]
-Detectors/gconfig/g4Config.C:70: Wrong include format for external header commonConfig.C [wrong-format-external]
+Detectors/gconfig/g4Config.C:71: Wrong include format for external header commonConfig.C [wrong-format-external]
+```
+
+#### `Detectors/gconfig/include/SimSetup/G4LocalFieldConstruction.h`
+
+```text
+Detectors/gconfig/include/SimSetup/G4LocalFieldConstruction.h:15: Wrong include format for external header TG4VUserPostDetConstruction.h [wrong-format-external]
+```
+
+#### `Detectors/gconfig/include/SimSetup/G4RunConfiguration.h`
+
+```text
+Detectors/gconfig/include/SimSetup/G4RunConfiguration.h:15: Wrong include format for external header TG4RunConfiguration.h [wrong-format-external]
 ```
 
 #### `Detectors/gconfig/src/FlukaConfig.cxx`
@@ -10151,6 +10171,12 @@ Detectors/gconfig/src/G4Config.cxx:31: Not a header suffix in ../g4Config.C [sus
 Detectors/gconfig/src/G4Config.cxx:31: Wrong include format for external header ../g4Config.C [wrong-format-external]
 ```
 
+#### `Detectors/gconfig/src/G4LocalFieldConstruction.cxx`
+
+```text
+Detectors/gconfig/src/G4LocalFieldConstruction.cxx:15: Wrong include format for external header TG4GeometryManager.h [wrong-format-external]
+```
+
 #### `Detectors/gconfig/src/MCReplayConfig.cxx`
 
 ```text
@@ -10176,6 +10202,74 @@ Detectors/gconfig/src/O2TrivialMCConfig.cxx:18: Wrong include format for externa
 
 ```text
 Detectors/gconfig/src/SimSetup.cxx:14: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomChecks.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomChecks.cxx:14: Wrong include format for external header TGeoBBox.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomChecks.cxx:15: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomChecks.cxx:16: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomChecks.cxx:17: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomChecks.cxx:18: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomChecks.cxx:19: Wrong include format for external header TRandom3.h [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4Map.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4Map.cxx:14: Wrong include format for external header TG4RootDetectorConstruction.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:16: Wrong include format for external header G4PhysicalVolumeStore.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:17: Wrong include format for external header G4VPhysicalVolume.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:19: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:20: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:21: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:22: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Map.cxx:24: Wrong include format for external header TGeo2VecGeom/RootGeoManager.h [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4Navigator.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4Navigator.cxx:14: Wrong include format for external header G4Exception.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Navigator.cxx:15: Wrong include format for external header G4TouchableHistory.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4Navigator.cxx:16: Wrong include format for external header G4VPhysicalVolume.hh [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4NavigatorBase.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4NavigatorBase.cxx:14: Wrong include format for external header G4VPhysicalVolume.hh [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4NavigatorBase.h`
+
+```text
+Detectors/gconfig/src/VecGeomG4NavigatorBase.h:17: Wrong include format for external header G4Navigator.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4NavigatorBase.h:18: Wrong include format for external header G4SystemOfUnits.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4NavigatorBase.h:19: Wrong include format for external header G4ThreeVector.hh [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4PropagatingNavigator.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4PropagatingNavigator.cxx:14: Wrong include format for external header G4TouchableHistory.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomG4PropagatingNavigator.cxx:15: Wrong include format for external header G4VPhysicalVolume.hh [wrong-format-external]
+```
+
+#### `Detectors/gconfig/src/VecGeomNavigation.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomNavigation.cxx:31: Wrong include format for external header TG4RootDetectorConstruction.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:32: Wrong include format for external header TG4RootNavMgr.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:34: Wrong include format for external header G4EventManager.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:35: Wrong include format for external header G4FieldManager.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:36: Wrong include format for external header G4PropagatorInField.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:37: Wrong include format for external header G4SteppingManager.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:38: Wrong include format for external header G4TrackingManager.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:39: Wrong include format for external header G4TransportationManager.hh [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:41: Wrong include format for external header TMCManager.h [wrong-format-external]
+Detectors/gconfig/src/VecGeomNavigation.cxx:42: Wrong include format for external header TStopwatch.h [wrong-format-external]
 ```
 
 ### EventVisualisation
@@ -10308,7 +10402,7 @@ EventVisualisation/View/src/Screenshot.cxx:22: Wrong include format for external
 #### `EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h`
 
 ```text
-EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:30: Incomplete absolute path TPCFastTransform.h to GPU/TPCFastTransformation/TPCFastTransform.h [incomplete-absolute-path]
+EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:31: Incomplete absolute path TPCFastTransform.h to GPU/TPCFastTransformation/TPCFastTransform.h [incomplete-absolute-path]
 ```
 
 #### `EventVisualisation/Workflow/src/EveWorkflowHelper.cxx`
@@ -10974,6 +11068,12 @@ Framework/Utils/test/test_RootTreeWriterWorkflow.cxx:29: Explicit relative path 
 
 ### GPU
 
+#### `GPU/Common/GPUCommonDoubleBinary64.h`
+
+```text
+GPU/Common/GPUCommonDoubleBinary64.h:0: Unused header [unused]
+```
+
 #### `GPU/Common/GPUCommonLogger.h`
 
 ```text
@@ -11353,6 +11453,20 @@ GPU/GPUTracking/Base/cuda/GPUReconstructionCUDArtc.cu:25: Wrong include format f
 
 ```text
 GPU/GPUTracking/Base/hip/GPUReconstructionHIPIncludesSystem.h:19: Incomplete relative path GPUStdSystemHeaders.h to GPU/GPUTracking/Base/GPUStdSystemHeaders.h [incomplete-relative-path]
+```
+
+#### `GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h`
+
+```text
+GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:15: Incomplete relative path GPUReconstructionDeviceBase.h to GPU/GPUTracking/Base/GPUReconstructionDeviceBase.h [incomplete-relative-path]
+```
+
+#### `GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h`
+
+```text
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:28: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:31: Incomplete relative path GPUReconstructionIncludes.h to GPU/GPUTracking/Base/GPUReconstructionIncludes.h [incomplete-relative-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:32: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`

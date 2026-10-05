@@ -26,8 +26,8 @@ To access the full raw file, add `.md` in the URL.
 | `constParameter`                      | 6 |
 | `constParameterCallback`              | 51 |
 | `constParameterPointer`               | 43 |
-| `constParameterReference`             | 255 |
-| `constStatement`                      | 3 |
+| `constParameterReference`             | 256 |
+| `constStatement`                      | 4 |
 | `constVariable`                       | 39 |
 | `constVariablePointer`                | 218 |
 | `constVariableReference`              | 631 |
@@ -42,7 +42,7 @@ To access the full raw file, add `.md` in the URL.
 | `doubleFree`                          | 1 |
 | `duplInheritedMember`                 | 97 |
 | `duplicateAssignExpression`           | 4 |
-| `duplicateBreak`                      | 89 |
+| `duplicateBreak`                      | 88 |
 | `duplicateCondition`                  | 14 |
 | `duplicateConditionalAssign`          | 15 |
 | `duplicateExpression`                 | 37 |
@@ -65,14 +65,14 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 149 |
+| `knownConditionTrueFalse`             | 148 |
 | `knownEmptyContainer`                 | 8 |
+| `knownPointerToBool`                  | 2 |
 | `leakReturnValNotUsed`                | 6 |
 | `legacyUninitvar`                     | 8 |
 | `memleak`                             | 1 |
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
-| `mismatchAllocDealloc`                | 1 |
 | `missingOverride`                     | 4 |
 | `missingReturn`                       | 6 |
 | `moduloofone`                         | 2 |
@@ -81,7 +81,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 20 |
 | `noCopyConstructor`                   | 11 |
-| `noExplicitConstructor`               | 1085 |
+| `noExplicitConstructor`               | 1084 |
 | `noOperatorEq`                        | 11 |
 | `nullPointer`                         | 23 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -93,7 +93,7 @@ To access the full raw file, add `.md` in the URL.
 | `objectIndex`                         | 2 |
 | `operatorEqVarError`                  | 56 |
 | `oppositeExpression`                  | 2 |
-| `passedByValue`                       | 579 |
+| `passedByValue`                       | 580 |
 | `passedByValueCallback`               | 2 |
 | `pointerSize`                         | 1 |
 | `postfixOperator`                     | 16 |
@@ -109,7 +109,7 @@ To access the full raw file, add `.md` in the URL.
 | `sameIteratorExpression`              | 1 |
 | `selfAssignment`                      | 1 |
 | `shadowArgument`                      | 14 |
-| `shadowFunction`                      | 132 |
+| `shadowFunction`                      | 134 |
 | `shadowMember`                        | 33 |
 | `shadowVariable`                      | 368 |
 | `shiftNegativeLHS`                    | 1 |
@@ -123,10 +123,10 @@ To access the full raw file, add `.md` in the URL.
 | `suspiciousFloatingPointCast`         | 1 |
 | `throwInEntryPoint`                   | 17 |
 | `throwInNoexceptFunction`             | 5 |
-| `truncLongCastAssignment`             | 26 |
+| `truncLongCastAssignment`             | 13 |
 | `unassignedVariable`                  | 2 |
-| `uninitMemberVar`                     | 1048 |
-| `uninitMemberVarNoCtor`               | 715 |
+| `uninitMemberVar`                     | 1050 |
+| `uninitMemberVarNoCtor`               | 726 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 27 |
 | `unknownEvaluationOrder`              | 3 |
@@ -147,27 +147,27 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9578 |
+| total                                 | 9581 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 5.08 |
-| [`CCDB`](#ccdb)                             | 112 | 18.9 |
-| [`Common`](#common)                         | 266 | 11.1 |
-| [`DataFormats`](#dataformats)               | 486 | 9.49 |
-| [`Detectors`](#detectors)                   | 5224 | 8.07 |
+| [`CCDB`](#ccdb)                             | 113 | 19.1 |
+| [`Common`](#common)                         | 266 | 10.9 |
+| [`DataFormats`](#dataformats)               | 487 | 9.49 |
+| [`Detectors`](#detectors)                   | 5225 | 8.02 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1881 | 17.3 |
-| [`GPU`](#gpu)                               | 1034 | 12.1 |
+| [`Framework`](#framework)                   | 1880 | 17.3 |
+| [`GPU`](#gpu)                               | 1035 | 12 |
 | [`Generators`](#generators)                 | 34 | 3.97 |
 | [`Steer`](#steer)                           | 86 | 10.5 |
 | [`Utilities`](#utilities)                   | 159 | 7.4 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 108 | 26.6 |
-| [`run`](#run)                               | 53 | 9.33 |
-| total                                       | 9578 | 9.78 |
+| [`run`](#run)                               | 53 | 9.32 |
+| total                                       | 9581 | 9.73 |
 
 ## Issues
 
@@ -193,6 +193,7 @@ Algorithm/test/test_mpl_tools.cxx:65:20: style: struct member 'type_index::value
 ```text
 CCDB/include/CCDB/BasicCCDBManager.h:85:3: style: Class 'CCDBManagerInstance' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 CCDB/include/CCDB/BasicCCDBManager.h:396:3: style: Class 'BasicCCDBManager' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+CCDB/include/CCDB/BasicCCDBManager.h:117:67: performance: Function parameter 'metaData' should be passed by const reference. [passedByValue]
 ```
 
 #### `CCDB/include/CCDB/CCDBDownloader.h`
@@ -513,6 +514,12 @@ Common/ML/src/OrtInterface.cxx:339:18: style: Redundant initialization for 'outp
 Common/ML/src/OrtInterface.cxx:390:18: style: Redundant initialization for 'outputTensor'. The initialized value is overwritten before it is read. [redundantInitialization]
 ```
 
+#### `Common/ML/test/onnxruntime-inference/onnxruntime_ep_inference.cxx`
+
+```text
+Common/ML/test/onnxruntime-inference/onnxruntime_ep_inference.cxx:131:42: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+```
+
 #### `Common/MathUtils/include/MathUtils/Cartesian.h`
 
 ```text
@@ -722,7 +729,6 @@ Common/Utils/include/CommonUtils/FileFetcher.h:53:3: style: Class 'FileFetcher' 
 Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:46:7: error: Non-local variable 'bufferptr' will use pointer to local variable 'buffer'. [danglingLifetime]
 Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:52:7: performance: Variable 'N' is assigned in constructor body. Consider performing initialization in initialization list. [useInitializationList]
 Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:47:14: warning: Return value of function buffer.release() is not used. [ignoredReturnValue]
-Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:68:7: error: Mismatching allocation and deallocation: SerializedInfo::bufferptr [mismatchAllocDealloc]
 Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:201:29: style: C-style pointer casting [cstyleCast]
 Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:228:25: style: C-style pointer casting [cstyleCast]
 Common/Utils/include/CommonUtils/RootSerializableKeyValueStore.h:253:23: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
@@ -1321,7 +1327,7 @@ DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CompCluster.h:104:
 #### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/DPLAlpideParam.h`
 
 ```text
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/DPLAlpideParam.h:69:51: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/DPLAlpideParam.h:70:51: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/Digit.h`
@@ -1564,7 +1570,8 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/CompressedClusters.h:92:3: styl
 ```text
 DataFormats/Detectors/TPC/include/DataFormatsTPC/DCS.h:561:17: warning: Member variable 'RobustPressure::timeInterval' has no initializer. [uninitMemberVarNoCtor]
 DataFormats/Detectors/TPC/include/DataFormatsTPC/DCS.h:562:17: warning: Member variable 'RobustPressure::timeIntervalRef' has no initializer. [uninitMemberVarNoCtor]
-DataFormats/Detectors/TPC/include/DataFormatsTPC/DCS.h:53:5: warning: Member variable 'DataPoint < float >::value' has no initializer. [uninitMemberVarNoCtor]
+DataFormats/Detectors/TPC/include/DataFormatsTPC/DCS.h:52:17: warning: Member variable 'DataPoint < Stats >::time' has no initializer. [uninitMemberVarNoCtor]
+DataFormats/Detectors/TPC/include/DataFormatsTPC/DCS.h:52:17: warning: Member variable 'DataPoint < StackState >::time' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/Defs.h`
@@ -2217,7 +2224,7 @@ Detectors/Align/include/Align/AlignableDetectorHMPID.h:29:3: style: Class 'Align
 #### `Detectors/Align/include/Align/AlignableDetectorITS.h`
 
 ```text
-Detectors/Align/include/Align/AlignableDetectorITS.h:49:3: style: Class 'AlignableDetectorITS' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Align/include/Align/AlignableDetectorITS.h:50:3: style: Class 'AlignableDetectorITS' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/Align/include/Align/AlignableDetectorTOF.h`
@@ -2472,8 +2479,8 @@ Detectors/Base/src/GRPGeomHelper.cxx:169:27: style: C-style pointer casting [cst
 #### `Detectors/Base/src/GeometryManager.cxx`
 
 ```text
-Detectors/Base/src/GeometryManager.cxx:122:24: style: C-style pointer casting [cstyleCast]
-Detectors/Base/src/GeometryManager.cxx:313:28: style: C-style pointer casting [cstyleCast]
+Detectors/Base/src/GeometryManager.cxx:130:24: style: C-style pointer casting [cstyleCast]
+Detectors/Base/src/GeometryManager.cxx:321:28: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Base/src/MatLayerCyl.cxx`
@@ -3862,12 +3869,6 @@ Detectors/EMCAL/reconstruction/include/EMCALReconstruction/Channel.h:68:3: warni
 Detectors/EMCAL/reconstruction/include/EMCALReconstruction/Channel.h:73:3: warning: Member variable 'Channel::mBadChannel' is not initialized in the constructor. [uninitMemberVar]
 ```
 
-#### `Detectors/EMCAL/reconstruction/include/EMCALReconstruction/Clusterizer.h`
-
-```text
-Detectors/EMCAL/reconstruction/include/EMCALReconstruction/Clusterizer.h:80:22: warning: Member variable 'InputwithIndex::mInput' has no initializer. [uninitMemberVarNoCtor]
-```
-
 #### `Detectors/EMCAL/reconstruction/include/EMCALReconstruction/ClusterizerTask.h`
 
 ```text
@@ -4373,13 +4374,13 @@ Detectors/FIT/FT0/simulation/include/FT0Simulation/Digitizer.h:66:70: style: Par
 #### `Detectors/FIT/FT0/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Detector.cxx:1164:18: style: C-style pointer casting [cstyleCast]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:405:13: style: Local variable 'volPath' shadows outer variable [shadowVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:926:21: style: Local variable 'rotC' shadows outer variable [shadowVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:929:23: style: Local variable 'comC' shadows outer variable [shadowVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:355:10: style: Unused variable: xcell [unusedVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:355:25: style: Unused variable: ycell [unusedVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:355:40: style: Unused variable: zcell [unusedVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:1184:18: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:425:13: style: Local variable 'volPath' shadows outer variable [shadowVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:946:21: style: Local variable 'rotC' shadows outer variable [shadowVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:949:23: style: Local variable 'comC' shadows outer variable [shadowVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:375:10: style: Unused variable: xcell [unusedVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:375:25: style: Unused variable: ycell [unusedVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:375:40: style: Unused variable: zcell [unusedVariable]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyDecoderSpec.h`
@@ -5156,9 +5157,9 @@ Detectors/GRP/workflows/src/rct-updater-workflow.cxx:37:3: style: Class 'RCTUpda
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:99:8: performance: Function 'getCosmicTracks()' should return member 'mCosmicTracks' by const reference. [returnByReference]
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:100:8: performance: Function 'getCosmicTracksLbl()' should return member 'mCosmicTracksLbl' by const reference. [returnByReference]
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:117:41: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:100:8: performance: Function 'getCosmicTracks()' should return member 'mCosmicTracks' by const reference. [returnByReference]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:101:8: performance: Function 'getCosmicTracksLbl()' should return member 'mCosmicTracksLbl' by const reference. [returnByReference]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:118:41: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
 ```
 
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchGlobalFwdAssessment.h`
@@ -5186,9 +5187,7 @@ Detectors/GlobalTracking/include/GlobalTracking/MatchTOF.h:138:41: performance: 
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:310:3: style: Struct 'ITSChipClustersRefs' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:466:41: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:316:3: style: Struct 'ITSChipClustersRefs' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:515:41: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
 ```
 
 #### `Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h`
@@ -5319,15 +5318,15 @@ Detectors/GlobalTracking/src/MatchTOF.cxx:1880:9: style: Unused variable: trkTyp
 #### `Detectors/GlobalTracking/src/MatchTPCITS.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2555:9: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1590:4: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1590:38: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1591:25: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:409:11: style: Variable 'itsRecord' can be declared as reference to const [constVariableReference]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:600:13: style: Variable 'trc' can be declared as reference to const [constVariableReference]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2917:28: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2973:11: style: Variable 'itsMatchRec' can be declared as reference to const [constVariableReference]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2975:11: style: Variable 'tTPC' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2807:9: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1656:4: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1656:38: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1657:25: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:446:11: style: Variable 'itsRecord' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:637:13: style: Variable 'trc' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:3186:28: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:3242:11: style: Variable 'itsMatchRec' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:3244:11: style: Variable 'tTPC' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h`
@@ -5525,13 +5524,13 @@ Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/TrackMCStudyT
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:330:59: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:770:20: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:775:19: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:981:50: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:982:17: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:988:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:477:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:335:59: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:775:20: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:780:19: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:986:50: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:987:17: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:993:16: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:482:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -5579,11 +5578,11 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:139:7: style: The s
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1041:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1375:69: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:208:11: style: Variable 'elParam' can be declared as reference to const [constVariableReference]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:704:11: style: Variable 'trackFam' can be declared as reference to const [constVariableReference]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:663:20: warning: Uninitialized variable: svID [uninitvar]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1054:16: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1393:69: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:210:11: style: Variable 'elParam' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:714:11: style: Variable 'trackFam' can be declared as reference to const [constVariableReference]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:673:20: warning: Uninitialized variable: svID [uninitvar]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudyTypes.cxx`
@@ -6429,66 +6428,66 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:142:19: style: 
 Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:151:16: style: C-style pointer casting [cstyleCast]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:163:18: style: C-style pointer casting [cstyleCast]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:187:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:217:19: style: Local variable 'compClus' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:222:21: style: Local variable 'compClus' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:420:70: style: Condition 'mNegTrkId==-1' is always false [knownConditionTrueFalse]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:414:68: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:414:86: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:644:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:529:15: style: Floating-point cast causes loss of precision. [suspiciousFloatingPointCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:629:9: style: Variable 'params' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:430:70: style: Condition 'mNegTrkId==-1' is always false [knownConditionTrueFalse]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:424:68: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:424:86: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:654:26: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:539:15: style: Floating-point cast causes loss of precision. [suspiciousFloatingPointCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:639:9: style: Variable 'params' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:62:3: warning: Member variable 'EfficiencyStudy::b' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:62:3: warning: Member variable 'EfficiencyStudy::mGeometry' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:62:3: warning: Member variable 'EfficiencyStudy::mClustersMCLCont' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2016:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2020:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2024:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2047:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2051:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2055:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2078:44: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2082:44: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2086:40: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2109:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2113:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2117:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2140:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2144:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2148:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2591:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2592:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2596:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2597:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2601:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2602:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:63:3: warning: Member variable 'EfficiencyStudy::b' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:63:3: warning: Member variable 'EfficiencyStudy::mGeometry' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:63:3: warning: Member variable 'EfficiencyStudy::mClustersMCLCont' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2025:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2029:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2033:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2056:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2060:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2064:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2087:44: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2091:44: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2095:40: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2118:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2122:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2126:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2149:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2153:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2157:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2600:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2601:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2605:45: style: C-style pointer casting [cstyleCast]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2606:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2607:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2835:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1300:10: style: Local variable 'leg' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1421:14: style: Local variable 'phiOriginal' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1459:16: style: Local variable 'phiDuplicated' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1924:12: style: Local variable 'legEta' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:331:9: style: Variable 'pars' can be declared as reference to const [constVariableReference]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2484:66: style: Parameter 'recoData' can be declared as reference to const [constParameterReference]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2480:51: warning: Uninitialized variable: totNClusters [uninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2481:56: warning: Uninitialized variable: nDuplClusters [uninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2472:7: error: Uninitialized variable: totNClusters [legacyUninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2431:9: error: Uninitialized variable: nDuplClusters [legacyUninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:836:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:836:41: style: Unused variable: clusDuplicatedDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1022:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1349:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2179:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2195:7: style: Variable 'nDuplClusters' is not assigned a value. [unassignedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2610:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2611:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2615:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2616:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2844:26: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1309:10: style: Local variable 'leg' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1430:14: style: Local variable 'phiOriginal' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1468:16: style: Local variable 'phiDuplicated' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1933:12: style: Local variable 'legEta' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:332:9: style: Variable 'pars' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2493:66: style: Parameter 'recoData' can be declared as reference to const [constParameterReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2489:51: warning: Uninitialized variable: totNClusters [uninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2490:56: warning: Uninitialized variable: nDuplClusters [uninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2481:7: error: Uninitialized variable: totNClusters [legacyUninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2440:9: error: Uninitialized variable: nDuplClusters [legacyUninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:845:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:845:41: style: Unused variable: clusDuplicatedDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1031:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1358:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2188:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2204:7: style: Variable 'nDuplClusters' is not assigned a value. [unassignedVariable]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx`
@@ -6537,89 +6536,88 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/ImpactParameter.cxx:521:9: style
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:9: warning: Member variable 'particle::p' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:12: warning: Member variable 'particle::pt' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:16: warning: Member variable 'particle::pTPC' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:22: warning: Member variable 'particle::pITS' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:28: warning: Member variable 'particle::eta' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:33: warning: Member variable 'particle::phi' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:38: warning: Member variable 'particle::tgL' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:43: warning: Member variable 'particle::chi2ITS' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:52: warning: Member variable 'particle::chi2TPC' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:80:61: warning: Member variable 'particle::chi2ITSTPC' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:7: warning: Member variable 'particle::nClusTPC' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:9: warning: Member variable 'particle::dEdx' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:15: warning: Member variable 'particle::nSigmaDeu' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:26: warning: Member variable 'particle::nSigmaP' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:35: warning: Member variable 'particle::nSigmaK' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:44: warning: Member variable 'particle::nSigmaPi' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:54: warning: Member variable 'particle::nSigmaE' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:7: warning: Member variable 'particle::clSizeL0' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:17: warning: Member variable 'particle::clSizeL1' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:27: warning: Member variable 'particle::clSizeL2' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:37: warning: Member variable 'particle::clSizeL3' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:47: warning: Member variable 'particle::clSizeL4' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:57: warning: Member variable 'particle::clSizeL5' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:67: warning: Member variable 'particle::clSizeL6' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:22: warning: Member variable 'particle::clSizesITS' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:90:3: warning: Member variable 'PIDStudy::mBBres' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:312:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:276:11: style: Variable 'clSize' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:9: warning: Member variable 'particle::p' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:12: warning: Member variable 'particle::pt' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:16: warning: Member variable 'particle::pTPC' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:22: warning: Member variable 'particle::pITS' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:28: warning: Member variable 'particle::eta' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:33: warning: Member variable 'particle::phi' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:38: warning: Member variable 'particle::tgL' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:43: warning: Member variable 'particle::chi2ITS' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:52: warning: Member variable 'particle::chi2TPC' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:81:61: warning: Member variable 'particle::chi2ITSTPC' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:82:7: warning: Member variable 'particle::nClusTPC' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:9: warning: Member variable 'particle::dEdx' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:15: warning: Member variable 'particle::nSigmaDeu' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:26: warning: Member variable 'particle::nSigmaP' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:35: warning: Member variable 'particle::nSigmaK' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:44: warning: Member variable 'particle::nSigmaPi' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:83:54: warning: Member variable 'particle::nSigmaE' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:7: warning: Member variable 'particle::clSizeL0' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:17: warning: Member variable 'particle::clSizeL1' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:27: warning: Member variable 'particle::clSizeL2' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:37: warning: Member variable 'particle::clSizeL3' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:47: warning: Member variable 'particle::clSizeL4' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:57: warning: Member variable 'particle::clSizeL5' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:84:67: warning: Member variable 'particle::clSizeL6' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:85:22: warning: Member variable 'particle::clSizesITS' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:91:3: warning: Member variable 'PIDStudy::mBBres' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:321:26: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:285:11: style: Variable 'clSize' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::mGeometry' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::mClustersMCLCont' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::ProcessName' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::sigma' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::sigmaerr' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::meanPt' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:71:3: warning: Member variable 'TrackCheckStudy::aa' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:50:9: warning: Member variable 'ParticleInfo::event' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:51:9: warning: Member variable 'ParticleInfo::pdg' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:52:11: warning: Member variable 'ParticleInfo::pt' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:53:11: warning: Member variable 'ParticleInfo::eta' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:54:11: warning: Member variable 'ParticleInfo::phi' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:55:9: warning: Member variable 'ParticleInfo::mother' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:56:9: warning: Member variable 'ParticleInfo::first' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:57:11: warning: Member variable 'ParticleInfo::vx' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:58:11: warning: Member variable 'ParticleInfo::vy' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:59:11: warning: Member variable 'ParticleInfo::vz' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:65:17: warning: Member variable 'ParticleInfo::prodProcessName' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:66:9: warning: Member variable 'ParticleInfo::prodProcess' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1219:13: style: The if condition is the same as the previous if condition [duplicateCondition]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1241:13: style: The if condition is the same as the previous if condition [duplicateCondition]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1262:13: style: The if condition is the same as the previous if condition [duplicateCondition]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1282:13: style: The if condition is the same as the previous if condition [duplicateCondition]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:820:9: style: Local variable 'trackID' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:820:18: style: Local variable 'evID' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:854:89: style: Argument 'name' shadows outer member [shadowMember]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1150:9: style: Local variable 'g1' shadows outer member [shadowMember]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:913:12: style: Local variable 'aa' shadows outer member [shadowMember]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:965:16: style: Local variable 'i' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:56:9: style: struct member 'ParticleInfo::first' is never used. [unusedStructMember]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:72:3: warning: Member variable 'TrackCheckStudy::mGeometry' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:72:3: warning: Member variable 'TrackCheckStudy::ProcessName' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:72:3: warning: Member variable 'TrackCheckStudy::sigma' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:72:3: warning: Member variable 'TrackCheckStudy::sigmaerr' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:72:3: warning: Member variable 'TrackCheckStudy::meanPt' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:72:3: warning: Member variable 'TrackCheckStudy::aa' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:51:9: warning: Member variable 'ParticleInfo::event' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:52:9: warning: Member variable 'ParticleInfo::pdg' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:53:11: warning: Member variable 'ParticleInfo::pt' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:54:11: warning: Member variable 'ParticleInfo::eta' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:55:11: warning: Member variable 'ParticleInfo::phi' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:56:9: warning: Member variable 'ParticleInfo::mother' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:57:9: warning: Member variable 'ParticleInfo::first' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:58:11: warning: Member variable 'ParticleInfo::vx' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:59:11: warning: Member variable 'ParticleInfo::vy' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:60:11: warning: Member variable 'ParticleInfo::vz' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:66:17: warning: Member variable 'ParticleInfo::prodProcessName' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:67:9: warning: Member variable 'ParticleInfo::prodProcess' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1230:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1252:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1273:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1293:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:831:9: style: Local variable 'trackID' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:831:18: style: Local variable 'evID' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:865:89: style: Argument 'name' shadows outer member [shadowMember]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1161:9: style: Local variable 'g1' shadows outer member [shadowMember]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:924:12: style: Local variable 'aa' shadows outer member [shadowMember]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:976:16: style: Local variable 'i' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:57:9: style: struct member 'ParticleInfo::first' is never used. [unusedStructMember]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:46:11: warning: Member variable 'ParticleInfo::eventX' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:47:11: warning: Member variable 'ParticleInfo::eventY' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:48:11: warning: Member variable 'ParticleInfo::eventZ' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:49:9: warning: Member variable 'ParticleInfo::pdg' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:50:11: warning: Member variable 'ParticleInfo::pt' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:51:11: warning: Member variable 'ParticleInfo::eta' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:52:11: warning: Member variable 'ParticleInfo::phi' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:53:9: warning: Member variable 'ParticleInfo::mother' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:54:9: warning: Member variable 'ParticleInfo::first' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:55:11: warning: Member variable 'ParticleInfo::vx' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:56:11: warning: Member variable 'ParticleInfo::vy' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:57:11: warning: Member variable 'ParticleInfo::vz' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:64:9: warning: Member variable 'ParticleInfo::prodProcess' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:134:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:54:9: style: struct member 'ParticleInfo::first' is never used. [unusedStructMember]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:47:11: warning: Member variable 'ParticleInfo::eventX' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:48:11: warning: Member variable 'ParticleInfo::eventY' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:49:11: warning: Member variable 'ParticleInfo::eventZ' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:50:9: warning: Member variable 'ParticleInfo::pdg' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:51:11: warning: Member variable 'ParticleInfo::pt' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:52:11: warning: Member variable 'ParticleInfo::eta' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:53:11: warning: Member variable 'ParticleInfo::phi' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:54:9: warning: Member variable 'ParticleInfo::mother' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:55:9: warning: Member variable 'ParticleInfo::first' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:56:11: warning: Member variable 'ParticleInfo::vx' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:57:11: warning: Member variable 'ParticleInfo::vy' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:58:11: warning: Member variable 'ParticleInfo::vz' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:65:9: warning: Member variable 'ParticleInfo::prodProcess' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:136:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:55:9: style: struct member 'ParticleInfo::first' is never used. [unusedStructMember]
 ```
 
 #### `Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h`
@@ -6752,10 +6750,11 @@ Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:442:10: style: Variable 'lnkAs'
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:149:19: performance: Function 'getDeviceTrackletsLUTs()' should return member 'mTrackletsLUTDevice' by const reference. [returnByReference]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:150:19: performance: Function 'getDeviceCellLUTs()' should return member 'mCellsLUTDevice' by const reference. [returnByReference]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:151:24: performance: Function 'getDeviceTracklets()' should return member 'mTrackletsDevice' by const reference. [returnByReference]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:152:24: performance: Function 'getDeviceCells()' should return member 'mCellsDevice' by const reference. [returnByReference]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:44:3: warning: Member variable 'TimeFrameGPU::mROFramesPVDevice' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:213:19: performance: Function 'getDeviceTrackletsLUTs()' should return member 'mTrackletsLUTDevice' by const reference. [returnByReference]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:214:19: performance: Function 'getDeviceCellLUTs()' should return member 'mCellsLUTDevice' by const reference. [returnByReference]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:215:24: performance: Function 'getDeviceTracklets()' should return member 'mTrackletsDevice' by const reference. [returnByReference]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:216:24: performance: Function 'getDeviceCells()' should return member 'mCellsDevice' by const reference. [returnByReference]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h`
@@ -6767,9 +6766,25 @@ Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:26:3: warnin
 #### `Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:115:70: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:303:60: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:344:64: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:144:70: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:655:60: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:696:64: style: C-style pointer casting [cstyleCast]
+```
+
+#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h`
+
+```text
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:73:9: warning: Member variable 'VertexCand::x' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:73:12: warning: Member variable 'VertexCand::y' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:73:15: warning: Member variable 'VertexCand::z' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:74:9: warning: Member variable 'VertexCand::rms2' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:75:9: warning: Member variable 'VertexCand::avgDist2' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:76:7: warning: Member variable 'VertexCand::nGood' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:77:9: warning: Member variable 'VertexCand::seed' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:79:7: warning: Member variable 'VertexCand::size' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:80:11: warning: Member variable 'VertexCand::ok' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:81:11: warning: Member variable 'VertexCand::keep' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h:82:11: warning: Member variable 'VertexCand::fine' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h`
@@ -6781,7 +6796,7 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:54:3: style: Class '
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:127:23: warning: Member variable 'TrackerTraits::mTimeFrame' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:133:23: warning: Member variable 'TrackerTraits::mTimeFrame' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h`
@@ -6800,21 +6815,21 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:70:65: style:
 #### `Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:1021:16: style: Variable 'refit' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:1011:16: style: Variable 'refit' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:262:20: style: Variable 'trk' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:271:20: style: Variable 'trk' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:449:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:461:19: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:466:34: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:459:26: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:471:19: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:476:34: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/ThresholdCalibratorSpec.h`
@@ -7883,9 +7898,11 @@ Detectors/MUON/MCH/CTF/src/EntropyDecoderSpec.cxx:33:3: style: Class 'EntropyDec
 
 ```text
 Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < PedestalChannel >::mData' is not initialized in the constructor. [uninitMemberVar]
+Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < PedestalChannel >::mMapIt' is not initialized in the constructor. [uninitMemberVar]
 Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < PedestalChannel >::mCol' is not initialized in the constructor. [uninitMemberVar]
 Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < PedestalChannel >::mRow' is not initialized in the constructor. [uninitMemberVar]
 Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < const PedestalChannel >::mData' is not initialized in the constructor. [uninitMemberVar]
+Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < const PedestalChannel >::mMapIt' is not initialized in the constructor. [uninitMemberVar]
 Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < const PedestalChannel >::mCol' is not initialized in the constructor. [uninitMemberVar]
 Detectors/MUON/MCH/Calibration/include/MCHCalibration/PedestalData.h:116:3: warning: Member variable 'PedestalDataIterator < const PedestalChannel >::mRow' is not initialized in the constructor. [uninitMemberVar]
 ```
@@ -8389,24 +8406,6 @@ Detectors/MUON/MCH/Evaluation/src/Draw.cxx:28:49: style: Parameter 'par' can be 
 
 ```text
 Detectors/MUON/MCH/Geometry/Creator/src/Geometry.cxx:27:77: style: Parameter 'parent' can be declared as reference to const [constParameterReference]
-```
-
-#### `Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx`
-
-```text
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:526:8: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:527:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:528:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:636:8: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:637:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:638:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:639:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:640:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:758:8: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:759:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:760:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:761:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/MUON/MCH/Geometry/Creator/src/Station1Geometry.cxx:762:9: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
 ```
 
 #### `Detectors/MUON/MCH/Geometry/Creator/src/Station2Geometry.cxx`
@@ -9990,7 +9989,7 @@ Detectors/Passive/src/FrameStructure.cxx:1532:28: style: C-style pointer casting
 Detectors/Passive/src/FrameStructure.cxx:1534:28: style: C-style pointer casting [cstyleCast]
 Detectors/Passive/src/FrameStructure.cxx:1536:28: style: C-style pointer casting [cstyleCast]
 Detectors/Passive/src/FrameStructure.cxx:1538:28: style: C-style pointer casting [cstyleCast]
-Detectors/Passive/src/FrameStructure.cxx:917:48: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/Passive/src/FrameStructure.cxx:917:49: style: Same expression on both sides of '/'. [duplicateExpression]
 Detectors/Passive/src/FrameStructure.cxx:990:19: style: Same expression on both sides of '/'. [duplicateExpression]
 Detectors/Passive/src/FrameStructure.cxx:995:19: style: Same expression on both sides of '/'. [duplicateExpression]
 Detectors/Passive/src/FrameStructure.cxx:1001:27: style: Same expression on both sides of '/'. [duplicateExpression]
@@ -10869,11 +10868,11 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:1
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:160:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:160:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:160:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:250:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:250:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:163:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:163:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:163:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:254:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:254:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/macro/SmoothingExtrapolate.C`
@@ -10929,7 +10928,7 @@ Detectors/TPC/calibration/SpacePoints/macro/voxResQA.C:339:11: performance: Inef
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1195:18: style: Local variable 'iCl' shadows outer variable [shadowVariable]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1206:18: style: Local variable 'iCl' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
@@ -11848,8 +11847,8 @@ Detectors/TPC/simulation/macro/toyCluster.C:675:11: performance: Prefer prefix +
 #### `Detectors/TPC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TPC/simulation/src/Detector.cxx:3223:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
-Detectors/TPC/simulation/src/Detector.cxx:160:28: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/simulation/src/Detector.cxx:3226:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
+Detectors/TPC/simulation/src/Detector.cxx:159:28: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/simulation/src/GEMAmplification.cxx`
@@ -12031,6 +12030,12 @@ Detectors/TPC/workflow/readers/include/TPCReaderWorkflow/TPCSectorCompletionPoli
 Detectors/TPC/workflow/readers/include/TPCReaderWorkflow/TrackReaderSpec.h:38:3: style: Class 'TrackReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
+#### `Detectors/TPC/workflow/readers/src/ClusterReaderSpec.cxx`
+
+```text
+Detectors/TPC/workflow/readers/src/ClusterReaderSpec.cxx:33:50: style: Pointer expression '[](std::string_view name,ProcessingContext&context,const o2::framework::Output&output,char*data)->bool{if(TString(name.data()).Contains("TPCDigitMCTruth")||TString(name.data()).Contains("TPCClusterHwMCTruth")||TString(name.data()).Contains("TPCClusterNativeMCTruth")){auto storedlabels;storedlabels=reinterpret_cast<o2::dataformats::IOMCTruthContainerView const*>(data);o2::dataformats::ConstMCTruthContainer<o2::MCCompLabel>flatlabels;storedlabels->copyandflatten(flatlabels);context.outputs().snapshot(output,flatlabels);return true;}return false;}' converted to bool is always true. [knownPointerToBool]
+```
+
 #### `Detectors/TPC/workflow/readers/src/PublisherSpec.cxx`
 
 ```text
@@ -12188,6 +12193,7 @@ Detectors/TPC/workflow/src/RawToDigitsSpec.cxx:190:8: style: class member 'TPCDi
 #### `Detectors/TPC/workflow/src/RecoWorkflow.cxx`
 
 ```text
+Detectors/TPC/workflow/src/RecoWorkflow.cxx:173:42: style: Pointer expression '[](std::string_view name,ProcessingContext&context,const o2::framework::Output&output,char*data)->bool{if(TString(name.data()).Contains("TPCDigitMCTruth")||TString(name.data()).Contains("TPCClusterHwMCTruth")||TString(name.data()).Contains("TPCClusterNativeMCTruth")){auto storedlabels;storedlabels=reinterpret_cast<o2::dataformats::IOMCTruthContainerView const*>(data);o2::dataformats::ConstMCTruthContainer<o2::MCCompLabel>flatlabels;storedlabels->copyandflatten(flatlabels);context.outputs().snapshot(output,flatlabels);return true;}return false;}' converted to bool is always true. [knownPointerToBool]
 Detectors/TPC/workflow/src/RecoWorkflow.cxx:335:43: performance: Function parameter 'base' should be passed by const reference. [passedByValue]
 ```
 
@@ -12958,8 +12964,8 @@ Detectors/TRD/simulation/macros/CheckTRDFST.C:50:76: performance: Function param
 #### `Detectors/TRD/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TRD/simulation/src/Detector.cxx:175:28: style: C-style pointer casting [cstyleCast]
-Detectors/TRD/simulation/src/Detector.cxx:303:30: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/simulation/src/Detector.cxx:193:28: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/simulation/src/Detector.cxx:321:30: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/simulation/src/Trap2CRU.cxx`
@@ -13112,7 +13118,7 @@ Detectors/TRD/workflow/src/EntropyEncoderSpec.cxx:33:3: style: Class 'EntropyEnc
 ```text
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:194:16: style: C-style pointer casting [cstyleCast]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:206:67: style: C-style pointer casting [cstyleCast]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:950:6: style: C-style reference casting [cstyleCast]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:954:6: style: C-style reference casting [cstyleCast]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:200:16: style: C-style pointer casting [cstyleCast]
 ```
 
@@ -13542,7 +13548,7 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/include/FT3Base/GeometryTGeo.h:41:3: s
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:283:34: style: Array index 'absStave' is used before limits check. [arrayIndexThenCheck]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:284:34: style: Array index 'absStave' is used before limits check. [arrayIndexThenCheck]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h`
@@ -13554,45 +13560,45 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h
 Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h:52:3: style: Class 'Detector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
-#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Module.h`
+#### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Module.h:50:15: warning: Member variable 'FT3Module::mDetName' has no initializer. [uninitMemberVarNoCtor]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:145:16: warning: Member variable 'StaveFill::yStart' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:457:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:576:7: style: The if condition is the same as the previous if condition [duplicateCondition]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:423:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:634:25: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:90:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:135:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:182:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:247:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:297:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:342:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:646:20: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:646:45: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:646:70: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:244:66: warning: Uninitialized variable: z [uninitvar]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:459:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:575:7: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:425:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:633:25: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:92:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:137:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:184:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:249:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:299:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:344:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:645:20: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:645:45: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:645:70: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:246:66: warning: Uninitialized variable: z [uninitvar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:166:18: style: Redundant initialization for 'pipeLength'. The initialized value is overwritten before it is read. [redundantInitialization]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:122:18: style: Redundant initialization for 'pipeLength'. The initialized value is overwritten before it is read. [redundantInitialization]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1166:18: style: Local variable 'inactive_width' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1307:20: style: Local variable 'active_x_shift_sensor' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:758:23: style: Unused variable: sensor [unusedVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1167:18: style: Unused variable: left_inactive_x_shift [unusedVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1168:18: style: Unused variable: right_inactive_x_shift [unusedVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1225:18: style: Local variable 'inactive_width' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1366:20: style: Local variable 'active_x_shift_sensor' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:813:23: style: Unused variable: sensor [unusedVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1226:18: style: Unused variable: left_inactive_x_shift [unusedVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1227:18: style: Unused variable: right_inactive_x_shift [unusedVariable]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h`
@@ -13840,10 +13846,10 @@ Detectors/Upgrades/ITS3/alignment/src/AlignmentSensors.cxx:126:13: style: Local 
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:181:5: error: Non-local variable 'mRecoData' will use pointer to local variable 'recoData'. [danglingLifetime]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:934:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:939:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:479:18: style: Variable 'res' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:182:5: error: Non-local variable 'mRecoData' will use pointer to local variable 'recoData'. [danglingLifetime]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:940:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:945:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:478:18: style: Variable 'res' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Upgrades/ITS3/base/include/ITS3Base/SegmentationMosaix.h`
@@ -14068,9 +14074,9 @@ Detectors/Upgrades/ITS3/study/macros/PlotDCA.C:174:25: style: Local variable 'sr
 #### `Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C`
 
 ```text
-Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:44:21: style: Condition 'i<kNPtBins-1' is always false [knownConditionTrueFalse]
-Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:167:19: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:168:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:45:21: style: Condition 'i<kNPtBins-1' is always false [knownConditionTrueFalse]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:188:19: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:189:20: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ITS3/study/macros/PlotPulls.C`
@@ -14091,8 +14097,8 @@ Detectors/Upgrades/ITS3/study/macros/PlotResiduals.C:55:22: style: C-style point
 #### `Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:384:20: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:210:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:389:20: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:211:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/ClustererSpec.cxx`
@@ -14116,17 +14122,17 @@ Detectors/Upgrades/ITS3/workflow/src/DigitWriterSpec.cxx:60:20: style: C-style p
 #### `Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h`
 
 ```text
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:211:34: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:180:21: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:198:21: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:213:34: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:182:21: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:200:21: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
 ```
 
 #### `Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx`
 
 ```text
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:159:13: style: Variable 'iBinV0' can be declared as reference to const [constVariableReference]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:214:13: style: Variable 'iBinCasc' can be declared as reference to const [constVariableReference]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:269:15: style: Variable 'iBin3Body' can be declared as reference to const [constVariableReference]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:167:13: style: Variable 'iBinV0' can be declared as reference to const [constVariableReference]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:222:13: style: Variable 'iBinCasc' can be declared as reference to const [constVariableReference]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:277:15: style: Variable 'iBin3Body' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexerHelpers.h`
@@ -14857,6 +14863,13 @@ Detectors/ZDC/workflow/src/ZDCRecoWriterDPLSpec.cxx:33:55: performance: Function
 Detectors/gconfig/src/SimSetup.cxx:46:15: style: C-style pointer casting [cstyleCast]
 ```
 
+#### `Detectors/gconfig/src/VecGeomG4Map.h`
+
+```text
+Detectors/gconfig/src/VecGeomG4Map.h:48:55: style: Argument 'size' shadows outer function [shadowFunction]
+Detectors/gconfig/src/VecGeomG4Map.h:81:14: style: Local variable 'size' shadows outer function [shadowFunction]
+```
+
 ### EventVisualisation
 
 #### `EventVisualisation/Base/include/EventVisualisationBase/ConfigurationManager.h`
@@ -15107,7 +15120,7 @@ EventVisualisation/Workflow/src/AO2DConverter.cxx:49:41: style: Parameter 'ic' c
 ```text
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:438:21: style: Local variable 'dz' shadows outer variable [shadowVariable]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:161:40: style: Parameter '_tr' can be declared as reference to const [constParameterReference]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1144:13: style: Variable 'cluster' can be declared as reference to const [constVariableReference]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1149:13: style: Variable 'cluster' can be declared as reference to const [constVariableReference]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:189:18: portability: Shifting signed 32-bit value by 31 bits is implementation-defined behaviour [shiftTooManyBitsSigned]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:402:61: portability: Shifting signed 32-bit value by 31 bits is implementation-defined behaviour [shiftTooManyBitsSigned]
 ```
@@ -15221,27 +15234,25 @@ Framework/AnalysisSupport/src/AODWriterHelpers.cxx:142:24: style: Local variable
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:460:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:460:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:165:7: style: Condition '!mCurrentFilesystem.get()' is always false [knownConditionTrueFalse]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:172:20: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:183:24: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:202:30: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:217:37: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:218:37: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:308:25: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:313:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:300:109: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:494:119: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:564:12: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:528:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:528:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:175:20: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:186:24: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:205:30: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:220:37: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:221:37: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:362:25: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:354:109: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:562:119: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:631:12: style: Local variable 'rootFS' shadows outer variable [shadowVariable]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:53:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:300:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:621:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:354:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:694:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:74:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:192:12: style: Variable 'keyList' can be declared as pointer to const [constVariablePointer]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:207:23: performance: Searching before insertion is not necessary. [stlFindInsert]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:491:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:193:30: style: Unused variable: finalList [unusedVariable]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:195:12: style: Variable 'keyList' can be declared as pointer to const [constVariablePointer]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:210:23: performance: Searching before insertion is not necessary. [stlFindInsert]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:559:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:196:30: style: Unused variable: finalList [unusedVariable]
 ```
 
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
@@ -15250,8 +15261,8 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:193:30: style: Unused variab
 Framework/AnalysisSupport/src/DataInputDirector.h:89:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
 Framework/AnalysisSupport/src/DataInputDirector.h:91:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
 Framework/AnalysisSupport/src/DataInputDirector.h:94:57: performance: Function parameter 'difnptr' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:163:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:164:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:175:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:176:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
 ```
 
 #### `Framework/AnalysisSupport/src/Plugin.cxx`
@@ -17986,6 +17997,7 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:9065:39: style: Varia
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2087:96: style: Argument 'resolution' shadows outer function [shadowFunction]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2131:22: style: Local variable 'resolution' shadows outer function [shadowFunction]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2232:30: style: Local variable 'mean' shadows outer function [shadowFunction]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1814:0: warning: Redundant code: Found unused function. [constStatement]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1888:105: performance: Function parameter 'env' should be passed by const reference. [passedByValue]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2274:111: performance: Function parameter 'env' should be passed by const reference. [passedByValue]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3219:22: style: Variable 'timeInfo' can be declared as pointer to const [constVariablePointer]
@@ -18702,6 +18714,12 @@ GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:188:11: style: Variable 'ptr
 
 ```text
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h:41:3: style: Class 'GPUReconstructionCUDA' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h`
+
+```text
+GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:26:3: style: Class 'GPUReconstructionMetal' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
@@ -21337,15 +21355,15 @@ macro/run_rawdecoding_mft.C:38:38: performance: Function parameter 'outDigName' 
 #### `run/O2HitMerger.cxx`
 
 ```text
-run/O2HitMerger.cxx:219:5: style: Exception should be caught by reference. [catchExceptionByValue]
-run/O2HitMerger.cxx:553:26: style: C-style pointer casting [cstyleCast]
-run/O2HitMerger.cxx:556:26: style: C-style pointer casting [cstyleCast]
-run/O2HitMerger.cxx:567:53: performance: Function parameter 'brname' should be passed by const reference. [passedByValue]
-run/O2HitMerger.cxx:823:44: performance: Function parameter 'prefix' should be passed by const reference. [passedByValue]
-run/O2HitMerger.cxx:174:8: style: Variable 'pipeenv' can be declared as pointer to const [constVariablePointer]
-run/O2HitMerger.cxx:468:25: style: Variable 'mcTracksPerSubEvent' can be declared as pointer to const [constVariablePointer]
-run/O2HitMerger.cxx:155:3: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
-run/O2HitMerger.cxx:237:3: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
+run/O2HitMerger.cxx:218:5: style: Exception should be caught by reference. [catchExceptionByValue]
+run/O2HitMerger.cxx:552:26: style: C-style pointer casting [cstyleCast]
+run/O2HitMerger.cxx:555:26: style: C-style pointer casting [cstyleCast]
+run/O2HitMerger.cxx:566:53: performance: Function parameter 'brname' should be passed by const reference. [passedByValue]
+run/O2HitMerger.cxx:831:44: performance: Function parameter 'prefix' should be passed by const reference. [passedByValue]
+run/O2HitMerger.cxx:173:8: style: Variable 'pipeenv' can be declared as pointer to const [constVariablePointer]
+run/O2HitMerger.cxx:467:25: style: Variable 'mcTracksPerSubEvent' can be declared as pointer to const [constVariablePointer]
+run/O2HitMerger.cxx:154:3: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
+run/O2HitMerger.cxx:236:3: performance: Assigning the result of c_str() to a std::string is slow and redundant. [stlcstrAssignment]
 ```
 
 #### `run/O2HitMergerRunner.cxx`

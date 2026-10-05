@@ -9,24 +9,23 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/explicit_make_pair`      | 6 |
-| `build/include`                 | 347 |
-| `build/include_subdir`          | 60 |
-| `build/include_what_you_use`    | 6226 |
+| `build/include`                 | 409 |
+| `build/include_subdir`          | 87 |
+| `build/include_what_you_use`    | 6221 |
 | `build/printf_format`           | 8 |
 | `build/storage_class`           | 79 |
 | `legal/copyright`               | 103 |
-| `readability/alt_tokens`        | 188 |
-| `readability/braces`            | 1283 |
-| `readability/casting`           | 4405 |
+| `readability/braces`            | 1284 |
+| `readability/casting`           | 4450 |
 | `readability/check`             | 105 |
-| `readability/inheritance`       | 18 |
+| `readability/inheritance`       | 19 |
 | `readability/multiline_comment` | 6 |
 | `readability/multiline_string`  | 4 |
 | `readability/namespace`         | 61 |
-| `runtime/arrays`                | 184 |
+| `runtime/arrays`                | 185 |
 | `runtime/casting`               | 1 |
-| `runtime/explicit`              | 818 |
-| `runtime/int`                   | 3801 |
+| `runtime/explicit`              | 817 |
+| `runtime/int`                   | 3820 |
 | `runtime/operator`              | 2 |
 | `runtime/printf`                | 171 |
 | `runtime/string`                | 146 |
@@ -34,35 +33,33 @@ To access the full raw file, add `.md` in the URL.
 | `whitespace/comma`              | 6219 |
 | `whitespace/empty_if_body`      | 4 |
 | `whitespace/end_of_line`        | 1 |
-| `whitespace/ending_newline`     | 355 |
+| `whitespace/ending_newline`     | 354 |
 | `whitespace/forcolon`           | 3 |
 | `whitespace/indent`             | 44 |
-| `whitespace/newline`            | 186 |
 | `whitespace/operators`          | 21 |
-| `whitespace/parens`             | 2071 |
-| `whitespace/tab`                | 34 |
-| total                           | 27000 |
+| `whitespace/tab`                | 32 |
+| total                           | 24702 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 6 | 10.2 |
-| [`CCDB`](#ccdb)                             | 284 | 48 |
-| [`Common`](#common)                         | 400 | 16.6 |
-| [`DataFormats`](#dataformats)               | 1240 | 24.2 |
-| [`Detectors`](#detectors)                   | 17719 | 27.4 |
-| [`EventVisualisation`](#eventvisualisation) | 223 | 29.8 |
+| [`CCDB`](#ccdb)                             | 283 | 47.8 |
+| [`Common`](#common)                         | 387 | 15.9 |
+| [`DataFormats`](#dataformats)               | 1237 | 24.1 |
+| [`Detectors`](#detectors)                   | 17610 | 27 |
+| [`EventVisualisation`](#eventvisualisation) | 207 | 27.6 |
 | [`Examples`](#examples)                     | 1 | 4.55 |
-| [`Framework`](#framework)                   | 4383 | 40.3 |
-| [`GPU`](#gpu)                               | 1564 | 18.2 |
-| [`Generators`](#generators)                 | 265 | 30.9 |
-| [`Steer`](#steer)                           | 139 | 16.9 |
-| [`Utilities`](#utilities)                   | 485 | 22.6 |
+| [`Framework`](#framework)                   | 2317 | 21.3 |
+| [`GPU`](#gpu)                               | 1580 | 18.3 |
+| [`Generators`](#generators)                 | 170 | 19.8 |
+| [`Steer`](#steer)                           | 135 | 16.4 |
+| [`Utilities`](#utilities)                   | 477 | 22.2 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 136 | 33.5 |
-| [`run`](#run)                               | 154 | 27.1 |
-| total                                       | 27000 | 27.6 |
+| [`run`](#run)                               | 155 | 27.3 |
+| total                                       | 24702 | 25.1 |
 
 ## Issues
 
@@ -312,7 +309,6 @@ CCDB/src/CcdbApi.cxx:1127:  Using C-style cast.  Use reinterpret_cast<char*>(...
 CCDB/src/CcdbApi.cxx:1128:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 CCDB/src/CcdbApi.cxx:1132:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 CCDB/src/CcdbApi.cxx:1137:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-CCDB/src/CcdbApi.cxx:1160:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 CCDB/src/CcdbApi.cxx:1160:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 CCDB/src/CcdbApi.cxx:1210:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 CCDB/src/CcdbApi.cxx:1221:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
@@ -620,7 +616,6 @@ Common/Field/src/MagFieldParam.cxx:101:  Do not use variable-length arrays.  Use
 ```text
 Common/Field/src/MagneticField.cxx:172:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Common/Field/src/MagneticField.cxx:191:  You don't need a ; after a }  [readability/braces] [4]
-Common/Field/src/MagneticField.cxx:427:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Field/src/MagneticField.cxx:678:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Common/Field/src/MagneticField.cxx:678:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Common/Field/src/MagneticField.cxx:678:  If you can, use sizeof(ttl) instead of 79 as the 2nd arg to snprintf.  [runtime/printf] [3]
@@ -790,7 +785,7 @@ Common/MathUtils/test/testChebyshev3D.cxx:85:  Add #include <algorithm> for max 
 #### `Common/SimConfig/include/SimConfig/G4Params.h`
 
 ```text
-Common/SimConfig/include/SimConfig/G4Params.h:63:  Add #include <string> for string  [build/include_what_you_use] [4]
+Common/SimConfig/include/SimConfig/G4Params.h:86:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Common/SimConfig/include/SimConfig/SimConfig.h`
@@ -945,12 +940,7 @@ Common/Utils/include/CommonUtils/DebugStreamer.h:171:  Add #include <memory> for
 #### `Common/Utils/include/CommonUtils/EnumFlags.h`
 
 ```text
-Common/Utils/include/CommonUtils/EnumFlags.h:736:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:748:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:751:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:762:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/include/CommonUtils/EnumFlags.h:762:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Common/Utils/include/CommonUtils/EnumFlags.h:762:  Controlled statements inside brackets of else if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `Common/Utils/include/CommonUtils/FIFO.h`
@@ -1134,7 +1124,6 @@ Common/Utils/src/ConfigurableParamHelper.cxx:180:  Using C-style cast.  Use stat
 Common/Utils/src/ConfigurableParamHelper.cxx:181:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Common/Utils/src/ConfigurableParamHelper.cxx:198:  Using C-style cast.  Use reinterpret_cast<TEnumConstant*>(...) instead  [readability/casting] [4]
 Common/Utils/src/ConfigurableParamHelper.cxx:199:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Common/Utils/src/ConfigurableParamHelper.cxx:210:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/ConfigurableParamHelper.cxx:210:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Common/Utils/src/ConfigurableParamHelper.cxx:231:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 Common/Utils/src/ConfigurableParamHelper.cxx:265:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
@@ -1227,23 +1216,17 @@ Common/Utils/src/RootChain.cxx:36:  Add #include <string> for string  [build/inc
 
 ```text
 Common/Utils/src/RootSerializableKeyValueStore.cxx:37:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Common/Utils/src/RootSerializableKeyValueStore.cxx:41:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:41:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Common/Utils/src/RootSerializableKeyValueStore.cxx:45:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:45:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:45:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:46:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Common/Utils/src/RootSerializableKeyValueStore.cxx:49:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:49:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:49:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:50:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Common/Utils/src/RootSerializableKeyValueStore.cxx:53:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:53:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:53:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Common/Utils/src/RootSerializableKeyValueStore.cxx:57:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:57:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:57:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Common/Utils/src/RootSerializableKeyValueStore.cxx:61:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:61:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Common/Utils/src/RootSerializableKeyValueStore.cxx:62:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -2200,9 +2183,9 @@ DataFormats/Detectors/FOCAL/src/TriggerRecord.cxx:31:  Could not find a newline 
 #### `DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h`
 
 ```text
-DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h:193:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h:204:  Add #include <string> for string  [build/include_what_you_use] [4]
-DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h:357:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h:198:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h:216:  Add #include <string> for string  [build/include_what_you_use] [4]
+DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainer.h:387:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/RecoContainerCreateTracksVariadic.h`
@@ -2222,9 +2205,9 @@ DataFormats/Detectors/GlobalTracking/src/FilteredRecoTF.cxx:22:  Add #include <s
 ```text
 DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:31:  "ReconstructionDataFormats/VtxTrackIndex.h" already included at ./DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:22  [build/include] [4]
 DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:32:  "ReconstructionDataFormats/VtxTrackRef.h" already included at ./DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:23  [build/include] [4]
-DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:430:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:1337:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:1384:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:454:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:1373:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx:1420:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Detectors/HMPID/include/DataFormatsHMP/Cluster.h`
@@ -2298,9 +2281,9 @@ DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TimeEstBC.h:43:  Using C
 ```text
 DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:210:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:216:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:260:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:262:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:270:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:253:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:255:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/TrackITS.h:263:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/ITS/include/DataFormatsITS/Vertex.h`
@@ -2341,6 +2324,13 @@ DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClusterTopology.h:
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClusterTopology.h:81:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClusterTopology.h:88:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClusterTopology.h:72:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClustersPerLayer.h`
+
+```text
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClustersPerLayer.h:66:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/ClustersPerLayer.h:73:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/CompCluster.h`
@@ -3452,7 +3442,6 @@ DataFormats/Headers/include/Headers/DataHeader.h:246:  Single-parameter construc
 DataFormats/Headers/include/Headers/DataHeader.h:261:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 DataFormats/Headers/include/Headers/DataHeader.h:265:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 DataFormats/Headers/include/Headers/DataHeader.h:279:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:287:  Use operator ! instead of not  [readability/alt_tokens] [2]
 DataFormats/Headers/include/Headers/DataHeader.h:363:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 DataFormats/Headers/include/Headers/DataHeader.h:509:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 DataFormats/Headers/include/Headers/DataHeader.h:515:  You don't need a ; after a }  [readability/braces] [4]
@@ -3665,7 +3654,7 @@ DataFormats/Parameters/include/DataFormatsParameters/GRPObject.h:173:  Add #incl
 DataFormats/Parameters/src/AggregatedRunInfo.cxx:54:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 DataFormats/Parameters/src/AggregatedRunInfo.cxx:67:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 DataFormats/Parameters/src/AggregatedRunInfo.cxx:54:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-DataFormats/Parameters/src/AggregatedRunInfo.cxx:136:  Add #include <string> for string  [build/include_what_you_use] [4]
+DataFormats/Parameters/src/AggregatedRunInfo.cxx:146:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Parameters/src/GRPECSObject.cxx`
@@ -4234,10 +4223,6 @@ DataFormats/simulation/src/MCEventLabel.cxx:29:  Add #include <string> for strin
 #### `DataFormats/simulation/src/MCUtils.cxx`
 
 ```text
-DataFormats/simulation/src/MCUtils.cxx:25:  Use operator || instead of or  [readability/alt_tokens] [2]
-DataFormats/simulation/src/MCUtils.cxx:34:  Use operator || instead of or  [readability/alt_tokens] [2]
-DataFormats/simulation/src/MCUtils.cxx:43:  Use operator || instead of or  [readability/alt_tokens] [2]
-DataFormats/simulation/src/MCUtils.cxx:52:  Use operator || instead of or  [readability/alt_tokens] [2]
 DataFormats/simulation/src/MCUtils.cxx:142:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 DataFormats/simulation/src/MCUtils.cxx:161:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 DataFormats/simulation/src/MCUtils.cxx:189:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -4304,8 +4289,6 @@ DataFormats/simulation/test/testMCTruthContainer.cxx:349:  Add #include <vector>
 #### `Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h`
 
 ```text
-Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h:135:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h:140:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h:160:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h:164:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h:183:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
@@ -4346,23 +4329,12 @@ Detectors/AOD/src/AODMcProducerHelpers.cxx:38:  Use int16_t/int64_t/etc, rather 
 Detectors/AOD/src/AODMcProducerHelpers.cxx:42:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:52:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:75:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:81:  Use operator || instead of or  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:82:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:83:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:109:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:115:  Use operator || instead of or  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:116:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:117:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:134:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:135:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:136:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:137:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:149:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:155:  Use operator || instead of or  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:156:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:157:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:229:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:254:  Use operator && instead of and  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:264:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:265:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:266:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
@@ -4371,12 +4343,6 @@ Detectors/AOD/src/AODMcProducerHelpers.cxx:268:  Using deprecated casting style.
 Detectors/AOD/src/AODMcProducerHelpers.cxx:269:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:270:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:271:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:337:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:346:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:346:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:347:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:347:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerHelpers.cxx:348:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:29:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:260:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 Detectors/AOD/src/AODMcProducerHelpers.cxx:301:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -4386,11 +4352,8 @@ Detectors/AOD/src/AODMcProducerHelpers.cxx:301:  Add #include <vector> for vecto
 
 ```text
 Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:81:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:138:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:154:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:159:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:195:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:249:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:57:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:143:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
 Detectors/AOD/src/AODMcProducerWorkflowSpec.cxx:216:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
@@ -4409,7 +4372,6 @@ Detectors/AOD/src/AODProducerWorkflowSpec.cxx:502:  Using C-style cast.  Use sta
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:503:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:504:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1045:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1372:  Use operator && instead of and  [readability/alt_tokens] [2]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1374:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1419:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/AOD/src/AODProducerWorkflowSpec.cxx:1833:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -4460,7 +4422,7 @@ Detectors/AOD/src/aod-producer-workflow.cxx:102:  Add #include <utility> for mov
 
 ```text
 Detectors/Align/Workflow/src/BarrelAlignmentSpec.cxx:290:  Using C-style cast.  Use reinterpret_cast<AlignableDetectorITS*>(...) instead  [readability/casting] [4]
-Detectors/Align/Workflow/src/BarrelAlignmentSpec.cxx:389:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/Align/Workflow/src/BarrelAlignmentSpec.cxx:390:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx`
@@ -4468,8 +4430,8 @@ Detectors/Align/Workflow/src/BarrelAlignmentSpec.cxx:389:  Add #include <memory>
 ```text
 Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:25:  "TOFWorkflowIO/ClusterReaderSpec.h" already included at ./Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:23  [build/include] [4]
 Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:101:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:172:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:102:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Align/Workflow/src/barrel-alignment-workflow.cxx:173:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/include/Align/AlgPntDbg.h`
@@ -4513,8 +4475,8 @@ Detectors/Align/include/Align/AlignableDetectorHMPID.h:29:  Constructors callabl
 #### `Detectors/Align/include/Align/AlignableDetectorITS.h`
 
 ```text
-Detectors/Align/include/Align/AlignableDetectorITS.h:49:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/Align/include/Align/AlignableDetectorITS.h:82:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Align/include/Align/AlignableDetectorITS.h:50:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/Align/include/Align/AlignableDetectorITS.h:83:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/include/Align/AlignableDetectorTPC.h`
@@ -4654,11 +4616,11 @@ Detectors/Align/src/AlignableDetector.cxx:575:  Add #include <string> for string
 #### `Detectors/Align/src/AlignableDetectorITS.cxx`
 
 ```text
-Detectors/Align/src/AlignableDetectorITS.cxx:354:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignableDetectorITS.cxx:360:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Align/src/AlignableDetectorITS.cxx:68:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 Detectors/Align/src/AlignableDetectorITS.cxx:164:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignableDetectorITS.cxx:272:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignableDetectorITS.cxx:373:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignableDetectorITS.cxx:265:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignableDetectorITS.cxx:379:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/src/AlignableDetectorTOF.cxx`
@@ -4671,6 +4633,7 @@ Detectors/Align/src/AlignableDetectorTOF.cxx:99:  Using C-style cast.  Use reint
 
 ```text
 Detectors/Align/src/AlignableDetectorTPC.cxx:28:  "DataFormatsTPC/WorkflowHelper.h" already included at ./Detectors/Align/src/AlignableDetectorTPC.cxx:24  [build/include] [4]
+Detectors/Align/src/AlignableDetectorTPC.cxx:29:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/Align/src/AlignableDetectorTPC.cxx:107:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/Align/src/AlignableDetectorTPC.cxx:214:  Using C-style cast.  Use reinterpret_cast<AlignableSensorTPC*>(...) instead  [readability/casting] [4]
 ```
@@ -4696,9 +4659,7 @@ Detectors/Align/src/AlignableSensor.cxx:365:  Add #include <cstdio> for printf  
 ```text
 Detectors/Align/src/AlignableVolume.cxx:308:  Using C-style cast.  Use reinterpret_cast<TGeoPhysicalNode*>(...) instead  [readability/casting] [4]
 Detectors/Align/src/AlignableVolume.cxx:379:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignableVolume.cxx:521:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/Align/src/AlignableVolume.cxx:521:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/Align/src/AlignableVolume.cxx:526:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/Align/src/AlignableVolume.cxx:526:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/Align/src/AlignableVolume.cxx:839:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Align/src/AlignableVolume.cxx:883:  Using C-style cast.  Use reinterpret_cast<AlignableVolume*>(...) instead  [readability/casting] [4]
@@ -4746,11 +4707,6 @@ Detectors/Align/src/Controller.cxx:1447:  Add #include <vector> for vector<>  [b
 #### `Detectors/Align/src/GeometricalConstraint.cxx`
 
 ```text
-Detectors/Align/src/GeometricalConstraint.cxx:65:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/Align/src/GeometricalConstraint.cxx:80:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/Align/src/GeometricalConstraint.cxx:172:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/Align/src/GeometricalConstraint.cxx:205:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/Align/src/GeometricalConstraint.cxx:282:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/Align/src/GeometricalConstraint.cxx:160:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
@@ -4923,13 +4879,14 @@ Detectors/Base/src/GRPGeomHelper.cxx:236:  Add #include <string> for string  [bu
 #### `Detectors/Base/src/GeometryManager.cxx`
 
 ```text
-Detectors/Base/src/GeometryManager.cxx:122:  Using C-style cast.  Use reinterpret_cast<TGeoPhysicalNode*>(...) instead  [readability/casting] [4]
-Detectors/Base/src/GeometryManager.cxx:313:  Using C-style cast.  Use reinterpret_cast<TGeoMixture*>(...) instead  [readability/casting] [4]
-Detectors/Base/src/GeometryManager.cxx:584:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-Detectors/Base/src/GeometryManager.cxx:774:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Base/src/GeometryManager.cxx:278:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/Base/src/GeometryManager.cxx:732:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/Base/src/GeometryManager.cxx:753:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Base/src/GeometryManager.cxx:56:  "VecGeom/navigation/BVHLevelLocator.h" already included at ./Detectors/Base/src/GeometryManager.cxx:47  [build/include] [4]
+Detectors/Base/src/GeometryManager.cxx:130:  Using C-style cast.  Use reinterpret_cast<TGeoPhysicalNode*>(...) instead  [readability/casting] [4]
+Detectors/Base/src/GeometryManager.cxx:321:  Using C-style cast.  Use reinterpret_cast<TGeoMixture*>(...) instead  [readability/casting] [4]
+Detectors/Base/src/GeometryManager.cxx:598:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+Detectors/Base/src/GeometryManager.cxx:801:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Base/src/GeometryManager.cxx:286:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/Base/src/GeometryManager.cxx:759:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/Base/src/GeometryManager.cxx:780:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Base/src/MatLayerCyl.cxx`
@@ -4982,12 +4939,6 @@ Detectors/Base/src/MaterialManager.cxx:920:  Add #include <string> for string  [
 Detectors/Base/src/Propagator.cxx:116:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Base/src/Propagator.cxx:596:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/Base/src/Propagator.cxx:122:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/Base/src/SimFieldUtils.cxx`
-
-```text
-Detectors/Base/src/SimFieldUtils.cxx:39:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 ```
 
 #### `Detectors/Base/src/Stack.cxx`
@@ -5340,6 +5291,10 @@ Detectors/CADSupport/test/testFlatCSG.cxx:1356:  Add #include <string> for strin
 #### `Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx`
 
 ```text
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:22:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:23:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:24:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:25:  Include the directory when naming header files  [build/include_subdir] [4]
 Detectors/CADSupport/tools/g4_nist_database/nist_export_all.cxx:149:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
@@ -7068,7 +7023,6 @@ Detectors/DCS/testWorkflow/src/dcs-data-client-workflow.cxx:38:  Add #include <s
 #### `Detectors/DCS/testWorkflow/src/dcs-proxy.cxx`
 
 ```text
-Detectors/DCS/testWorkflow/src/dcs-proxy.cxx:82:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/DCS/testWorkflow/src/dcs-proxy.cxx:85:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/DCS/testWorkflow/src/dcs-proxy.cxx:63:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 Detectors/DCS/testWorkflow/src/dcs-proxy.cxx:122:  Add #include <utility> for move  [build/include_what_you_use] [4]
@@ -7994,7 +7948,6 @@ Detectors/EMCAL/calibration/src/EMCALTimeCalibData.cxx:111:  Add #include <algor
 #### `Detectors/EMCAL/calibration/src/EMCDCSProcessor.cxx`
 
 ```text
-Detectors/EMCAL/calibration/src/EMCDCSProcessor.cxx:187:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/EMCAL/calibration/src/EMCDCSProcessor.cxx:187:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/EMCAL/calibration/src/EMCDCSProcessor.cxx:265:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/EMCAL/calibration/src/EMCDCSProcessor.cxx:267:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -8358,7 +8311,6 @@ Detectors/EMCAL/reconstruction/src/Channel.cxx:51:  Could not find a newline cha
 #### `Detectors/EMCAL/reconstruction/src/Clusterizer.cxx`
 
 ```text
-Detectors/EMCAL/reconstruction/src/Clusterizer.cxx:74:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/EMCAL/reconstruction/src/Clusterizer.cxx:169:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 Detectors/EMCAL/reconstruction/src/Clusterizer.cxx:184:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
@@ -8424,7 +8376,6 @@ Detectors/EMCAL/reconstruction/src/STUDecoderError.cxx:110:  Could not find a ne
 #### `Detectors/EMCAL/reconstruction/src/StuDecoder.cxx`
 
 ```text
-Detectors/EMCAL/reconstruction/src/StuDecoder.cxx:61:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/EMCAL/reconstruction/src/StuDecoder.cxx:172:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/reconstruction/src/StuDecoder.cxx:173:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/EMCAL/reconstruction/src/StuDecoder.cxx:202:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -8623,7 +8574,6 @@ Detectors/EMCAL/simulation/src/SDigitizer.cxx:82:  Add #include <vector> for vec
 #### `Detectors/EMCAL/simulation/src/SpaceFrame.cxx`
 
 ```text
-Detectors/EMCAL/simulation/src/SpaceFrame.cxx:153:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/EMCAL/simulation/src/SpaceFrame.cxx:153:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
@@ -9404,6 +9354,19 @@ Detectors/FIT/FT0/simulation/include/FT0Simulation/Detector.h:181:  Add #include
 Detectors/FIT/FT0/simulation/include/FT0Simulation/Digitizer.h:46:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 Detectors/FIT/FT0/simulation/include/FT0Simulation/Digitizer.h:76:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/FIT/FT0/simulation/include/FT0Simulation/Digitizer.h:77:  You don't need a ; after a }  [readability/braces] [4]
+```
+
+#### `Detectors/FIT/FT0/simulation/src/Detector.cxx`
+
+```text
+Detectors/FIT/FT0/simulation/src/Detector.cxx:245:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:260:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:261:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:262:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:263:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:264:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:265:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:286:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
 #### `Detectors/FIT/FT0/simulation/src/Digitizer.cxx`
@@ -10464,7 +10427,6 @@ Detectors/FOCAL/reconstruction/src/PadWord.cxx:32:  Could not find a newline cha
 
 ```text
 Detectors/FOCAL/reconstruction/src/PixelDecoder.cxx:275:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/FOCAL/reconstruction/src/PixelDecoder.cxx:183:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/FOCAL/reconstruction/src/PixelDecoder.cxx:52:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 Detectors/FOCAL/reconstruction/src/PixelDecoder.cxx:102:  Add #include <functional> for less<>  [build/include_what_you_use] [4]
 Detectors/FOCAL/reconstruction/src/PixelDecoder.cxx:162:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -10498,7 +10460,6 @@ Detectors/FOCAL/simulation/include/FOCALSimulation/Detector.h:218:  Add #include
 #### `Detectors/FOCAL/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FOCAL/simulation/src/Detector.cxx:97:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/FOCAL/simulation/src/Detector.cxx:97:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/FOCAL/simulation/src/Detector.cxx:863:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/FOCAL/simulation/src/Detector.cxx:866:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -10528,6 +10489,12 @@ Detectors/FOCAL/workflow/src/RawDecoderSpec.cxx:678:  Add #include <vector> for 
 
 ```text
 Detectors/FOCAL/workflow/src/raw-decoder-workflow.cxx:62:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
+#### `Detectors/FastSim/include/FastSim/FastSimModel.h`
+
+```text
+Detectors/FastSim/include/FastSim/FastSimModel.h:24:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
 #### `Detectors/FastSim/include/FastSim/ToyAbsorberFastSim.h`
@@ -10754,7 +10721,6 @@ Detectors/ForwardAlign/src/MinResSolve.cxx:79:  Using C-style cast.  Use reinter
 Detectors/ForwardAlign/src/MinResSolve.cxx:80:  Using C-style cast.  Use reinterpret_cast<double*>(...) instead  [readability/casting] [4]
 Detectors/ForwardAlign/src/MinResSolve.cxx:102:  Using C-style cast.  Use reinterpret_cast<MatrixSq*>(...) instead  [readability/casting] [4]
 Detectors/ForwardAlign/src/MinResSolve.cxx:103:  Using C-style cast.  Use reinterpret_cast<double*>(...) instead  [readability/casting] [4]
-Detectors/ForwardAlign/src/MinResSolve.cxx:666:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/ForwardAlign/src/MinResSolve.cxx:666:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/ForwardAlign/src/MinResSolve.cxx:786:  Using C-style cast.  Use reinterpret_cast<MatrixSparse*>(...) instead  [readability/casting] [4]
 Detectors/ForwardAlign/src/MinResSolve.cxx:827:  Using C-style cast.  Use reinterpret_cast<MatrixSparse*>(...) instead  [readability/casting] [4]
@@ -10802,6 +10768,7 @@ Detectors/ForwardAlign/src/millerecord-writer-workflow.cxx:41:  Could not find a
 #### `Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h`
 
 ```text
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:33:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:263:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:264:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:270:  You don't need a ; after a }  [readability/braces] [4]
@@ -10848,7 +10815,6 @@ Detectors/GRP/calibration/include/GRPCalibration/GRPDCSDPsProcessor.h:371:  Add 
 ```text
 Detectors/GRP/calibration/include/GRPCalibration/LHCIFfileReader.h:36:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/GRP/calibration/include/GRPCalibration/LHCIFfileReader.h:45:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GRP/calibration/include/GRPCalibration/LHCIFfileReader.h:106:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/GRP/calibration/include/GRPCalibration/LHCIFfileReader.h:84:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/GRP/calibration/include/GRPCalibration/LHCIFfileReader.h:106:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -11007,11 +10973,11 @@ Detectors/GRP/workflows/src/rct-updater-workflow.cxx:185:  Add #include <memory>
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:86:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:87:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:159:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:162:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:164:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:88:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:160:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:163:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h:165:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchGlobalFwd.h`
@@ -11076,11 +11042,10 @@ Detectors/GlobalTracking/include/GlobalTracking/MatchTOF.h:338:  Add #include <m
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:310:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:316:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:541:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:548:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:733:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:458:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:589:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:596:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:797:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTracking/include/GlobalTracking/TrackCuts.h`
@@ -11101,17 +11066,14 @@ Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:69:  Add #include
 ```text
 Detectors/GlobalTracking/src/MatchCosmics.cxx:496:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:589:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/GlobalTracking/src/MatchCosmics.cxx:139:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/GlobalTracking/src/MatchCosmics.cxx:619:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchCosmics.cxx:627:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchCosmics.cxx:635:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTracking/src/MatchGlobalFwd.cxx`
 
 ```text
 Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:693:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:1087:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:1100:  Use operator && instead of and  [readability/alt_tokens] [2]
 Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:510:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:693:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:768:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
@@ -11123,13 +11085,6 @@ Detectors/GlobalTracking/src/MatchGlobalFwd.cxx:768:  Add #include <iostream> fo
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:182:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:185:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:188:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:216:  Extra space before ( in function call  [whitespace/parens] [4]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:216:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:296:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:319:  Extra space before ( in function call  [whitespace/parens] [4]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:319:  Use operator && instead of and  [readability/alt_tokens] [2]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:359:  Extra space before ( in function call  [whitespace/parens] [4]
-Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:359:  Use operator && instead of and  [readability/alt_tokens] [2]
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:532:  Using C-style cast.  Use reinterpret_cast<TH1F*>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:534:  Using C-style cast.  Use reinterpret_cast<TH1F*>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:536:  Using C-style cast.  Use reinterpret_cast<TH1F*>(...) instead  [readability/casting] [4]
@@ -11235,27 +11190,35 @@ Detectors/GlobalTracking/src/MatchTOF.cxx:2171:  Add #include <memory> for make_
 #### `Detectors/GlobalTracking/src/MatchTPCITS.cxx`
 
 ```text
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:515:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:599:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:718:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:719:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:725:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:874:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:892:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:984:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:985:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1436:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1444:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1511:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1512:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1866:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2029:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2536:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2968:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:509:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1417:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2081:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2205:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:14:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:552:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:636:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:777:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:778:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:786:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:959:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:979:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1050:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1051:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1502:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1510:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1577:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1578:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1933:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2024:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2083:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2192:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2256:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2258:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2275:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2314:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2774:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:3237:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:546:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1483:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2366:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2492:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2792:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/helpers/src/GlobalTrackClusterReader.cxx`
@@ -11406,7 +11369,7 @@ Detectors/GlobalTrackingWorkflow/readers/src/irframe-reader-workflow.cxx:45:  Ad
 
 ```text
 Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx:28:  "ReconstructionDataFormats/GlobalTrackID.h" already included at ./Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx:23  [build/include] [4]
-Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx:206:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx:207:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/GlobalFwdMatchingAssessmentSpec.cxx`
@@ -11448,20 +11411,19 @@ Detectors/GlobalTrackingWorkflow/src/ReaderDriverSpec.cxx:84:  Add #include <str
 #### `Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:279:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:280:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:166:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:177:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:167:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx:178:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingWriterSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingWriterSpec.cxx:54:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingWriterSpec.cxx:58:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
@@ -11499,13 +11461,7 @@ Detectors/GlobalTrackingWorkflow/src/TOFMatcherSpec.cxx:263:  Add #include <memo
 ```text
 Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:46:  "GlobalTracking/MatchTPCITSParams.h" already included at ./Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:18  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:107:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:291:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/src/TrackWriterTPCITSSpec.cxx`
-
-```text
-Detectors/GlobalTrackingWorkflow/src/TrackWriterTPCITSSpec.cxx:50:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
+Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:287:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx`
@@ -11521,8 +11477,8 @@ Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:156:  Add #inclu
 ```text
 Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:24:  "TOFWorkflowIO/ClusterReaderSpec.h" already included at ./Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:22  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:50:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:127:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:94:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx:128:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/globalfwd-assessment-workflow.cxx`
@@ -11585,16 +11541,16 @@ Detectors/GlobalTrackingWorkflow/src/secondary-vertex-reader-workflow.cxx:52:  A
 #### `Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:92:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:115:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:140:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:116:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/secondary-vertexing-workflow.cxx:141:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:87:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:69:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/strangeness-tracking-workflow.cxx:88:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/tfidinfo-writer-workflow.cxx`
@@ -11690,13 +11646,13 @@ Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/TrackMCStudyT
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:262:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:770:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:267:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:775:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:696:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:749:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:810:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1004:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:780:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:701:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:754:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:815:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1010:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -11729,6 +11685,7 @@ Detectors/GlobalTrackingWorkflow/study/src/ITSOffsStudy.cxx:161:  Add #include <
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:38:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:28  [build/include] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:50:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:139:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:139:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:326:  Add #include <map> for map<>  [build/include_what_you_use] [4]
@@ -11768,37 +11725,39 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:414:  Add #include 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:46:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:31  [build/include] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:121:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:291:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:329:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:337:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:47:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:31  [build/include] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:58:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:123:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:293:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:339:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:357:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:372:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:378:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:381:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:418:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:663:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:785:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:818:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:932:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:933:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1058:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1116:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1117:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1184:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1185:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1279:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:711:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1323:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1399:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:347:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:352:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:370:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:382:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:388:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:391:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:428:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:673:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:795:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:828:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:942:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:943:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1071:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1129:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1130:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1197:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1198:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1292:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:721:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1341:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1418:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:40:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:26  [build/include] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:48:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:170:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:395:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:544:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -11816,8 +11775,8 @@ Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:740:  Add #include 
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:39:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:69:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:85:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:70:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/check-resid-workflow.cxx:86:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/its-offset-study-workflow.cxx`
@@ -11864,8 +11823,8 @@ Detectors/GlobalTrackingWorkflow/study/src/track-dump-workflow.cxx:73:  Add #inc
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:41:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:74:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:93:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:75:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/trackMCStudy-workflow.cxx:94:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/tracking-study-workflow.cxx`
@@ -11915,7 +11874,7 @@ Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/include/TPCInterpolati
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCInterpolationSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCInterpolationSpec.cxx:175:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCInterpolationSpec.cxx:176:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCResidualReaderSpec.cxx`
@@ -12007,14 +11966,9 @@ Detectors/HMPID/base/include/HMPIDBase/Param.h:287:  Single-parameter constructo
 
 ```text
 Detectors/HMPID/base/src/Param.cxx:118:  Using C-style cast.  Use reinterpret_cast<TGeoBBox*>(...) instead  [readability/casting] [4]
-Detectors/HMPID/base/src/Param.cxx:498:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/base/src/Param.cxx:498:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/HMPID/base/src/Param.cxx:502:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/HMPID/base/src/Param.cxx:508:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/base/src/Param.cxx:508:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/HMPID/base/src/Param.cxx:512:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/base/src/Param.cxx:512:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/HMPID/base/src/Param.cxx:516:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/base/src/Param.cxx:626:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
@@ -12161,11 +12115,8 @@ Detectors/HMPID/reconstruction/src/HmpidEquipment.cxx:155:  Using C-style cast. 
 #### `Detectors/HMPID/reconstruction/src/Recon.cxx`
 
 ```text
-Detectors/HMPID/reconstruction/src/Recon.cxx:117:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/reconstruction/src/Recon.cxx:134:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/HMPID/reconstruction/src/Recon.cxx:179:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/reconstruction/src/Recon.cxx:179:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/HMPID/reconstruction/src/Recon.cxx:182:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/HMPID/reconstruction/src/Recon.cxx:369:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/HMPID/reconstruction/src/Recon.cxx:376:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/HMPID/reconstruction/src/Recon.cxx:383:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
@@ -12655,7 +12606,6 @@ Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:78:  For a static/global string c
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:79:  For a static/global string constant, use a C style string instead: "const char GeometryTGeo::sModuleNameITS3[]".  [runtime/string] [4]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:80:  For a static/global string constant, use a C style string instead: "const char GeometryTGeo::sChipNameITS3[]".  [runtime/string] [4]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:81:  For a static/global string constant, use a C style string instead: "const char GeometryTGeo::sSensorNameITS3[]".  [runtime/string] [4]
-Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:475:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:634:  If you can, use sizeof(hbarnam) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:636:  If you can, use sizeof(hbarnam) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:665:  If you can, use sizeof(stavnam) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
@@ -13014,69 +12964,70 @@ Detectors/ITSMFT/ITS/postprocessing/studies/include/ITSStudies/TrackMethods.h:10
 Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:142:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:151:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:163:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:268:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:273:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:288:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:274:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:280:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AnomalyStudy.cxx:295:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:73:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:217:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:463:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:465:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:496:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:516:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:529:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:531:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:157:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:651:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:659:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:75:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:219:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:329:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:473:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:475:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:506:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:526:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:539:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:541:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:159:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:661:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:670:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:66:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1194:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1199:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1234:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1235:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1236:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1239:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1240:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1241:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2016:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2020:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2024:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2047:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2051:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2055:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2078:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2082:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2086:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2109:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2113:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2117:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2140:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2144:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2148:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2591:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2592:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2596:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2597:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:67:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1203:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1208:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1243:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1244:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1245:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1248:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1249:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1250:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2025:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2029:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2033:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2056:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2060:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2064:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2087:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2091:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2095:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2118:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2122:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2126:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2149:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2153:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2157:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2600:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2601:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2602:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2605:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2606:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2607:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:87:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:851:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1363:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2329:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2830:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2842:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2847:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2610:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2611:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2615:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2616:  Using C-style cast.  Use reinterpret_cast<TH1D*>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:88:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:860:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1372:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2338:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2839:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2851:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2857:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/Helpers.cxx`
@@ -13090,36 +13041,36 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/Helpers.cxx:27:  Add #include <v
 ```text
 Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:71:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:111:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:315:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:316:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:317:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:318:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:332:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:350:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:355:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:369:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:374:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:397:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:402:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:416:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:421:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:456:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:457:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:323:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:324:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:325:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:326:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:340:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:358:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:363:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:377:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:382:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:405:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:410:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:424:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:429:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:464:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:465:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:472:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:477:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:482:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:487:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:526:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:527:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:666:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:673:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:473:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:480:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:485:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:490:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:495:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:534:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:535:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:674:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:681:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:90:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:215:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:586:  Add #include <functional> for greater<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:673:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:716:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:723:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:594:  Add #include <functional> for greater<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:681:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:724:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:732:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/ImpactParameter.cxx`
@@ -13133,43 +13084,44 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/ImpactParameter.cxx:542:  Add #i
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:93:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:215:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:127:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:329:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:334:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:94:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:188:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:223:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:128:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:338:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/PIDStudy.cxx:344:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:60:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:109:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:680:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1358:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1363:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:61:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:111:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:690:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:94:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1369:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackCheck.cxx:1375:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:106:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:391:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:392:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:92:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:134:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:633:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:638:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:108:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:401:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:402:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:93:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:136:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:643:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:649:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx`
 
 ```text
 Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:45:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:77:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:143:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:157:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:78:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:144:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:158:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/reconstruction/include/ITSReconstruction/RecoGeomHelper.h`
@@ -13352,11 +13304,11 @@ Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:346:  Do not use variable-length
 Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:415:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:478:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:618:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:1150:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:1896:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:2004:  If you can, use sizeof(componame) instead of 70 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:2742:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:2796:  If you can, use sizeof(componame) instead of 100 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:1161:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:1907:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:2015:  If you can, use sizeof(componame) instead of 70 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:2753:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:2807:  If you can, use sizeof(componame) instead of 100 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Detectors/ITSMFT/ITS/simulation/src/V3Layer.cxx:316:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -13381,28 +13333,33 @@ Detectors/ITSMFT/ITS/simulation/src/digi2raw.cxx:425:  Add #include <unordered_m
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:98:  "virtual" is redundant since function is already declared as "final"  [readability/inheritance] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:101:  "virtual" is redundant since function is already declared as "final"  [readability/inheritance] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:102:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:102:  "override" is redundant since function is already declared as "final"  [readability/inheritance] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:260:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:261:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:118:  "virtual" is redundant since function is already declared as "final"  [readability/inheritance] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:121:  "virtual" is redundant since function is already declared as "final"  [readability/inheritance] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:122:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:122:  "override" is redundant since function is already declared as "final"  [readability/inheritance] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:153:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:315:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:316:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:367:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h:368:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:73:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:199:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:204:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h:76:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:127:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:138:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:218:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:295:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:58:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:134:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:145:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:225:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:302:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h:65:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h`
@@ -13441,16 +13398,16 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/LayerMask.h:91:  Using depreca
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:86:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:87:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:88:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:89:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:231:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:232:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:266:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:273:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:567:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:363:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:90:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:239:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:240:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:276:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:283:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:581:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h:377:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h`
@@ -13463,22 +13420,21 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackHelpers.h:254:  Using C-s
 
 ```text
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:54:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:60:  Add #include <iostream> for cerr  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:138:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:139:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:64:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:148:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h:149:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:105:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h:111:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:97:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:105:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h:107:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingTopology.h`
@@ -13497,24 +13453,10 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:152:  Add #include 
 Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h:161:  Add #include <utility> for forward  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h`
-
-```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:84:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h:99:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-```
-
 #### `Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx`
 
 ```text
 Detectors/ITSMFT/ITS/tracking/src/Cluster.cxx:23:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx`
-
-```text
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:148:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/ClusterLines.cxx:190:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx`
@@ -13536,68 +13478,72 @@ Detectors/ITSMFT/ITS/tracking/src/FastMultEst.cxx:182:  Add #include <vector> fo
 #### `Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:236:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:250:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:293:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:294:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:295:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:296:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:299:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:746:  Add #include <functional> for greater<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:940:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:225:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:239:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:282:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:283:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:284:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:285:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:288:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:735:  Add #include <functional> for greater<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:929:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:317:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:376:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:402:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:413:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:415:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:459:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:465:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:317:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:504:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:200:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:333:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:396:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:422:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:433:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:435:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:479:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:485:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:333:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx:524:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:78:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:259:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:260:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:137:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:148:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:44:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:66:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:119:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:123:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:154:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:335:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:336:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:213:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx:224:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:86:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:105:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:121:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:159:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:988:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:997:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:254:  Add #include <functional> for plus<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:890:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1112:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:95:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:114:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:130:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:168:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:465:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1519:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1528:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:263:  Add #include <functional> for plus<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1421:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:1643:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:314:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:317:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:319:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:330:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:350:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:428:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:429:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:430:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:212:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:327:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:322:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:325:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:327:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:338:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:360:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:438:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:439:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx:440:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx`
@@ -13612,17 +13558,17 @@ Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx:111:  Add #include <algorithm> fo
 #### `Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:64:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:183:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:234:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:304:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:65:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:184:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:235:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:305:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:306:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:610:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:641:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:435:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:472:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:517:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:307:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:611:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:642:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:436:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:473:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx:518:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/test/testTrackingTopology.cxx`
@@ -13826,7 +13772,6 @@ Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:336:  Use int16_t/int64_t/et
 Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:419:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:437:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:443:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:453:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:471:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:494:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/ITS/workflow/src/DCSParserSpec.cxx:561:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -14273,7 +14218,6 @@ Detectors/ITSMFT/MFT/base/include/MFTBase/Geometry.h:127:  You don't need a ; af
 #### `Detectors/ITSMFT/MFT/base/include/MFTBase/GeometryTGeo.h`
 
 ```text
-Detectors/ITSMFT/MFT/base/include/MFTBase/GeometryTGeo.h:68:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Detectors/ITSMFT/MFT/base/include/MFTBase/GeometryTGeo.h:232:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
@@ -14589,7 +14533,6 @@ Detectors/ITSMFT/MFT/condition/testWorkflow/MFTDCSConfigProcessorSpec.h:159:  Ad
 
 ```text
 Detectors/ITSMFT/MFT/condition/testWorkflow/MFTDCSDataProcessorSpec.h:90:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/MFT/condition/testWorkflow/MFTDCSDataProcessorSpec.h:97:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/ITSMFT/MFT/condition/testWorkflow/MFTDCSDataProcessorSpec.h:186:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/MFT/condition/testWorkflow/MFTDCSDataProcessorSpec.h:187:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/ITSMFT/MFT/condition/testWorkflow/MFTDCSDataProcessorSpec.h:203:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
@@ -15143,15 +15086,6 @@ Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:135:  Using deprecated c
 Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:170:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:174:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:202:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:205:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:206:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:207:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:209:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:210:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:211:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:212:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:213:  Extra space before )  [whitespace/parens] [2]
-Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:214:  Extra space before )  [whitespace/parens] [2]
 Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:249:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/reconstruction/src/CTFCoder.cxx:198:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
@@ -15493,8 +15427,6 @@ Detectors/ITSMFT/common/tracking/src/CapacityEstimator.cxx:213:  Using deprecate
 
 ```text
 Detectors/ITSMFT/common/tracking/src/Configuration.cxx:272:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/ITSMFT/common/tracking/src/Configuration.cxx:177:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ITSMFT/common/tracking/src/Configuration.cxx:180:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/ITSMFT/common/tracking/src/Configuration.cxx:75:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -15687,8 +15619,6 @@ Detectors/ITSMFT/common/tracking/test/testTripletFitting.cxx:102:  Add #include 
 #### `Detectors/ITSMFT/common/tracking/test/testWorkflowSession.cxx`
 
 ```text
-Detectors/ITSMFT/common/tracking/test/testWorkflowSession.cxx:235:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ITSMFT/common/tracking/test/testWorkflowSession.cxx:299:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/ITSMFT/common/tracking/test/testWorkflowSession.cxx:58:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 Detectors/ITSMFT/common/tracking/test/testWorkflowSession.cxx:58:  Add #include <utility> for move  [build/include_what_you_use] [4]
 Detectors/ITSMFT/common/tracking/test/testWorkflowSession.cxx:191:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
@@ -16622,6 +16552,7 @@ Detectors/MUON/MCH/Contour/include/MCHContour/Contour.h:47:  Add #include <algor
 #### `Detectors/MUON/MCH/Contour/include/MCHContour/ContourCreator.h`
 
 ```text
+Detectors/MUON/MCH/Contour/include/MCHContour/ContourCreator.h:19:  Do not include .inl files from other packages  [build/include] [4]
 Detectors/MUON/MCH/Contour/include/MCHContour/ContourCreator.h:72:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
@@ -16697,7 +16628,6 @@ Detectors/MUON/MCH/DevIO/Clusters/clusters-sampler-workflow.cxx:65:  Add #includ
 
 ```text
 Detectors/MUON/MCH/DevIO/Clusters/clusters-sink-workflow.cxx:49:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/MUON/MCH/DevIO/Clusters/clusters-sink-workflow.cxx:229:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/MUON/MCH/DevIO/Clusters/clusters-sink-workflow.cxx:226:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -16817,9 +16747,7 @@ Detectors/MUON/MCH/DevIO/Digits/digits-sampler-workflow.cxx:136:  Add #include <
 
 ```text
 Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:64:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:76:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:105:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:164:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:140:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:180:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
 ```
@@ -16827,11 +16755,7 @@ Detectors/MUON/MCH/DevIO/Digits/digits-sink-workflow.cxx:180:  Add #include <lim
 #### `Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx`
 
 ```text
-Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:106:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:177:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:244:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:293:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:295:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:213:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 Detectors/MUON/MCH/DevIO/Digits/testDigitIO.cxx:282:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
@@ -16886,7 +16810,6 @@ Detectors/MUON/MCH/DigitFiltering/src/DigitModifier.cxx:240:  Add #include <algo
 #### `Detectors/MUON/MCH/DigitFiltering/src/digits-filtering-workflow.cxx`
 
 ```text
-Detectors/MUON/MCH/DigitFiltering/src/digits-filtering-workflow.cxx:42:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/MUON/MCH/DigitFiltering/src/digits-filtering-workflow.cxx:49:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -17312,6 +17235,7 @@ Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/CathodeSegmenta
 
 ```text
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.h:64:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.h:177:  Do not include .inl files from other packages  [build/include] [4]
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.h:105:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/MUON/MCH/Mapping/Interface/include/MCHMappingInterface/Segmentation.h:139:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
@@ -17645,12 +17569,6 @@ Detectors/MUON/MCH/Raw/ElecMap/include/MCHRawElecMap/DsElecId.h:104:  Add #inclu
 
 ```text
 Detectors/MUON/MCH/Raw/ElecMap/include/MCHRawElecMap/FeeLinkId.h:42:  Add #include <string> for string  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx`
-
-```text
-Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx:50:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `Detectors/MUON/MCH/Raw/ElecMap/src/CH10L.cxx`
@@ -18474,12 +18392,6 @@ Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:124:  Add #include 
 Detectors/MUON/MCH/Workflow/src/entropy-encoder-workflow.cxx:137:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/MUON/MCH/Workflow/src/event-finder-workflow.cxx`
-
-```text
-Detectors/MUON/MCH/Workflow/src/event-finder-workflow.cxx:45:  Use operator ! instead of not  [readability/alt_tokens] [2]
-```
-
 #### `Detectors/MUON/MCH/Workflow/src/preclusters-to-clusters-GEM-workflow.cxx`
 
 ```text
@@ -19073,7 +18985,6 @@ Detectors/MUON/MID/Raw/test/bench_Raw.cxx:67:  Add #include <string> for string 
 #### `Detectors/MUON/MID/Raw/test/testRaw.cxx`
 
 ```text
-Detectors/MUON/MID/Raw/test/testRaw.cxx:60:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/MUON/MID/Raw/test/testRaw.cxx:60:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 Detectors/MUON/MID/Raw/test/testRaw.cxx:89:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 Detectors/MUON/MID/Raw/test/testRaw.cxx:95:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -20012,7 +19923,6 @@ Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:165:  Use int16_t/int64_t/etc
 Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:170:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:174:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:178:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:183:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:206:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:228:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/PHOS/reconstruction/src/AltroDecoder.cxx:233:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
@@ -20128,13 +20038,6 @@ Detectors/PHOS/simulation/src/Digitizer.cxx:37:  Add #include <vector> for vecto
 Detectors/PHOS/simulation/src/Digitizer.cxx:73:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Detectors/PHOS/simulation/src/Digitizer.cxx:73:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/PHOS/simulation/src/Digitizer.cxx:336:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/PHOS/simulation/src/GeometryParams.cxx`
-
-```text
-Detectors/PHOS/simulation/src/GeometryParams.cxx:141:  Tab found; better to use spaces  [whitespace/tab] [1]
-Detectors/PHOS/simulation/src/GeometryParams.cxx:145:  Tab found; better to use spaces  [whitespace/tab] [1]
 ```
 
 #### `Detectors/PHOS/simulation/src/RawCreator.cxx`
@@ -20535,8 +20438,8 @@ Detectors/Passive/src/FrameStructure.cxx:1536:  Using C-style cast.  Use reinter
 Detectors/Passive/src/FrameStructure.cxx:1538:  Using C-style cast.  Use reinterpret_cast<TGeoCompositeShape*>(...) instead  [readability/casting] [4]
 Detectors/Passive/src/FrameStructure.cxx:1557:  If you can, use sizeof(nameTR) instead of 16 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Detectors/Passive/src/FrameStructure.cxx:1565:  If you can, use sizeof(nameMo) instead of 16 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Detectors/Passive/src/FrameStructure.cxx:1712:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Passive/src/FrameStructure.cxx:1750:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Passive/src/FrameStructure.cxx:1712:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Passive/src/FrameStructure.cxx:1750:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/Passive/src/FrameStructure.cxx:56:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 Detectors/Passive/src/FrameStructure.cxx:1565:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
@@ -21026,8 +20929,6 @@ Detectors/TOF/base/src/WindowFiller.cxx:116:  Use int16_t/int64_t/etc, rather th
 Detectors/TOF/base/src/WindowFiller.cxx:163:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TOF/base/src/WindowFiller.cxx:197:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TOF/base/src/WindowFiller.cxx:199:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TOF/base/src/WindowFiller.cxx:280:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/TOF/base/src/WindowFiller.cxx:280:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/TOF/base/src/WindowFiller.cxx:430:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
@@ -21538,13 +21439,6 @@ Detectors/TOF/reconstruction/src/CosmicProcessor.cxx:116:  Using deprecated cast
 Detectors/TOF/reconstruction/src/CosmicProcessor.cxx:72:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `Detectors/TOF/reconstruction/src/DataReader.cxx`
-
-```text
-Detectors/TOF/reconstruction/src/DataReader.cxx:54:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/TOF/reconstruction/src/DataReader.cxx:54:  Missing space before ( in if(  [whitespace/parens] [5]
-```
-
 #### `Detectors/TOF/reconstruction/src/Decoder.cxx`
 
 ```text
@@ -21603,7 +21497,7 @@ Detectors/TOF/simulation/include/TOFSimulation/Digitizer.h:132:  Add #include <v
 #### `Detectors/TOF/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TOF/simulation/src/Detector.cxx:1908:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Detectors/TOF/simulation/src/Detector.cxx:1922:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TOF/simulation/src/Digitizer.cxx`
@@ -22335,35 +22229,35 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:7
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/SpacePointsCalibConfParam.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/SpacePointsCalibConfParam.h:59:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/SpacePointsCalibConfParam.h:60:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/SpacePointsCalibConfParam.h:61:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:78:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:79:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:80:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:81:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:82:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:87:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:83:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:88:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:89:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:90:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:91:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:94:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:107:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:214:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:215:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:216:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:92:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:95:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:110:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:217:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:218:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:223:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:277:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:463:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:485:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:492:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:219:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:220:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:221:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:226:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:281:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:467:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:489:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:496:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackResiduals.h`
@@ -22391,11 +22285,11 @@ Detectors/TPC/calibration/SpacePoints/macro/SmoothingExtrapolate.C:910:  Add #in
 #### `Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:345:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:346:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:350:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:351:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:173:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:373:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:407:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:378:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/macro/staticMapCreator.C:412:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/macro/staticMapCreatorCPM.C`
@@ -22458,39 +22352,40 @@ Detectors/TPC/calibration/SpacePoints/macro/voxResQA.C:431:  Add #include <vecto
 
 ```text
 Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:87:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:420:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:421:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:422:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:423:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:425:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:426:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:427:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:428:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:106:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:153:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:374:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:379:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx`
 
 ```text
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:40:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:99:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:247:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:511:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:532:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:660:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:702:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:727:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:783:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:867:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:986:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:987:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:990:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1035:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1078:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1139:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1155:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1230:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:516:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:537:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:665:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:707:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:732:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:791:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:875:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:994:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:995:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:998:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1043:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1086:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1150:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1166:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1241:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:159:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:964:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1251:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1441:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:972:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1262:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1452:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
@@ -23031,7 +22926,6 @@ Detectors/TPC/calibration/src/CalibTreeDump.cxx:237:  Add #include <vector> for 
 Detectors/TPC/calibration/src/CalibdEdx.cxx:288:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:302:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:513:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/TPC/calibration/src/CalibdEdx.cxx:668:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:215:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
 Detectors/TPC/calibration/src/CalibdEdx.cxx:764:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
@@ -23203,8 +23097,6 @@ Detectors/TPC/calibration/src/SACDecoder.cxx:374:  Using C-style cast.  Use stat
 Detectors/TPC/calibration/src/SACDecoder.cxx:383:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 Detectors/TPC/calibration/src/SACDecoder.cxx:406:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 Detectors/TPC/calibration/src/SACDecoder.cxx:422:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/src/SACDecoder.cxx:447:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Detectors/TPC/calibration/src/SACDecoder.cxx:460:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Detectors/TPC/calibration/src/SACDecoder.cxx:348:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 Detectors/TPC/calibration/src/SACDecoder.cxx:467:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -23822,8 +23714,6 @@ Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:239:  You 
 Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:414:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:871:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:869:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:867:  Use operator || instead of or  [readability/alt_tokens] [2]
-Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:895:  Use operator || instead of or  [readability/alt_tokens] [2]
 Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:920:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:942:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/reconstruction/include/TPCReconstruction/RawReaderCRU.h:820:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -23941,7 +23831,6 @@ Detectors/TPC/reconstruction/run/rawReaderCRU.cxx:79:  Add #include <string> for
 #### `Detectors/TPC/reconstruction/run/readGBTFrames.cxx`
 
 ```text
-Detectors/TPC/reconstruction/run/readGBTFrames.cxx:208:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/TPC/reconstruction/run/readGBTFrames.cxx:272:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/reconstruction/run/readGBTFrames.cxx:162:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/TPC/reconstruction/run/readGBTFrames.cxx:166:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -24060,9 +23949,7 @@ Detectors/TPC/reconstruction/src/HwClusterer.cxx:878:  Add #include <vector> for
 ```text
 Detectors/TPC/reconstruction/src/KrBoxClusterFinder.cxx:187:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TPC/reconstruction/src/KrBoxClusterFinder.cxx:188:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/reconstruction/src/KrBoxClusterFinder.cxx:402:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TPC/reconstruction/src/KrBoxClusterFinder.cxx:402:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TPC/reconstruction/src/KrBoxClusterFinder.cxx:444:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TPC/reconstruction/src/KrBoxClusterFinder.cxx:444:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
@@ -24124,8 +24011,6 @@ Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:491:  You don't need a ; after
 Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:539:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:574:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:698:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:715:  Extra space before ( in function call  [whitespace/parens] [4]
-Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:715:  Use operator || instead of or  [readability/alt_tokens] [2]
 Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:724:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:789:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 Detectors/TPC/reconstruction/src/RawReaderCRU.cxx:976:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -24216,7 +24101,7 @@ Detectors/TPC/reconstruction/test/testTPCSyncPatternMonitor.cxx:109:  Use int16_
 ```text
 Detectors/TPC/simulation/include/TPCSimulation/Detector.h:69:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Detectors/TPC/simulation/include/TPCSimulation/Detector.h:105:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/TPC/simulation/include/TPCSimulation/Detector.h:189:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/simulation/include/TPCSimulation/Detector.h:193:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h`
@@ -24298,13 +24183,12 @@ Detectors/TPC/simulation/macro/toyCluster.C:533:  Add #include <utility> for pai
 #### `Detectors/TPC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TPC/simulation/src/Detector.cxx:288:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/TPC/simulation/src/Detector.cxx:2135:  If you can, use sizeof(name) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Detectors/TPC/simulation/src/Detector.cxx:2142:  If you can, use sizeof(name) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Detectors/TPC/simulation/src/Detector.cxx:2148:  If you can, use sizeof(name) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Detectors/TPC/simulation/src/Detector.cxx:3270:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/simulation/src/Detector.cxx:2148:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Detectors/TPC/simulation/src/Detector.cxx:3259:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TPC/simulation/src/Detector.cxx:2138:  If you can, use sizeof(name) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Detectors/TPC/simulation/src/Detector.cxx:2145:  If you can, use sizeof(name) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Detectors/TPC/simulation/src/Detector.cxx:2151:  If you can, use sizeof(name) instead of 30 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Detectors/TPC/simulation/src/Detector.cxx:3273:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/simulation/src/Detector.cxx:2151:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Detectors/TPC/simulation/src/Detector.cxx:3262:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/simulation/src/DigitContainer.cxx`
@@ -24495,11 +24379,8 @@ Detectors/TPC/spacecharge/src/DataContainer3D.cxx:151:  Add #include <functional
 #### `Detectors/TPC/spacecharge/src/PoissonSolver.cxx`
 
 ```text
-Detectors/TPC/spacecharge/src/PoissonSolver.cxx:976:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TPC/spacecharge/src/PoissonSolver.cxx:976:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1244:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1244:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1287:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1287:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1483:  Add #include <functional> for minus<>  [build/include_what_you_use] [4]
 Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1483:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
@@ -24512,9 +24393,7 @@ Detectors/TPC/spacecharge/src/PoissonSolver.cxx:1511:  Add #include <vector> for
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:32:  "TPCBase/ParameterElectronics.h" already included at ./Detectors/TPC/spacecharge/src/SpaceCharge.cxx:24  [build/include] [4]
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:61:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:68:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:463:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:476:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/TPC/spacecharge/src/SpaceCharge.cxx:481:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1118:  Using C-style cast.  Use reinterpret_cast<TH3*>(...) instead  [readability/casting] [4]
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1141:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/spacecharge/src/SpaceCharge.cxx:1142:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
@@ -24960,6 +24839,7 @@ Detectors/TPC/workflow/src/CalibProcessingHelper.cxx:477:  Add #include <memory>
 #### `Detectors/TPC/workflow/src/CalibdEdxSpec.cxx`
 
 ```text
+Detectors/TPC/workflow/src/CalibdEdxSpec.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/TPC/workflow/src/CalibdEdxSpec.cxx:154:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/CalibdEdxSpec.cxx:178:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/CalibdEdxSpec.cxx:187:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -24969,6 +24849,7 @@ Detectors/TPC/workflow/src/CalibdEdxSpec.cxx:190:  Add #include <memory> for mak
 #### `Detectors/TPC/workflow/src/CalibratordEdxSpec.cxx`
 
 ```text
+Detectors/TPC/workflow/src/CalibratordEdxSpec.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/TPC/workflow/src/CalibratordEdxSpec.cxx:207:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/workflow/src/CalibratordEdxSpec.cxx:185:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/CalibratordEdxSpec.cxx:210:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -25008,6 +24889,8 @@ Detectors/TPC/workflow/src/EntropyDecoderSpec.cxx:68:  Add #include <string> for
 #### `Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx`
 
 ```text
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:29:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:130:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:71:  Add #include <utility> for move  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:237:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
@@ -25019,7 +24902,6 @@ Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx:321:  Add #include <memory> fo
 #### `Detectors/TPC/workflow/src/FileReaderWorkflow.cxx`
 
 ```text
-Detectors/TPC/workflow/src/FileReaderWorkflow.cxx:65:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/TPC/workflow/src/FileReaderWorkflow.cxx:53:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/FileReaderWorkflow.cxx:67:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/FileReaderWorkflow.cxx:71:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -25166,7 +25048,6 @@ Detectors/TPC/workflow/src/TPCIntegrateClusterSpec.cxx:187:  Add #include <vecto
 ```text
 Detectors/TPC/workflow/src/TPCMergeIntegrateClusterSpec.cxx:44:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TPC/workflow/src/TPCMergeIntegrateClusterSpec.cxx:44:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/TPC/workflow/src/TPCMergeIntegrateClusterSpec.cxx:167:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/TPC/workflow/src/TPCMergeIntegrateClusterSpec.cxx:249:  Add #include <utility> for move  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/TPCMergeIntegrateClusterSpec.cxx:251:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/TPCMergeIntegrateClusterSpec.cxx:276:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -25247,7 +25128,6 @@ Detectors/TPC/workflow/src/TrackAndClusterFilterSpec.cxx:71:  Add #include <algo
 #### `Detectors/TPC/workflow/src/TrackReaderWorkflow.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TrackReaderWorkflow.cxx:102:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/TPC/workflow/src/TrackReaderWorkflow.cxx:55:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/TrackReaderWorkflow.cxx:108:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
@@ -25524,7 +25404,6 @@ Detectors/TPC/workflow/src/tpc-raw-to-digits-workflow.cxx:76:  Add #include <alg
 #### `Detectors/TPC/workflow/src/tpc-reco-workflow.cxx`
 
 ```text
-Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:172:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:145:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/TPC/workflow/src/tpc-reco-workflow.cxx:196:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
@@ -25873,13 +25752,13 @@ Detectors/TRD/base/src/FeeParam.cxx:530:  Add #include <cstdio> for printf  [bui
 Detectors/TRD/base/src/Geometry.cxx:45:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/TRD/base/src/Geometry.cxx:207:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TRD/base/src/Geometry.cxx:780:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/TRD/base/src/Geometry.cxx:1969:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TRD/base/src/Geometry.cxx:2000:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TRD/base/src/Geometry.cxx:2085:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TRD/base/src/Geometry.cxx:2087:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TRD/base/src/Geometry.cxx:2162:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TRD/base/src/Geometry.cxx:2222:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TRD/base/src/Geometry.cxx:2228:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:1969:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:2000:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:2085:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:2087:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:2162:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:2222:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/TRD/base/src/Geometry.cxx:2228:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Detectors/TRD/base/src/Geometry.cxx:2635:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TRD/base/src/Geometry.cxx:2742:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/TRD/base/src/Geometry.cxx:2548:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
@@ -26083,8 +25962,6 @@ Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:173:  Using C-style cast. 
 Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:209:  Using C-style cast.  Use reinterpret_cast<TH2F*>(...) instead  [readability/casting] [4]
 Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:211:  Using C-style cast.  Use reinterpret_cast<TH2F*>(...) instead  [readability/casting] [4]
 Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:251:  Using C-style cast.  Use reinterpret_cast<TH2F*>(...) instead  [readability/casting] [4]
-Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:308:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:314:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:383:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/calibration/src/PadCalibCCDBBuilder.cxx:546:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
@@ -26349,28 +26226,18 @@ Detectors/TRD/reconstruction/src/CruRawReader.cxx:203:  Using C-style cast.  Use
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:474:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:480:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:712:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:731:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:731:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:745:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:745:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:772:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:772:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:792:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:809:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:816:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:816:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:826:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:826:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:895:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:895:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:914:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:934:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:934:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:995:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:995:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:1005:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:1005:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/reconstruction/src/CruRawReader.cxx:1015:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:1079:  Using C-style cast.  Use reinterpret_cast<uint32_t*>(...) instead  [readability/casting] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:1080:  Using C-style cast.  Use reinterpret_cast<uint32_t*>(...) instead  [readability/casting] [4]
 Detectors/TRD/reconstruction/src/CruRawReader.cxx:671:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
@@ -26486,14 +26353,13 @@ Detectors/TRD/simulation/macros/CheckTRDFST.C:176:  Add #include <iostream> for 
 #### `Detectors/TRD/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TRD/simulation/src/Detector.cxx:128:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/Detector.cxx:141:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/Detector.cxx:160:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/Detector.cxx:161:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/Detector.cxx:208:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/Detector.cxx:305:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/Detector.cxx:93:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Detectors/TRD/simulation/src/Detector.cxx:325:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/TRD/simulation/src/Detector.cxx:135:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TRD/simulation/src/Detector.cxx:152:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TRD/simulation/src/Detector.cxx:176:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TRD/simulation/src/Detector.cxx:179:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TRD/simulation/src/Detector.cxx:226:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TRD/simulation/src/Detector.cxx:323:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TRD/simulation/src/Detector.cxx:343:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/simulation/src/DiffAndTimeStructEstimator.cxx`
@@ -26541,7 +26407,6 @@ Detectors/TRD/simulation/src/SimParam.cxx:117:  Using C-style cast.  Use static_
 
 ```text
 Detectors/TRD/simulation/src/TRsim.cxx:153:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/TRD/simulation/src/TRsim.cxx:267:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TRsim.cxx:160:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
@@ -26552,13 +26417,7 @@ Detectors/TRD/simulation/src/Trap2CRU.cxx:109:  Using C-style cast.  Use reinter
 Detectors/TRD/simulation/src/Trap2CRU.cxx:116:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/Trap2CRU.cxx:160:  Missing spaces around =  [whitespace/operators] [4]
 Detectors/TRD/simulation/src/Trap2CRU.cxx:161:  Missing spaces around =  [whitespace/operators] [4]
-Detectors/TRD/simulation/src/Trap2CRU.cxx:162:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Detectors/TRD/simulation/src/Trap2CRU.cxx:162:  Missing spaces around !=  [whitespace/operators] [3]
-Detectors/TRD/simulation/src/Trap2CRU.cxx:162:  Missing space before ( in if(  [whitespace/parens] [5]
-Detectors/TRD/simulation/src/Trap2CRU.cxx:163:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/TRD/simulation/src/Trap2CRU.cxx:163:  Missing space before ( in if(  [whitespace/parens] [5]
-Detectors/TRD/simulation/src/Trap2CRU.cxx:164:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/TRD/simulation/src/Trap2CRU.cxx:164:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/TRD/simulation/src/Trap2CRU.cxx:184:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/Trap2CRU.cxx:337:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/Trap2CRU.cxx:344:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
@@ -26587,21 +26446,13 @@ Detectors/TRD/simulation/src/TrapConfig.cxx:1026:  Add #include <string> for str
 
 ```text
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:221:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:295:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:295:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:299:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:299:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:304:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:304:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:309:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:309:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:333:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:333:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:345:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:353:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:353:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:600:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/TRD/simulation/src/TrapConfigHandler.cxx:623:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:623:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:237:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/TRD/simulation/src/TrapConfigHandler.cxx:525:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
@@ -26611,11 +26462,8 @@ Detectors/TRD/simulation/src/TrapConfigHandler.cxx:525:  Add #include <stack> fo
 
 ```text
 Detectors/TRD/simulation/src/TrapSimulator.cxx:45:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TRD/simulation/src/TrapSimulator.cxx:189:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:189:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapSimulator.cxx:206:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:206:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/TRD/simulation/src/TrapSimulator.cxx:218:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:501:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:504:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:507:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -26674,7 +26522,6 @@ Detectors/TRD/simulation/src/TrapSimulator.cxx:1680:  Using C-style cast.  Use s
 Detectors/TRD/simulation/src/TrapSimulator.cxx:1681:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:1682:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:2041:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TRD/simulation/src/TrapSimulator.cxx:2090:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:208:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:448:  Add #include <string> for string  [build/include_what_you_use] [4]
 Detectors/TRD/simulation/src/TrapSimulator.cxx:558:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
@@ -26758,7 +26605,7 @@ Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingQCSpec.h:143:  Add #
 #### `Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h`
 
 ```text
-Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:109:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:112:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/include/TRDWorkflow/TRDPulseHeightSpec.h`
@@ -26959,13 +26806,14 @@ Detectors/TRD/workflow/src/TRDEventDisplayFeedWorkflow.cxx:35:  Add #include <st
 #### `Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:481:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:482:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:49:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:485:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:486:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:139:  Add #include <utility> for move  [build/include_what_you_use] [4]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:243:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:976:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1001:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1077:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:980:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1006:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1082:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/src/TRDTrackletTransformerSpec.cxx`
@@ -27031,7 +26879,7 @@ Detectors/TRD/workflow/src/trd-kr-clusterer.cxx:47:  Add #include <string> for s
 ```text
 Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:50:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:69:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:107:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/trd-tracking-workflow.cxx:108:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/AOD/src/Run2LikeAO2D.cxx`
@@ -27114,7 +26962,6 @@ Detectors/Upgrades/ALICE3/FCT/base/include/FCTBase/FCTBaseParam.h:46:  Add #incl
 #### `Detectors/Upgrades/ALICE3/FCT/base/include/FCTBase/GeometryTGeo.h`
 
 ```text
-Detectors/Upgrades/ALICE3/FCT/base/include/FCTBase/GeometryTGeo.h:76:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Detectors/Upgrades/ALICE3/FCT/base/include/FCTBase/GeometryTGeo.h:115:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
@@ -27670,10 +27517,9 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:48:  Static/globa
 Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:50:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:51:  Static/global string variables are not permitted.  [runtime/string] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:43:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:121:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:302:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:412:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:420:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:122:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:303:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx:413:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h`
@@ -27685,43 +27531,41 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h:85:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h:71:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Module.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Module.h:81:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Module.h:99:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:168:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:220:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:264:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3ModuleConstants.h:314:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:634:  Using C-style cast.  Use reinterpret_cast<TGeoVolume*>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:312:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:638:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:633:  Using C-style cast.  Use reinterpret_cast<TGeoVolume*>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:314:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:637:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:151:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:477:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:107:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:435:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:418:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:428:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1451:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1510:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h`
@@ -27861,7 +27705,6 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:461:  Add #incl
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKLayer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKLayer.cxx:356:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKLayer.cxx:424:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKLayer.cxx:778:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
@@ -27990,7 +27833,6 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/DigiParams.cxx:85:  Add #
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:108:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:108:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:167:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:299:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -28066,7 +27908,7 @@ Detectors/Upgrades/ALICE3/macros/scanXX0.C:414:  Could not find a newline charac
 #### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/AlignmentDOF.h`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/include/ITS3Align/AlignmentDOF.h:65:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/Upgrades/ITS3/alignment/include/ITS3Align/AlignmentDOF.h:67:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/include/ITS3Align/AlignmentHierarchy.h`
@@ -28093,21 +27935,27 @@ Detectors/Upgrades/ITS3/alignment/include/ITS3Align/AlignmentTypes.h:58:  Add #i
 Detectors/Upgrades/ITS3/alignment/include/ITS3Align/TrackFit.h:72:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
+#### `Detectors/Upgrades/ITS3/alignment/src/AlignmentDOF.cxx`
+
+```text
+Detectors/Upgrades/ITS3/alignment/src/AlignmentDOF.cxx:97:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:367:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:399:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:421:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:446:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:517:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:370:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:449:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:478:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:528:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentHierarchy.cxx:572:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx:33:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx:24:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentMath.cxx:72:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSensors.cxx`
@@ -28121,38 +27969,32 @@ Detectors/Upgrades/ITS3/alignment/src/AlignmentSensors.cxx:77:  Add #include <me
 #### `Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:248:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:251:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:258:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:274:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:247:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:250:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:257:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:273:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:440:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:441:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:442:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:662:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:686:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:728:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:729:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:794:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:795:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:796:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:348:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:405:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:581:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:601:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:620:  Add #include <utility> for swap  [build/include_what_you_use] [4]
-```
-
-#### `Detectors/Upgrades/ITS3/alignment/src/MisalignmentUtils.cxx`
-
-```text
-Detectors/Upgrades/ITS3/alignment/src/MisalignmentUtils.cxx:35:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:661:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:685:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:727:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:728:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:800:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:801:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:802:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:347:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:404:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:580:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:600:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/AlignmentSpec.cxx:619:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx`
 
 ```text
 Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx:32:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx:57:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx:72:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx:58:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/alignment/src/alignment-workflow.cxx:73:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/base/include/ITS3Base/ITS3Params.h`
@@ -28522,33 +28364,35 @@ Detectors/Upgrades/ITS3/study/macros/PlotDCA.C:174:  Add #include <string> for s
 #### `Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C`
 
 ```text
-Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:126:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:79:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:85:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/Upgrades/ITS3/study/macros/PlotMisalignment.C:139:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:500:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:522:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:698:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:709:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:710:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1004:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1005:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1099:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1100:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:164:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:384:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:769:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1215:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:505:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:527:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:703:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:714:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:715:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1011:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1012:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1148:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1149:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:165:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:389:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:774:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/src/TrackingStudy.cxx:1265:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx`
 
 ```text
 Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:39:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:67:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:78:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:68:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/study/src/its3-tracking-study-workflow.cxx:79:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/include/ITS3Workflow/ClustererSpec.h`
@@ -28653,25 +28497,24 @@ Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/IndexTableUt
 #### `Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h`
 
 ```text
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:95:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:96:  You don't need a ; after a }  [readability/braces] [4]
 Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:97:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:98:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:360:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:98:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:99:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:100:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/StrangenessTracking/include/StrangenessTracking/StrangenessTracker.h:362:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx`
 
 ```text
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:160:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:215:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:270:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:449:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:449:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:463:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:463:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:122:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:352:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:54:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:168:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:223:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:278:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:457:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:471:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:130:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/Vertexing/StrangenessTracking/src/StrangenessTracker.cxx:360:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h`
@@ -29078,43 +28921,21 @@ Detectors/ZDC/calib/src/BaselineCalibSpec.cxx:112:  Add #include <memory> for ma
 ```text
 Detectors/ZDC/calib/src/InterCalib.cxx:52:  Missing spaces around =  [whitespace/operators] [4]
 Detectors/ZDC/calib/src/InterCalib.cxx:52:  Missing spaces around <  [whitespace/operators] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:52:  Missing space before ( in for(  [whitespace/parens] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:53:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:58:  Missing space after ,  [whitespace/comma] [3]
 Detectors/ZDC/calib/src/InterCalib.cxx:59:  Missing space after ,  [whitespace/comma] [3]
 Detectors/ZDC/calib/src/InterCalib.cxx:61:  Missing space after ,  [whitespace/comma] [3]
 Detectors/ZDC/calib/src/InterCalib.cxx:276:  Using C-style cast.  Use reinterpret_cast<THnSparse*>(...) instead  [readability/casting] [4]
 Detectors/ZDC/calib/src/InterCalib.cxx:315:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/ZDC/calib/src/InterCalib.cxx:316:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/ZDC/calib/src/InterCalib.cxx:352:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:352:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:352:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:353:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:353:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:353:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:354:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:354:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:354:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:355:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:355:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:355:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:356:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:356:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:356:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:357:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:357:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:357:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:358:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:358:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:358:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:359:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:359:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:359:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:360:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:360:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:360:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/InterCalib.cxx:361:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Detectors/ZDC/calib/src/InterCalib.cxx:361:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalib.cxx:361:  Missing space after ,  [whitespace/comma] [3]
 Detectors/ZDC/calib/src/InterCalib.cxx:364:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/ZDC/calib/src/InterCalib.cxx:365:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
@@ -29140,8 +28961,6 @@ Detectors/ZDC/calib/src/InterCalibData.cxx:29:  Add #include <cstdio> for printf
 ```text
 Detectors/ZDC/calib/src/InterCalibEPN.cxx:48:  Missing spaces around =  [whitespace/operators] [4]
 Detectors/ZDC/calib/src/InterCalibEPN.cxx:48:  Missing spaces around <  [whitespace/operators] [3]
-Detectors/ZDC/calib/src/InterCalibEPN.cxx:48:  Missing space before ( in for(  [whitespace/parens] [5]
-Detectors/ZDC/calib/src/InterCalibEPN.cxx:49:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/InterCalibEPN.cxx:54:  Missing space after ,  [whitespace/comma] [3]
 Detectors/ZDC/calib/src/InterCalibEPN.cxx:55:  Missing space after ,  [whitespace/comma] [3]
 Detectors/ZDC/calib/src/InterCalibEPN.cxx:57:  Missing space after ,  [whitespace/comma] [3]
@@ -29218,12 +29037,8 @@ Detectors/ZDC/calib/src/NoiseCalibSpec.cxx:90:  Add #include <memory> for make_u
 
 ```text
 Detectors/ZDC/calib/src/TDCCalib.cxx:49:  Missing space after ,  [whitespace/comma] [3]
-Detectors/ZDC/calib/src/TDCCalib.cxx:72:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/ZDC/calib/src/TDCCalib.cxx:72:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/ZDC/calib/src/TDCCalib.cxx:121:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/ZDC/calib/src/TDCCalib.cxx:121:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/ZDC/calib/src/TDCCalib.cxx:131:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Detectors/ZDC/calib/src/TDCCalib.cxx:139:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Detectors/ZDC/calib/src/TDCCalib.cxx:86:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Detectors/ZDC/calib/src/TDCCalib.cxx:196:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -29237,7 +29052,6 @@ Detectors/ZDC/calib/src/TDCCalibConfig.cxx:72:  Add #include <limits> for numeri
 #### `Detectors/ZDC/calib/src/TDCCalibEPN.cxx`
 
 ```text
-Detectors/ZDC/calib/src/TDCCalibEPN.cxx:51:  Missing space before ( in if(  [whitespace/parens] [5]
 Detectors/ZDC/calib/src/TDCCalibEPN.cxx:146:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Detectors/ZDC/calib/src/TDCCalibEPN.cxx:163:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -36206,8 +36020,10 @@ Detectors/gconfig/g3Config.C:19:  Do not include .C files from other packages  [
 #### `Detectors/gconfig/g4Config.C`
 
 ```text
-Detectors/gconfig/g4Config.C:70:  Do not include .C files from other packages  [build/include] [4]
-Detectors/gconfig/g4Config.C:113:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/gconfig/g4Config.C:65:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/g4Config.C:66:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/g4Config.C:71:  Do not include .C files from other packages  [build/include] [4]
+Detectors/gconfig/g4Config.C:114:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/gconfig/src/FlukaConfig.cxx`
@@ -36238,6 +36054,81 @@ Detectors/gconfig/src/MCReplayConfig.cxx:20:  Do not include .C files from other
 
 ```text
 Detectors/gconfig/src/O2TrivialMCConfig.cxx:18:  Do not include .C files from other packages  [build/include] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomChecks.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomChecks.cxx:121:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomChecks.cxx:228:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomChecks.cxx:234:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4Map.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4Map.cxx:16:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4Map.cxx:17:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4Map.cxx:71:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4Navigator.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4Navigator.cxx:14:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.cxx:16:  Include the directory when naming header files  [build/include_subdir] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4Navigator.h`
+
+```text
+Detectors/gconfig/src/VecGeomG4Navigator.h:123:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.h:124:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.h:125:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.h:126:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.h:127:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.h:128:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4Navigator.h:129:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4NavigatorBase.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4NavigatorBase.cxx:14:  Include the directory when naming header files  [build/include_subdir] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4NavigatorBase.h`
+
+```text
+Detectors/gconfig/src/VecGeomG4NavigatorBase.h:17:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4NavigatorBase.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4NavigatorBase.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4PropagatingNavigator.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomG4PropagatingNavigator.cxx:14:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomG4PropagatingNavigator.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomG4PropagatingNavigator.h`
+
+```text
+Detectors/gconfig/src/VecGeomG4PropagatingNavigator.h:70:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/gconfig/src/VecGeomG4PropagatingNavigator.h:71:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
+#### `Detectors/gconfig/src/VecGeomNavigation.cxx`
+
+```text
+Detectors/gconfig/src/VecGeomNavigation.cxx:34:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomNavigation.cxx:35:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomNavigation.cxx:36:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomNavigation.cxx:37:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomNavigation.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
+Detectors/gconfig/src/VecGeomNavigation.cxx:39:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
 ### EventVisualisation
@@ -36294,8 +36185,6 @@ EventVisualisation/Base/include/EventVisualisationBase/DirectoryLoader.h:38:  Us
 #### `EventVisualisation/Base/src/ConfigurationManager.cxx`
 
 ```text
-EventVisualisation/Base/src/ConfigurationManager.cxx:37:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/Base/src/ConfigurationManager.cxx:37:  Use operator && instead of and  [readability/alt_tokens] [2]
 EventVisualisation/Base/src/ConfigurationManager.cxx:195:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -36550,24 +36439,10 @@ EventVisualisation/View/src/EventManager.cxx:482:  Add #include <string> for str
 
 ```text
 EventVisualisation/View/src/EventManagerFrame.cxx:67:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/View/src/EventManagerFrame.cxx:281:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:291:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:301:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:311:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:321:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:335:  Use operator ! instead of not  [readability/alt_tokens] [2]
 EventVisualisation/View/src/EventManagerFrame.cxx:374:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 EventVisualisation/View/src/EventManagerFrame.cxx:377:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 EventVisualisation/View/src/EventManagerFrame.cxx:413:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 EventVisualisation/View/src/EventManagerFrame.cxx:421:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-EventVisualisation/View/src/EventManagerFrame.cxx:428:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:475:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:485:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:500:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:519:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:538:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:579:  Use operator ! instead of not  [readability/alt_tokens] [2]
-EventVisualisation/View/src/EventManagerFrame.cxx:595:  Use operator ! instead of not  [readability/alt_tokens] [2]
 EventVisualisation/View/src/EventManagerFrame.cxx:381:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 EventVisualisation/View/src/EventManagerFrame.cxx:620:  Add #include <string> for string  [build/include_what_you_use] [4]
 EventVisualisation/View/src/EventManagerFrame.cxx:620:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -36610,11 +36485,11 @@ EventVisualisation/View/src/Screenshot.cxx:235:  Add #include <string> for strin
 #### `EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h`
 
 ```text
-EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:88:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:186:  Add #include <string> for string  [build/include_what_you_use] [4]
-EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:199:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
-EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:202:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:205:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:89:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:187:  Add #include <string> for string  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:200:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:203:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/include/EveWorkflow/EveWorkflowHelper.h:206:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `EventVisualisation/Workflow/include/EveWorkflow/O2DPLDisplay.h`
@@ -36636,27 +36511,27 @@ EventVisualisation/Workflow/src/AO2DConverter.cxx:77:  Add #include <string> for
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:123:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:173:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:547:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:685:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:686:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:741:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:742:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:923:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:925:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:926:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:927:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:928:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:690:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:691:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:746:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:747:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:928:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:930:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:931:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:932:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:933:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:943:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:944:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:945:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:946:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:947:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1116:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1119:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1120:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1121:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1122:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1123:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:938:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:948:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:949:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:950:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:951:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:952:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1121:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1124:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1125:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1126:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1127:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:1128:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:48:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:520:  Add #include <string> for string  [build/include_what_you_use] [4]
 EventVisualisation/Workflow/src/EveWorkflowHelper.cxx:546:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -36681,8 +36556,8 @@ EventVisualisation/Workflow/src/O2DPLDisplay.cxx:327:  Using deprecated casting 
 EventVisualisation/Workflow/src/O2DPLDisplay.cxx:216:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 EventVisualisation/Workflow/src/O2DPLDisplay.cxx:226:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 EventVisualisation/Workflow/src/O2DPLDisplay.cxx:335:  Add #include <string> for string  [build/include_what_you_use] [4]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:401:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-EventVisualisation/Workflow/src/O2DPLDisplay.cxx:419:  Add #include <utility> for move  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:402:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+EventVisualisation/Workflow/src/O2DPLDisplay.cxx:420:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 ### Examples
@@ -36768,7 +36643,6 @@ Framework/AODMerger/src/aodThinner.cxx:313:  Using C-style cast.  Use reinterpre
 Framework/AODMerger/src/aodThinner.cxx:323:  Using C-style cast.  Use reinterpret_cast<TTree*>(...) instead  [readability/casting] [4]
 Framework/AODMerger/src/aodThinner.cxx:333:  Using C-style cast.  Use reinterpret_cast<TBranch*>(...) instead  [readability/casting] [4]
 Framework/AODMerger/src/aodThinner.cxx:341:  Using C-style cast.  Use reinterpret_cast<TLeaf*>(...) instead  [readability/casting] [4]
-Framework/AODMerger/src/aodThinner.cxx:418:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Framework/AODMerger/src/aodThinner.cxx:465:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 Framework/AODMerger/src/aodThinner.cxx:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 Framework/AODMerger/src/aodThinner.cxx:412:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -36796,11 +36670,11 @@ Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:188:  Use int16_t/int64
 Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:189:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:255:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:286:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:417:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:429:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:431:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:432:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:433:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:422:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:434:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:436:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:437:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:438:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Framework/AnalysisSupport/src/AODJAlienReaderHelpers.cxx:172:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
@@ -36828,29 +36702,29 @@ Framework/AnalysisSupport/src/AODWriterHelpers.cxx:442:  Add #include <string> f
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:172:  Using C-style cast.  Use reinterpret_cast<TMap*>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:183:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:202:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:216:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:217:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:218:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:308:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:370:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:378:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:460:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:199:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:222:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:581:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:680:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:1004:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:175:  Using C-style cast.  Use reinterpret_cast<TMap*>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:186:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:205:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:219:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:220:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:221:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:362:  Using C-style cast.  Use reinterpret_cast<TObjString*>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:430:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:438:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:528:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:202:  Add #include <unordered_set> for unordered_set<>  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:225:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:648:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:753:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:1085:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.h:113:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Framework/AnalysisSupport/src/DataInputDirector.h:189:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/AnalysisSupport/src/DataInputDirector.h:190:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.h:116:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.h:204:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/AnalysisSupport/src/DataInputDirector.h:205:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/AnalysisSupport/src/Plugin.cxx`
@@ -36949,8 +36823,6 @@ Framework/AnalysisSupport/test/test_NavigateToLevel.cxx:134:  Consider using CHE
 #### `Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx`
 
 ```text
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:57:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:144:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:144:  You don't need a ; after a }  [readability/braces] [4]
 Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:346:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/CCDBSupport/src/AnalysisCCDBHelpers.cxx:347:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
@@ -37124,9 +36996,6 @@ Framework/Core/include/Framework/AnalysisDataModel.h:1884:  Use int16_t/int64_t/
 Framework/Core/include/Framework/AnalysisDataModel.h:1893:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/include/Framework/AnalysisDataModel.h:1895:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/include/Framework/AnalysisDataModel.h:1897:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/include/Framework/AnalysisDataModel.h:1950:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/include/Framework/AnalysisDataModel.h:1952:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/include/Framework/AnalysisDataModel.h:1954:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Framework/Core/include/Framework/AnalysisDataModel.h:2136:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/include/Framework/AnalysisDataModel.h:2155:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/include/Framework/AnalysisDataModel.h:2178:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
@@ -37142,7 +37011,6 @@ Framework/Core/include/Framework/AnalysisDataModelHelpers.h:19:  Add #include <s
 #### `Framework/Core/include/Framework/AnalysisHelpers.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisHelpers.h:512:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Core/include/Framework/AnalysisHelpers.h:662:  You don't need a ; after a }  [readability/braces] [4]
 Framework/Core/include/Framework/AnalysisHelpers.h:858:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 Framework/Core/include/Framework/AnalysisHelpers.h:867:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
@@ -37173,7 +37041,6 @@ Framework/Core/include/Framework/AnalysisSupportHelpers.h:52:  Add #include <mem
 #### `Framework/Core/include/Framework/AnalysisTask.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisTask.h:112:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Framework/Core/include/Framework/AnalysisTask.h:436:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Framework/Core/include/Framework/AnalysisTask.h:533:  Add #include <string> for string  [build/include_what_you_use] [4]
 Framework/Core/include/Framework/AnalysisTask.h:539:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
@@ -37301,13 +37168,6 @@ Framework/Core/include/Framework/ComputingResource.h:44:  Use int16_t/int64_t/et
 Framework/Core/include/Framework/Concepts.h:86:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `Framework/Core/include/Framework/ConcreteDataMatcher.h`
-
-```text
-Framework/Core/include/Framework/ConcreteDataMatcher.h:43:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Framework/Core/include/Framework/ConcreteDataMatcher.h:80:  Use operator ! instead of not  [readability/alt_tokens] [2]
-```
-
 #### `Framework/Core/include/Framework/Condition.h`
 
 ```text
@@ -37379,7 +37239,6 @@ Framework/Core/include/Framework/DataAllocator.h:40:  "utility" already included
 Framework/Core/include/Framework/DataAllocator.h:73:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Framework/Core/include/Framework/DataAllocator.h:175:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Framework/Core/include/Framework/DataAllocator.h:415:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-Framework/Core/include/Framework/DataAllocator.h:628:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 ```
 
 #### `Framework/Core/include/Framework/DataChunk.h`
@@ -37411,6 +37270,7 @@ Framework/Core/include/Framework/DataDescriptorMatcher.h:301:  You don't need a 
 Framework/Core/include/Framework/DataDescriptorMatcher.h:302:  You don't need a ; after a }  [readability/braces] [4]
 Framework/Core/include/Framework/DataDescriptorMatcher.h:303:  You don't need a ; after a }  [readability/braces] [4]
 Framework/Core/include/Framework/DataDescriptorMatcher.h:304:  You don't need a ; after a }  [readability/braces] [4]
+Framework/Core/include/Framework/DataDescriptorMatcher.h:318:  Do not include .inc files from other packages  [build/include] [4]
 Framework/Core/include/Framework/DataDescriptorMatcher.h:251:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
@@ -37725,7 +37585,6 @@ Framework/Core/include/Framework/InputRecord.h:632:  Add #include <algorithm> fo
 
 ```text
 Framework/Core/include/Framework/InputRecordWalker.h:57:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Framework/Core/include/Framework/InputRecordWalker.h:115:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Framework/Core/include/Framework/InputRecordWalker.h:98:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
 Framework/Core/include/Framework/InputRecordWalker.h:173:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
@@ -37933,6 +37792,7 @@ Framework/Core/include/Framework/TableBuilder.h:397:  Add #include <utility> for
 
 ```text
 Framework/Core/include/Framework/TimesliceIndex.h:80:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/include/Framework/TimesliceIndex.h:169:  Do not include .inc files from other packages  [build/include] [4]
 Framework/Core/include/Framework/TimesliceIndex.h:115:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 ```
 
@@ -37990,10 +37850,8 @@ Framework/Core/src/ASoA.cxx:324:  Add #include <algorithm> for transform  [build
 #### `Framework/Core/src/AnalysisDataModelHelpers.cxx`
 
 ```text
-Framework/Core/src/AnalysisDataModelHelpers.cxx:20:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Core/src/AnalysisDataModelHelpers.cxx:29:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Framework/Core/src/AnalysisDataModelHelpers.cxx:35:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/AnalysisDataModelHelpers.cxx:39:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Framework/Core/src/AnalysisDataModelHelpers.cxx:18:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
 Framework/Core/src/AnalysisDataModelHelpers.cxx:44:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -38428,9 +38286,6 @@ Framework/Core/src/DPLWebSocket.h:94:  Add #include <vector> for vector<>  [buil
 
 ```text
 Framework/Core/src/DataAllocator.cxx:64:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataAllocator.cxx:87:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Core/src/DataAllocator.cxx:101:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Core/src/DataAllocator.cxx:410:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Core/src/DataAllocator.cxx:203:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Framework/Core/src/DataAllocator.cxx:323:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 Framework/Core/src/DataAllocator.cxx:378:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -38831,9 +38686,6 @@ Framework/Core/src/Expressions.cxx:1360:  Add #include <vector> for vector<>  [b
 
 ```text
 Framework/Core/src/ExternalFairMQDeviceProxy.cxx:13:  "Framework/AlgorithmSpec.h" already included at ./Framework/Core/src/ExternalFairMQDeviceProxy.cxx:11  [build/include] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:472:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:605:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:616:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Framework/Core/src/ExternalFairMQDeviceProxy.cxx:844:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/ExternalFairMQDeviceProxy.cxx:878:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 Framework/Core/src/ExternalFairMQDeviceProxy.cxx:907:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
@@ -38918,10 +38770,6 @@ Framework/Core/src/HTTPParser.h:241:  Add #include <utility> for pair<>  [build/
 
 ```text
 Framework/Core/src/HistogramRegistry.cxx:139:  Using C-style cast.  Use reinterpret_cast<TNamed*>(...) instead  [readability/casting] [4]
-Framework/Core/src/HistogramRegistry.cxx:168:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/src/HistogramRegistry.cxx:168:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Core/src/HistogramRegistry.cxx:190:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/src/HistogramRegistry.cxx:190:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Core/src/HistogramRegistry.cxx:266:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/HistogramRegistry.cxx:303:  Using C-style cast.  Use reinterpret_cast<TNamed*>(...) instead  [readability/casting] [4]
 Framework/Core/src/HistogramRegistry.cxx:234:  Add #include <functional> for plus<>  [build/include_what_you_use] [4]
@@ -39377,8 +39225,6 @@ Framework/Core/src/WorkflowCustomizationHelpers.cxx:42:  Add #include <vector> f
 #### `Framework/Core/src/WorkflowHelpers.cxx`
 
 ```text
-Framework/Core/src/WorkflowHelpers.cxx:323:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Core/src/WorkflowHelpers.cxx:728:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Framework/Core/src/WorkflowHelpers.cxx:988:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/WorkflowHelpers.cxx:1066:  If you can, use sizeof(buf) instead of 63 as the 2nd arg to snprintf.  [runtime/printf] [3]
 Framework/Core/src/WorkflowHelpers.cxx:745:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
@@ -39472,7 +39318,6 @@ Framework/Core/src/runDataProcessing.cxx:1552:  Using C-style cast.  Use reinter
 Framework/Core/src/runDataProcessing.cxx:2126:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2346:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2347:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2626:  Use operator || instead of or  [readability/alt_tokens] [2]
 Framework/Core/src/runDataProcessing.cxx:2734:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2804:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2812:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
@@ -40389,314 +40234,25 @@ Framework/DataTakingSupport/src/Plugin.cxx:195:  Add #include <string> for strin
 #### `Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx`
 
 ```text
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:107:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:112:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:112:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:113:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:113:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:114:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:117:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:117:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:121:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:121:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:127:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:127:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:130:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:131:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:131:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:133:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:137:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:147:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:147:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:155:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:155:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:158:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:166:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:166:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:170:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:175:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:175:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:203:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:203:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:224:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:224:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:247:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:249:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:249:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:251:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:254:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:257:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:258:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:258:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:287:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:296:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:298:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:298:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:300:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:301:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:303:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:303:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:304:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:304:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:305:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:305:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:306:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:306:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:325:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:425:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:425:  Extra space before ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:426:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:426:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:427:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:427:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:428:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:428:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:429:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:445:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:445:  Extra space before )  [whitespace/parens] [2]
+Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:474:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:495:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:496:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:505:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:506:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:506:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:507:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:550:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:550:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:603:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:603:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:604:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:604:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:605:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:605:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:613:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:619:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:619:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:622:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:622:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:625:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:625:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:630:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:637:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:652:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:660:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:660:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:661:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:675:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:682:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:691:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:695:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:695:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:709:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:711:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:715:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:719:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:719:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:720:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:785:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:785:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:789:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:789:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:792:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:792:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:797:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:797:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:802:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:803:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:826:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:834:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:834:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:835:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:837:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:837:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:840:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:840:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:841:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:841:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:852:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:855:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:856:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:915:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:916:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:917:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:917:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:921:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:922:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:924:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:924:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:933:  "exception" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:64  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:943:  public: should be indented +1 space inside class RegistryHub  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:961:  public: should be indented +1 space inside class RegistryHub  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:962:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:962:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:963:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:965:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:965:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:966:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:968:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:968:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:969:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:971:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:971:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:972:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:974:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:974:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:975:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:975:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:988:  private: should be indented +1 space inside class RegistryHub  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:996:  Anonymous namespace should be terminated with "// namespace"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1020:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1021:  "exception" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:64  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1043:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1044:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1044:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1046:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1057:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1059:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1060:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1060:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1062:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1069:  public: should be indented +1 space inside class TestGroup  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1075:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1076:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1083:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1083:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1088:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1088:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1090:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1110:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1110:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1122:  private: should be indented +1 space inside class TestGroup  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1141:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1142:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1142:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1154:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1154:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1157:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1157:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1164:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1171:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1171:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1191:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1192:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1195:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1195:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1197:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1200:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1200:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1201:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1204:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1206:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1212:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1214:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1222:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1227:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1227:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1231:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1231:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1234:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1234:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1245:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1251:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1251:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1251:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1256:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1256:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1256:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1266:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1273:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1274:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1274:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1279:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1297:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1297:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1312:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1312:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1371:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1375:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1377:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1389:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1395:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1402:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1411:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1412:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1414:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1416:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1418:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1420:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1422:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1427:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1430:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1432:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1433:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1436:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1467:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1471:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1486:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1486:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1487:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1487:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1488:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1507:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1516:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1526:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1529:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1545:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1547:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1606:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1610:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1610:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1614:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1614:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1629:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1636:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1637:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1647:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1648:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1649:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1649:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1652:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1652:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1656:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1656:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1661:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1662:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1663:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1666:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1666:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1668:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1668:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1669:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1669:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1672:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1672:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1676:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1676:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1692:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1692:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1711:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1721:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1721:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1725:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1725:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1727:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1732:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1733:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1733:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1735:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1735:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1744:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1744:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1755:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1791:  "cmath" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:410  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1792:  "iomanip" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1022  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1876:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1878:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1878:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1879:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1887:  Missing space before ( in for(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1891:  Namespace should be terminated with "// namespace Detail"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1959:  "cstddef" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:91  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1961:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
@@ -40708,1189 +40264,109 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1981:  Use int16_t/in
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1983:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1984:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1986:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2037:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2037:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2046:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2064:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2064:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2071:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2077:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2077:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2079:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2081:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2084:  Extra space for operator  ++   [whitespace/operators] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2090:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2100:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2100:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2106:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2111:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2116:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2116:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2117:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2117:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2118:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2118:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2119:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2119:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2120:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2123:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2136:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2136:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2140:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2176:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2180:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2180:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2216:  "string" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1630  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2250:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2251:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2252:  "iomanip" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1022  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2260:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2261:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2262:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2262:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2263:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2263:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2264:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2264:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2267:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2267:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2280:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2283:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2283:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2284:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2284:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2285:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2287:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2290:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2293:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2297:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2301:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2302:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2302:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2303:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2303:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2304:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2308:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2313:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2313:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2314:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2314:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2315:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2316:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2317:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2321:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2324:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2324:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2325:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2325:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2326:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2353:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2358:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2360:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2360:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2363:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2364:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2364:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2367:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2367:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2376:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2393:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2393:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2404:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2404:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2413:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2414:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2414:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2422:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2427:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2428:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2436:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2437:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2450:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2451:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2454:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2462:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2487:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2488:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2488:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2492:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2492:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2495:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2495:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2502:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2506:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2511:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2516:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2516:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2517:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2519:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2519:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2520:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2520:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2526:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2535:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2541:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2543:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2543:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2554:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2561:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2561:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2565:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2566:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2567:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2567:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2569:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2737:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2738:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2750:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2755:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2755:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2789:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2790:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2791:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2791:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2792:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2792:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2793:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2794:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2794:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2814:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2815:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2822:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2824:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2824:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2827:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2827:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2830:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2830:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2833:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2833:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2858:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2872:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2872:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2873:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2877:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2877:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2878:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2888:  "fstream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:584  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2889:  "string" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1630  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2893:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2897:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2907:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2909:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2910:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2911:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2915:  Missing space before ( in while(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2915:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2917:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2917:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2918:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2920:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2920:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2921:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2921:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2925:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2926:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2926:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2930:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2931:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2933:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2935:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2941:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2942:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2952:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2952:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2959:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2960:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2960:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2965:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2968:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2971:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2976:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2977:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2977:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2980:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2982:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2984:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2990:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2991:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2991:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2992:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2994:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2996:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3002:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3008:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3008:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3012:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3019:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3024:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3029:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3029:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3048:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3049:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3049:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3052:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3056:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3063:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3063:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3066:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3073:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3074:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3075:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3077:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3078:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3080:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3081:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3083:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3084:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3086:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3087:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3089:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3090:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3092:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3093:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3095:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3096:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3098:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3099:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3101:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3102:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3104:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3105:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3107:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3108:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3110:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3111:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3113:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3114:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3116:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3117:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3119:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3120:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3122:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3123:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3125:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3126:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3128:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3129:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3131:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3132:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3134:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3135:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3137:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3138:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3140:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3141:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3143:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3144:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3146:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3147:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3149:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3150:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3152:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3153:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3155:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3156:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3158:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3159:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3161:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3162:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3164:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3165:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3167:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3168:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3170:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3171:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3173:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3173:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3174:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3176:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3177:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3178:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3178:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3193:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3194:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3201:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3205:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3206:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3208:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3209:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3209:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3212:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3212:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3215:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3216:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3217:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3217:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3219:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3219:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3220:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3220:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3221:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3221:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3222:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3226:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3226:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3228:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3228:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3229:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3229:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3230:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3230:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3236:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3236:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3241:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3241:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3242:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3242:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3247:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3247:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3248:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3248:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3256:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3257:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3257:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3259:  private: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3260:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3260:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3274:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3278:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3278:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3279:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3280:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3280:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3281:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3281:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3291:  private: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3292:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3292:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3293:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3309:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3309:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3312:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3312:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3316:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3316:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3317:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3317:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3319:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3340:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3341:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3341:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3353:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3353:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3355:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3355:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3364:  private: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3365:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3365:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3367:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3373:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3389:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3389:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3390:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3390:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3400:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3414:  Mismatching spaces inside () in if  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3416:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3420:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3426:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3429:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3466:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3471:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3475:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3482:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3488:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3494:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3495:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3502:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3503:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3510:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3522:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3524:  "unistd.h" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3333  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3525:  "cstddef" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:91  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3526:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3562:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3580:  "fstream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:584  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3581:  "string" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1630  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3596:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3598:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3636:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3637:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3644:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3678:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3682:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3701:  Anonymous namespace should be terminated with "// namespace"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3703:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3704:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3704:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3706:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3707:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3715:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3715:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3716:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3717:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3723:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3726:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3728:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3728:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3729:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3731:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3737:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3742:  Namespace should be terminated with "// namespace Detail"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3743:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3758:  "exception" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:64  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3767:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3774:  Anonymous namespace should be terminated with "// namespace"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3779:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3780:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3780:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3830:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3854:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3879:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3880:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3880:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4005:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4017:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4017:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4018:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4018:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4103:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4105:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4106:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4112:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4123:  "fstream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:584  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4125:  "vector" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1631  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4133:  Missing spaces around =  [whitespace/operators] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4135:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4138:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4147:  private: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4148:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4148:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4151:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4152:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4153:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4153:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4155:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4155:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4161:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4162:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4163:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4173:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4175:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4175:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4184:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4185:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4186:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4187:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4187:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4191:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4201:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4204:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4207:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4215:  public: should be indented +1 space inside class CerrStream  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4218:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4221:  public: should be indented +1 space inside class CerrStream  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4231:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4233:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4234:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4239:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4248:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4248:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4252:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4260:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4260:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4266:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4308:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4372:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4374:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4374:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4377:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4377:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4382:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4384:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4384:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4403:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4419:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4419:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4440:  Extra space before ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4443:  Extra space before ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4460:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4463:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4463:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4464:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4464:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4465:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4465:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4466:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4476:  "cstdio" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4122  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4477:  "cstring" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4067  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4478:  "sstream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4124  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4487:  "unistd.h" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3333  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4494:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4495:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4495:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4496:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4496:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4497:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4499:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4503:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4503:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4506:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4510:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4511:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4615:  "limits" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:411  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4616:  "stdexcept" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:3648  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4621:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4621:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4630:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4630:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4645:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4648:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4659:  "cmath" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:410  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4703:  Anonymous namespace should be terminated with "// namespace"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4744:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4751:  "random" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:93  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4755:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4784:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4808:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4809:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4810:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4810:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4815:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4817:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4817:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4819:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4820:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4820:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4821:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4823:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4827:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4827:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4847:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4858:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4858:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4862:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4864:  Anonymous namespace should be terminated with "// namespace"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4867:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4872:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4875:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4896:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4896:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4897:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4898:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4900:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4916:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4932:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4939:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4940:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4940:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4942:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4942:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4950:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4950:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4962:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4973:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4973:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4979:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4979:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4991:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4991:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4992:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4992:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4993:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4993:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5000:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5001:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5001:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5002:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5002:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5003:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5003:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5004:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5004:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5012:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5015:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5019:  Extra space after (  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5030:  "cstdio" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4122  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5031:  "sstream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4124  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5032:  "vector" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1631  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5043:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5044:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5047:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5054:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5055:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5055:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5061:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5062:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5066:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5066:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5068:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5068:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5075:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5076:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5076:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5080:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5085:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5086:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5099:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5100:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5100:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5104:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5123:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5124:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5124:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5125:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5126:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5126:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5129:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5130:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5130:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5131:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5133:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5133:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5138:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5160:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5165:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5168:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5182:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5183:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5186:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5186:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5189:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5193:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5209:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5209:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5211:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5222:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5222:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5223:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5223:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5227:  Namespace should be terminated with "// namespace Generators"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5233:  Missing space after ,  [whitespace/comma] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5234:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5236:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5236:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5287:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5287:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5342:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5342:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5347:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5359:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5359:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5366:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5367:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5367:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5370:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5374:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5376:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5382:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5392:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5398:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5408:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5408:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5412:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5415:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5417:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5417:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5419:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5419:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5461:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5464:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5465:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5465:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5467:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5468:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5468:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5470:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5471:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5471:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5482:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5483:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5500:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5506:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5506:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5579:  Extra space before ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5581:  Extra space before ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5586:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5588:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5588:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5632:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5632:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5635:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5639:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5643:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5644:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5645:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5645:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5655:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5655:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5657:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5657:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5660:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5671:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5671:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5674:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5674:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5677:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5679:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5679:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5700:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5700:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5703:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5704:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5704:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5707:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5718:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5718:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5720:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5720:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5721:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5730:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5730:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5731:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5731:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5734:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5735:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5754:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5760:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5760:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5761:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5761:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5763:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5763:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5771:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5773:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5774:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5774:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5776:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5776:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5782:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5782:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5789:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5792:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5794:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5794:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5809:  "vector" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1631  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5816:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5825:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5825:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5829:  Missing space before ( in for(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5839:  "cstring" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4067  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5840:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5844:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5844:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5847:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5847:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5853:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5869:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5869:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5904:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5905:  "cstring" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4067  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5906:  "cctype" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1376  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5907:  "vector" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1631  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5911:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5914:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5917:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5920:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5923:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5926:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5928:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5928:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5931:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5933:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5933:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5940:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5942:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5942:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5943:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5943:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5953:  Controlled statements inside brackets of while clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5955:  Controlled statements inside brackets of while clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5960:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5962:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5962:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5963:  Missing space before ( in while(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5965:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5965:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5966:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5967:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5974:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5977:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5977:  Mismatching spaces inside () in for  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5978:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5979:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5980:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5980:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5984:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5985:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5985:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5989:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5991:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:5996:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6000:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6001:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6002:  "cstring" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4067  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6006:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6006:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6007:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6018:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6018:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6020:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6020:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6039:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6039:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6051:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6051:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6064:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6064:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6065:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6065:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6066:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6072:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6072:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6074:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6075:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6075:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6076:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6077:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6077:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6079:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6085:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6086:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6087:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6089:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6092:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6107:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6107:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6109:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6109:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6129:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6129:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6130:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6130:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6138:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6139:  "set" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1023  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6146:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6150:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6150:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6151:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6154:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6154:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6155:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6161:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6161:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6162:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6166:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6170:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6170:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6175:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6185:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6188:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6203:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6205:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6211:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6227:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6231:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6233:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6242:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6260:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6260:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6261:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6262:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6262:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6264:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6264:  Mismatching spaces inside () in if  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6264:  Should have zero or one spaces inside ( and ) in if  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6265:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6265:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6276:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6277:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6287:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6288:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6289:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6299:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6300:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6303:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6307:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6314:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6339:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6339:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6341:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6354:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6359:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6359:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6361:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6371:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6378:  Missing space before ( in while(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6381:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6389:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6389:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6396:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6396:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6399:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6399:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6406:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6413:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6413:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6414:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6414:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6417:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6417:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6420:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6421:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6421:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6424:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6429:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6429:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6430:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6430:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6447:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6452:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6452:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6453:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6453:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6454:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6455:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6455:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6461:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6463:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6463:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6474:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6478:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6479:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6480:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6480:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6483:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6486:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6487:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6488:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6512:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6512:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6520:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6520:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6528:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6535:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6536:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6542:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6544:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6545:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6551:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6551:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6553:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6553:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6559:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6559:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6560:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6560:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6567:  public: should be indented +1 space inside class final  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6568:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6568:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6569:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6576:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6580:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6580:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6585:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6585:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6589:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6595:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6603:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6603:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6605:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6608:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6608:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6614:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6616:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6616:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6627:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6628:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6632:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6632:  Mismatching spaces inside () in if  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6636:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6638:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6642:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6642:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6651:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6657:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6657:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6665:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6666:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6666:  Mismatching spaces inside () in switch  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6673:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6673:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6676:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6676:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6679:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6679:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6683:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6684:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6685:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6689:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6689:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6692:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6693:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6699:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6703:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6722:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6722:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6723:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6740:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6741:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6755:  Missing spaces around ==  [whitespace/operators] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6755:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6829:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6830:  "cstring" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4067  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6831:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6834:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6838:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6843:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6848:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6849:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6849:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6850:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6853:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6853:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6854:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6854:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6855:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6855:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6889:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6893:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6893:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6915:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6916:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6919:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6919:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6920:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6920:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6921:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6921:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6923:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6923:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6929:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6929:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6930:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6930:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6931:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6932:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6940:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6940:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6951:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6951:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6962:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6963:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6963:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6968:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6981:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6983:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6983:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6987:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6987:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6988:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6988:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6990:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6992:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6996:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6996:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6997:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6997:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6998:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7000:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7002:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7018:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7018:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7021:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7021:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7036:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7037:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7037:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7042:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7055:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7062:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7063:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7063:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7067:  Extra space after (  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7079:  "exception" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:64  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7097:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7099:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7099:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7100:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7100:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7102:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7102:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7103:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7103:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7106:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7106:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7107:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7107:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7108:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7108:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7112:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7112:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7113:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7123:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7123:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7127:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7127:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7130:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7137:  "cstdint" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:6003  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7138:  "iomanip" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1022  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7193:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7200:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7204:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7205:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7205:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7206:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7209:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7209:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7213:  Extra space for operator  ++   [whitespace/operators] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7213:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7303:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7304:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7304:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7308:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7309:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7309:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7313:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7313:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7314:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7314:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7320:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7320:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7339:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7340:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7340:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7345:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7347:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7347:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7352:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7352:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7364:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7372:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7372:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7378:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7379:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7379:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7380:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7380:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7387:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7403:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7405:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7406:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7406:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7410:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7415:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7417:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7417:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7421:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7423:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7429:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7429:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7435:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7445:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7450:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7466:  Missing space before ( in if(  [whitespace/parens] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7471:  Namespace should be terminated with "// namespace Catch"  [readability/namespace] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7541:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7542:  "cmath" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:410  [build/include] [4]
@@ -41899,119 +40375,17 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7544:  "cstdint" alre
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7545:  "sstream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4124  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7546:  "iomanip" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1022  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7547:  "limits" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:411  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7639:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7641:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7657:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7657:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7679:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7680:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7682:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7684:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7685:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7687:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7690:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7691:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7691:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7693:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7695:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7696:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7696:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7698:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7755:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7755:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7805:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7806:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7806:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7807:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7807:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7809:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7809:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7811:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7821:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7822:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7822:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7823:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7838:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7838:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7840:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7840:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7845:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7845:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7847:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7847:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7852:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7852:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7854:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7854:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7859:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7859:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7861:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7861:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7883:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7886:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7889:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7892:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7923:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7924:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7946:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7948:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7948:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7949:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7949:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7956:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7990:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7990:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7991:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7992:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7993:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7994:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:7995:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8007:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8007:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8019:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8027:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8045:  public: should be indented +1 space inside class AssertionPrinter  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8130:  private: should be indented +1 space inside class AssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8132:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8184:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8184:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8185:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8185:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8200:  private: should be indented +1 space inside class AssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8215:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8219:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8221:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8229:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8235:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8236:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8241:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8249:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8250:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8250:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8254:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8255:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8255:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8257:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8257:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8267:  "cstdio" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4122  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8272:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8289:  public: should be indented +1 space inside class ConsoleAssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8327:  Controlled statements inside brackets of switch clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8392:  private: should be indented +1 space inside class ConsoleAssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8400:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8407:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8408:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8409:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8423:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8438:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8444:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8482:  public: should be indented +1 space inside class Duration  [whitespace/indent] [3]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8545:  public: should be indented +1 space inside class TablePrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8546:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8547:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8547:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8548:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8548:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8559:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8560:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8561:  Tab found; better to use spaces  [whitespace/tab] [1]
@@ -42019,20 +40393,8 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8563:  Tab found; bet
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8564:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8565:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8566:  Tab found; better to use spaces  [whitespace/tab] [1]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8617:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8617:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8629:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8645:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8649:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8682:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8682:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8699:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8700:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8702:  Tab found; better to use spaces  [whitespace/tab] [1]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8702:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8702:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8703:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8703:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8705:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8706:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8707:  Tab found; better to use spaces  [whitespace/tab] [1]
@@ -42041,566 +40403,33 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8709:  Tab found; bet
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8710:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8712:  Tab found; better to use spaces  [whitespace/tab] [1]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8713:  Tab found; better to use spaces  [whitespace/tab] [1]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8727:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8739:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8740:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8740:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8753:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8753:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8760:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8760:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8784:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8784:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8785:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8797:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8797:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8809:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8809:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8810:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8810:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8811:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8811:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8822:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8822:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8848:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8848:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8854:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8855:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8856:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8871:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8872:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8873:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8874:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8874:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8876:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8877:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8877:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8879:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8880:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8880:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8882:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8883:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8883:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8885:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8886:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8886:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8904:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8905:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8910:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8910:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8910:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8911:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8911:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8912:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8915:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8917:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8917:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8918:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8918:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8922:  private: should be indented +1 space inside struct BySectionInfo  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8930:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8931:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8934:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8935:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8955:  Namespace should be terminated with "// namespace Detail"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8964:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8966:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8966:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8971:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8971:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8976:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8978:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8978:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8981:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8981:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8983:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8983:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8990:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8990:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:8995:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9012:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9012:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9015:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9016:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9024:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9024:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9025:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9025:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9026:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9027:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9029:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9029:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9035:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9037:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9037:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9038:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9038:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9046:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9048:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9058:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9060:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9061:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9062:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9063:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9065:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9067:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9072:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9073:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9074:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9075:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9076:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9077:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9079:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9080:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9082:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9083:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9084:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9090:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9092:  "cstdio" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4122  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9093:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9094:  "iomanip" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1022  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9120:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9126:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9132:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9132:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9135:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9135:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9140:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9151:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9173:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9175:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9175:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9181:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9186:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9188:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9196:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9197:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9198:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9201:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9202:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9203:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9203:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9204:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9205:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9206:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9207:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9214:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9218:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9223:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9225:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9232:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9232:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9234:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9235:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9235:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9236:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9237:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9238:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9239:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9246:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9257:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9257:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9259:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9260:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9261:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9262:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9262:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9288:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9288:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9310:  public: should be indented +1 space inside class SummaryColumn  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9311:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9311:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9312:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9312:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9314:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9314:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9316:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9319:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9319:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9322:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9322:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9325:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9325:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9331:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9331:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9335:  private: should be indented +1 space inside class SummaryColumn  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9342:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9348:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9348:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9355:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9359:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9359:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9360:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9368:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9372:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9378:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9381:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9383:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9392:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9393:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9394:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9394:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9395:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9396:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9397:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9397:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9398:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9399:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9400:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9400:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9401:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9402:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9404:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9404:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9406:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9407:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9408:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9408:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9409:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9409:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9410:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9410:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9418:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9419:  "ctime" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:4750  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9420:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9421:  "iomanip" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1022  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9442:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9459:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9468:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9470:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9470:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9475:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9475:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9477:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9477:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9479:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9479:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9485:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9486:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9487:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9498:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9499:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9499:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9500:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9500:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9507:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9511:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9512:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9514:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9514:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9517:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9520:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9520:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9525:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9525:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9529:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9530:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9530:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9533:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9533:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9534:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9534:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9535:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9535:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9536:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9536:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9537:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9538:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9538:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9539:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9540:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9540:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9542:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9542:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9543:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9559:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9560:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9560:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9562:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9562:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9563:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9563:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9566:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9571:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9571:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9575:  Extra space after (  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9575:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9577:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9589:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9592:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9596:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9596:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9597:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9600:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9603:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9603:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9604:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9605:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9605:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9606:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9606:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9608:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9609:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9609:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9610:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9610:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9612:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9612:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9617:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9617:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9624:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9624:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9627:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9628:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9628:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9629:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9630:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9630:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9632:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9633:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9634:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9634:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9636:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9636:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9639:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9647:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9652:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9676:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9676:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9678:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9679:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9697:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9699:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9700:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9704:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9704:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9713:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9723:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9729:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9741:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9741:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9744:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9746:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9746:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9750:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9752:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9752:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9756:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9758:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9758:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9762:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9767:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9769:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9769:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9772:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9774:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9774:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9778:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9784:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9786:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9786:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9790:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9792:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9792:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9797:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9800:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9800:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9804:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9806:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9806:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9810:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9812:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9812:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9816:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9824:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9824:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9829:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9831:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9831:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9835:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9848:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9848:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9852:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9854:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9854:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9858:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9860:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9860:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9865:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9867:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9867:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9880:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9880:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9905:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9909:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9909:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9918:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9919:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9944:  Anonymous namespace should be terminated with "// namespace"  [readability/namespace] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9949:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9949:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9954:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9963:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9963:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:9993:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10083:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10087:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10095:  "algorithm" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1019  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10096:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10108:  public: should be indented +1 space inside class TapAssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10118:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10196:  private: should be indented +1 space inside class TapAssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10210:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10224:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10224:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10248:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10248:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10249:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10249:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10262:  private: should be indented +1 space inside class TapAssertionPrinter  [whitespace/indent] [3]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10274:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10281:  Extra space after ( in function call  [whitespace/parens] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10312:  "cassert" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:90  [build/include] [4]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10313:  "ostream" already included at ./Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:1632  [build/include] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10346:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10347:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10351:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10353:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10353:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10422:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10422:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10423:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10486:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10487:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10504:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10506:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10507:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10507:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10510:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10511:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10511:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10513:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10514:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10514:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10521:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10525:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10527:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10528:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10529:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10531:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10531:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10538:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10539:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10539:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10540:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10541:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10542:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10543:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10543:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10548:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10550:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10556:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10558:  Missing space before ( in for(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10559:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10560:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10560:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10561:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10561:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10562:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10562:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10564:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10564:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10565:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10565:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10566:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10566:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10578:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10579:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10580:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10581:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10583:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10585:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10586:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10587:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10588:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10592:  Missing space before ( in switch(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10594:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10594:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10595:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10596:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10600:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10600:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10601:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10602:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10606:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10607:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10613:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10613:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10614:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10615:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10619:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10619:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10620:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10621:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10628:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10632:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10633:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10633:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10636:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10636:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10637:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10637:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10638:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10638:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10639:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10639:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10640:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10640:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10643:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10643:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10650:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10651:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10651:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10652:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10652:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10653:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10654:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10654:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10657:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10658:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10659:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10659:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10660:  Missing space before ( in if(  [whitespace/parens] [5]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10661:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10661:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10666:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10667:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10667:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10668:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10669:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10670:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10671:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10672:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10672:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10673:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10674:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10675:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10676:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10677:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10677:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10681:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10738:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10738:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10740:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10740:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10741:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10742:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10743:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10743:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10744:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10745:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10746:  Extra space after ( in function call  [whitespace/parens] [4]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:10746:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.cxx:2711:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
@@ -42651,12 +40480,8 @@ Framework/Foundation/include/Framework/Pack.h:339:  Add #include <tuple> for tup
 
 ```text
 Framework/Foundation/include/Framework/Signpost.h:91:  "os/log.h" already included at ./Framework/Foundation/include/Framework/Signpost.h:19  [build/include] [4]
-Framework/Foundation/include/Framework/Signpost.h:94:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/include/Framework/Signpost.h:95:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/include/Framework/Signpost.h:95:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/Signpost.h:96:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/include/Framework/Signpost.h:96:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Foundation/include/Framework/Signpost.h:97:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/include/Framework/Signpost.h:97:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 Framework/Foundation/include/Framework/Signpost.h:148:  "atomic" already included at ./Framework/Foundation/include/Framework/Signpost.h:15  [build/include] [4]
 Framework/Foundation/include/Framework/Signpost.h:149:  "array" already included at ./Framework/Foundation/include/Framework/Signpost.h:16  [build/include] [4]
@@ -42674,37 +40499,25 @@ Framework/Foundation/include/Framework/Signpost.h:493:  Using C-style cast.  Use
 #### `Framework/Foundation/include/Framework/StructToTuple.h`
 
 ```text
-Framework/Foundation/include/Framework/StructToTuple.h:161:  Extra space before )  [whitespace/parens] [2]
-Framework/Foundation/include/Framework/StructToTuple.h:175:  Extra space before )  [whitespace/parens] [2]
 Framework/Foundation/include/Framework/StructToTuple.h:195:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:195:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:195:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:215:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:215:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:215:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:235:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:235:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:235:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:255:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:255:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:255:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:275:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:275:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:275:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:295:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:295:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:295:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:315:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:315:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:315:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:335:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:335:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:335:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:355:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:355:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:355:  Missing space after ,  [whitespace/comma] [3]
 Framework/Foundation/include/Framework/StructToTuple.h:374:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Framework/Foundation/include/Framework/StructToTuple.h:374:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Framework/Foundation/include/Framework/StructToTuple.h:374:  Missing space after ,  [whitespace/comma] [3]
 ```
 
@@ -43094,7 +40907,6 @@ Framework/Utils/include/DPLUtils/DPLRawPageSequencer.h:75:  Add #include <vector
 
 ```text
 Framework/Utils/include/DPLUtils/DPLRawParser.h:74:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Framework/Utils/include/DPLUtils/DPLRawParser.h:145:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Framework/Utils/include/DPLUtils/DPLRawParser.h:216:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Framework/Utils/include/DPLUtils/DPLRawParser.h:123:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
 Framework/Utils/include/DPLUtils/DPLRawParser.h:246:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -43106,7 +40918,6 @@ Framework/Utils/include/DPLUtils/DPLRawParser.h:352:  Add #include <vector> for 
 
 ```text
 Framework/Utils/include/DPLUtils/MakeRootTreeWriterSpec.h:327:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Framework/Utils/include/DPLUtils/MakeRootTreeWriterSpec.h:505:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Utils/include/DPLUtils/MakeRootTreeWriterSpec.h:203:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Framework/Utils/include/DPLUtils/MakeRootTreeWriterSpec.h:630:  Add #include <utility> for forward  [build/include_what_you_use] [4]
 Framework/Utils/include/DPLUtils/MakeRootTreeWriterSpec.h:640:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
@@ -43121,7 +40932,6 @@ Framework/Utils/include/DPLUtils/RawParser.h:89:  Use int16_t/int64_t/etc, rathe
 Framework/Utils/include/DPLUtils/RawParser.h:287:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Utils/include/DPLUtils/RawParser.h:319:  You don't need a ; after a }  [readability/braces] [4]
 Framework/Utils/include/DPLUtils/RawParser.h:527:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Framework/Utils/include/DPLUtils/RawParser.h:562:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Framework/Utils/include/DPLUtils/RawParser.h:543:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
 ```
 
@@ -43132,8 +40942,6 @@ Framework/Utils/include/DPLUtils/RootTreeReader.h:53:  Single-parameter construc
 Framework/Utils/include/DPLUtils/RootTreeReader.h:203:  You don't need a ; after a }  [readability/braces] [4]
 Framework/Utils/include/DPLUtils/RootTreeReader.h:203:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Framework/Utils/include/DPLUtils/RootTreeReader.h:229:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:266:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Framework/Utils/include/DPLUtils/RootTreeReader.h:329:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 ```
 
 #### `Framework/Utils/include/DPLUtils/RootTreeWriter.h`
@@ -43143,7 +40951,6 @@ Framework/Utils/include/DPLUtils/RootTreeWriter.h:34:  "functional" already incl
 Framework/Utils/include/DPLUtils/RootTreeWriter.h:717:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 Framework/Utils/include/DPLUtils/RootTreeWriter.h:734:  Using C-style cast.  Use reinterpret_cast<VecBase*>(...) instead  [readability/casting] [4]
 Framework/Utils/include/DPLUtils/RootTreeWriter.h:774:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Utils/include/DPLUtils/RootTreeWriter.h:808:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Framework/Utils/include/DPLUtils/RootTreeWriter.h:471:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 ```
 
@@ -43244,7 +41051,6 @@ Framework/Utils/test/test_RootTreeReader.cxx:121:  Add #include <string> for str
 ```text
 Framework/Utils/test/test_RootTreeWriter.cxx:126:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
 Framework/Utils/test/test_RootTreeWriter.cxx:148:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Utils/test/test_RootTreeWriter.cxx:276:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Utils/test/test_RootTreeWriter.cxx:134:  Add #include <string> for string  [build/include_what_you_use] [4]
 Framework/Utils/test/test_RootTreeWriter.cxx:192:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
@@ -43252,8 +41058,6 @@ Framework/Utils/test/test_RootTreeWriter.cxx:192:  Add #include <utility> for mo
 #### `Framework/Utils/test/test_RootTreeWriterWorkflow.cxx`
 
 ```text
-Framework/Utils/test/test_RootTreeWriterWorkflow.cxx:217:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
-Framework/Utils/test/test_RootTreeWriterWorkflow.cxx:236:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Framework/Utils/test/test_RootTreeWriterWorkflow.cxx:183:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 Framework/Utils/test/test_RootTreeWriterWorkflow.cxx:194:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -43293,6 +41097,34 @@ GPU/Common/GPUCommonArray.h:34:  You don't need a ; after a }  [readability/brac
 GPU/Common/GPUCommonArray.h:35:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
+#### `GPU/Common/GPUCommonDoubleBinary64.h`
+
+```text
+GPU/Common/GPUCommonDoubleBinary64.h:49:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:157:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:188:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:231:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:267:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:268:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:311:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:331:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:388:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:389:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:390:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:391:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:450:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:451:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:452:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:453:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:458:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:459:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:460:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:462:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:513:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:518:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonDoubleBinary64.h:548:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+```
+
 #### `GPU/Common/GPUCommonHelpers.h`
 
 ```text
@@ -43303,11 +41135,7 @@ GPU/Common/GPUCommonHelpers.h:77:  Single-parameter constructors should be marke
 #### `GPU/Common/GPUCommonLogger.h`
 
 ```text
-GPU/Common/GPUCommonLogger.h:62:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 GPU/Common/GPUCommonLogger.h:72:  "cstdio" already included at ./GPU/Common/GPUCommonLogger.h:20  [build/include] [4]
-GPU/Common/GPUCommonLogger.h:74:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/Common/GPUCommonLogger.h:76:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/Common/GPUCommonLogger.h:78:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 ```
 
 #### `GPU/Common/GPUCommonMath.h`
@@ -43318,13 +41146,13 @@ GPU/Common/GPUCommonMath.h:214:  Using C-style cast.  Use reinterpret_cast<char*
 GPU/Common/GPUCommonMath.h:263:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/Common/GPUCommonMath.h:298:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 GPU/Common/GPUCommonMath.h:299:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:554:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:560:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:562:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:566:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:572:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:574:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/Common/GPUCommonMath.h:366:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+GPU/Common/GPUCommonMath.h:568:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:574:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:576:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:580:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:586:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:588:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/Common/GPUCommonMath.h:368:  Add #include <utility> for swap  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/Common/GPUCommonRtypes.h`
@@ -43450,6 +41278,7 @@ GPU/GPUTracking/Base/GPUReconstruction.h:472:  Using C-style cast.  Use reinterp
 #### `GPU/GPUTracking/Base/GPUReconstructionCPU.cxx`
 
 ```text
+GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:103:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:177:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:179:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -43604,6 +41433,7 @@ GPU/GPUTracking/Base/GPUReconstructionLibrary.cxx:194:  Add #include <string> fo
 #### `GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx`
 
 ```text
+GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:50:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:110:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:87:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
@@ -43635,6 +41465,7 @@ GPU/GPUTracking/Base/GPUReconstructionProcessing.h:253:  Add #include <algorithm
 #### `GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx`
 
 ```text
+GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:57:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:74:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:139:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -43662,6 +41493,8 @@ GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h:79:  Add #include <memory> for
 #### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx`
 
 ```text
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:50:  Consider using rand_r(...) instead of rand(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:192:  You don't need a ; after a }  [readability/braces] [4]
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:143:  Never use sprintf. Use snprintf instead.  [runtime/printf] [5]
@@ -43671,9 +41504,17 @@ GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:266:  Add #include <ve
 GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:286:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 ```
 
+#### `GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h`
+
+```text
+GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:26:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:36:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+```
+
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
 
 ```text
+GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:130:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:203:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:205:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -43700,7 +41541,7 @@ GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:239:  Add #include <string>
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:248:  Add #include <cstdio> for sscanf  [build/include_what_you_use] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:271:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:550:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:16:  GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx should include its header file GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h  [build/include] [5]
+GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:19:  GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx should include its header file GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h  [build/include] [5]
 ```
 
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h`
@@ -43713,6 +41554,8 @@ GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h:43:  "virtual" is redundant s
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx`
 
 ```text
+GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:38:  Using C-style cast.  Use reinterpret_cast<cl_event*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:40:  Using C-style cast.  Use reinterpret_cast<cl_event*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:57:  Add #include <string> for string  [build/include_what_you_use] [4]
@@ -43749,6 +41592,7 @@ GPU/GPUTracking/DataCompression/GPUTPCCompression.cxx:185:  Using C-style cast. 
 #### `GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx`
 
 ```text
+GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:115:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:265:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:296:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -43761,8 +41605,6 @@ GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:394:  Using depreca
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:396:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:409:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:411:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:421:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:479:  Use operator ! instead of not  [readability/alt_tokens] [2]
 ```
 
 #### `GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h`
@@ -43771,15 +41613,28 @@ GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:479:  Use operator 
 GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h:38:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
+#### `GPU/GPUTracking/DataCompression/GPUTPCCompressionTrackModel.cxx`
+
+```text
+GPU/GPUTracking/DataCompression/GPUTPCCompressionTrackModel.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
+```
+
 #### `GPU/GPUTracking/DataCompression/GPUTPCDecompression.cxx`
 
 ```text
 GPU/GPUTracking/DataCompression/GPUTPCDecompression.cxx:121:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
+#### `GPU/GPUTracking/DataCompression/GPUTPCDecompressionKernels.cxx`
+
+```text
+GPU/GPUTracking/DataCompression/GPUTPCDecompressionKernels.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
+```
+
 #### `GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx`
 
 ```text
+GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:23:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:84:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:92:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:51:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
@@ -43795,6 +41650,7 @@ GPU/GPUTracking/DataTypes/CalibdEdxContainer.cxx:248:  Using C-style cast.  Use 
 #### `GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.cxx`
 
 ```text
+GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.cxx:24:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.cxx:189:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -43883,13 +41739,26 @@ GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:88:  Using C-style cast.  Use
 #### `GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx`
 
 ```text
+GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx:36:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+```
+
+#### `GPU/GPUTracking/DataTypes/GPUTRDTrack.cxx`
+
+```text
+GPU/GPUTracking/DataTypes/GPUTRDTrack.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUTRDTrack.h`
 
 ```text
 GPU/GPUTracking/DataTypes/GPUTRDTrack.h:52:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+```
+
+#### `GPU/GPUTracking/DataTypes/GPUTRDTrackO2.cxx`
+
+```text
+GPU/GPUTracking/DataTypes/GPUTRDTrackO2.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUTriggerOutputs.h`
@@ -43934,12 +41803,6 @@ GPU/GPUTracking/Debug/GPUROOTDumpCore.h:54:  Single-parameter constructors shoul
 
 ```text
 GPU/GPUTracking/Debug/GPUTPCClusterFilter.cxx:29:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h`
-
-```text
-GPU/GPUTracking/Definitions/GPUDefConstantsAndSettings.h:26:  Extra space before ( in function call  [whitespace/parens] [4]
 ```
 
 #### `GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h`
@@ -44001,6 +41864,7 @@ GPU/GPUTracking/Global/GPUChainITS.h:53:  Add #include <memory> for unique_ptr<>
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
 
 ```text
+GPU/GPUTracking/Global/GPUChainTracking.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:124:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:137:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:264:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -44087,31 +41951,13 @@ GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:790:  Using C-style cast.
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:806:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:809:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:927:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1013:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1014:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1073:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1077:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1078:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1241:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1243:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1270:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1271:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1271:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1285:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1285:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1291:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1291:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1305:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1305:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1307:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1307:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1321:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1321:  Missing space before ( in if(  [whitespace/parens] [5]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1347:  Missing space before ( in if(  [whitespace/parens] [5]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1406:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1441:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1444:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1456:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1470:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1472:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1476:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -44200,6 +42046,7 @@ GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:164:  Add #include <algorithm>
 #### `GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx`
 
 ```text
+GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx:36:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 ```
 
@@ -44235,6 +42082,8 @@ GPU/GPUTracking/Global/GPUErrors.cxx:93:  Add #include <algorithm> for min  [bui
 #### `GPU/GPUTracking/Interface/GPUO2Interface.cxx`
 
 ```text
+GPU/GPUTracking/Interface/GPUO2Interface.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUTracking/Interface/GPUO2Interface.cxx:24:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Interface/GPUO2Interface.cxx:51:  You don't need a ; after a }  [readability/braces] [4]
 GPU/GPUTracking/Interface/GPUO2Interface.cxx:150:  If you can, use sizeof(fname) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
 GPU/GPUTracking/Interface/GPUO2Interface.cxx:156:  If you can, use sizeof(fname) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
@@ -44307,14 +42156,7 @@ GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:410:  Using C-style cast.  Use static_
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:410:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:532:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:702:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:796:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:812:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:900:  If/else bodies with multiple statements require braces  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:903:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:904:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:919:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:953:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1016:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1028:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1176:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1370:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -44357,6 +42199,7 @@ GPU/GPUTracking/Merger/GPUTPCGMMerger.h:221:  Add #include <vector> for vector<>
 #### `GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx`
 
 ```text
+GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:29:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:72:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:83:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:178:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -44378,6 +42221,7 @@ GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx:82:  Using C-style cast.  Use static
 #### `GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx`
 
 ```text
+GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:563:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:657:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:658:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
@@ -44387,13 +42231,19 @@ GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:680:  Using C-style cast.  Use sta
 GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:681:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
+#### `GPU/GPUTracking/Merger/GPUTPCGMSectorTrack.cxx`
+
+```text
+GPU/GPUTracking/Merger/GPUTPCGMSectorTrack.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
+```
+
 #### `GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx`
 
 ```text
+GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:34:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:115:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:133:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:155:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:172:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:181:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:219:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:226:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -44406,9 +42256,7 @@ GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:556:  Using C-style cast.  Use sta
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:684:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:687:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:791:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:914:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:924:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:947:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:947:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:947:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
@@ -44431,6 +42279,7 @@ GPU/GPUTracking/Merger/macros/checkPropagation.C:175:  Add #include <iostream> f
 #### `GPU/GPUTracking/Refit/GPUTrackingRefit.cxx`
 
 ```text
+GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:290:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:301:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:323:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -44446,6 +42295,7 @@ GPU/GPUTracking/SectorTracker/GPUTPCDef.h:29:  Namespace should be terminated wi
 #### `GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx`
 
 ```text
+GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:74:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:129:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:146:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
@@ -44495,6 +42345,7 @@ GPU/GPUTracking/SectorTracker/GPUTPCStartHitsSorter.cxx:46:  Using C-style cast.
 #### `GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx`
 
 ```text
+GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:93:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:96:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:98:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
@@ -44555,25 +42406,17 @@ GPU/GPUTracking/SectorTracker/GPUTPCTracklet.h:33:  You don't need a ; after a }
 #### `GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx`
 
 ```text
+GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:60:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:92:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:118:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:134:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:140:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:157:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:172:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:189:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:194:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:226:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:249:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:273:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:279:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:300:  Using C-style cast.  Use reinterpret_cast<GPUTPCTrackParam*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:364:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:373:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:435:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:462:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:471:  Controlled statements inside brackets of for clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:503:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:476:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
@@ -44589,6 +42432,7 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackletSelector.cxx:110:  Using C-style cas
 #### `GPU/GPUTracking/Standalone/Benchmark/standalone.cxx`
 
 ```text
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:83:  Static/global string variables are not permitted.  [runtime/string] [4]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:334:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:373:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
@@ -44613,10 +42457,23 @@ GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h:113:  Add #include <a
 GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h:127:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
+#### `GPU/GPUTracking/Standalone/tools/createGeo.C`
+
+```text
+GPU/GPUTracking/Standalone/tools/createGeo.C:23:  Do not include .inc files from other packages  [build/include] [4]
+```
+
+#### `GPU/GPUTracking/Standalone/tools/createLUT.C`
+
+```text
+GPU/GPUTracking/Standalone/tools/createLUT.C:21:  Do not include .inc files from other packages  [build/include] [4]
+```
+
 #### `GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C`
 
 ```text
 GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C:21:  Missing spaces around =  [whitespace/operators] [4]
+GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C:27:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C:34:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 ```
 
@@ -44644,7 +42501,6 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:112:  Using C-styl
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:113:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:223:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:378:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:445:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:556:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:557:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:558:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
@@ -44659,21 +42515,22 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:751:  Using C-styl
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:35:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
+#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFClusterizer.cxx`
+
+```text
+GPU/GPUTracking/TPCClusterFinder/GPUTPCCFClusterizer.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
+```
+
 #### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx`
 
 ```text
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:112:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:143:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:177:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:185:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:241:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:249:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:306:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:322:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:559:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:664:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:679:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:724:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:612:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 ```
 
@@ -44772,6 +42629,7 @@ GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.h:64:  Add #include <me
 
 ```text
 GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:47:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:62:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:73:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:81:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
@@ -44820,10 +42678,10 @@ GPU/GPUTracking/TRDTracking/GPUTRDInterfaces.h:48:  You don't need a ; after a }
 #### `GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx`
 
 ```text
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1077:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1086:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1079:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1088:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:43:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1013:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
+GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1015:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h`
@@ -44838,7 +42696,6 @@ GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h:85:  You don't need a ; after a
 
 ```text
 GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:769:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1329:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1329:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1504:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1801:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
@@ -44920,6 +42777,8 @@ GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:245:  Use int16_t/int64_t/etc
 #### `GPU/GPUTracking/display/GPUDisplay.cxx`
 
 ```text
+GPU/GPUTracking/display/GPUDisplay.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUTracking/display/GPUDisplay.cxx:43:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/display/GPUDisplay.cxx:285:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/GPUDisplay.cxx:286:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/GPUDisplay.cxx:287:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
@@ -45132,6 +42991,7 @@ GPU/GPUTracking/display/frontend/GPUDisplayGUIWrapper.cxx:32:  Add #include <mem
 #### `GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx`
 
 ```text
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:156:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:159:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:320:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
@@ -45153,6 +43013,7 @@ GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:542:  Add #include <algorith
 #### `GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx`
 
 ```text
+GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:69:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
@@ -45210,6 +43071,7 @@ GPU/GPUTracking/display/helpers/field-uniform-exporter.cxx:88:  Add #include <st
 #### `GPU/GPUTracking/display/render/GPUDisplayDraw.cxx`
 
 ```text
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:45:  Using C-style cast.  Use reinterpret_cast<GPUTRDGeometry*>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:67:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:127:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
@@ -45228,6 +43090,8 @@ GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:345:  Add #include <algorithm>
 #### `GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx`
 
 ```text
+GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:26:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:82:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:129:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:138:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
@@ -45243,6 +43107,8 @@ GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:233:  Add #include <alg
 #### `GPU/GPUTracking/qa/GPUQA.cxx`
 
 ```text
+GPU/GPUTracking/qa/GPUQA.cxx:41:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUTracking/qa/GPUQA.cxx:49:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/qa/GPUQA.cxx:197:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/qa/GPUQA.cxx:198:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/qa/GPUQA.cxx:199:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
@@ -45332,6 +43198,7 @@ GPU/GPUTracking/qa/GPUQAHelper.h:135:  Single-parameter constructors should be m
 
 ```text
 GPU/GPUTracking/qa/genEvents.cxx:27:  "iostream" already included at ./GPU/GPUTracking/qa/genEvents.cxx:15  [build/include] [4]
+GPU/GPUTracking/qa/genEvents.cxx:35:  Do not include .inc files from other packages  [build/include] [4]
 GPU/GPUTracking/qa/genEvents.cxx:61:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 GPU/GPUTracking/qa/genEvents.cxx:108:  If you can, use sizeof(name) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
 GPU/GPUTracking/qa/genEvents.cxx:110:  If you can, use sizeof(title) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
@@ -45403,7 +43270,6 @@ GPU/GPUTracking/utils/qconfig.h:61:  If/else bodies with multiple statements req
 GPU/GPUTracking/utils/qconfig.h:70:  If/else bodies with multiple statements require braces  [readability/braces] [4]
 GPU/GPUTracking/utils/qconfig.h:79:  If/else bodies with multiple statements require braces  [readability/braces] [4]
 GPU/GPUTracking/utils/qconfig.h:114:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/utils/qconfig.h:114:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 GPU/GPUTracking/utils/qconfig.h:121:  If/else bodies with multiple statements require braces  [readability/braces] [4]
 GPU/GPUTracking/utils/qconfig.h:129:  If/else bodies with multiple statements require braces  [readability/braces] [4]
 GPU/GPUTracking/utils/qconfig.h:137:  If/else bodies with multiple statements require braces  [readability/braces] [4]
@@ -45763,6 +43629,7 @@ GPU/TPCFastTransformation/macro/generateTPCCorrectionNTuple.C:79:  Add #include 
 #### `GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx`
 
 ```text
+GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
 GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx:42:  Consider using rand_r(...) instead of rand(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
 GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx:159:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
 ```
@@ -46060,8 +43927,6 @@ GPU/Workflow/src/GPUWorkflowSpec.cxx:1310:  Add #include <string> for string  [b
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowTPC.cxx:161:  Use operator ! instead of not  [readability/alt_tokens] [2]
-GPU/Workflow/src/GPUWorkflowTPC.cxx:200:  Use operator ! instead of not  [readability/alt_tokens] [2]
 GPU/Workflow/src/GPUWorkflowTPC.cxx:331:  Add #include <string> for string  [build/include_what_you_use] [4]
 GPU/Workflow/src/GPUWorkflowTPC.cxx:373:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
@@ -46072,7 +43937,7 @@ GPU/Workflow/src/GPUWorkflowTPC.cxx:373:  Add #include <utility> for move  [buil
 GPU/Workflow/src/O2GPUDPLDisplay.cxx:47:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 GPU/Workflow/src/O2GPUDPLDisplay.cxx:70:  Add #include <utility> for move  [build/include_what_you_use] [4]
 GPU/Workflow/src/O2GPUDPLDisplay.cxx:181:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/Workflow/src/O2GPUDPLDisplay.cxx:193:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+GPU/Workflow/src/O2GPUDPLDisplay.cxx:194:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/Workflow/src/gpu-reco-workflow.cxx`
@@ -46320,40 +44185,7 @@ Generators/share/external/trigger_multiplicity.C:15:  Add #include <vector> for 
 #### `Generators/src/AODToHepMC.cxx`
 
 ```text
-Generators/src/AODToHepMC.cxx:52:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:74:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:154:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:178:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:208:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:249:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:252:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:305:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:327:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:343:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:354:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:363:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:363:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:364:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:374:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:391:  An else should appear on the same line as the preceding }  [whitespace/newline] [4]
 Generators/src/AODToHepMC.cxx:391:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Generators/src/AODToHepMC.cxx:411:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:411:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:453:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:485:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:497:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:512:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:520:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:532:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:535:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:535:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:536:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:554:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:563:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:563:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:567:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:571:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/AODToHepMC.cxx:598:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Generators/src/AODToHepMC.cxx:561:  Add #include <string> for string  [build/include_what_you_use] [4]
 Generators/src/AODToHepMC.cxx:597:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
@@ -46374,8 +44206,6 @@ Generators/src/FlowMapper.cxx:63:  Add #include <memory> for make_unique<>  [bui
 #### `Generators/src/Generator.cxx`
 
 ```text
-Generators/src/Generator.cxx:155:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Generators/src/Generator.cxx:170:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Generators/src/Generator.cxx:184:  Add #include <map> for map<>  [build/include_what_you_use] [4]
 Generators/src/Generator.cxx:468:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -46389,15 +44219,7 @@ Generators/src/GeneratorFactory.cxx:273:  Add #include <string> for string  [bui
 #### `Generators/src/GeneratorFileOrCmd.cxx`
 
 ```text
-Generators/src/GeneratorFileOrCmd.cxx:105:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorFileOrCmd.cxx:105:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/GeneratorFileOrCmd.cxx:108:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorFileOrCmd.cxx:108:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/GeneratorFileOrCmd.cxx:111:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorFileOrCmd.cxx:111:  Use operator && instead of and  [readability/alt_tokens] [2]
 Generators/src/GeneratorFileOrCmd.cxx:133:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorFileOrCmd.cxx:236:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorFileOrCmd.cxx:294:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Generators/src/GeneratorFileOrCmd.cxx:284:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -46416,54 +44238,16 @@ Generators/src/GeneratorFromFile.cxx:568:  Add #include <string> for string  [bu
 #### `Generators/src/GeneratorHepMC.cxx`
 
 ```text
-Generators/src/GeneratorHepMC.cxx:120:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:136:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:136:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:142:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:155:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:165:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:165:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:172:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:221:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:236:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:236:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:249:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:249:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:272:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:272:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:273:  Use operator && instead of and  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:545:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:573:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:590:  Use operator && instead of and  [readability/alt_tokens] [2]
 Generators/src/GeneratorHepMC.cxx:590:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorHepMC.cxx:607:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:608:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:608:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:614:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:624:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:624:  Use operator || instead of or  [readability/alt_tokens] [2]
 Generators/src/GeneratorHepMC.cxx:632:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorHepMC.cxx:641:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorHepMC.cxx:663:  Use operator || instead of or  [readability/alt_tokens] [2]
 Generators/src/GeneratorHepMC.cxx:663:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorHepMC.cxx:690:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorHepMC.cxx:695:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorHepMC.cxx:696:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorHepMC.cxx:707:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorHepMC.cxx:708:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:732:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:777:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:780:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:785:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:791:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:800:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:824:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:830:  Use operator || instead of or  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:831:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorHepMC.cxx:851:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Generators/src/GeneratorHepMC.cxx:859:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorHepMC.cxx:860:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorHepMC.cxx:867:  Use operator && instead of and  [readability/alt_tokens] [2]
 Generators/src/GeneratorHepMC.cxx:270:  Add #include <list> for list<>  [build/include_what_you_use] [4]
 Generators/src/GeneratorHepMC.cxx:622:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 Generators/src/GeneratorHepMC.cxx:697:  Add #include <utility> for swap  [build/include_what_you_use] [4]
@@ -46473,8 +44257,6 @@ Generators/src/GeneratorHepMC.cxx:796:  Add #include <string> for string  [build
 #### `Generators/src/GeneratorHybrid.cxx`
 
 ```text
-Generators/src/GeneratorHybrid.cxx:88:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
-Generators/src/GeneratorHybrid.cxx:261:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Generators/src/GeneratorHybrid.cxx:162:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 Generators/src/GeneratorHybrid.cxx:407:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Generators/src/GeneratorHybrid.cxx:574:  Add #include <utility> for move  [build/include_what_you_use] [4]
@@ -46494,16 +44276,9 @@ Generators/src/GeneratorPythia8.cxx:33:  "CommonUtils/ConfigurationMacroHelper.h
 Generators/src/GeneratorPythia8.cxx:97:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Generators/src/GeneratorPythia8.cxx:324:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorPythia8.cxx:325:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorPythia8.cxx:357:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorPythia8.cxx:455:  Use operator && instead of and  [readability/alt_tokens] [2]
 Generators/src/GeneratorPythia8.cxx:466:  Missing space after ,  [whitespace/comma] [3]
 Generators/src/GeneratorPythia8.cxx:516:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorPythia8.cxx:517:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Generators/src/GeneratorPythia8.cxx:635:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorPythia8.cxx:858:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorPythia8.cxx:893:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorPythia8.cxx:900:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorPythia8.cxx:929:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Generators/src/GeneratorPythia8.cxx:1052:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorPythia8.cxx:1066:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Generators/src/GeneratorPythia8.cxx:217:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
@@ -46538,11 +44313,6 @@ Generators/src/GeneratorTGenerator.cxx:89:  Using C-style cast.  Use reinterpret
 #### `Generators/src/GeneratorTParticle.cxx`
 
 ```text
-Generators/src/GeneratorTParticle.cxx:66:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorTParticle.cxx:69:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorTParticle.cxx:74:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorTParticle.cxx:84:  Use operator ! instead of not  [readability/alt_tokens] [2]
-Generators/src/GeneratorTParticle.cxx:114:  Use operator && instead of and  [readability/alt_tokens] [2]
 Generators/src/GeneratorTParticle.cxx:80:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
@@ -46609,7 +44379,6 @@ Generators/test/test_GeneratorService.cxx:61:  Could not find a newline characte
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:27:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:85:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:86:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:95:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:105:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:156:  Almost always, snprintf is better than strcpy  [runtime/printf] [4]
 Steer/DigitizerWorkflow/src/CCDBFetcherTestWorkflow.cxx:158:  Almost always, snprintf is better than strcpy  [runtime/printf] [4]
@@ -46783,11 +44552,9 @@ Steer/DigitizerWorkflow/src/SimReaderSpec.h:26:  Add #include <vector> for vecto
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:211:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:249:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:250:  Using deprecated casting style.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:275:  Closing ) should be moved to the previous line  [whitespace/parens] [2]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:295:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:300:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:335:  Storage-class specifier (static, extern, typedef, etc) should be at the beginning of the declaration.  [build/storage_class] [5]
-Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:572:  Use operator && instead of and  [readability/alt_tokens] [2]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:707:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:295:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 Steer/DigitizerWorkflow/src/SimpleDigitizerWorkflow.cxx:480:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
@@ -46840,7 +44607,6 @@ Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:392:  Add #include <vector> for
 
 ```text
 Steer/DigitizerWorkflow/src/ZDCDigitizerSpec.cxx:54:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Steer/DigitizerWorkflow/src/ZDCDigitizerSpec.cxx:62:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Steer/DigitizerWorkflow/src/ZDCDigitizerSpec.cxx:201:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
@@ -46948,7 +44714,6 @@ Utilities/DataCompression/include/DataCompression/HuffmanCodec.h:513:  Add #incl
 #### `Utilities/DataCompression/include/DataCompression/dc_primitives.h`
 
 ```text
-Utilities/DataCompression/include/DataCompression/dc_primitives.h:304:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Utilities/DataCompression/include/DataCompression/dc_primitives.h:287:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
 ```
 
@@ -46956,7 +44721,6 @@ Utilities/DataCompression/include/DataCompression/dc_primitives.h:287:  Add #inc
 
 ```text
 Utilities/DataCompression/test/DataGenerator.h:115:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Utilities/DataCompression/test/DataGenerator.h:158:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Utilities/DataCompression/test/DataGenerator.h:217:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Utilities/DataCompression/test/DataGenerator.h:244:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Utilities/DataCompression/test/DataGenerator.h:144:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
@@ -46968,16 +44732,9 @@ Utilities/DataCompression/test/DataGenerator.h:144:  Add #include <algorithm> fo
 Utilities/DataCompression/test/test_DataGenerator.cxx:30:  Add #include <utility> for forward  [build/include_what_you_use] [4]
 ```
 
-#### `Utilities/DataCompression/test/test_Fifo.cxx`
-
-```text
-Utilities/DataCompression/test/test_Fifo.cxx:54:  Controlled statements inside brackets of while clause should be on a separate line  [whitespace/newline] [5]
-```
-
 #### `Utilities/DataCompression/test/test_HuffmanCodec.cxx`
 
 ```text
-Utilities/DataCompression/test/test_HuffmanCodec.cxx:186:  Use operator ! instead of not  [readability/alt_tokens] [2]
 Utilities/DataCompression/test/test_HuffmanCodec.cxx:164:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
@@ -47206,7 +44963,6 @@ Utilities/Mergers/src/IntegratingMerger.cxx:118:  Add #include <utility> for mov
 #### `Utilities/Mergers/src/MergerAlgorithm.cxx`
 
 ```text
-Utilities/Mergers/src/MergerAlgorithm.cxx:91:  Controlled statements inside brackets of if clause should be on a separate line  [whitespace/newline] [5]
 Utilities/Mergers/src/MergerAlgorithm.cxx:88:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Utilities/Mergers/src/MergerAlgorithm.cxx:222:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
@@ -47636,9 +45392,7 @@ Utilities/rANS/include/rANS/internal/containers/Container.h:210:  Add #include <
 #### `Utilities/rANS/include/rANS/internal/containers/DenseHistogram.h`
 
 ```text
-Utilities/rANS/include/rANS/internal/containers/DenseHistogram.h:305:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Utilities/rANS/include/rANS/internal/containers/DenseHistogram.h:339:  You don't need a ; after a }  [readability/braces] [4]
-Utilities/rANS/include/rANS/internal/containers/DenseHistogram.h:338:  Controlled statements inside brackets of else clause should be on a separate line  [whitespace/newline] [5]
 Utilities/rANS/include/rANS/internal/containers/DenseHistogram.h:590:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
 ```
 
@@ -47780,7 +45534,6 @@ Utilities/rANS/include/rANS/internal/decode/DecoderImpl.h:47:  You don't need a 
 Utilities/rANS/include/rANS/internal/encode/Encoder.h:66:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 Utilities/rANS/include/rANS/internal/encode/Encoder.h:76:  You don't need a ; after a }  [readability/braces] [4]
 Utilities/rANS/include/rANS/internal/encode/Encoder.h:72:  Multi-line string ("...") found.  This lint script doesn't do well with such strings, and may give bogus warnings.  Use C++11 raw strings or concatenation instead.  [readability/multiline_string] [5]
-Utilities/rANS/include/rANS/internal/encode/Encoder.h:72:  Extra space before ( in function call  [whitespace/parens] [4]
 Utilities/rANS/include/rANS/internal/encode/Encoder.h:73:  Multi-line string ("...") found.  This lint script doesn't do well with such strings, and may give bogus warnings.  Use C++11 raw strings or concatenation instead.  [readability/multiline_string] [5]
 Utilities/rANS/include/rANS/internal/encode/Encoder.h:43:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
 ```
@@ -48431,16 +46184,16 @@ macro/run_rawdecoding_mft.C:115:  Add #include <cstdio> for printf  [build/inclu
 
 ```text
 run/O2HitMerger.cxx:33:  "memory" already included at ./run/O2HitMerger.cxx:15  [build/include] [4]
-run/O2HitMerger.cxx:102:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:390:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:437:  You don't need a ; after a }  [readability/braces] [4]
-run/O2HitMerger.cxx:506:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:521:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:553:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:556:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:714:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-run/O2HitMerger.cxx:462:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
-run/O2HitMerger.cxx:560:  Add #include <utility> for move  [build/include_what_you_use] [4]
+run/O2HitMerger.cxx:101:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:389:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:436:  You don't need a ; after a }  [readability/braces] [4]
+run/O2HitMerger.cxx:505:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:520:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:552:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:555:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:713:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+run/O2HitMerger.cxx:461:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
+run/O2HitMerger.cxx:559:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `run/O2HitMergerRunner.cxx`
@@ -48547,6 +46300,8 @@ run/dpl_eventgen.cxx:101:  Add #include <algorithm> for min  [build/include_what
 #### `run/g4DetermineUnknownPdgProperties.cxx`
 
 ```text
+run/g4DetermineUnknownPdgProperties.cxx:17:  Include the directory when naming header files  [build/include_subdir] [4]
+run/g4DetermineUnknownPdgProperties.cxx:18:  Include the directory when naming header files  [build/include_subdir] [4]
 run/g4DetermineUnknownPdgProperties.cxx:31:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 ```
 
@@ -48554,7 +46309,6 @@ run/g4DetermineUnknownPdgProperties.cxx:31:  Add #include <algorithm> for sort  
 
 ```text
 run/o2aod_mc_to_hepmc.cxx:104:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-run/o2aod_mc_to_hepmc.cxx:144:  Use operator ! instead of not  [readability/alt_tokens] [2]
 run/o2aod_mc_to_hepmc.cxx:104:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
