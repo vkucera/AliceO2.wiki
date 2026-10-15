@@ -65,7 +65,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 148 |
+| `knownConditionTrueFalse`             | 147 |
 | `knownEmptyContainer`                 | 8 |
 | `knownPointerToBool`                  | 2 |
 | `leakReturnValNotUsed`                | 6 |
@@ -81,7 +81,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 20 |
 | `noCopyConstructor`                   | 11 |
-| `noExplicitConstructor`               | 1086 |
+| `noExplicitConstructor`               | 1085 |
 | `noOperatorEq`                        | 11 |
 | `nullPointer`                         | 23 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -102,7 +102,7 @@ To access the full raw file, add `.md` in the URL.
 | `redundantAssignment`                 | 63 |
 | `redundantCondition`                  | 2 |
 | `redundantContinue`                   | 1 |
-| `redundantInitialization`             | 32 |
+| `redundantInitialization`             | 34 |
 | `redundantPointerOp`                  | 1 |
 | `returnByReference`                   | 118 |
 | `returnStdMoveLocal`                  | 14 |
@@ -111,7 +111,7 @@ To access the full raw file, add `.md` in the URL.
 | `shadowArgument`                      | 14 |
 | `shadowFunction`                      | 134 |
 | `shadowMember`                        | 33 |
-| `shadowVariable`                      | 368 |
+| `shadowVariable`                      | 370 |
 | `shiftNegativeLHS`                    | 1 |
 | `shiftTooManyBitsSigned`              | 15 |
 | `stlFindInsert`                       | 7 |
@@ -147,7 +147,7 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9608 |
+| total                                 | 9610 |
 
 ### Per directory, per line
 
@@ -157,9 +157,9 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 113 | 19.1 |
 | [`Common`](#common)                         | 266 | 10.9 |
 | [`DataFormats`](#dataformats)               | 487 | 9.46 |
-| [`Detectors`](#detectors)                   | 5235 | 8 |
+| [`Detectors`](#detectors)                   | 5236 | 7.99 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1880 | 17.3 |
+| [`Framework`](#framework)                   | 1881 | 17.2 |
 | [`GPU`](#gpu)                               | 1052 | 12 |
 | [`Generators`](#generators)                 | 33 | 3.82 |
 | [`Steer`](#steer)                           | 86 | 10.4 |
@@ -167,7 +167,7 @@ To access the full raw file, add `.md` in the URL.
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 108 | 26.6 |
 | [`run`](#run)                               | 53 | 9.32 |
-| total                                       | 9608 | 9.71 |
+| total                                       | 9610 | 9.71 |
 
 ## Issues
 
@@ -5532,13 +5532,15 @@ Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/TrackMCStudyT
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:343:59: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:783:20: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:788:19: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1085:50: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1086:17: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1092:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:490:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:345:59: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:813:20: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:818:19: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1221:50: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1222:17: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1228:16: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:492:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:753:16: style: Local variable 'h2' shadows outer variable [shadowVariable]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:755:16: style: Local variable 'h2p' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -5617,12 +5619,6 @@ Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx:401:41: style: Unus
 
 ```text
 Detectors/GlobalTrackingWorkflow/tofworkflow/src/tof-reco-workflow.cxx:205:9: style: Condition 'writecluster' is always true [knownConditionTrueFalse]
-```
-
-#### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/include/TPCInterpolationWorkflow/TPCUnbinnedResidualReaderSpec.h`
-
-```text
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/include/TPCInterpolationWorkflow/TPCUnbinnedResidualReaderSpec.h:33:3: style: Class 'TPCUnbinnedResidualReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCInterpolationSpec.cxx`
@@ -6769,8 +6765,8 @@ Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackerTraitsGPU.h:26:3: warnin
 
 ```text
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:144:70: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:655:60: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:696:64: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:660:60: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:701:64: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineProjection.h`
@@ -6823,7 +6819,7 @@ Detectors/ITSMFT/ITS/tracking/src/LineVertexerHelpers.cxx:1011:16: style: Variab
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:271:20: style: Variable 'trk' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx:298:20: style: Variable 'trk' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx`
@@ -8617,12 +8613,12 @@ Detectors/MUON/MCH/Mapping/cli/export-to-tree.cxx:121:27: error: Unhandled excep
 #### `Detectors/MUON/MCH/Mapping/test/src/InputDocument.h`
 
 ```text
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument < rapidjson :: FileReadStream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument < rapidjson :: FileReadStream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/MUON/MCH/Mapping/test/src/TestParameters.cxx`
@@ -15548,19 +15544,19 @@ Framework/Core/include/Framework/AnalysisTask.h:700:105: style: Parameter 'x' ca
 #### `Framework/Core/include/Framework/Array2D.h`
 
 ```text
-Framework/Core/include/Framework/Array2D.h:186:3: style: Class 'LabeledArray < float >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Array2D.h:186:3: style: Class 'LabeledArray < int >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Array2D.h:186:3: style: Class 'LabeledArray < double >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Array2D.h:186:3: style: Class 'LabeledArray < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Array2D.h:147:8: performance: Function 'getLabelsRows()' should return member 'labels_rows' by const reference. [returnByReference]
-Framework/Core/include/Framework/Array2D.h:152:8: performance: Function 'getLabelsCols()' should return member 'labels_cols' by const reference. [returnByReference]
-Framework/Core/include/Framework/Array2D.h:174:88: performance: Function parameter 'labels_rows_' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/Array2D.h:174:132: performance: Function parameter 'labels_cols_' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/Array2D.h:180:71: performance: Function parameter 'labels_' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/Array2D.h:186:65: performance: Function parameter 'labels_rows_' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/Array2D.h:186:109: performance: Function parameter 'labels_cols_' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/Array2D.h:196:3: style: Class 'LabeledArray < float >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Array2D.h:196:3: style: Class 'LabeledArray < int >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Array2D.h:196:3: style: Class 'LabeledArray < double >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Array2D.h:196:3: style: Class 'LabeledArray < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Array2D.h:157:8: performance: Function 'getLabelsRows()' should return member 'labels_rows' by const reference. [returnByReference]
+Framework/Core/include/Framework/Array2D.h:162:8: performance: Function 'getLabelsCols()' should return member 'labels_cols' by const reference. [returnByReference]
+Framework/Core/include/Framework/Array2D.h:184:88: performance: Function parameter 'labels_rows_' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/Array2D.h:184:132: performance: Function parameter 'labels_cols_' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/Array2D.h:190:71: performance: Function parameter 'labels_' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/Array2D.h:196:65: performance: Function parameter 'labels_rows_' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/Array2D.h:196:109: performance: Function parameter 'labels_cols_' should be passed by const reference. [passedByValue]
 Framework/Core/include/Framework/Array2D.h:47:26: performance: Function parameter 'data_' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/Array2D.h:186:3: style: Class 'LabeledArray' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Array2D.h:196:3: style: Class 'LabeledArray' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/ArrowContext.h`
@@ -16180,13 +16176,13 @@ Framework/Core/include/Framework/TimesliceSlot.h:29:10: warning: Member variable
 #### `Framework/Core/include/Framework/Variant.h`
 
 ```text
-Framework/Core/include/Framework/Variant.h:320:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Variant.h:323:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Variant.h:335:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Variant.h:340:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/Variant.h:391:28: style: Argument 'size' shadows outer function [shadowFunction]
-Framework/Core/include/Framework/Variant.h:261:30: warning: Redundant code: Found unused cast in expression 'reinterpret_cast<T*>(store)'. [constStatement]
-Framework/Core/include/Framework/Variant.h:313:44: performance: Function parameter 'value' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/Variant.h:321:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Variant.h:325:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Variant.h:338:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Variant.h:343:3: style: Class 'Variant' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/Variant.h:401:28: style: Argument 'size' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/Variant.h:262:30: warning: Redundant code: Found unused cast in expression 'reinterpret_cast<T*>(store)'. [constStatement]
+Framework/Core/include/Framework/Variant.h:314:44: performance: Function parameter 'value' should be passed by const reference. [passedByValue]
 ```
 
 #### `Framework/Core/include/Framework/runDataProcessing.h`
@@ -16199,9 +16195,9 @@ Framework/Core/include/Framework/runDataProcessing.h:220:9: style: Variable 'ids
 #### `Framework/Core/src/ASoA.cxx`
 
 ```text
-Framework/Core/src/ASoA.cxx:248:25: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/ASoA.cxx:283:38: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/ASoA.cxx:289:35: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/ASoA.cxx:257:25: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/ASoA.cxx:292:38: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/ASoA.cxx:298:35: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Framework/Core/src/AnalysisTask.cxx`
@@ -16488,8 +16484,8 @@ Framework/Core/src/DataDescriptorQueryBuilder.cxx:460:42: style: Unused variable
 Framework/Core/src/DataProcessingDevice.cxx:141:3: style: Struct 'locked_execution' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/Core/src/DataProcessingDevice.cxx:458:9: style: Exception should be caught by reference. [catchExceptionByValue]
 Framework/Core/src/DataProcessingDevice.cxx:472:9: style: Exception should be caught by reference. [catchExceptionByValue]
-Framework/Core/src/DataProcessingDevice.cxx:2545:9: style: Exception should be caught by reference. [catchExceptionByValue]
-Framework/Core/src/DataProcessingDevice.cxx:2557:9: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/src/DataProcessingDevice.cxx:2579:9: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/src/DataProcessingDevice.cxx:2591:9: style: Exception should be caught by reference. [catchExceptionByValue]
 Framework/Core/src/DataProcessingDevice.cxx:718:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:719:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
 Framework/Core/src/DataProcessingDevice.cxx:720:7: warning: If memory allocation fails, then there is a possible null pointer dereference: pCtx [nullPointerOutOfMemory]
@@ -16531,15 +16527,15 @@ Framework/Core/src/DataProcessingDevice.cxx:847:6: style: C-style pointer castin
 Framework/Core/src/DataProcessingDevice.cxx:854:6: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/DataProcessingDevice.cxx:897:29: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/DataProcessingDevice.cxx:933:35: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/DataProcessingDevice.cxx:1536:32: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/DataProcessingDevice.cxx:1570:32: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/DataProcessingDevice.cxx:788:24: style: Local variable 'ref' shadows outer variable [shadowVariable]
 Framework/Core/src/DataProcessingDevice.cxx:1007:16: style: Local variable 'spec' shadows outer variable [shadowVariable]
 Framework/Core/src/DataProcessingDevice.cxx:1235:26: style: Local variable 'ref' shadows outer variable [shadowVariable]
 Framework/Core/src/DataProcessingDevice.cxx:1370:12: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/DataProcessingDevice.cxx:1454:14: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/DataProcessingDevice.cxx:1719:11: style: Local variable 'streamContext' shadows outer variable [shadowVariable]
-Framework/Core/src/DataProcessingDevice.cxx:2311:16: style: Local variable 'pi' shadows outer variable [shadowVariable]
-Framework/Core/src/DataProcessingDevice.cxx:2412:11: style: Local variable 'spec' shadows outer variable [shadowVariable]
+Framework/Core/src/DataProcessingDevice.cxx:1488:14: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/DataProcessingDevice.cxx:1753:11: style: Local variable 'streamContext' shadows outer variable [shadowVariable]
+Framework/Core/src/DataProcessingDevice.cxx:2345:16: style: Local variable 'pi' shadows outer variable [shadowVariable]
+Framework/Core/src/DataProcessingDevice.cxx:2446:11: style: Local variable 'spec' shadows outer variable [shadowVariable]
 Framework/Core/src/DataProcessingDevice.cxx:150:113: performance: Function parameter 'value' should be passed by const reference. [passedByValue]
 Framework/Core/src/DataProcessingDevice.cxx:135:9: style: Variable 'devices' can be declared as reference to const [constVariableReference]
 Framework/Core/src/DataProcessingDevice.cxx:526:11: style: Variable 'offer' can be declared as reference to const [constVariableReference]
@@ -16553,12 +16549,12 @@ Framework/Core/src/DataProcessingDevice.cxx:1035:99: style: Parameter 'record' c
 Framework/Core/src/DataProcessingDevice.cxx:1041:13: style: Variable 'deviceContext' can be declared as reference to const [constVariableReference]
 Framework/Core/src/DataProcessingDevice.cxx:1077:16: style: Variable 'label' can be declared as reference to const [constVariableReference]
 Framework/Core/src/DataProcessingDevice.cxx:1342:13: style: Variable 'taskInfo' can be declared as reference to const [constVariableReference]
-Framework/Core/src/DataProcessingDevice.cxx:1769:14: style: Variable 'handle' can be declared as reference to const [constVariableReference]
-Framework/Core/src/DataProcessingDevice.cxx:1785:9: style: Variable 'context' can be declared as reference to const [constVariableReference]
-Framework/Core/src/DataProcessingDevice.cxx:2241:11: style: Variable 'dataProcessorContext' can be declared as reference to const [constVariableReference]
-Framework/Core/src/DataProcessingDevice.cxx:2465:13: style: Variable 'state' can be declared as reference to const [constVariableReference]
-Framework/Core/src/DataProcessingDevice.cxx:2469:58: style: Parameter 'action' can be declared as reference to const [constParameterReference]
-Framework/Core/src/DataProcessingDevice.cxx:2311:21: error: Uninitialized variable: pi [legacyUninitvar]
+Framework/Core/src/DataProcessingDevice.cxx:1803:14: style: Variable 'handle' can be declared as reference to const [constVariableReference]
+Framework/Core/src/DataProcessingDevice.cxx:1819:9: style: Variable 'context' can be declared as reference to const [constVariableReference]
+Framework/Core/src/DataProcessingDevice.cxx:2275:11: style: Variable 'dataProcessorContext' can be declared as reference to const [constVariableReference]
+Framework/Core/src/DataProcessingDevice.cxx:2499:13: style: Variable 'state' can be declared as reference to const [constVariableReference]
+Framework/Core/src/DataProcessingDevice.cxx:2503:58: style: Parameter 'action' can be declared as reference to const [constParameterReference]
+Framework/Core/src/DataProcessingDevice.cxx:2345:21: error: Uninitialized variable: pi [legacyUninitvar]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
@@ -16956,12 +16952,6 @@ Framework/Core/src/TopologyPolicyHelpers.cxx:77:24: style: Variable 'input' can 
 Framework/Core/src/TopologyPolicyHelpers.cxx:81:24: style: Variable 'output' can be declared as reference to const [constVariableReference]
 ```
 
-#### `Framework/Core/src/Variant.cxx`
-
-```text
-Framework/Core/src/Variant.cxx:150:45: style: Condition 'reinterpret_cast<void**>(&mStore)!=nullptr' is always true [knownConditionTrueFalse]
-```
-
 #### `Framework/Core/src/WSDriverClient.cxx`
 
 ```text
@@ -17216,10 +17206,10 @@ Framework/Core/test/o2AO2DToAO3D.cxx:77:16: style: Variable 'extra' can be decla
 #### `Framework/Core/test/test_ASoA.cxx`
 
 ```text
-Framework/Core/test/test_ASoA.cxx:321:5: style: Exception should be caught by reference. [catchExceptionByValue]
-Framework/Core/test/test_ASoA.cxx:1325:7: style: Exception should be caught by reference. [catchExceptionByValue]
-Framework/Core/test/test_ASoA.cxx:1330:7: style: Exception should be caught by reference. [catchExceptionByValue]
-Framework/Core/test/test_ASoA.cxx:1335:7: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/test/test_ASoA.cxx:323:7: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/test/test_ASoA.cxx:1334:7: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/test/test_ASoA.cxx:1339:7: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/test/test_ASoA.cxx:1344:7: style: Exception should be caught by reference. [catchExceptionByValue]
 ```
 
 #### `Framework/Core/test/test_ASoAHelpers.cxx`
@@ -17705,7 +17695,9 @@ Framework/Core/test/test_VariablePayloadSequenceWorkflow.cxx:228:23: style: Vari
 #### `Framework/Core/test/test_Variants.cxx`
 
 ```text
-Framework/Core/test/test_Variants.cxx:351:19: style: Variable 'error' can be declared as reference to const [constVariableReference]
+Framework/Core/test/test_Variants.cxx:239:10: style: Redundant initialization for 'copied'. The initialized value is overwritten before it is read. [redundantInitialization]
+Framework/Core/test/test_Variants.cxx:259:9: style: Redundant initialization for 'moved'. The initialized value is overwritten before it is read. [redundantInitialization]
+Framework/Core/test/test_Variants.cxx:494:19: style: Variable 'error' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/Core/test/test_WorkflowHelpers.cxx`
