@@ -10,6 +10,7 @@ To access the full raw file, add `.md` in the URL.
 |---|---|
 | `CastIntegerToAddressAtReturn`        | 4 |
 | `accessMoved`                         | 2 |
+| `arrayIndexOutOfBoundsCond`           | 1 |
 | `arrayIndexThenCheck`                 | 2 |
 | `asctimeCalled`                       | 4 |
 | `assertWithSideEffect`                | 1 |
@@ -25,22 +26,22 @@ To access the full raw file, add `.md` in the URL.
 | `comparisonOfFuncReturningBoolError`  | 1 |
 | `constParameter`                      | 6 |
 | `constParameterCallback`              | 51 |
-| `constParameterPointer`               | 43 |
-| `constParameterReference`             | 259 |
+| `constParameterPointer`               | 42 |
+| `constParameterReference`             | 258 |
 | `constStatement`                      | 4 |
 | `constVariable`                       | 39 |
-| `constVariablePointer`                | 218 |
+| `constVariablePointer`                | 220 |
 | `constVariableReference`              | 634 |
 | `containerOutOfBounds`                | 48 |
-| `cstyleCast`                          | 2094 |
+| `cstyleCast`                          | 2148 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 308 |
+| `dangerousTypeCast`                   | 311 |
 | `danglingLifetime`                    | 3 |
 | `danglingTempReference`               | 32 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
 | `directiveAsMacroParameter`           | 1 |
 | `doubleFree`                          | 1 |
-| `duplInheritedMember`                 | 97 |
+| `duplInheritedMember`                 | 96 |
 | `duplicateAssignExpression`           | 4 |
 | `duplicateBreak`                      | 88 |
 | `duplicateCondition`                  | 14 |
@@ -56,8 +57,8 @@ To access the full raw file, add `.md` in the URL.
 | `incorrectLogicOperator`              | 2 |
 | `incorrectStringBooleanError`         | 1 |
 | `intToPointerCast`                    | 3 |
-| `internalAstError`                    | 12 |
-| `invalidContainer`                    | 2 |
+| `internalAstError`                    | 13 |
+| `invalidContainer`                    | 3 |
 | `invalidFunctionArg`                  | 1 |
 | `invalidPointerCast`                  | 17 |
 | `invalidPrintfArgType_float`          | 1 |
@@ -65,7 +66,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 147 |
+| `knownConditionTrueFalse`             | 146 |
 | `knownEmptyContainer`                 | 8 |
 | `knownPointerToBool`                  | 2 |
 | `leakReturnValNotUsed`                | 6 |
@@ -93,7 +94,7 @@ To access the full raw file, add `.md` in the URL.
 | `objectIndex`                         | 2 |
 | `operatorEqVarError`                  | 56 |
 | `oppositeExpression`                  | 2 |
-| `passedByValue`                       | 584 |
+| `passedByValue`                       | 585 |
 | `passedByValueCallback`               | 2 |
 | `pointerSize`                         | 1 |
 | `postfixOperator`                     | 16 |
@@ -125,8 +126,8 @@ To access the full raw file, add `.md` in the URL.
 | `throwInNoexceptFunction`             | 5 |
 | `truncLongCastAssignment`             | 13 |
 | `unassignedVariable`                  | 2 |
-| `uninitMemberVar`                     | 1050 |
-| `uninitMemberVarNoCtor`               | 730 |
+| `uninitMemberVar`                     | 1016 |
+| `uninitMemberVarNoCtor`               | 733 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 28 |
 | `unknownEvaluationOrder`              | 3 |
@@ -143,11 +144,11 @@ To access the full raw file, add `.md` in the URL.
 | `uselessAssignmentArg`                | 1 |
 | `uselessAssignmentPtrArg`             | 3 |
 | `uselessCallsSubstr`                  | 14 |
-| `uselessOverride`                     | 26 |
+| `uselessOverride`                     | 28 |
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9610 |
+| total                                 | 9640 |
 
 ### Per directory, per line
 
@@ -157,17 +158,17 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 113 | 19.1 |
 | [`Common`](#common)                         | 266 | 10.9 |
 | [`DataFormats`](#dataformats)               | 487 | 9.46 |
-| [`Detectors`](#detectors)                   | 5236 | 7.99 |
+| [`Detectors`](#detectors)                   | 5239 | 8 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
 | [`Framework`](#framework)                   | 1881 | 17.2 |
-| [`GPU`](#gpu)                               | 1052 | 12 |
+| [`GPU`](#gpu)                               | 1079 | 12.3 |
 | [`Generators`](#generators)                 | 33 | 3.82 |
 | [`Steer`](#steer)                           | 86 | 10.4 |
 | [`Utilities`](#utilities)                   | 160 | 7.45 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 108 | 26.6 |
 | [`run`](#run)                               | 53 | 9.32 |
-| total                                       | 9610 | 9.71 |
+| total                                       | 9640 | 9.73 |
 
 ## Issues
 
@@ -5405,9 +5406,9 @@ Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:99:15: st
 #### `Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:1593:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:982:25: warning: Uninitialized variable: candidates [uninitvar]
-Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:937:10: style: struct member 'Candidate::matched' is never used. [unusedStructMember]
+Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:1637:16: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:1026:25: warning: Uninitialized variable: candidates [uninitvar]
+Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:981:10: style: struct member 'Candidate::matched' is never used. [unusedStructMember]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx`
@@ -6443,85 +6444,84 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/AvgClusSize.cxx:639:9: style: Va
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:63:3: warning: Member variable 'EfficiencyStudy::b' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:63:3: warning: Member variable 'EfficiencyStudy::mGeometry' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:63:3: warning: Member variable 'EfficiencyStudy::mClustersMCLCont' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2025:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2029:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2033:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2056:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2060:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2064:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2087:44: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2091:44: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2095:40: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2118:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2122:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2126:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2149:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2153:46: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2157:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2600:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2601:42: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2605:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2606:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2610:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2611:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2615:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2616:45: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2844:26: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1309:10: style: Local variable 'leg' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1430:14: style: Local variable 'phiOriginal' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1468:16: style: Local variable 'phiDuplicated' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1933:12: style: Local variable 'legEta' shadows outer variable [shadowVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:332:9: style: Variable 'pars' can be declared as reference to const [constVariableReference]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2493:66: style: Parameter 'recoData' can be declared as reference to const [constParameterReference]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2489:51: warning: Uninitialized variable: totNClusters [uninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2490:56: warning: Uninitialized variable: nDuplClusters [uninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2481:7: error: Uninitialized variable: totNClusters [legacyUninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2440:9: error: Uninitialized variable: nDuplClusters [legacyUninitvar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:845:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:845:41: style: Unused variable: clusDuplicatedDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1031:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1358:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2188:24: style: Unused variable: clusOriginalDCA [unusedVariable]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2204:7: style: Variable 'nDuplClusters' is not assigned a value. [unassignedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:93:3: warning: Member variable 'EfficiencyStudy::b' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:93:3: warning: Member variable 'EfficiencyStudy::mGeometry' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:93:3: warning: Member variable 'EfficiencyStudy::mClustersMCLCont' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2055:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2059:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2063:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2086:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2090:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2094:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2117:44: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2121:44: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2125:40: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2148:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2152:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2156:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2179:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2183:46: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2187:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2630:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2631:42: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2635:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2636:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2640:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2641:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2645:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2646:45: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2874:26: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1339:10: style: Local variable 'leg' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1460:14: style: Local variable 'phiOriginal' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1498:16: style: Local variable 'phiDuplicated' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1963:12: style: Local variable 'legEta' shadows outer variable [shadowVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:362:9: style: Variable 'pars' can be declared as reference to const [constVariableReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2523:66: style: Parameter 'recoData' can be declared as reference to const [constParameterReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2519:51: warning: Uninitialized variable: totNClusters [uninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2520:56: warning: Uninitialized variable: nDuplClusters [uninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2511:7: error: Uninitialized variable: totNClusters [legacyUninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2470:9: error: Uninitialized variable: nDuplClusters [legacyUninitvar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:875:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:875:41: style: Unused variable: clusDuplicatedDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1061:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:1388:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2218:24: style: Unused variable: clusOriginalDCA [unusedVariable]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/Efficiency.cxx:2234:7: style: Variable 'nDuplClusters' is not assigned a value. [unassignedVariable]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::TimeWindowCut' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::ZNACall' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::ZNCCall' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::ZDCAtagBC' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::ZDCCtagBC' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Counters' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::ITSChipEvtTree' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::ITSChipEvtTargetTree' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tbc' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Torbit' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tchip' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tphi' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::TZDCtag' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit_no1pix' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_no1pix' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_s20' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_s100' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_s150' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_c20' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_c100' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_c128' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_target' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit1' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit10' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmissingafter' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmissingafter2' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmincol' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:45:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmaxcol' is not initialized in the constructor. [uninitMemberVar]
-Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:124:75: style: Parameter 'pc' can be declared as reference to const [constParameterReference]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::TimeWindowCut' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::ZNACall' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::ZNCCall' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::ZDCAtagBC' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::ZDCCtagBC' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Counters' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::ITSChipEvtTree' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::ITSChipEvtTargetTree' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tbc' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Torbit' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tchip' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tphi' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::TZDCtag' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit_no1pix' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_no1pix' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_s20' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_s100' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_s150' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_c20' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_c100' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_c128' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnclus_target' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit1' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tnhit10' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmissingafter' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmissingafter2' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmincol' is not initialized in the constructor. [uninitMemberVar]
+Detectors/ITSMFT/ITS/postprocessing/studies/src/ITSBeamBackgroundStudy.cxx:50:3: warning: Member variable 'ITSBeamBackgroundStudy::Tmaxcol' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/ITSMFT/ITS/postprocessing/studies/src/ImpactParameter.cxx`
@@ -8613,12 +8613,12 @@ Detectors/MUON/MCH/Mapping/cli/export-to-tree.cxx:121:27: error: Unhandled excep
 #### `Detectors/MUON/MCH/Mapping/test/src/InputDocument.h`
 
 ```text
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument < rapidjson :: FileReadStream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/MUON/MCH/Mapping/test/src/TestParameters.cxx`
@@ -13637,27 +13637,36 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckBandwidth.C:46:33: perform
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckBandwidth.C:46:119: performance: Function parameter 'collContextFile' should be passed by const reference. [passedByValue]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckClusters.C`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckClusters.C:77:26: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckClusters.C:545:20: style: C-style pointer casting [cstyleCast]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:238:29: style: Condition 'subDetID==0' is always true [knownConditionTrueFalse]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:159:20: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:167:20: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:397:12: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:404:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:410:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:416:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:257:29: style: Condition 'subDetID==0' is always true [knownConditionTrueFalse]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:158:26: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:178:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:186:20: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:416:12: style: C-style pointer casting [cstyleCast]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:423:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:428:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:429:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:435:7: style: C-style pointer casting [cstyleCast]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:442:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:448:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:454:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:460:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:447:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:461:7: style: C-style pointer casting [cstyleCast]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:467:7: style: C-style pointer casting [cstyleCast]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:473:7: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:306:19: style: Local variable 'x_flat' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:479:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:486:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:492:7: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:325:19: style: Local variable 'x_flat' shadows outer variable [shadowVariable]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:78:33: performance: Function parameter 'digifile' should be passed by const reference. [passedByValue]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:78:74: performance: Function parameter 'hitfile' should be passed by const reference. [passedByValue]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckDigitsTRK.C:79:33: performance: Function parameter 'localRespFile' should be passed by const reference. [passedByValue]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckTracksCA.C`
@@ -13725,36 +13734,36 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:184:11: style: 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:490:36: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:426:11: style: Local variable 'siO2FiberThick' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:427:11: style: Local variable 'peFiberThick' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:444:11: style: Local variable 'cuPowerThick' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:445:11: style: Local variable 'pePowerThick' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:458:11: style: Local variable 'puCoolingThick' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:459:11: style: Local variable 'h2oCoolingThick' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:683:14: style: Local variable 'orientation' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:738:15: style: Local variable 'combiTrans' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:769:14: style: Local variable 'orientation' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:779:14: style: Local variable 'zCur' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:780:14: style: Local variable 'dZ' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:787:13: style: Local variable 'rot' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:788:13: style: Local variable 'combiTransSIO2' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:800:13: style: Local variable 'combiTransPE' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:813:13: style: Local variable 'combiTransCu' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:825:13: style: Local variable 'combiTransPEPower' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:859:13: style: Local variable 'rot' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:1069:13: style: Local variable 'combiTrans' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:215:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:301:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:344:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:382:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:424:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:557:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:683:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:769:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:920:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:938:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:1012:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:492:36: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:428:11: style: Local variable 'siO2FiberThick' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:429:11: style: Local variable 'peFiberThick' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:446:11: style: Local variable 'cuPowerThick' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:447:11: style: Local variable 'pePowerThick' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:460:11: style: Local variable 'puCoolingThick' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:461:11: style: Local variable 'h2oCoolingThick' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:685:14: style: Local variable 'orientation' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:740:15: style: Local variable 'combiTrans' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:771:14: style: Local variable 'orientation' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:781:14: style: Local variable 'zCur' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:782:14: style: Local variable 'dZ' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:789:13: style: Local variable 'rot' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:790:13: style: Local variable 'combiTransSIO2' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:802:13: style: Local variable 'combiTransPE' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:815:13: style: Local variable 'combiTransCu' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:827:13: style: Local variable 'combiTransPEPower' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:861:13: style: Local variable 'rot' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:1071:13: style: Local variable 'combiTrans' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:217:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:303:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:346:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:384:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:426:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:559:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:685:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:771:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:922:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:940:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:1014:14: style: Variable 'orientation' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx`
@@ -15269,11 +15278,11 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:196:30: style: Unused variab
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.h:89:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:91:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:94:57: performance: Function parameter 'difnptr' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:175:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.h:176:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:98:38: performance: Function parameter 'dffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:100:38: performance: Function parameter 'fn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:103:57: performance: Function parameter 'difnptr' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:184:38: performance: Function parameter 'iffn' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.h:185:38: performance: Function parameter 'dfn' should be passed by const reference. [passedByValue]
 ```
 
 #### `Framework/AnalysisSupport/src/Plugin.cxx`
@@ -15534,11 +15543,11 @@ Framework/Core/include/Framework/AnalysisManagers.h:209:24: style: C-style point
 #### `Framework/Core/include/Framework/AnalysisTask.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisTask.h:436:3: style: Struct 'TaskName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/AnalysisTask.h:443:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/AnalysisTask.h:458:91: performance: Function parameter 'second' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/AnalysisTask.h:489:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/AnalysisTask.h:700:105: style: Parameter 'x' can be declared as reference to const [constParameterReference]
+Framework/Core/include/Framework/AnalysisTask.h:447:3: style: Struct 'TaskName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/AnalysisTask.h:454:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/AnalysisTask.h:469:91: performance: Function parameter 'second' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/AnalysisTask.h:500:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/AnalysisTask.h:710:105: style: Parameter 'x' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Framework/Core/include/Framework/Array2D.h`
@@ -15928,8 +15937,8 @@ Framework/Core/include/Framework/HistogramRegistry.h:141:15: style: Struct 'Hist
 #### `Framework/Core/include/Framework/HistogramSpec.h`
 
 ```text
-Framework/Core/include/Framework/HistogramSpec.h:87:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/HistogramSpec.h:107:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramSpec.h:95:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramSpec.h:100:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/IndexBuilderHelpers.h`
@@ -16281,17 +16290,17 @@ Framework/Core/src/CommonServices.cxx:189:22: style: C-style pointer casting [cs
 Framework/Core/src/CommonServices.cxx:201:22: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/CommonServices.cxx:263:22: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/CommonServices.cxx:749:28: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1298:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1301:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1305:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1309:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1313:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1336:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1339:23: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1342:23: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1345:22: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1403:69: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/CommonServices.cxx:1477:19: style: Redundant initialization for 'loadablePlugins'. The initialized value is overwritten before it is read. [redundantInitialization]
+Framework/Core/src/CommonServices.cxx:1305:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1308:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1312:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1316:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1320:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1343:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1346:23: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1349:23: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1352:22: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1410:69: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/CommonServices.cxx:1484:19: style: Redundant initialization for 'loadablePlugins'. The initialized value is overwritten before it is read. [redundantInitialization]
 Framework/Core/src/CommonServices.cxx:382:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 Framework/Core/src/CommonServices.cxx:403:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 Framework/Core/src/CommonServices.cxx:416:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
@@ -16304,10 +16313,10 @@ Framework/Core/src/CommonServices.cxx:666:18: style: Variable 'input' can be dec
 Framework/Core/src/CommonServices.cxx:722:17: style: Variable 'state' can be declared as reference to const [constVariableReference]
 Framework/Core/src/CommonServices.cxx:825:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 Framework/Core/src/CommonServices.cxx:854:9: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/CommonServices.cxx:1297:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
-Framework/Core/src/CommonServices.cxx:1324:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
-Framework/Core/src/CommonServices.cxx:1335:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
-Framework/Core/src/CommonServices.cxx:1357:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1304:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1331:88: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1342:45: style: Parameter 'context' can be declared as reference to const [constParameterReference]
+Framework/Core/src/CommonServices.cxx:1364:82: style: Parameter 'options' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Framework/Core/src/CompletionPolicyHelpers.cxx`
@@ -17026,63 +17035,63 @@ Framework/Core/src/o2NullSink.cxx:53:41: style: Parameter 'ctx' can be declared 
 
 ```text
 Framework/Core/src/runDataProcessing.cxx:530:7: warning: Member variable 'StreamConfigContext::fd' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/src/runDataProcessing.cxx:2467:13: warning: Member variable 'PipelineSpec::pipeline' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/src/runDataProcessing.cxx:2468:13: warning: Member variable 'PipelineSpec::pipeline' has no initializer. [uninitMemberVarNoCtor]
 Framework/Core/src/runDataProcessing.cxx:252:9: style: The statement 'if (!once) once=true' is logically equivalent to 'once=true'. [duplicateConditionalAssign]
-Framework/Core/src/runDataProcessing.cxx:1956:11: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/src/runDataProcessing.cxx:1957:11: style: Exception should be caught by reference. [catchExceptionByValue]
 Framework/Core/src/runDataProcessing.cxx:614:5: warning: If memory allocation fails, then there is a possible null pointer dereference: req [nullPointerOutOfMemory]
-Framework/Core/src/runDataProcessing.cxx:1550:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
+Framework/Core/src/runDataProcessing.cxx:1551:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
 Framework/Core/src/runDataProcessing.cxx:465:19: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:502:15: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:518:18: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:535:19: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:613:17: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:630:25: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1267:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1431:59: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1486:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1549:38: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1552:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2804:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2805:97: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2812:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2813:26: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2831:99: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1268:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1432:59: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1487:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1550:38: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1553:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2805:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2806:97: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2813:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2814:26: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2832:99: style: C-style pointer casting [cstyleCast]
 Framework/Core/src/runDataProcessing.cxx:474:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:484:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:520:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:521:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:522:19: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 Framework/Core/src/runDataProcessing.cxx:524:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:1956:49: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:1974:28: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2090:50: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2134:23: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:1303:95: performance: Function parameter 'frameworkId' should be passed by const reference. [passedByValue]
+Framework/Core/src/runDataProcessing.cxx:1957:49: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:1975:28: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2091:50: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2135:23: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:1304:95: performance: Function parameter 'frameworkId' should be passed by const reference. [passedByValue]
 Framework/Core/src/runDataProcessing.cxx:272:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
 Framework/Core/src/runDataProcessing.cxx:294:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
 Framework/Core/src/runDataProcessing.cxx:750:16: style: Variable 'env' can be declared as reference to const [constVariableReference]
 Framework/Core/src/runDataProcessing.cxx:845:40: style: Parameter 'driverInfo' can be declared as reference to const [constParameterReference]
 Framework/Core/src/runDataProcessing.cxx:928:55: style: Parameter 'specs' can be declared as reference to const [constParameterReference]
-Framework/Core/src/runDataProcessing.cxx:1298:14: style: Variable 'summary' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1626:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1988:22: style: Variable 'processor' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1991:22: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2074:22: style: Variable 'option' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2122:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2146:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2339:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2440:37: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2554:14: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2757:14: style: Variable 'edge' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2777:14: style: Variable 'ti' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2789:14: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2792:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2865:14: style: Variable 'extra' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2815:11: style: Variable 'last' can be declared as pointer to const [constVariablePointer]
-Framework/Core/src/runDataProcessing.cxx:1829:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:1842:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:1855:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:2904:27: style: Unused variable: plugins [unusedVariable]
+Framework/Core/src/runDataProcessing.cxx:1299:14: style: Variable 'summary' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1627:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1989:22: style: Variable 'processor' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1992:22: style: Variable 'spec' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2075:22: style: Variable 'option' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2123:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2147:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2340:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2441:37: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2555:14: style: Variable 'spec' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2758:14: style: Variable 'edge' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2778:14: style: Variable 'ti' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2790:14: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2793:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2866:14: style: Variable 'extra' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2816:11: style: Variable 'last' can be declared as pointer to const [constVariablePointer]
+Framework/Core/src/runDataProcessing.cxx:1830:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:1843:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:1856:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:2905:27: style: Unused variable: plugins [unusedVariable]
 ```
 
 #### `Framework/Core/test/TestClasses.h`
@@ -18532,7 +18541,7 @@ Framework/Utils/test/test_RootTreeWriterWorkflow.cxx:75:71: performance: Concate
 #### `GPU/Common/GPUCommonAlgorithm.h`
 
 ```text
-GPU/Common/GPUCommonAlgorithm.h:82:3: style: Variable '*b' is assigned an expression that holds the same value. [redundantAssignment]
+GPU/Common/GPUCommonAlgorithm.h:84:3: style: Variable '*b' is assigned an expression that holds the same value. [redundantAssignment]
 ```
 
 #### `GPU/Common/GPUCommonAlignedAlloc.h`
@@ -18549,7 +18558,7 @@ GPU/Common/GPUCommonAlignedAlloc.h:45:89: warning: Potentially invalid type conv
 #### `GPU/Common/GPUCommonMath.h`
 
 ```text
-GPU/Common/GPUCommonMath.h:315:1: error: failed to expand 'GPUCA_DETERMINISTIC_CODE', it is invalid to use a preprocessor directive as macro parameter [directiveAsMacroParameter]
+GPU/Common/GPUCommonMath.h:344:1: error: failed to expand 'GPUCA_DETERMINISTIC_CODE', it is invalid to use a preprocessor directive as macro parameter [directiveAsMacroParameter]
 ```
 
 #### `GPU/Common/GPUCommonTransform3D.h`
@@ -18739,8 +18748,8 @@ GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.h:40:3: style: Class '
 #### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx`
 
 ```text
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:357:57: style: Parameter 'filename' can be declared as reference to const [constParameterReference]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:357:77: style: Parameter 'nCompile' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:145:57: style: Parameter 'filename' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:145:77: style: Parameter 'nCompile' can be declared as reference to const [constParameterReference]
 ```
 
 #### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h`
@@ -18918,57 +18927,57 @@ GPU/GPUTracking/Global/GPUChainITS.h:49:3: style: Class 'GPUChainITS' has a cons
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.cxx:394:24: warning: Return value of function mDebugFileBuffer.open() is not used. [ignoredReturnValue]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:124:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:124:53: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:137:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:137:52: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:319:180: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:327:176: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:383:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:412:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:412:67: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:416:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:416:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:399:24: warning: Return value of function mDebugFileBuffer.open() is not used. [ignoredReturnValue]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:129:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:129:53: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:142:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:142:52: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:324:180: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:332:176: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:388:49: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:417:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:417:58: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:423:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:423:60: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:424:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:424:53: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:430:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:430:65: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:434:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:434:66: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:437:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:437:64: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:440:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:440:70: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:443:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:443:66: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:448:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:448:52: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:453:47: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:503:29: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:510:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:541:11: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:548:15: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:553:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:585:46: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:637:25: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:638:19: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:659:34: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:660:40: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:662:53: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:662:137: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:972:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:981:25: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:982:19: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:383:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:453:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:757:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:972:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:309:68: style: Opposite expression on both sides of '&&'. [oppositeExpression]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:417:67: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:421:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:421:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:422:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:422:58: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:428:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:428:60: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:429:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:429:53: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:435:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:435:65: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:439:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:439:66: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:442:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:442:64: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:445:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:445:70: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:448:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:448:66: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:453:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:453:52: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:458:47: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:508:29: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:515:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:546:11: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:553:15: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:558:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:590:46: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:642:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:643:19: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:664:34: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:665:40: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:667:53: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:667:137: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:973:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:982:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:983:19: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:388:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:458:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:762:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:973:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:314:68: style: Opposite expression on both sides of '&&'. [oppositeExpression]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTracking.h`
@@ -19304,8 +19313,8 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.h:44:25: warning: Member
 ```text
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:153:214: style: Condition 'detMode' is always false [knownConditionTrueFalse]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:153:227: style: Condition '!noFTZMode' is always true [knownConditionTrueFalse]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:811:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:95:38: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:812:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:95:47: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:700:39: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:706:59: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:153:214: style: Condition 'detMode' is always true [knownConditionTrueFalse]
@@ -19396,195 +19405,162 @@ GPU/GPUTracking/display/3rdparty/HandMadeMath.h:456:12: style: Variable 'col' ca
 #### `GPU/GPUTracking/display/GPUDisplay.cxx`
 
 ```text
-GPU/GPUTracking/display/GPUDisplay.cxx:322:30: style: Condition 'yUp' is always false [knownConditionTrueFalse]
-GPU/GPUTracking/display/GPUDisplay.cxx:715:39: warning: Uninitialized variable: tmpFileName [uninitvar]
+GPU/GPUTracking/display/GPUDisplay.cxx:326:30: style: Condition 'yUp' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/display/GPUDisplay.cxx:257:16: style: Variable 'mViewMatrixP' can be declared as pointer to const [constVariablePointer]
+GPU/GPUTracking/display/GPUDisplay.cxx:731:39: warning: Uninitialized variable: tmpFileName [uninitvar]
 ```
 
 #### `GPU/GPUTracking/display/GPUDisplay.h`
 
 ```text
-GPU/GPUTracking/display/GPUDisplay.h:55:36: style: Argument 'param' shadows outer function [shadowFunction]
+GPU/GPUTracking/display/GPUDisplay.h:59:36: style: Argument 'param' shadows outer function [shadowFunction]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:70:12: warning: Identical condition and return expression 'retVal', return value is always 0 [identicalConditionAfterEarlyExit]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:76:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:84:18: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:53:59: style: Condition 'strcmp(type,"auto")==0' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:77:10: warning: Identical condition and return expression 'retVal', return value is always 0 [identicalConditionAfterEarlyExit]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:95:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:103:18: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackend.h`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:65:5: style: Struct 'DrawArraysIndirectCommand' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:74:13: warning: Member variable 'FontSymbol::size' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:75:13: warning: Member variable 'FontSymbol::offset' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:76:13: warning: Member variable 'FontSymbol::advance' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.h:61:5: style: Struct 'DrawArraysIndirectCommand' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.h:70:13: warning: Member variable 'FontSymbol::size' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.h:71:13: warning: Member variable 'FontSymbol::offset' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.h:72:13: warning: Member variable 'FontSymbol::advance' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShader' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShader' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderPassthrough' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mGeometryShader' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgram' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramField' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexArray' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mIndirectId' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mModelViewProjId' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mColorId' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mModelViewProjIdTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mAlphaIdTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mModelViewProjIdText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mColorIdText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSPIRVModelViewBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSPIRVColorBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFieldModelViewBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFieldModelConstantsBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSolenoidSegmentsBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSolenoidParameterizationBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mDipoleSegmentsBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::mDipoleParameterizationBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_text' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_text' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_texture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_texture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_field' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_field' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShader' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShader' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderPassthrough' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mGeometryShader' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgram' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramField' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexArray' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mIndirectId' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mModelViewProjId' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mColorId' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mModelViewProjIdTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mAlphaIdTexture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mModelViewProjIdText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mColorIdText' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSPIRVModelViewBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSPIRVColorBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFieldModelViewBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFieldModelConstantsBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSolenoidSegmentsBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSolenoidParameterizationBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mDipoleSegmentsBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::mDipoleParameterizationBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_text' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_text' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_texture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_texture' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_field' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:58:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_field' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:110:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:111:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:115:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:116:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShader' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShader' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderSmoothPoint' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderSmoothPoint' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderSmoothLine' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderSmoothLine' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderTexture' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderPassthrough' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderTexture' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderText' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexShaderFullscreen' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFragmentShaderDownsample' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mGeometryShader' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgram' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramSmoothPoint' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramSmoothLine' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramText' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramTexture' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramDownsample' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mShaderProgramField' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mVertexArray' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mIndirectId' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFieldModelViewBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mFieldModelConstantsBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSolenoidSegmentsBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mSolenoidParameterizationBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mDipoleSegmentsBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::mDipoleParameterizationBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_text' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_text' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_texture' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_texture' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::VAO_field' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:49:26: warning: Member variable 'GPUDisplayBackendOpenGL::VBO_field' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:106:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:107:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:111:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:112:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:114:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:116:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:117:7: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:118:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:120:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:121:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:122:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:120:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:124:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:128:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:129:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:131:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:133:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:135:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:157:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:158:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:165:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:167:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:171:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:173:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:176:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:193:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:195:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:125:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:127:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:129:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:131:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:153:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:154:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:161:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:163:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:167:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:169:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:172:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:189:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:191:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:194:7: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:198:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:202:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:205:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:208:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:211:7: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:215:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:229:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:230:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:231:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:218:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:231:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:233:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:241:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:243:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:250:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:251:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:236:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:244:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:246:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:253:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:260:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:254:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:256:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:263:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:305:29: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:316:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:317:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:318:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:319:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:321:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:266:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:308:29: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:324:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:325:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:326:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:327:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:328:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:329:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:341:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:342:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:343:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:344:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:346:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:333:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:334:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:335:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:336:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:337:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:338:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:339:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:340:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:341:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:342:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:343:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:347:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:348:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:349:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:350:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:351:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:354:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:355:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:356:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:357:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:358:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:363:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:364:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:366:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:367:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:361:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:362:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:363:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:364:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:368:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:369:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:370:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:371:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:372:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:375:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:376:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:377:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:378:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:379:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:380:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:381:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:382:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:383:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:384:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:385:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:386:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:387:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:389:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:390:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:391:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:392:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:393:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:394:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:395:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:396:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:397:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:398:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:405:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:406:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:400:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:407:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:408:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:409:3: style: C-style pointer casting [cstyleCast]
@@ -19593,95 +19569,127 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:411:3: style: C-styl
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:412:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:413:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:414:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:415:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:416:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:417:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:418:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:419:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:422:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:423:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:425:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:429:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:430:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:440:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:442:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:458:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:461:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:462:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:467:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:489:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:491:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:494:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:496:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:499:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:500:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:505:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:420:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:421:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:422:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:423:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:424:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:425:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:427:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:429:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:430:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:433:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:434:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:436:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:447:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:449:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:465:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:468:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:469:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:474:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:501:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:503:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:506:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:510:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:508:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:511:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:512:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:513:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:517:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:518:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:519:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:520:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:530:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:533:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:516:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:517:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:522:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:523:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:527:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:528:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:529:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:530:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:534:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:535:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:536:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:537:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:542:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:546:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:547:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:552:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:559:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:575:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:578:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:579:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:581:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:603:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:604:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:605:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:606:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:608:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:615:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:616:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:617:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:544:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:547:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:548:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:551:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:561:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:565:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:566:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:571:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:578:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:600:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:604:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:605:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:607:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:629:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:630:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:631:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:635:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:636:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:637:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:638:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:639:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:642:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:658:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:662:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:663:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:664:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:666:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:672:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:677:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:683:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:684:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:693:20: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:704:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:709:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:714:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:715:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:716:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:717:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:718:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:719:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:720:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:632:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:634:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:641:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:642:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:643:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:650:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:651:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:652:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:653:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:654:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:655:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:656:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:657:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:658:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:659:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:660:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:661:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:662:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:676:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:680:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:681:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:682:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:683:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:684:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:687:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:703:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:707:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:708:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:709:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:711:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:719:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:721:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:722:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:730:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:753:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:754:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:755:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:756:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:757:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:762:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:793:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:794:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:729:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:732:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:738:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:739:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:748:20: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:759:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:764:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:769:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:770:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:772:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:779:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:780:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:781:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:782:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:783:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:784:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:785:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:786:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:787:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:795:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:797:5: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:693:14: style: Variable 'src' can be declared as pointer to const [constVariablePointer]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:800:33: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:818:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:819:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:820:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:821:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:822:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:827:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:873:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:874:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:875:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:748:14: style: Variable 'src' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.h`
@@ -19693,91 +19701,131 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.h:37:8: style: The funct
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mGraphicsFamily' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mVBO' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mIndirectCommandBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:26: warning: Member variable 'GPUDisplayBackendVulkan::mMixingTextureVertexArray' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:916:37: style: Condition 'mDownsampleFSAA' is always true [knownConditionTrueFalse]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:396:32: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1973:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1098:39: style: Variable 'colorBlendAttachment.colorWriteMask' is reassigned a value before the old one has been used. [redundantAssignment]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1727:14: style: Variable 'image' can be declared as reference to const [constVariableReference]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1802:14: style: Variable 'symbol' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1149:37: warning: Either the condition 'i>=5' is redundant or the array 'types[3]' is accessed at index 4, which is out of bounds. [arrayIndexOutOfBoundsCond]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:44:26: warning: Member variable 'GPUDisplayBackendVulkan::mGraphicsFamily' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:44:26: warning: Member variable 'GPUDisplayBackendVulkan::mVBO' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:44:26: warning: Member variable 'GPUDisplayBackendVulkan::mIndirectCommandBuffer' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:44:26: warning: Member variable 'GPUDisplayBackendVulkan::mMixingTextureVertexArray' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:492:32: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1907:33: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:2007:22: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1035:39: style: Variable 'colorBlendAttachment.colorWriteMask' is reassigned a value before the old one has been used. [redundantAssignment]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1751:14: style: Variable 'image' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1832:14: style: Variable 'symbol' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1594:7: error: inconclusive: Using object that points to member variable 'mFrameCommandBuffers' that may be invalid. [invalidContainer]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:46:13: warning: Member variable 'VulkanBuffer::deviceMemory' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:57:11: warning: Member variable 'FontSymbolVulkan::x0' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:57:15: warning: Member variable 'FontSymbolVulkan::x1' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:57:19: warning: Member variable 'FontSymbolVulkan::y0' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:57:23: warning: Member variable 'FontSymbolVulkan::y1' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:47:13: warning: Member variable 'VulkanBuffer::deviceMemory' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:59:11: warning: Member variable 'FontSymbolVulkan::x0' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:59:15: warning: Member variable 'FontSymbolVulkan::x1' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:59:19: warning: Member variable 'FontSymbolVulkan::y0' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:59:23: warning: Member variable 'FontSymbolVulkan::y1' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:63:11: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:108:7: style: Condition 'gui' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:126:7: style: Condition 'gui' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:79:11: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:34:3: warning: Member variable 'GPUDisplayFrontend::mMouseDnX' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:34:3: warning: Member variable 'GPUDisplayFrontend::mMouseDnY' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:34:3: warning: Member variable 'GPUDisplayFrontend::mMouseMvX' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:34:3: warning: Member variable 'GPUDisplayFrontend::mMouseMvY' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:59:30: warning: The class 'GPUDisplayFrontend' defines member function with name 'getFrontend' also defined in its parent class 'GPUDisplayFrontendInterface'. [duplInheritedMember]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:64:30: warning: The class 'GPUDisplayFrontend' defines member function with name 'getFrontend' also defined in its parent class 'GPUDisplayFrontendInterface'. [duplInheritedMember]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:39:3: warning: Member variable 'GPUDisplayFrontend::mMouseDnX' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:39:3: warning: Member variable 'GPUDisplayFrontend::mMouseDnY' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:39:3: warning: Member variable 'GPUDisplayFrontend::mMouseMvX' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:39:3: warning: Member variable 'GPUDisplayFrontend::mMouseMvY' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:36:25: warning: Member variable 'GPUDisplayFrontendGlfw::mWindow' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:379:35: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:379:76: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:31:25: warning: Member variable 'GPUDisplayFrontendGlfw::mWindow' is not initialized in the constructor. [uninitMemberVar]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:416:35: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:416:76: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.h:38:11: style: The function 'getVulkanSurface' overrides a function in a base class but is identical to the overridden function [uselessOverride]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.h:39:11: style: The function 'getVulkanSurface' overrides a function in a base class but is identical to the overridden function [uselessOverride]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:296:46: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:301:46: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:320:54: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:328:31: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
+#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.h`
+
+```text
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.h:32:8: style: The function 'canSetVSync' overrides a function in a base class but is identical to the overridden function [uselessOverride]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:56:28: warning: Member variable 'GPUDisplayFrontendWayland::mPool' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:56:28: warning: Member variable 'GPUDisplayFrontendWayland::mBuffer' is not initialized in the constructor. [uninitMemberVar]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:139:14: style: Condition 'retVal>255' is always false [knownConditionTrueFalse]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:207:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:130:14: style: Condition 'retVal>255' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:158:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:167:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:171:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:176:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:197:66: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:199:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:228:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:229:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:229:132: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:252:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:257:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:278:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:282:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:299:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:310:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:321:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:328:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:358:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:365:27: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:369:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:371:22: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:375:19: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:378:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:380:33: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:382:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:384:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:388:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:421:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:426:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:450:39: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:467:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:475:29: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:492:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:514:6: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:835:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:835:76: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:748:19: style: Variable 'o' can be declared as pointer to const [constVariablePointer]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:336:37: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:212:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:231:8: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:240:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:245:27: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:254:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:267:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:293:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:307:17: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:310:21: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:312:14: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:314:18: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:317:15: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:320:21: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:346:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:355:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:361:26: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:367:6: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:491:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:491:76: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:48:27: style: Parameter 'context' can be declared as pointer to const [constParameterPointer]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:432:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:518:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:525:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:527:27: style: C-style pointer casting [cstyleCast]
+```
+
+#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h`
+
+```text
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:63:16: warning: Member variable 'OutputInfo::output' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:64:14: warning: Member variable 'OutputInfo::globalName' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:65:14: warning: Member variable 'OutputInfo::version' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx`
@@ -19789,90 +19837,87 @@ GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx:235:31: style: Ar
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:349:25: style: Condition 'num_ready_fds<0' is always false [knownConditionTrueFalse]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:243:65: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:180:48: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:243:118: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:318:75: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:543:34: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:543:73: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:259:65: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:297:142: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:181:48: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:259:118: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:339:75: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:499:21: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:563:34: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:563:73: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.h:52:12: warning: The class 'GPUDisplayFrontendX11' defines member variable with name 'mDisplay' also defined in its parent class 'GPUDisplayFrontend'. [duplInheritedMember]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.h:38:11: style: The function 'getVulkanSurface' overrides a function in a base class but is identical to the overridden function [uselessOverride]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:493:14: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:493:31: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:499:14: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:499:31: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:499:76: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:499:93: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:516:14: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:516:31: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:522:14: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:522:31: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:522:76: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:522:93: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:62:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:63:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:65:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:58:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:59:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:66:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:88:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:67:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:68:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:69:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:70:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:80:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:81:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:82:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:84:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:85:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:87:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:89:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:91:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:92:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:94:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:95:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:96:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:97:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:98:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:99:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:108:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:109:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:110:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:112:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:113:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:115:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:117:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:119:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:120:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:122:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:123:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:125:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:100:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:102:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:103:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:104:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:105:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:121:5: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:126:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:127:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:128:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:129:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:130:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:131:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:132:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:133:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:149:5: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:134:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:135:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:136:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:137:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:138:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:140:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:142:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:143:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:150:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:151:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:152:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:153:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:154:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:155:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:156:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:157:3: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:158:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:161:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:163:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:164:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:165:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:166:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:167:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:169:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:171:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:172:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:179:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:180:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:181:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:182:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:183:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:184:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:185:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:186:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:187:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:188:3: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:189:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:159:3: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:160:3: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayColors.inc`
@@ -19905,16 +19950,16 @@ GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.cxx:369:8: style: Local 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h:33:3: style: Class 'GPUDisplayMagneticField' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h:34:3: style: Class 'GPUDisplayMagneticField' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `GPU/GPUTracking/display/render/GPUDisplayDraw.cxx`
 
 ```text
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:198:14: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:198:72: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:823:34: style: C-style reference casting [cstyleCast]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:627:77: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:199:16: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:199:74: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:825:34: style: C-style reference casting [cstyleCast]
+GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:629:77: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
 ```
 
 #### `GPU/GPUTracking/qa/GPUQA.cxx`
@@ -19990,32 +20035,38 @@ GPU/GPUTracking/utils/pthread_mutex_win32_wrapper.h:77:15: style: C-style pointe
 #### `GPU/GPUTracking/utils/qconfig.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig.cxx:53:1: style: Struct 'qmessage_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:54:1: style: Struct 'qmin_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:55:1: style: Struct 'qmax_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:56:1: style: Struct 'qset_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:57:1: style: Struct 'qdef_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < bool >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < int8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < uint8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < int32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < uint32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < int16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < uint16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < int64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < uint64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < float >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < double >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < const char * >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:71:3: style: Struct 'qConfigSettings < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig.cxx:482:17: style: The if condition is the same as the previous if condition [duplicateCondition]
-GPU/GPUTracking/utils/qconfig.cxx:497:15: style: The comparison 'found == false' is always true because 'found' and 'false' represent the same value. [knownConditionTrueFalse]
-GPU/GPUTracking/utils/qconfig.cxx:500:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-GPU/GPUTracking/utils/qconfig.cxx:125:5: style: Local variable 'def' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:309:128: style: Argument 'def' shadows outer function [shadowFunction]
-GPU/GPUTracking/utils/qconfig.cxx:309:128: performance: Function parameter 'def' should be passed by const reference. [passedByValue]
-GPU/GPUTracking/utils/qconfig.cxx:517:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
-GPU/GPUTracking/utils/qconfig.cxx:309:61: style: Parameter 'settings' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < bool >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < int8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < uint8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < int32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < uint32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < int16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < uint16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < int64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < uint64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < float >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < double >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < const char * >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:48:3: style: Struct 'qConfigSettings < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig.cxx:459:17: style: The if condition is the same as the previous if condition [duplicateCondition]
+GPU/GPUTracking/utils/qconfig.cxx:474:15: style: The comparison 'found == false' is always true because 'found' and 'false' represent the same value. [knownConditionTrueFalse]
+GPU/GPUTracking/utils/qconfig.cxx:477:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+GPU/GPUTracking/utils/qconfig.cxx:102:5: style: Local variable 'def' shadows outer function [shadowFunction]
+GPU/GPUTracking/utils/qconfig.cxx:286:128: style: Argument 'def' shadows outer function [shadowFunction]
+GPU/GPUTracking/utils/qconfig.cxx:286:128: performance: Function parameter 'def' should be passed by const reference. [passedByValue]
+GPU/GPUTracking/utils/qconfig.cxx:490:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/utils/qconfig.cxx:286:61: style: Parameter 'settings' can be declared as reference to const [constParameterReference]
+```
+
+#### `GPU/GPUTracking/utils/qconfig_internal_helpers.h`
+
+```text
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:39:1: error: AST broken: '(' has improper operand. [internalAstError]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:39:1: style: Struct 'qmessage_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:40:1: style: Struct 'qmin_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:41:1: style: Struct 'qmax_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:42:1: style: Struct 'qset_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:43:1: style: Struct 'qdef_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `GPU/GPUTracking/utils/qsem.h`

@@ -8,16 +8,15 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `explicit-relative-path`   | 109 |
-| `incomplete-absolute-path` | 1389 |
-| `incomplete-relative-path` | 120 |
-| `not-found`                | 1 |
+| `explicit-relative-path`   | 108 |
+| `incomplete-absolute-path` | 1394 |
+| `incomplete-relative-path` | 113 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 10 |
-| `wrong-format-external`    | 3104 |
+| `wrong-format-external`    | 3110 |
 | `wrong-format-local`       | 749 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5495 |
+| total                      | 5497 |
 
 ### Per directory, per line
 
@@ -27,18 +26,18 @@ To access the full raw file, add `.md` in the URL.
 | [`CCDB`](#ccdb)                             | 19 | 3.21 |
 | [`Common`](#common)                         | 132 | 5.42 |
 | [`DataFormats`](#dataformats)               | 283 | 5.5 |
-| [`Detectors`](#detectors)                   | 2877 | 4.39 |
+| [`Detectors`](#detectors)                   | 2879 | 4.39 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 13.6 |
 | [`Framework`](#framework)                   | 187 | 1.71 |
-| [`GPU`](#gpu)                               | 1433 | 16.4 |
+| [`GPU`](#gpu)                               | 1433 | 16.3 |
 | [`Generators`](#generators)                 | 139 | 16.1 |
 | [`Steer`](#steer)                           | 94 | 11.4 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 103 | 25.4 |
 | [`run`](#run)                               | 127 | 22.3 |
-| total                                       | 5495 | 5.55 |
+| total                                       | 5497 | 5.55 |
 
 ## Issues
 
@@ -4638,7 +4637,7 @@ Detectors/ITSMFT/ITS/postprocessing/studies/src/TrackExtension.cxx:35: Wrong inc
 #### `Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:65: Wrong include format for project header Framework/runDataProcessing.h [wrong-format-local]
+Detectors/ITSMFT/ITS/postprocessing/workflow/standalone-postprocessing-workflow.cxx:79: Wrong include format for project header Framework/runDataProcessing.h [wrong-format-local]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/include/ITSSimulation/Detector.h`
@@ -4799,7 +4798,8 @@ Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackerTraitsGPU.cxx:24: Incomplete relat
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:44: Incomplete relative path ITStrackingGPU/LaunchGeometry.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/LaunchGeometry.h [incomplete-relative-path]
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:52: Incomplete relative path ITStrackingGPU/TrackingKernels.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h [incomplete-relative-path]
 Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:53: Incomplete relative path ITStrackingGPU/Utils.h to Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/Utils.h [incomplete-relative-path]
-Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:57: Incomplete absolute path utils/strtag.h to GPU/GPUTracking/utils/strtag.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:55: Incomplete absolute path GPUCommonAlgorithm.h to GPU/Common/GPUCommonAlgorithm.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/GPU/cuda/TrackingKernels.cu:58: Incomplete absolute path utils/strtag.h to GPU/GPUTracking/utils/strtag.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cell.h`
@@ -4818,8 +4818,9 @@ Detectors/ITSMFT/ITS/tracking/include/ITStracking/Cluster.h:23: Incomplete absol
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h`
 
 ```text
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:25: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:26: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:21: Incomplete absolute path GPUCommonAlgorithm.h to GPU/Common/GPUCommonAlgorithm.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:27: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
+Detectors/ITSMFT/ITS/tracking/include/ITStracking/ClusterLines.h:28: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/ITSMFT/ITS/tracking/include/ITStracking/ExternalAllocator.h`
@@ -11159,7 +11160,7 @@ GPU/GPUTracking/Base/GPUParam.cxx:19: Incomplete absolute path GPUCommonConstant
 GPU/GPUTracking/Base/GPUParam.cxx:20: Incomplete absolute path GPUTPCGMPolynomialFieldManager.h to GPU/GPUTracking/Merger/GPUTPCGMPolynomialFieldManager.h [incomplete-absolute-path]
 GPU/GPUTracking/Base/GPUParam.cxx:21: Incomplete absolute path GPUDataTypesIO.h to GPU/GPUTracking/DataTypes/GPUDataTypesIO.h [incomplete-absolute-path]
 GPU/GPUTracking/Base/GPUParam.cxx:24: Incomplete absolute path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-absolute-path]
-GPU/GPUTracking/Base/GPUParam.cxx:31: Incomplete relative path utils/qconfigrtc.h to GPU/GPUTracking/utils/qconfigrtc.h [incomplete-relative-path]
+GPU/GPUTracking/Base/GPUParam.cxx:31: Incomplete relative path utils/qconfig_rtc.h to GPU/GPUTracking/utils/qconfig_rtc.h [incomplete-relative-path]
 ```
 
 #### `GPU/GPUTracking/Base/GPUParam.h`
@@ -11397,12 +11398,9 @@ GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.h:18: Incomplete relat
 GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:16: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
 GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:24: Wrong include format for external header GPUReconstructionKernelIncludes.h [wrong-format-external]
 GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:25: Incomplete relative path GPUReconstructionKernelMacros.h to GPU/GPUTracking/Base/GPUReconstructionKernelMacros.h [incomplete-relative-path]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:26: Incomplete relative path GPUParamRTC.h to GPU/GPUTracking/Base/GPUParamRTC.h [incomplete-relative-path]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:27: Wrong include format for external header GPUDefParametersLoad.inc [wrong-format-external]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:28: Wrong include format for external header GPUNoFastMathKernels.h [wrong-format-external]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:30: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:31: Incomplete relative path utils/timer.h to GPU/GPUTracking/utils/timer.h [incomplete-relative-path]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:346: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
+GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:26: Wrong include format for external header GPUReconstructionRTCHelpers.inc [wrong-format-external]
+GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:27: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
+GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:134: Wrong include format for external header GPUReconstructionKernelList.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceIncludesSystem.h`
@@ -11463,11 +11461,9 @@ GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAExternalProvider.cu:35: Wrong inc
 #### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx`
 
 ```text
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:18: Incomplete relative path GPUParamRTC.h to GPU/GPUTracking/Base/GPUParamRTC.h [incomplete-relative-path]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:19: Wrong include format for external header GPUDefParametersLoad.inc [wrong-format-external]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:20: Wrong include format for external header GPUKernelsWith1Warp.inc [wrong-format-external]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:31: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:37: Wrong include format for external header GPUNoFastMathKernels.h [wrong-format-external]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:18: Wrong include format for external header GPUReconstructionRTCHelpers.inc [wrong-format-external]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:19: Wrong include format for external header GPUKernelsWith1Warp.inc [wrong-format-external]
+GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:25: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
 ```
 
 #### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAIncludesSystem.h`
@@ -11524,9 +11520,9 @@ GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:15: Incomplete relative path
 #### `GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h`
 
 ```text
-GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:28: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
-GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:31: Incomplete relative path GPUReconstructionIncludes.h to GPU/GPUTracking/Base/GPUReconstructionIncludes.h [incomplete-relative-path]
-GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:32: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:35: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:38: Incomplete relative path GPUReconstructionIncludes.h to GPU/GPUTracking/Base/GPUReconstructionIncludes.h [incomplete-relative-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:39: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
@@ -11730,7 +11726,7 @@ GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:24: Incomplete absolute
 
 ```text
 GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:23: Incomplete relative path utils/qconfig_helpers.h to GPU/GPUTracking/utils/qconfig_helpers.h [incomplete-relative-path]
-GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:32: Incomplete relative path utils/qconfig.h to GPU/GPUTracking/utils/qconfig.h [incomplete-relative-path]
+GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:32: Incomplete relative path utils/qconfig_internal.h to GPU/GPUTracking/utils/qconfig_internal.h [incomplete-relative-path]
 ```
 
 #### `GPU/GPUTracking/DataTypes/GPUConfigDump.h`
@@ -13329,24 +13325,24 @@ GPU/GPUTracking/display/3rdparty/gl3w.c:29: Wrong include format for project hea
 ```text
 GPU/GPUTracking/display/GPUDisplay.cxx:16: Wrong include format for external header frontend/GPUDisplayInfo.inc [wrong-format-external]
 GPU/GPUTracking/display/GPUDisplay.cxx:18: Incomplete absolute path GPUTPCDef.h to GPU/GPUTracking/SectorTracker/GPUTPCDef.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:28: Explicit relative path ../utils/linux_helpers.h [explicit-relative-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:31: Incomplete absolute path GPUChainTracking.h to GPU/GPUTracking/Global/GPUChainTracking.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:32: Incomplete absolute path GPUQA.h to GPU/GPUTracking/qa/GPUQA.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:33: Incomplete absolute path GPUTPCTrackingData.h to GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:34: Incomplete absolute path GPUChainTracking.h to GPU/GPUTracking/Global/GPUChainTracking.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:35: Incomplete absolute path GPUTPCTrack.h to GPU/GPUTracking/SectorTracker/GPUTPCTrack.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:36: Incomplete absolute path GPUTPCTracker.h to GPU/GPUTracking/SectorTracker/GPUTPCTracker.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:37: Incomplete absolute path GPUTPCGMMergedTrack.h to GPU/GPUTracking/Merger/GPUTPCGMMergedTrack.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:38: Incomplete absolute path GPUO2DataTypes.h to GPU/GPUTracking/DataTypes/GPUO2DataTypes.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:39: Incomplete absolute path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.cxx:43: Wrong include format for external header helpers/GPUDisplayColors.inc [wrong-format-external]
+GPU/GPUTracking/display/GPUDisplay.cxx:19: Incomplete absolute path HandMadeMath.h to GPU/GPUTracking/display/3rdparty/HandMadeMath.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:29: Explicit relative path ../utils/linux_helpers.h [explicit-relative-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:32: Incomplete absolute path GPUChainTracking.h to GPU/GPUTracking/Global/GPUChainTracking.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:33: Incomplete absolute path GPUQA.h to GPU/GPUTracking/qa/GPUQA.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:34: Incomplete absolute path GPUTPCTrackingData.h to GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:35: Incomplete absolute path GPUChainTracking.h to GPU/GPUTracking/Global/GPUChainTracking.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:36: Incomplete absolute path GPUTPCTrack.h to GPU/GPUTracking/SectorTracker/GPUTPCTrack.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:37: Incomplete absolute path GPUTPCTracker.h to GPU/GPUTracking/SectorTracker/GPUTPCTracker.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:38: Incomplete absolute path GPUTPCGMMergedTrack.h to GPU/GPUTracking/Merger/GPUTPCGMMergedTrack.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:39: Incomplete absolute path GPUO2DataTypes.h to GPU/GPUTracking/DataTypes/GPUO2DataTypes.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:40: Incomplete absolute path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-absolute-path]
+GPU/GPUTracking/display/GPUDisplay.cxx:44: Wrong include format for external header helpers/GPUDisplayColors.inc [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/display/GPUDisplay.h`
 
 ```text
 GPU/GPUTracking/display/GPUDisplay.h:21: Incomplete absolute path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-absolute-path]
-GPU/GPUTracking/display/GPUDisplay.h:28: Incomplete absolute path HandMadeMath.h to GPU/GPUTracking/display/3rdparty/HandMadeMath.h [incomplete-absolute-path]
 GPU/GPUTracking/display/GPUDisplay.h:30: Incomplete relative path utils/timer.h to GPU/GPUTracking/utils/timer.h [incomplete-relative-path]
 GPU/GPUTracking/display/GPUDisplay.h:31: Incomplete relative path utils/vecpod.h to GPU/GPUTracking/utils/vecpod.h [incomplete-relative-path]
 GPU/GPUTracking/display/GPUDisplay.h:32: Incomplete relative path utils/qsem.h to GPU/GPUTracking/utils/qsem.h [incomplete-relative-path]
@@ -13363,9 +13359,9 @@ GPU/GPUTracking/display/GPUDisplayInterface.cxx:17: Incomplete relative path uti
 
 ```text
 GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:16: Incomplete relative path helpers/GPUDisplayMagneticField.h to GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h [incomplete-relative-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:36: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:37: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:38: Incomplete absolute path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:38: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:39: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:40: Incomplete absolute path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackend.h`
@@ -13386,30 +13382,31 @@ GPU/GPUTracking/display/backend/GPUDisplayBackendNone.cxx:15: Incomplete absolut
 
 ```text
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:16: Incomplete absolute path GL/gl3w.h to GPU/GPUTracking/display/3rdparty/GL/gl3w.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:26: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:28: Incomplete relative path shaders/GPUDisplayShaders.h to GPU/GPUTracking/display/shaders/GPUDisplayShaders.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:25: Incomplete absolute path HandMadeMath.h to GPU/GPUTracking/display/3rdparty/HandMadeMath.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:27: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:29: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:30: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:31: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
 GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:32: Incomplete absolute path GPUTPCGeometry.h to GPU/GPUTracking/DataTypes/GPUTPCGeometry.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:39: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:39: Wrong include format for external header GPUDisplayLoadShaders.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:19: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:21: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:22: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:23: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:30: Incomplete relative path utils/qGetLdBinarySymbols.h to GPU/GPUTracking/utils/qGetLdBinarySymbols.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:18: Incomplete absolute path HandMadeMath.h to GPU/GPUTracking/display/3rdparty/HandMadeMath.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:20: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:22: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:23: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:24: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:32: Wrong include format for external header GPUDisplayLoadShaders.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:23: Incomplete relative path utils/vecpod.h to GPU/GPUTracking/utils/vecpod.h [incomplete-relative-path]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:23: Wrong include format for project header utils/vecpod.h [wrong-format-local]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:24: Incomplete relative path utils/vecpod.h to GPU/GPUTracking/utils/vecpod.h [incomplete-relative-path]
+GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.h:24: Wrong include format for project header utils/vecpod.h [wrong-format-local]
 ```
 
 #### `GPU/GPUTracking/display/filterMacros/TRDCandidate.C`
@@ -13442,7 +13439,7 @@ GPU/GPUTracking/display/filterMacros/hasTRD.C:12: Incomplete absolute path GPUO2
 
 ```text
 GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:16: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:38: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:42: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h`
@@ -13469,12 +13466,20 @@ GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:19: Incomplete absol
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:17: Incomplete relative path backend/GPUDisplayBackend.h to GPU/GPUTracking/display/backend/GPUDisplayBackend.h [incomplete-relative-path]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:19: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:20: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:21: Incomplete absolute path GPUParam.h to GPU/GPUTracking/Base/GPUParam.h [incomplete-absolute-path]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:16: Incomplete relative path backend/GPUDisplayBackend.h to GPU/GPUTracking/display/backend/GPUDisplayBackend.h [incomplete-relative-path]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:18: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:19: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
 GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:36: Wrong include format for external header xdg-shell-client-protocol.h [wrong-format-external]
 GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:37: Wrong include format for external header xdg-decoration-client-protocol.h [wrong-format-external]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:38: Wrong include format for external header viewporter-client-protocol.h [wrong-format-external]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:39: Wrong include format for external header cursor-shape-client-protocol.h [wrong-format-external]
+```
+
+#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h`
+
+```text
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:20: Wrong include format for external header xdg-shell-client-protocol.h [wrong-format-external]
+GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:21: Wrong include format for external header fractional-scale-client-protocol.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx`
@@ -13494,8 +13499,13 @@ GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:19: Incomplete absolu
 #### `GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:17: Explicit relative path ./ui_GPUDisplayGUI.h [explicit-relative-path]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:17: Failed to find ./ui_GPUDisplayGUI.h [not-found]
+GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:17: Wrong include format for external header ui_GPUDisplayGUI.h [wrong-format-external]
+```
+
+#### `GPU/GPUTracking/display/frontend/GPUDisplayGUIChannel.h`
+
+```text
+GPU/GPUTracking/display/frontend/GPUDisplayGUIChannel.h:18: Incomplete absolute path GPUSettings.h to GPU/GPUTracking/DataTypes/GPUSettings.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/display/frontend/GPUDisplayGUIWrapper.h`
@@ -13517,17 +13527,19 @@ GPU/GPUTracking/display/frontend/GPUDisplayKeys.cxx:16: Wrong include format for
 GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:15: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
 GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:16: Wrong include format for external header frontend/GPUDisplayInfo.inc [wrong-format-external]
 GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:17: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
+GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:18: Incomplete absolute path HandMadeMath.h to GPU/GPUTracking/display/3rdparty/HandMadeMath.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx`
 
 ```text
 GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:16: Incomplete absolute path GL/gl3w.h to GPU/GPUTracking/display/3rdparty/GL/gl3w.h [incomplete-absolute-path]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:29: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:31: Incomplete relative path backend/GPUDisplayBackendOpenGL.h to GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.h [incomplete-relative-path]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:32: Incomplete relative path shaders/GPUDisplayShaders.h to GPU/GPUTracking/display/shaders/GPUDisplayShaders.h [incomplete-relative-path]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:33: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:34: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:25: Incomplete absolute path HandMadeMath.h to GPU/GPUTracking/display/3rdparty/HandMadeMath.h [incomplete-absolute-path]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:27: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:29: Incomplete relative path backend/GPUDisplayBackendOpenGL.h to GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.h [incomplete-relative-path]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:30: Incomplete relative path GPUDisplay.h to GPU/GPUTracking/display/GPUDisplay.h [incomplete-relative-path]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:31: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:36: Wrong include format for external header GPUDisplayLoadShaders.h [wrong-format-external]
 ```
 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx`
@@ -13565,7 +13577,7 @@ GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.cxx:16: Incomplete absol
 
 ```text
 GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h:18: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
-GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h:23: Wrong include format for project header Field/MagneticField.h [wrong-format-local]
+GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h:24: Wrong include format for project header Field/MagneticField.h [wrong-format-local]
 ```
 
 #### `GPU/GPUTracking/display/helpers/GPUDisplayQuaternion.cxx`
@@ -13625,12 +13637,6 @@ GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:23: Incomplete absolute
 GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:24: Incomplete absolute path GPUTRDTrackletWord.h to GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h [incomplete-absolute-path]
 GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:25: Incomplete absolute path GPUChainTracking.h to GPU/GPUTracking/Global/GPUChainTracking.h [incomplete-absolute-path]
 GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:26: Wrong include format for external header GPUParam.inc [wrong-format-external]
-```
-
-#### `GPU/GPUTracking/display/shaders/GPUDisplayShaders.h`
-
-```text
-GPU/GPUTracking/display/shaders/GPUDisplayShaders.h:18: Incomplete absolute path GPUCommonDef.h to GPU/Common/GPUCommonDef.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/qa/GPUQA.cxx`
@@ -13725,10 +13731,10 @@ GPU/GPUTracking/qconfigoptions.h:15: Incomplete absolute path GPUSettings.h to G
 GPU/GPUTracking/qconfigoptions.h:17: Incomplete absolute path GPUSettingsList.h to GPU/GPUTracking/Definitions/GPUSettingsList.h [incomplete-absolute-path]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig.h`
+#### `GPU/GPUTracking/utils/qconfig_wrapinclude.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig.h:375: Incomplete relative path qconfigoptions.h to GPU/GPUTracking/qconfigoptions.h [incomplete-relative-path]
+GPU/GPUTracking/utils/qconfig_wrapinclude.h:56: Incomplete relative path qconfigoptions.h to GPU/GPUTracking/qconfigoptions.h [incomplete-relative-path]
 ```
 
 #### `GPU/GPUTracking/utils/threadserver.h`
