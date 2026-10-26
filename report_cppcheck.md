@@ -27,13 +27,13 @@ To access the full raw file, add `.md` in the URL.
 | `constParameter`                      | 6 |
 | `constParameterCallback`              | 51 |
 | `constParameterPointer`               | 42 |
-| `constParameterReference`             | 258 |
+| `constParameterReference`             | 259 |
 | `constStatement`                      | 4 |
 | `constVariable`                       | 39 |
 | `constVariablePointer`                | 220 |
 | `constVariableReference`              | 634 |
 | `containerOutOfBounds`                | 48 |
-| `cstyleCast`                          | 2148 |
+| `cstyleCast`                          | 2154 |
 | `ctunullpointer`                      | 2 |
 | `dangerousTypeCast`                   | 311 |
 | `danglingLifetime`                    | 3 |
@@ -66,7 +66,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 146 |
+| `knownConditionTrueFalse`             | 147 |
 | `knownEmptyContainer`                 | 8 |
 | `knownPointerToBool`                  | 2 |
 | `leakReturnValNotUsed`                | 6 |
@@ -82,7 +82,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 20 |
 | `noCopyConstructor`                   | 11 |
-| `noExplicitConstructor`               | 1085 |
+| `noExplicitConstructor`               | 1086 |
 | `noOperatorEq`                        | 11 |
 | `nullPointer`                         | 23 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -103,7 +103,7 @@ To access the full raw file, add `.md` in the URL.
 | `redundantAssignment`                 | 63 |
 | `redundantCondition`                  | 2 |
 | `redundantContinue`                   | 1 |
-| `redundantInitialization`             | 34 |
+| `redundantInitialization`             | 35 |
 | `redundantPointerOp`                  | 1 |
 | `returnByReference`                   | 118 |
 | `returnStdMoveLocal`                  | 14 |
@@ -112,7 +112,7 @@ To access the full raw file, add `.md` in the URL.
 | `shadowArgument`                      | 14 |
 | `shadowFunction`                      | 134 |
 | `shadowMember`                        | 33 |
-| `shadowVariable`                      | 370 |
+| `shadowVariable`                      | 368 |
 | `shiftNegativeLHS`                    | 1 |
 | `shiftTooManyBitsSigned`              | 15 |
 | `stlFindInsert`                       | 7 |
@@ -127,7 +127,7 @@ To access the full raw file, add `.md` in the URL.
 | `truncLongCastAssignment`             | 13 |
 | `unassignedVariable`                  | 2 |
 | `uninitMemberVar`                     | 1016 |
-| `uninitMemberVarNoCtor`               | 733 |
+| `uninitMemberVarNoCtor`               | 736 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 28 |
 | `unknownEvaluationOrder`              | 3 |
@@ -148,7 +148,7 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9640 |
+| total                                 | 9651 |
 
 ### Per directory, per line
 
@@ -156,19 +156,19 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 5.08 |
 | [`CCDB`](#ccdb)                             | 113 | 19.1 |
-| [`Common`](#common)                         | 266 | 10.9 |
-| [`DataFormats`](#dataformats)               | 487 | 9.46 |
-| [`Detectors`](#detectors)                   | 5239 | 8 |
+| [`Common`](#common)                         | 266 | 10.4 |
+| [`DataFormats`](#dataformats)               | 488 | 9.48 |
+| [`Detectors`](#detectors)                   | 5239 | 7.98 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
 | [`Framework`](#framework)                   | 1881 | 17.2 |
 | [`GPU`](#gpu)                               | 1079 | 12.3 |
-| [`Generators`](#generators)                 | 33 | 3.82 |
-| [`Steer`](#steer)                           | 86 | 10.4 |
+| [`Generators`](#generators)                 | 36 | 3.67 |
+| [`Steer`](#steer)                           | 93 | 11.2 |
 | [`Utilities`](#utilities)                   | 160 | 7.45 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 108 | 26.6 |
-| [`run`](#run)                               | 53 | 9.32 |
-| total                                       | 9640 | 9.73 |
+| [`run`](#run)                               | 53 | 9.23 |
+| total                                       | 9651 | 9.7 |
 
 ## Issues
 
@@ -177,8 +177,8 @@ To access the full raw file, add `.md` in the URL.
 #### `Algorithm/include/Algorithm/RangeTokenizer.h`
 
 ```text
-Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 Algorithm/include/Algorithm/RangeTokenizer.h:80:22: performance: Using std::move for returning object by-value from function will affect copy elision optimization. More: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rf-return-move-local [returnStdMoveLocal]
+Algorithm/include/Algorithm/RangeTokenizer.h:73:42: warning: Identical inner 'if' condition is always true. [identicalInnerCondition]
 ```
 
 #### `Algorithm/test/test_mpl_tools.cxx`
@@ -2096,11 +2096,12 @@ DataFormats/simulation/include/SimulationDataFormat/MCEventHeader.h:137:11: styl
 
 ```text
 DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:63:3: style: Class 'MCTrackT' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:437:14: style: Condition 'procID>=0' is always true [knownConditionTrueFalse]
+DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:446:14: style: Condition 'procID>=0' is always true [knownConditionTrueFalse]
 DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:215:18: style: Redundant initialization for 'prop'. The initialized value is overwritten before it is read. [redundantInitialization]
 DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:225:18: style: Redundant initialization for 'prop'. The initialized value is overwritten before it is read. [redundantInitialization]
 DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:238:19: style: Redundant initialization for 'prop'. The initialized value is overwritten before it is read. [redundantInitialization]
 DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:246:20: style: Redundant initialization for 'prop'. The initialized value is overwritten before it is read. [redundantInitialization]
+DataFormats/simulation/include/SimulationDataFormat/MCTrack.h:257:28: style: Redundant initialization for 'prop'. The initialized value is overwritten before it is read. [redundantInitialization]
 ```
 
 #### `DataFormats/simulation/include/SimulationDataFormat/MCTruthContainer.h`
@@ -2455,7 +2456,7 @@ Detectors/Base/include/DetectorsBase/O2Tessellated.h:61:3: style: Class 'O2Tesse
 
 ```text
 Detectors/Base/include/DetectorsBase/Stack.h:65:3: style: Class 'Stack' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/Base/include/DetectorsBase/Stack.h:178:37: performance: Function 'getMCTracks()' should return member 'mTracks' by const reference. [returnByReference]
+Detectors/Base/include/DetectorsBase/Stack.h:181:37: performance: Function 'getMCTracks()' should return member 'mTracks' by const reference. [returnByReference]
 ```
 
 #### `Detectors/Base/src/Detector.cxx`
@@ -2537,7 +2538,7 @@ Detectors/Base/src/Propagator.cxx:122:23: style: Local variable 'name' shadows o
 #### `Detectors/Base/src/Stack.cxx`
 
 ```text
-Detectors/Base/src/Stack.cxx:687:11: style: Variable 'mother' can be declared as reference to const [constVariableReference]
+Detectors/Base/src/Stack.cxx:697:11: style: Variable 'mother' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Base/src/TGeoGeometryUtils.cxx`
@@ -4227,7 +4228,7 @@ Detectors/FIT/FDD/simulation/include/FDDSimulation/Digitizer.h:114:18: warning: 
 #### `Detectors/FIT/FDD/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FIT/FDD/simulation/src/Detector.cxx:181:16: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FDD/simulation/src/Detector.cxx:188:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/DigitReaderSpec.h`
@@ -4375,7 +4376,7 @@ Detectors/FIT/FT0/simulation/include/FT0Simulation/Digitizer.h:66:70: style: Par
 #### `Detectors/FIT/FT0/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Detector.cxx:1184:18: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:1190:16: style: C-style pointer casting [cstyleCast]
 Detectors/FIT/FT0/simulation/src/Detector.cxx:425:13: style: Local variable 'volPath' shadows outer variable [shadowVariable]
 Detectors/FIT/FT0/simulation/src/Detector.cxx:946:21: style: Local variable 'rotC' shadows outer variable [shadowVariable]
 Detectors/FIT/FT0/simulation/src/Detector.cxx:949:23: style: Local variable 'comC' shadows outer variable [shadowVariable]
@@ -4528,8 +4529,8 @@ Detectors/FIT/FV0/reconstruction/src/test-raw2digit.cxx:73:37: style: C-style po
 #### `Detectors/FIT/FV0/simulation/include/FV0Simulation/Detector.h`
 
 ```text
-Detectors/FIT/FV0/simulation/include/FV0Simulation/Detector.h:116:10: warning: Member variable 'TrackData::mHitStarted' has no initializer. [uninitMemberVarNoCtor]
-Detectors/FIT/FV0/simulation/include/FV0Simulation/Detector.h:119:12: warning: Member variable 'TrackData::mEnergyLoss' has no initializer. [uninitMemberVarNoCtor]
+Detectors/FIT/FV0/simulation/include/FV0Simulation/Detector.h:117:10: warning: Member variable 'TrackData::mHitStarted' has no initializer. [uninitMemberVarNoCtor]
+Detectors/FIT/FV0/simulation/include/FV0Simulation/Detector.h:120:12: warning: Member variable 'TrackData::mEnergyLoss' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `Detectors/FIT/FV0/simulation/include/FV0Simulation/Digitizer.h`
@@ -4541,7 +4542,7 @@ Detectors/FIT/FV0/simulation/include/FV0Simulation/Digitizer.h:67:62: style: Par
 #### `Detectors/FIT/FV0/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FIT/FV0/simulation/src/Detector.cxx:317:16: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FV0/simulation/src/Detector.cxx:325:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FV0/workflow/include/FV0Workflow/EntropyDecoderSpec.h`
@@ -5533,15 +5534,13 @@ Detectors/GlobalTrackingWorkflow/study/include/GlobalTrackingStudy/TrackMCStudyT
 #### `Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:345:59: style: C-style reference casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:813:20: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:818:19: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1221:50: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1222:17: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1228:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:492:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:753:16: style: Local variable 'h2' shadows outer variable [shadowVariable]
-Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:755:16: style: Local variable 'h2p' shadows outer variable [shadowVariable]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:367:59: style: C-style reference casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:894:20: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:899:19: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1379:50: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1380:17: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1386:16: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:521:27: style: Local variable 'refLinIBOut0' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx`
@@ -7258,18 +7257,18 @@ Detectors/ITSMFT/MFT/macros/test/CreateDictionaries.C:101:18: style: Variable 'p
 #### `Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h`
 
 ```text
-Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:160:10: warning: Member variable 'TrackData::mHitStarted' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:161:19: warning: Member variable 'TrackData::mTrkStatusStart' has no initializer. [uninitMemberVarNoCtor]
-Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:164:12: warning: Member variable 'TrackData::mEnergyLoss' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:161:10: warning: Member variable 'TrackData::mHitStarted' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:162:19: warning: Member variable 'TrackData::mTrkStatusStart' has no initializer. [uninitMemberVarNoCtor]
+Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:165:12: warning: Member variable 'TrackData::mEnergyLoss' has no initializer. [uninitMemberVarNoCtor]
 Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:55:3: style: Class 'Detector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/ITSMFT/MFT/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:159:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:185:30: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:694:8: style: Redundant initialization for 'path'. The initialized value is overwritten before it is read. [redundantInitialization]
+Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:166:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:192:30: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:701:8: style: Redundant initialization for 'path'. The initialized value is overwritten before it is read. [redundantInitialization]
 ```
 
 #### `Detectors/ITSMFT/MFT/simulation/src/GeometryMisAligner.cxx`
@@ -8613,12 +8612,12 @@ Detectors/MUON/MCH/Mapping/cli/export-to-tree.cxx:121:27: error: Unhandled excep
 #### `Detectors/MUON/MCH/Mapping/test/src/InputDocument.h`
 
 ```text
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
-Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument < rapidjson :: FileReadStream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:24:7: warning: Class 'InputDocument < rapidjson :: FileReadStream >' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+Detectors/MUON/MCH/Mapping/test/src/InputDocument.h:23:3: style: Class 'InputDocument < rapidjson :: FileReadStream >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/MUON/MCH/Mapping/test/src/TestParameters.cxx`
@@ -13723,11 +13722,11 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/include/TRKSimulation/TRKService
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:619:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:578:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:491:17: style: Local variable 'v' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:540:14: style: Variable 'firstOrLastLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:637:11: style: Variable 'trkPars' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:625:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:584:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:497:17: style: Local variable 'v' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:546:14: style: Variable 'firstOrLastLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:643:11: style: Variable 'trkPars' can be declared as reference to const [constVariableReference]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:184:11: style: Unused variable: val [unusedVariable]
 ```
 
@@ -13791,13 +13790,14 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Chip
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClustererSpec.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClustererSpec.h:29:3: style: Class 'ClustererDPL' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClustererSpec.h:31:3: style: Class 'ClustererDPL' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h:80:3: style: Class 'TRKDigitReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h:79:3: style: Class 'TRKDigitReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h:89:3: style: Class 'FT3DigitReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClusterWriterSpec.cxx`
@@ -13806,10 +13806,16 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReader
 Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClusterWriterSpec.cxx:68:33: performance: Function parameter 'base' should be passed by const reference. [passedByValue]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClustererSpec.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClustererSpec.cxx:83:9: style: Condition '!clustered' is always true [knownConditionTrueFalse]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:115:15: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:120:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitWriterSpec.cxx`
@@ -13822,7 +13828,7 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitWriterSpec.cxx:107:33:
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/trk-reco-workflow.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/trk-reco-workflow.cxx:23:46: style: Parameter 'policies' can be declared as reference to const [constParameterReference]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/trk-reco-workflow.cxx:24:46: style: Parameter 'policies' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Detectors/Upgrades/ALICE3/macros/plotHits.C`
@@ -14747,16 +14753,16 @@ Detectors/ZDC/simulation/include/ZDCSimulation/Digits2Raw.h:50:37: performance: 
 
 ```text
 Detectors/ZDC/simulation/src/Detector.cxx:407:16: style: C-style pointer casting [cstyleCast]
-Detectors/ZDC/simulation/src/Detector.cxx:2569:16: style: C-style pointer casting [cstyleCast]
-Detectors/ZDC/simulation/src/Detector.cxx:2348:76: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:2348:85: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:2351:36: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:2355:60: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2570:16: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/simulation/src/Detector.cxx:2349:76: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2349:85: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2352:36: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2356:60: style: Same expression on both sides of '/'. [duplicateExpression]
 Detectors/ZDC/simulation/src/Detector.cxx:154:15: style: Unused variable: data [unusedVariable]
-Detectors/ZDC/simulation/src/Detector.cxx:2106:9: style: Unused variable: dimPb [unusedVariable]
-Detectors/ZDC/simulation/src/Detector.cxx:2106:19: style: Unused variable: dimVoid [unusedVariable]
+Detectors/ZDC/simulation/src/Detector.cxx:2107:9: style: Unused variable: dimPb [unusedVariable]
+Detectors/ZDC/simulation/src/Detector.cxx:2107:19: style: Unused variable: dimVoid [unusedVariable]
 Detectors/ZDC/simulation/src/Detector.cxx:79:22: style: Condition 'simparam.useZDCFastSim' is always true [knownConditionTrueFalse]
-Detectors/ZDC/simulation/src/Detector.cxx:2555:18: style: Variable 'result' can be declared as reference to const [constVariableReference]
+Detectors/ZDC/simulation/src/Detector.cxx:2556:18: style: Variable 'result' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ZDC/simulation/src/Digitizer.cxx`
@@ -16988,9 +16994,9 @@ Framework/Core/src/WSDriverClient.cxx:219:13: style: Variable 'target' can be de
 #### `Framework/Core/src/WorkflowHelpers.cxx`
 
 ```text
-Framework/Core/src/WorkflowHelpers.cxx:669:16: style: Variable 'input' can be declared as reference to const [constVariableReference]
-Framework/Core/src/WorkflowHelpers.cxx:1046:11: style: Variable 'output' can be declared as reference to const [constVariableReference]
-Framework/Core/src/WorkflowHelpers.cxx:1052:13: style: Variable 'input' can be declared as reference to const [constVariableReference]
+Framework/Core/src/WorkflowHelpers.cxx:670:16: style: Variable 'input' can be declared as reference to const [constVariableReference]
+Framework/Core/src/WorkflowHelpers.cxx:1047:11: style: Variable 'output' can be declared as reference to const [constVariableReference]
+Framework/Core/src/WorkflowHelpers.cxx:1053:13: style: Variable 'input' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/Core/src/WorkflowHelpers.h`
@@ -18558,7 +18564,7 @@ GPU/Common/GPUCommonAlignedAlloc.h:45:89: warning: Potentially invalid type conv
 #### `GPU/Common/GPUCommonMath.h`
 
 ```text
-GPU/Common/GPUCommonMath.h:344:1: error: failed to expand 'GPUCA_DETERMINISTIC_CODE', it is invalid to use a preprocessor directive as macro parameter [directiveAsMacroParameter]
+GPU/Common/GPUCommonMath.h:345:1: error: failed to expand 'GPUCA_DETERMINISTIC_CODE', it is invalid to use a preprocessor directive as macro parameter [directiveAsMacroParameter]
 ```
 
 #### `GPU/Common/GPUCommonTransform3D.h`
@@ -20232,11 +20238,11 @@ GPU/TPCFastTransformation/macro/TPCFastTransformInit.C:467:16: style: Variable '
 #### `GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C`
 
 ```text
-GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:393:31: style: Condition 'entriesStats.size()>0' is always true [knownConditionTrueFalse]
-GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:363:14: style: Local variable 'v' shadows outer variable [shadowVariable]
-GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:656:22: style: Local variable 'v' shadows outer variable [shadowVariable]
-GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:678:22: style: Local variable 'v' shadows outer variable [shadowVariable]
-GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:707:20: style: Local variable 'v' shadows outer variable [shadowVariable]
+GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:407:31: style: Condition 'entriesStats.size()>0' is always true [knownConditionTrueFalse]
+GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:377:14: style: Local variable 'v' shadows outer variable [shadowVariable]
+GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:670:22: style: Local variable 'v' shadows outer variable [shadowVariable]
+GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:692:22: style: Local variable 'v' shadows outer variable [shadowVariable]
+GPU/TPCFastTransformation/macro/TPCFastTransformInitCPM.C:721:20: style: Local variable 'v' shadows outer variable [shadowVariable]
 ```
 
 #### `GPU/TPCFastTransformation/macro/fastTransformQA.C`
@@ -20392,10 +20398,18 @@ Generators/include/Generators/BoxGenerator.h:36:3: style: Class 'BoxGenerator' h
 Generators/include/Generators/BoxGenerator.h:59:3: style: Class 'BoxGenerator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
+#### `Generators/include/Generators/EventDecayer.h`
+
+```text
+Generators/include/Generators/EventDecayer.h:42:10: warning: Member variable 'G4ParticleInfo::ctauMM' has no initializer. [uninitMemberVarNoCtor]
+Generators/include/Generators/EventDecayer.h:43:8: warning: Member variable 'G4ParticleInfo::shortLived' has no initializer. [uninitMemberVarNoCtor]
+Generators/include/Generators/EventDecayer.h:44:8: warning: Member variable 'G4ParticleInfo::hasDecayTable' has no initializer. [uninitMemberVarNoCtor]
+```
+
 #### `Generators/include/Generators/Generator.h`
 
 ```text
-Generators/include/Generators/Generator.h:96:45: style: Parameter 'n' can be declared as reference to const [constParameterReference]
+Generators/include/Generators/Generator.h:98:45: style: Parameter 'n' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Generators/include/Generators/GeneratorFromFile.h`
@@ -20546,7 +20560,14 @@ Steer/DigitizerWorkflow/src/GRPUpdaterSpec.cxx:52:37: style: Parameter 'ic' can 
 
 ```text
 Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:51:3: style: Class 'IOTOFDPLDigitizerTask' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:99:11: style: Variable 'eventParts' can be declared as reference to const [constVariableReference]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:182:38: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:189:38: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:196:38: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:203:38: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:210:41: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:217:41: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:110:11: style: Variable 'eventParts' can be declared as reference to const [constVariableReference]
+Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx:177:42: style: Parameter 'matcher' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Steer/DigitizerWorkflow/src/ITS3DigitizerSpec.cxx`
@@ -20630,8 +20651,8 @@ Steer/DigitizerWorkflow/src/TOFDigitizerSpec.cxx:190:32: style: Variable 'diagno
 Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:88:3: style: Class 'TRKFT3DPLDigitizerTask < o2 :: detectors :: DetID :: TRK >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:88:3: style: Class 'TRKFT3DPLDigitizerTask < o2 :: detectors :: DetID :: FT3 >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:255:40: style: C-style pointer casting [cstyleCast]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:339:44: style: C-style pointer casting [cstyleCast]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:322:42: style: Parameter 'matcher' can be declared as reference to const [constParameterReference]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:341:44: style: C-style pointer casting [cstyleCast]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:324:42: style: Parameter 'matcher' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Steer/DigitizerWorkflow/src/ZDCDigitizerSpec.cxx`

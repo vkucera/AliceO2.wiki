@@ -12,11 +12,11 @@ To access the full raw file, add `.md` in the URL.
 | `incomplete-absolute-path` | 1394 |
 | `incomplete-relative-path` | 113 |
 | `suspicious-suffix`        | 9 |
-| `unused`                   | 10 |
-| `wrong-format-external`    | 3110 |
-| `wrong-format-local`       | 749 |
+| `unused`                   | 11 |
+| `wrong-format-external`    | 3164 |
+| `wrong-format-local`       | 761 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5497 |
+| total                      | 5564 |
 
 ### Per directory, per line
 
@@ -24,20 +24,20 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.21 |
-| [`Common`](#common)                         | 132 | 5.42 |
+| [`Common`](#common)                         | 133 | 5.19 |
 | [`DataFormats`](#dataformats)               | 283 | 5.5 |
-| [`Detectors`](#detectors)                   | 2879 | 4.39 |
+| [`Detectors`](#detectors)                   | 2926 | 4.45 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 13.6 |
 | [`Framework`](#framework)                   | 187 | 1.71 |
 | [`GPU`](#gpu)                               | 1433 | 16.3 |
-| [`Generators`](#generators)                 | 139 | 16.1 |
-| [`Steer`](#steer)                           | 94 | 11.4 |
+| [`Generators`](#generators)                 | 152 | 15.5 |
+| [`Steer`](#steer)                           | 94 | 11.3 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 103 | 25.4 |
-| [`run`](#run)                               | 127 | 22.3 |
-| total                                       | 5497 | 5.55 |
+| [`run`](#run)                               | 133 | 23.2 |
+| total                                       | 5564 | 5.59 |
 
 ## Issues
 
@@ -466,6 +466,12 @@ Common/SimConfig/test/TestConfig.cxx:12: Wrong include format for project header
 Common/SimConfig/test/TestConfigurableParam.cxx:12: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
 Common/SimConfig/test/TestConfigurableParam.cxx:13: Wrong include format for project header CommonUtils/ConfigurableParamHelper.h [wrong-format-local]
 Common/SimConfig/test/TestConfigurableParam.cxx:14: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+```
+
+#### `Common/TrackTools/include/TrackTools/TrackGeometry.h`
+
+```text
+Common/TrackTools/include/TrackTools/TrackGeometry.h:0: Unused header [unused]
 ```
 
 #### `Common/Utils/include/CommonUtils/BoostHistogramUtils.h`
@@ -9317,6 +9323,106 @@ Detectors/TRD/workflow/src/TRDTrapSimulatorSpec.cxx:29: Wrong include format for
 Detectors/TRD/workflow/src/TrackBasedCalibSpec.cxx:27: Wrong include format for external header TStopwatch.h [wrong-format-external]
 ```
 
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/ITrackingGeometryBuilder.h`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/ITrackingGeometryBuilder.h:24: Wrong include format for external header Acts/Geometry/GeometryContext.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/ITrackingGeometryBuilder.h:25: Wrong include format for external header Acts/Geometry/TrackingGeometry.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/ITrackingGeometryBuilder.h:26: Wrong include format for external header Acts/Surfaces/SurfacePlacementBase.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/MagneticFieldAdapter.h`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/MagneticFieldAdapter.h:21: Wrong include format for external header Acts/MagneticField/MagneticFieldProvider.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/SurfaceIndexMap.h`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/SurfaceIndexMap.h:27: Wrong include format for external header Acts/Geometry/GeometryIdentifier.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/TrackingGeometryManager.h`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ACTSInterface/TrackingGeometryManager.h:26: Wrong include format for external header Acts/Utilities/Logger.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/include/ALICE3ACTS/TrkTGeoBlueprintBuilder.h`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/include/ALICE3ACTS/TrkTGeoBlueprintBuilder.h:22: Wrong include format for external header Acts/Utilities/Logger.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/src/MagneticFieldAdapter.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/src/MagneticFieldAdapter.cxx:23: Wrong include format for external header Acts/Definitions/Units.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:25: Wrong include format for external header Acts/Definitions/Units.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:26: Wrong include format for external header Acts/Geometry/GeometryContext.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:27: Wrong include format for external header Acts/Geometry/TrackingGeometry.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:28: Wrong include format for external header Acts/Surfaces/BoundaryTolerance.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:29: Wrong include format for external header Acts/Surfaces/Surface.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:30: Wrong include format for external header Acts/Surfaces/SurfacePlacementBase.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/SurfaceIndexMap.cxx:31: Wrong include format for external header ActsPlugins/Root/TGeoDetectorElement.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/src/TrackingGeometryManager.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrackingGeometryManager.cxx:26: Wrong include format for external header Acts/Geometry/GeometryIdentifier.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrackingGeometryManager.cxx:27: Wrong include format for external header Acts/Geometry/TrackingVolume.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrackingGeometryManager.cxx:28: Wrong include format for external header Acts/Surfaces/Surface.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrackingGeometryManager.cxx:29: Wrong include format for external header ActsPlugins/Json/JsonMaterialDecorator.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrackingGeometryManager.cxx:30: Wrong include format for external header ActsPlugins/Json/MaterialMapJsonConverter.hpp [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:19: Wrong include format for external header Acts/Definitions/Units.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:20: Wrong include format for external header Acts/Geometry/Blueprint.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:21: Wrong include format for external header Acts/Geometry/BlueprintOptions.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:22: Wrong include format for external header Acts/Geometry/ContainerBlueprintNode.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:23: Wrong include format for external header Acts/Geometry/CylinderVolumeBounds.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:24: Wrong include format for external header Acts/Geometry/GeometryIdentifierBlueprintNode.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:25: Wrong include format for external header Acts/Geometry/LayerBlueprintNode.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:26: Wrong include format for external header Acts/Geometry/TrackingVolume.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:27: Wrong include format for external header Acts/Geometry/VolumeAttachmentStrategy.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:28: Wrong include format for external header Acts/Geometry/VolumeResizeStrategy.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:29: Wrong include format for external header Acts/Surfaces/CylinderBounds.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:30: Wrong include format for external header Acts/Surfaces/Surface.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:31: Wrong include format for external header ActsPlugins/Root/TGeoAxes.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:32: Wrong include format for external header ActsPlugins/Root/TGeoDetectorElement.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:33: Wrong include format for external header ActsPlugins/Root/TGeoLayerBuilder.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:34: Wrong include format for external header ActsPlugins/Root/TGeoParser.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:47: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:48: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:49: Wrong include format for external header TGeoNode.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/interface/src/TrkTGeoBlueprintBuilder.cxx:50: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/macros/CheckActsTrackingGeometry.C`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/macros/CheckActsTrackingGeometry.C:41: Wrong include format for external header Acts/Definitions/Units.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/macros/CheckActsTrackingGeometry.C:42: Wrong include format for external header Acts/Geometry/TrackingGeometry.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/macros/CheckActsTrackingGeometry.C:43: Wrong include format for external header Acts/Surfaces/Surface.hpp [wrong-format-external]
+Detectors/Upgrades/ALICE3/ACTS/macros/CheckActsTrackingGeometry.C:47: Wrong include format for external header ALICE3ACTS/Gen3BlueprintBuilder.h [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/ACTS/workflow/include/ACTSWorkflow/ActsGeometryService.h`
+
+```text
+Detectors/Upgrades/ALICE3/ACTS/workflow/include/ACTSWorkflow/ActsGeometryService.h:24: Wrong include format for external header Acts/Geometry/TrackingGeometry.hpp [wrong-format-external]
+```
+
 #### `Detectors/Upgrades/ALICE3/ECal/DataFormatsECal/include/DataFormatsECal/Digit.h`
 
 ```text
@@ -9789,6 +9895,13 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:24: Wrong includ
 ```text
 Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:22: Wrong include format for external header Rtypes.h [wrong-format-external]
 Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:23: Wrong include format for external header TObject.h [wrong-format-external]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClusterReaderSpec.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClusterReaderSpec.h:22: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClusterReaderSpec.h:23: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/DigitReaderSpec.h`
@@ -14462,6 +14575,12 @@ Generators/include/Generators/DecayerPythia8.h:17: Wrong include format for exte
 Generators/include/Generators/DecayerPythia8.h:18: Wrong include format for external header Pythia8/Pythia.h [wrong-format-external]
 ```
 
+#### `Generators/include/Generators/EventDecayer.h`
+
+```text
+Generators/include/Generators/EventDecayer.h:15: Wrong include format for external header Pythia8/Pythia.h [wrong-format-external]
+```
+
 #### `Generators/include/Generators/FlowMapper.h`
 
 ```text
@@ -14735,6 +14854,28 @@ Generators/src/TPCLoopers.cxx:24: Wrong include format for external header TData
 ```text
 Generators/src/TriggerParticle.cxx:15: Wrong include format for external header TClonesArray.h [wrong-format-external]
 Generators/src/TriggerParticle.cxx:16: Wrong include format for external header TParticle.h [wrong-format-external]
+```
+
+#### `Generators/test/test_EventDecayer.cxx`
+
+```text
+Generators/test/test_EventDecayer.cxx:16: Wrong include format for project header Generators/EventDecayer.h [wrong-format-local]
+Generators/test/test_EventDecayer.cxx:17: Wrong include format for project header Generators/EventDecayerParam.h [wrong-format-local]
+Generators/test/test_EventDecayer.cxx:18: Wrong include format for project header SimulationDataFormat/MCUtils.h [wrong-format-local]
+Generators/test/test_EventDecayer.cxx:19: Wrong include format for project header SimulationDataFormat/MCGenProperties.h [wrong-format-local]
+Generators/test/test_EventDecayer.cxx:20: Wrong include format for project header SimulationDataFormat/ParticleStatus.h [wrong-format-local]
+Generators/test/test_EventDecayer.cxx:21: Wrong include format for project header SimulationDataFormat/O2DatabasePDG.h [wrong-format-local]
+Generators/test/test_EventDecayer.cxx:22: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
+```
+
+#### `Generators/test/test_GeneratorEventDecayer.cxx`
+
+```text
+Generators/test/test_GeneratorEventDecayer.cxx:16: Wrong include format for project header Generators/GeneratorService.h [wrong-format-local]
+Generators/test/test_GeneratorEventDecayer.cxx:17: Wrong include format for project header SimulationDataFormat/MCTrack.h [wrong-format-local]
+Generators/test/test_GeneratorEventDecayer.cxx:18: Wrong include format for project header SimulationDataFormat/MCEventHeader.h [wrong-format-local]
+Generators/test/test_GeneratorEventDecayer.cxx:19: Wrong include format for project header SimulationDataFormat/MCGenProperties.h [wrong-format-local]
+Generators/test/test_GeneratorEventDecayer.cxx:20: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
 ```
 
 #### `Generators/test/test_GeneratorHepMCIndexed.cxx`
@@ -15480,6 +15621,17 @@ run/o2sim_evalmat.cxx:12: Not a header suffix in ../macro/o2sim.C [suspicious-su
 run/o2sim_evalmat.cxx:12: Wrong include format for external header ../macro/o2sim.C [wrong-format-external]
 run/o2sim_evalmat.cxx:13: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 run/o2sim_evalmat.cxx:14: Wrong include format for project header SimConfig/MatMapParams.h [wrong-format-local]
+```
+
+#### `run/o2sim_g4_particle_table.cxx`
+
+```text
+run/o2sim_g4_particle_table.cxx:19: Wrong include format for external header G4ParticleTable.hh [wrong-format-external]
+run/o2sim_g4_particle_table.cxx:20: Wrong include format for external header G4ParticleDefinition.hh [wrong-format-external]
+run/o2sim_g4_particle_table.cxx:21: Wrong include format for external header G4Version.hh [wrong-format-external]
+run/o2sim_g4_particle_table.cxx:22: Wrong include format for external header CLHEP/Units/PhysicalConstants.h [wrong-format-external]
+run/o2sim_g4_particle_table.cxx:24: Wrong include format for external header TGeant4.h [wrong-format-external]
+run/o2sim_g4_particle_table.cxx:25: Wrong include format for external header TG4RunConfiguration.h [wrong-format-external]
 ```
 
 #### `run/o2sim_hepmc_publisher.cxx`
