@@ -9,14 +9,14 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `explicit-relative-path`   | 111 |
-| `incomplete-absolute-path` | 1395 |
+| `incomplete-absolute-path` | 1398 |
 | `incomplete-relative-path` | 113 |
 | `suspicious-suffix`        | 9 |
 | `unused`                   | 11 |
-| `wrong-format-external`    | 3168 |
-| `wrong-format-local`       | 763 |
+| `wrong-format-external`    | 2933 |
+| `wrong-format-local`       | 800 |
 | `wrong-relative-path`      | 4 |
-| total                      | 5574 |
+| total                      | 5379 |
 
 ### Per directory, per line
 
@@ -24,20 +24,20 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 4 | 6.77 |
 | [`CCDB`](#ccdb)                             | 19 | 3.21 |
-| [`Common`](#common)                         | 133 | 5.19 |
-| [`DataFormats`](#dataformats)               | 283 | 5.49 |
-| [`Detectors`](#detectors)                   | 2932 | 4.45 |
+| [`Common`](#common)                         | 117 | 4.6 |
+| [`DataFormats`](#dataformats)               | 281 | 5.44 |
+| [`Detectors`](#detectors)                   | 2788 | 4.11 |
 | [`EventVisualisation`](#eventvisualisation) | 43 | 5.74 |
 | [`Examples`](#examples)                     | 3 | 13.6 |
-| [`Framework`](#framework)                   | 189 | 1.64 |
+| [`Framework`](#framework)                   | 191 | 1.65 |
 | [`GPU`](#gpu)                               | 1433 | 16.3 |
-| [`Generators`](#generators)                 | 154 | 15.5 |
-| [`Steer`](#steer)                           | 94 | 11.3 |
+| [`Generators`](#generators)                 | 144 | 14.5 |
+| [`Steer`](#steer)                           | 82 | 9.9 |
 | [`Utilities`](#utilities)                   | 50 | 2.33 |
 | [`build`](#build)                           | 1 | 62.5 |
-| [`macro`](#macro)                           | 103 | 25.4 |
-| [`run`](#run)                               | 133 | 23.2 |
-| total                                       | 5574 | 5.56 |
+| [`macro`](#macro)                           | 88 | 22.5 |
+| [`run`](#run)                               | 135 | 23.4 |
+| total                                       | 5379 | 5.26 |
 
 ## Issues
 
@@ -103,9 +103,9 @@ CCDB/src/CCDBQuery.cxx:12: Wrong include format for project header CCDB/CCDBQuer
 
 ```text
 CCDB/src/CcdbApi.cxx:41: Wrong include format for project header CCDB/CCDBTimeStampUtils.h [wrong-format-local]
-CCDB/src/CcdbApi.cxx:55: Wrong include format for external header rapidjson/document.h [wrong-format-external]
-CCDB/src/CcdbApi.cxx:56: Wrong include format for external header rapidjson/writer.h [wrong-format-external]
-CCDB/src/CcdbApi.cxx:57: Wrong include format for external header rapidjson/stringbuffer.h [wrong-format-external]
+CCDB/src/CcdbApi.cxx:58: Wrong include format for external header rapidjson/document.h [wrong-format-external]
+CCDB/src/CcdbApi.cxx:59: Wrong include format for external header rapidjson/writer.h [wrong-format-external]
+CCDB/src/CcdbApi.cxx:60: Wrong include format for external header rapidjson/stringbuffer.h [wrong-format-external]
 ```
 
 #### `CCDB/src/DownloadCCDBFile.cxx`
@@ -186,21 +186,7 @@ Common/DCAFitter/GPU/cuda/GPUInterface.cu:24: Incomplete relative path DeviceInt
 #### `Common/Field/include/Field/ALICE3MagneticField.h`
 
 ```text
-Common/Field/include/Field/ALICE3MagneticField.h:19: Wrong include format for external header FairField.h [wrong-format-external]
 Common/Field/include/Field/ALICE3MagneticField.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
-#### `Common/Field/include/Field/MagFieldContFact.h`
-
-```text
-Common/Field/include/Field/MagFieldContFact.h:19: Wrong include format for external header FairContFact.h [wrong-format-external]
-Common/Field/include/Field/MagFieldContFact.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
-#### `Common/Field/include/Field/MagFieldFact.h`
-
-```text
-Common/Field/include/Field/MagFieldFact.h:19: Wrong include format for external header FairFieldFactory.h [wrong-format-external]
 ```
 
 #### `Common/Field/include/Field/MagFieldFast.h`
@@ -210,16 +196,9 @@ Common/Field/include/Field/MagFieldFast.h:18: Incomplete absolute path GPUCommon
 Common/Field/include/Field/MagFieldFast.h:18: Wrong include format for project header GPUCommonRtypes.h [wrong-format-local]
 ```
 
-#### `Common/Field/include/Field/MagFieldParam.h`
-
-```text
-Common/Field/include/Field/MagFieldParam.h:19: Wrong include format for external header FairParGenericSet.h [wrong-format-external]
-```
-
 #### `Common/Field/include/Field/MagneticField.h`
 
 ```text
-Common/Field/include/Field/MagneticField.h:19: Wrong include format for external header FairField.h [wrong-format-external]
 Common/Field/include/Field/MagneticField.h:23: Wrong include format for external header TSystem.h [wrong-format-external]
 Common/Field/include/Field/MagneticField.h:24: Wrong include format for external header Rtypes.h [wrong-format-external]
 Common/Field/include/Field/MagneticField.h:25: Wrong include format for external header TNamed.h [wrong-format-external]
@@ -238,41 +217,11 @@ Common/Field/src/ALICE3MagneticField.cxx:16: Wrong include format for project he
 Common/Field/src/ALICE3MagneticField.cxx:18: Wrong include format for project header CommonUtils/ConfigurationMacroHelper.h [wrong-format-local]
 ```
 
-#### `Common/Field/src/MagFieldContFact.cxx`
-
-```text
-Common/Field/src/MagFieldContFact.cxx:18: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Common/Field/src/MagFieldContFact.cxx:19: Wrong include format for external header FairParSet.h [wrong-format-external]
-```
-
-#### `Common/Field/src/MagFieldFact.cxx`
-
-```text
-Common/Field/src/MagFieldFact.cxx:13: Wrong include format for external header FairField.h [wrong-format-external]
-Common/Field/src/MagFieldFact.cxx:15: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-```
-
 #### `Common/Field/src/MagFieldFast.cxx`
 
 ```text
 Common/Field/src/MagFieldFast.cxx:17: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
 Common/Field/src/MagFieldFast.cxx:17: Wrong include format for project header GPUCommonLogger.h [wrong-format-local]
-```
-
-#### `Common/Field/src/MagFieldParam.cxx`
-
-```text
-Common/Field/src/MagFieldParam.cxx:18: Wrong include format for external header FairParamList.h [wrong-format-external]
-Common/Field/src/MagFieldParam.cxx:19: Wrong include format for external header FairRun.h [wrong-format-external]
-Common/Field/src/MagFieldParam.cxx:20: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-```
-
-#### `Common/Field/src/MagneticField.cxx`
-
-```text
-Common/Field/src/MagneticField.cxx:23: Wrong include format for external header FairParamList.h [wrong-format-external]
-Common/Field/src/MagneticField.cxx:24: Wrong include format for external header FairRun.h [wrong-format-external]
-Common/Field/src/MagneticField.cxx:25: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
 ```
 
 #### `Common/Field/src/MagneticWrapperChebyshev.cxx`
@@ -331,7 +280,7 @@ Common/MathUtils/include/MathUtils/Chebyshev3D.h:24: Wrong include format for ex
 #### `Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h`
 
 ```text
-Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:22: Wrong include format for external header Rtypes.h [wrong-format-external]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:24: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
 #### `Common/MathUtils/include/MathUtils/LegendrePols.h`
@@ -1660,7 +1609,6 @@ DataFormats/simulation/include/SimulationDataFormat/MCCompLabel.h:16: Incomplete
 #### `DataFormats/simulation/include/SimulationDataFormat/MCEventHeader.h`
 
 ```text
-DataFormats/simulation/include/SimulationDataFormat/MCEventHeader.h:17: Wrong include format for external header FairMCEventHeader.h [wrong-format-external]
 DataFormats/simulation/include/SimulationDataFormat/MCEventHeader.h:21: Wrong include format for project header Framework/Logger.h [wrong-format-local]
 ```
 
@@ -1751,12 +1699,6 @@ DataFormats/simulation/src/DigitizationContext.cxx:20: Wrong include format for 
 DataFormats/simulation/src/DigitizationContext.cxx:21: Wrong include format for project header DataFormatsCalibration/MeanVertexObject.h [wrong-format-local]
 ```
 
-#### `DataFormats/simulation/src/MCEventHeader.cxx`
-
-```text
-DataFormats/simulation/src/MCEventHeader.cxx:15: Wrong include format for external header FairRootManager.h [wrong-format-external]
-```
-
 #### `DataFormats/simulation/src/MCUtils.cxx`
 
 ```text
@@ -1794,6 +1736,12 @@ DataFormats/simulation/test/testMCGenStatus.cxx:21: Wrong include format for ext
 ```
 
 ### Detectors
+
+#### `Detectors/3rdparty/FairRootBase/include/FairSource.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairSource.h:19: Wrong include format for external header TClass.h [wrong-format-external]
+```
 
 #### `Detectors/AOD/include/AODProducerWorkflow/AODMcProducerHelpers.h`
 
@@ -1907,8 +1855,6 @@ Detectors/Base/include/DetectorsBase/DPLWorkflowUtils.h:35: Wrong include format
 #### `Detectors/Base/include/DetectorsBase/Detector.h`
 
 ```text
-Detectors/Base/include/DetectorsBase/Detector.h:24: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/Base/include/DetectorsBase/Detector.h:25: Wrong include format for external header FairRootManager.h [wrong-format-external]
 Detectors/Base/include/DetectorsBase/Detector.h:27: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
@@ -1975,7 +1921,6 @@ Detectors/Base/include/DetectorsBase/Ray.h:20: Incomplete absolute path GPUCommo
 #### `Detectors/Base/include/DetectorsBase/Stack.h`
 
 ```text
-Detectors/Base/include/DetectorsBase/Stack.h:20: Wrong include format for external header FairGenericStack.h [wrong-format-external]
 Detectors/Base/include/DetectorsBase/Stack.h:25: Wrong include format for external header Rtypes.h [wrong-format-external]
 Detectors/Base/include/DetectorsBase/Stack.h:26: Wrong include format for external header TParticle.h [wrong-format-external]
 ```
@@ -2070,8 +2015,6 @@ Detectors/Base/src/SimFieldUtils.cxx:17: Wrong include format for project header
 
 ```text
 Detectors/Base/src/Stack.cxx:18: Wrong include format for project header DetectorsBase/VMCSeederService.h [wrong-format-local]
-Detectors/Base/src/Stack.cxx:22: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/Base/src/Stack.cxx:24: Wrong include format for external header FairRootManager.h [wrong-format-external]
 Detectors/Base/src/Stack.cxx:29: Wrong include format for external header TLorentzVector.h [wrong-format-external]
 Detectors/Base/src/Stack.cxx:30: Wrong include format for external header TParticle.h [wrong-format-external]
 Detectors/Base/src/Stack.cxx:31: Wrong include format for external header TRefArray.h [wrong-format-external]
@@ -2088,8 +2031,7 @@ Detectors/Base/src/TGeoGeometryUtils.cxx:16: Wrong include format for project he
 #### `Detectors/Base/src/VMCSeederService.cxx`
 
 ```text
-Detectors/Base/src/VMCSeederService.cxx:13: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/Base/src/VMCSeederService.cxx:15: Wrong include format for project header CommonUtils/ConfigurationMacroHelper.h [wrong-format-local]
+Detectors/Base/src/VMCSeederService.cxx:14: Wrong include format for external header TVirtualMC.h [wrong-format-external]
 ```
 
 #### `Detectors/Base/test/compareMatBudLUT.C`
@@ -2436,9 +2378,6 @@ Detectors/CPV/simulation/src/Detector.cxx:16: Wrong include format for external 
 Detectors/CPV/simulation/src/Detector.cxx:17: Wrong include format for external header TGeoVolume.h [wrong-format-external]
 Detectors/CPV/simulation/src/Detector.cxx:18: Wrong include format for external header TVirtualMC.h [wrong-format-external]
 Detectors/CPV/simulation/src/Detector.cxx:19: Wrong include format for external header TGeoPhysicalNode.h [wrong-format-external]
-Detectors/CPV/simulation/src/Detector.cxx:21: Wrong include format for external header FairGeoNode.h [wrong-format-external]
-Detectors/CPV/simulation/src/Detector.cxx:22: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/CPV/simulation/src/Detector.cxx:23: Wrong include format for external header FairVolume.h [wrong-format-external]
 ```
 
 #### `Detectors/CPV/simulation/src/GeometryParams.cxx`
@@ -2450,48 +2389,11 @@ Detectors/CPV/simulation/src/GeometryParams.cxx:13: Wrong include format for ext
 #### `Detectors/CPV/testsimulation/drawCPVgeometry.C`
 
 ```text
-Detectors/CPV/testsimulation/drawCPVgeometry.C:5: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/CPV/testsimulation/drawCPVgeometry.C:6: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 Detectors/CPV/testsimulation/drawCPVgeometry.C:9: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/CPV/testsimulation/drawCPVgeometry.C:10: Wrong include format for external header TROOT.h [wrong-format-external]
 Detectors/CPV/testsimulation/drawCPVgeometry.C:11: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/CPV/testsimulation/drawCPVgeometry.C:12: Wrong include format for external header TSystem.h [wrong-format-external]
-```
-
-#### `Detectors/CPV/testsimulation/plot_clu_cpv.C`
-
-```text
-Detectors/CPV/testsimulation/plot_clu_cpv.C:5: Wrong include format for external header TROOT.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:7: Wrong include format for external header TCanvas.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:8: Wrong include format for external header TH2.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:10: Wrong include format for external header FairFileSource.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:12: Wrong include format for external header FairRunAna.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:14: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:15: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
-```
-
-#### `Detectors/CPV/testsimulation/plot_dig_cpv.C`
-
-```text
-Detectors/CPV/testsimulation/plot_dig_cpv.C:5: Wrong include format for external header TROOT.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:7: Wrong include format for external header TCanvas.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:8: Wrong include format for external header TH2.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:9: Wrong include format for external header TH1.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:11: Wrong include format for external header FairFileSource.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:13: Wrong include format for external header FairRunAna.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:15: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:16: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
-```
-
-#### `Detectors/CPV/testsimulation/plot_hit_cpv.C`
-
-```text
-Detectors/CPV/testsimulation/plot_hit_cpv.C:4: Wrong include format for external header TROOT.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:6: Wrong include format for external header TCanvas.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:7: Wrong include format for external header TH2.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:9: Wrong include format for external header FairFileSource.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:11: Wrong include format for external header FairRunAna.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:12: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:13: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
 ```
 
 #### `Detectors/CPV/workflow/include/CPVWorkflow/ClusterReaderSpec.h`
@@ -3028,12 +2930,6 @@ Detectors/EMCAL/reconstruction/src/CaloRawFitterStandard.cxx:20: Wrong include f
 Detectors/EMCAL/reconstruction/src/CaloRawFitterStandard.cxx:21: Wrong include format for external header TGraph.h [wrong-format-external]
 ```
 
-#### `Detectors/EMCAL/reconstruction/src/ClusterizerTask.cxx`
-
-```text
-Detectors/EMCAL/reconstruction/src/ClusterizerTask.cxx:21: Wrong include format for external header FairRootManager.h [wrong-format-external]
-```
-
 #### `Detectors/EMCAL/reconstruction/src/RawDecodingError.cxx`
 
 ```text
@@ -3174,9 +3070,6 @@ Detectors/EMCAL/simulation/src/Detector.cxx:18: Wrong include format for externa
 Detectors/EMCAL/simulation/src/Detector.cxx:19: Wrong include format for external header TVirtualMC.h [wrong-format-external]
 Detectors/EMCAL/simulation/src/Detector.cxx:20: Wrong include format for external header TVector2.h [wrong-format-external]
 Detectors/EMCAL/simulation/src/Detector.cxx:21: Wrong include format for external header TVector3.h [wrong-format-external]
-Detectors/EMCAL/simulation/src/Detector.cxx:23: Wrong include format for external header FairGeoNode.h [wrong-format-external]
-Detectors/EMCAL/simulation/src/Detector.cxx:24: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/EMCAL/simulation/src/Detector.cxx:25: Wrong include format for external header FairVolume.h [wrong-format-external]
 ```
 
 #### `Detectors/EMCAL/simulation/src/DigitsWriteoutBuffer.cxx`
@@ -3197,61 +3090,19 @@ Detectors/EMCAL/simulation/src/LZEROElectronics.cxx:23: Wrong include format for
 Detectors/EMCAL/testsimulation/PutEmcalInTop.C:2: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/PutEmcalInTop.C:3: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/PutEmcalInTop.C:4: Wrong include format for external header TSystem.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/PutEmcalInTop.C:10: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/EMCAL/testsimulation/PutEmcalInTop.C:11: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 ```
 
 #### `Detectors/EMCAL/testsimulation/drawEMCALgeometry.C`
 
 ```text
-Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:5: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:6: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:7: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:8: Wrong include format for external header TObjArray.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:9: Wrong include format for external header TObjString.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:10: Wrong include format for external header TROOT.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:11: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/EMCAL/testsimulation/drawEMCALgeometry.C:12: Wrong include format for external header TSystem.h [wrong-format-external]
-```
-
-#### `Detectors/EMCAL/testsimulation/fixedEnergyElectronGun.C`
-
-```text
-Detectors/EMCAL/testsimulation/fixedEnergyElectronGun.C:14: Wrong include format for external header FairBoxGenerator.h [wrong-format-external]
-```
-
-#### `Detectors/EMCAL/testsimulation/fixedEnergyMuonGun.C`
-
-```text
-Detectors/EMCAL/testsimulation/fixedEnergyMuonGun.C:14: Wrong include format for external header FairBoxGenerator.h [wrong-format-external]
-```
-
-#### `Detectors/EMCAL/testsimulation/fixedEnergyPhotonGun.C`
-
-```text
-Detectors/EMCAL/testsimulation/fixedEnergyPhotonGun.C:14: Wrong include format for external header FairBoxGenerator.h [wrong-format-external]
-```
-
-#### `Detectors/EMCAL/testsimulation/fixedEnergyPionGun.C`
-
-```text
-Detectors/EMCAL/testsimulation/fixedEnergyPionGun.C:14: Wrong include format for external header FairBoxGenerator.h [wrong-format-external]
-```
-
-#### `Detectors/EMCAL/testsimulation/run_sim_emcal.C`
-
-```text
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:4: Wrong include format for external header Rtypes.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:5: Wrong include format for external header TSystem.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:6: Wrong include format for external header TMath.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:7: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:8: Wrong include format for external header TStopwatch.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:9: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:11: Wrong include format for external header FairRunSim.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:13: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:14: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:15: Wrong include format for external header FairBoxGenerator.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:16: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:17: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
-Detectors/EMCAL/testsimulation/run_sim_emcal.C:19: Wrong include format for external header TGeoGlobalMagField.h [wrong-format-external]
 ```
 
 #### `Detectors/EMCAL/workflow/include/EMCALWorkflow/CalibLoader.h`
@@ -3325,6 +3176,13 @@ Detectors/External/include/ExternalDetectors/Hit.h:31: Wrong include format for 
 Detectors/External/include/ExternalDetectors/Hit.h:32: Wrong include format for external header TVector3.h [wrong-format-external]
 ```
 
+#### `Detectors/External/src/ExternalDetector.cxx`
+
+```text
+Detectors/External/src/ExternalDetector.cxx:20: Wrong include format for project header FairRootManager.h [wrong-format-local]
+Detectors/External/src/ExternalDetector.cxx:21: Wrong include format for project header FairVolume.h [wrong-format-local]
+```
+
 #### `Detectors/FIT/FDD/dcsmonitoring/macros/makeFDDCCDBEntryForDCS.C`
 
 ```text
@@ -3354,9 +3212,6 @@ Detectors/FIT/FDD/simulation/src/Detector.cxx:27: Wrong include format for exter
 Detectors/FIT/FDD/simulation/src/Detector.cxx:28: Wrong include format for external header TVector3.h [wrong-format-external]
 Detectors/FIT/FDD/simulation/src/Detector.cxx:29: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/FIT/FDD/simulation/src/Detector.cxx:30: Wrong include format for external header TRandom.h [wrong-format-external]
-Detectors/FIT/FDD/simulation/src/Detector.cxx:33: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/FIT/FDD/simulation/src/Detector.cxx:34: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/FIT/FDD/simulation/src/Detector.cxx:35: Wrong include format for external header FairRootManager.h [wrong-format-external]
 ```
 
 #### `Detectors/FIT/FDD/simulation/src/Digitizer.cxx`
@@ -3473,17 +3328,13 @@ Detectors/FIT/FT0/simulation/src/Detector.cxx:23: Wrong include format for exter
 Detectors/FIT/FT0/simulation/src/Detector.cxx:24: Wrong include format for external header TSystem.h [wrong-format-external]
 Detectors/FIT/FT0/simulation/src/Detector.cxx:25: Wrong include format for external header TVirtualMC.h [wrong-format-external]
 Detectors/FIT/FT0/simulation/src/Detector.cxx:26: Wrong include format for external header TVector3.h [wrong-format-external]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:28: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:30: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:32: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:33: Wrong include format for external header FairVolume.h [wrong-format-external]
 ```
 
 #### `Detectors/FIT/FT0/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:27: Wrong include format for external header TMath.h [wrong-format-external]
-Detectors/FIT/FT0/simulation/src/Digitizer.cxx:28: Wrong include format for external header TRandom.h [wrong-format-external]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:23: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/FIT/FT0/simulation/src/Digitizer.cxx:24: Wrong include format for external header TRandom.h [wrong-format-external]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/DigitReaderSpec.h`
@@ -3564,6 +3415,13 @@ Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:20: Wrong include format f
 Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:21: Wrong include format for project header DataFormatsFV0/Digit.h [wrong-format-local]
 Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:22: Wrong include format for project header CommonDataFormat/InteractionRecord.h [wrong-format-local]
 Detectors/FIT/FV0/reconstruction/src/BaseRecoTask.cxx:23: Wrong include format for project header Framework/Logger.h [wrong-format-local]
+```
+
+#### `Detectors/FIT/FV0/simulation/src/Detector.cxx`
+
+```text
+Detectors/FIT/FV0/simulation/src/Detector.cxx:22: Wrong include format for project header FairRootManager.h [wrong-format-local]
+Detectors/FIT/FV0/simulation/src/Detector.cxx:23: Wrong include format for project header FairVolume.h [wrong-format-local]
 ```
 
 #### `Detectors/FIT/FV0/simulation/src/Digitizer.cxx`
@@ -3816,6 +3674,12 @@ Detectors/FOCAL/reconstruction/src/PixelMapper.cxx:19: Wrong include format for 
 Detectors/FOCAL/simulation/include/FOCALSimulation/Detector.h:20: Wrong include format for external header TGeoManager.h [wrong-format-external]
 ```
 
+#### `Detectors/FOCAL/simulation/src/Detector.cxx`
+
+```text
+Detectors/FOCAL/simulation/src/Detector.cxx:19: Wrong include format for project header FairVolume.h [wrong-format-local]
+```
+
 #### `Detectors/FastSim/include/FastSim/FastSimModel.h`
 
 ```text
@@ -3917,6 +3781,12 @@ Detectors/GRP/macros/makeGRPCCDBEntryForDCS.C:14: Wrong include format for exter
 Detectors/GRP/macros/readGRPDCSConfigEntry.C:14: Wrong include format for external header TFile.h [wrong-format-external]
 ```
 
+#### `Detectors/GenericTracking/src/BoundedAllocator.cxx`
+
+```text
+Detectors/GenericTracking/src/BoundedAllocator.cxx:17: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
+```
+
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h`
 
 ```text
@@ -3968,12 +3838,6 @@ Detectors/GlobalTracking/src/MatchCosmics.cxx:39: Incomplete absolute path TPCFa
 
 ```text
 Detectors/GlobalTracking/src/MatchGlobalFwdAssessment.cxx:15: Wrong include format for project header Framework/InputRecord.h [wrong-format-local]
-```
-
-#### `Detectors/GlobalTracking/src/MatchHMP.cxx`
-
-```text
-Detectors/GlobalTracking/src/MatchHMP.cxx:14: Wrong include format for external header FairLogger.h [wrong-format-external]
 ```
 
 #### `Detectors/GlobalTracking/src/MatchITSTPCQC.cxx`
@@ -4309,12 +4173,6 @@ Detectors/HMPID/reconstruction/include/HMPIDReconstruction/Recon.h:20: Wrong inc
 Detectors/HMPID/reconstruction/include/HMPIDReconstruction/Recon.h:23: Wrong include format for external header Math/Vector3D.h [wrong-format-external]
 ```
 
-#### `Detectors/HMPID/reconstruction/src/Clusterer.cxx`
-
-```text
-Detectors/HMPID/reconstruction/src/Clusterer.cxx:15: Wrong include format for external header FairLogger.h [wrong-format-external]
-```
-
 #### `Detectors/HMPID/simulation/src/Detector.cxx`
 
 ```text
@@ -4425,50 +4283,22 @@ Detectors/ITSMFT/ITS/QC/TestDataReaderWorkflow/include/ITSQCDataReaderWorkflow/T
 Detectors/ITSMFT/ITS/QC/TestDataReaderWorkflow/src/TestDataReader.cxx:17: Wrong include format for external header TTree.h [wrong-format-external]
 ```
 
-#### `Detectors/ITSMFT/ITS/base/include/ITSBase/ContainerFactory.h`
-
-```text
-Detectors/ITSMFT/ITS/base/include/ITSBase/ContainerFactory.h:18: Wrong include format for external header FairContFact.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/include/ITSBase/ContainerFactory.h:19: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
 #### `Detectors/ITSMFT/ITS/base/include/ITSBase/GeometryTGeo.h`
 
 ```text
 Detectors/ITSMFT/ITS/base/include/ITSBase/GeometryTGeo.h:28: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
-#### `Detectors/ITSMFT/ITS/base/include/ITSBase/MisalignmentParameter.h`
-
-```text
-Detectors/ITSMFT/ITS/base/include/ITSBase/MisalignmentParameter.h:18: Wrong include format for external header FairParGenericSet.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/include/ITSBase/MisalignmentParameter.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/include/ITSBase/MisalignmentParameter.h:22: Wrong include format for external header TArrayD.h [wrong-format-external]
-```
-
-#### `Detectors/ITSMFT/ITS/base/src/ContainerFactory.cxx`
-
-```text
-Detectors/ITSMFT/ITS/base/src/ContainerFactory.cxx:16: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/ContainerFactory.cxx:17: Wrong include format for external header TString.h [wrong-format-external]
-```
-
 #### `Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:12: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:14: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:15: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:16: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:17: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:18: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:20: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:21: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:22: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:23: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:24: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:25: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:26: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:19: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:20: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:21: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:22: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:23: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:24: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/ITSMFT/ITS/base/src/DescriptorInnerBarrel.cxx:25: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx`
@@ -4481,12 +4311,6 @@ Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:38: Wrong include format for exte
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:39: Wrong include format for external header TMathBase.h [wrong-format-external]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:40: Wrong include format for external header TObjArray.h [wrong-format-external]
 Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx:41: Wrong include format for external header TObject.h [wrong-format-external]
-```
-
-#### `Detectors/ITSMFT/ITS/base/src/MisalignmentParameter.cxx`
-
-```text
-Detectors/ITSMFT/ITS/base/src/MisalignmentParameter.cxx:17: Wrong include format for external header FairParamList.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/ITS/calibration/include/ITSCalibration/NoiseCalibrator.h`
@@ -4696,40 +4520,28 @@ Detectors/ITSMFT/ITS/simulation/include/ITSSimulation/V3Services.h:21: Wrong inc
 #### `Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:12: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:14: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:15: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:16: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:17: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:18: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:20: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:21: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:22: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:23: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:24: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:25: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:26: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:19: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:20: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:21: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:22: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:23: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:24: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/DescriptorInnerBarrelITS2.cxx:25: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/src/Detector.cxx`
 
 ```text
 Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:29: Wrong include format for external header fairlogger/Logger.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:32: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:33: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:34: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:35: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:36: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:37: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:39: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:40: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:41: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:42: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:43: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:44: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:45: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:46: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:47: Wrong include format for external header TGeoParallelWorld.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:38: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:39: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:40: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:41: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:42: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:43: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:44: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:45: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:46: Wrong include format for external header TGeoParallelWorld.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/src/V11Geometry.cxx`
@@ -5319,25 +5131,16 @@ Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/Detector.h:20: Wrong inclu
 #### `Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/DigitizerTask.h`
 
 ```text
-Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/DigitizerTask.h:22: Wrong include format for external header FairTask.h [wrong-format-external]
 Detectors/ITSMFT/MFT/simulation/include/MFTSimulation/DigitizerTask.h:23: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/MFT/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:30: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:31: Wrong include format for external header FairVolume.h [wrong-format-external]
 Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:32: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:33: Wrong include format for external header TLorentzVector.h [wrong-format-external]
 Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:34: Wrong include format for external header TVector3.h [wrong-format-external]
 Detectors/ITSMFT/MFT/simulation/src/Detector.cxx:35: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-```
-
-#### `Detectors/ITSMFT/MFT/simulation/src/DigitizerTask.cxx`
-
-```text
-Detectors/ITSMFT/MFT/simulation/src/DigitizerTask.cxx:23: Wrong include format for external header FairRootManager.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/MFT/tracking/include/MFTTracking/Cluster.h`
@@ -5420,12 +5223,6 @@ Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/Hit.h:20: Wrong incl
 ```text
 Detectors/ITSMFT/common/simulation/src/AlpideChip.cxx:24: Wrong include format for external header TGeoVolume.h [wrong-format-external]
 Detectors/ITSMFT/common/simulation/src/AlpideChip.cxx:25: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
-```
-
-#### `Detectors/ITSMFT/common/simulation/test/testAlpideSimResponse.cxx`
-
-```text
-Detectors/ITSMFT/common/simulation/test/testAlpideSimResponse.cxx:18: Wrong include format for external header FairLogger.h [wrong-format-external]
 ```
 
 #### `Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/GenericTrack.h`
@@ -5542,12 +5339,6 @@ Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/detail/TrackingKernelPar
 Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/detail/TrackingKernelParameters.h:20: Incomplete absolute path GPUCommonMath.h to GPU/Common/GPUCommonMath.h [incomplete-absolute-path]
 ```
 
-#### `Detectors/ITSMFT/common/tracking/src/BoundedAllocator.cxx`
-
-```text
-Detectors/ITSMFT/common/tracking/src/BoundedAllocator.cxx:17: Incomplete absolute path GPUCommonLogger.h to GPU/Common/GPUCommonLogger.h [incomplete-absolute-path]
-```
-
 #### `Detectors/ITSMFT/common/tracking/src/IOUtils.cxx`
 
 ```text
@@ -5592,8 +5383,13 @@ Detectors/ITSMFT/common/workflow/src/trigger-writer-workflow.cxx:16: Wrong inclu
 #### `Detectors/ITSMFT/test/HitAnalysis/include/HitAnalysis/HitAnalysis.h`
 
 ```text
-Detectors/ITSMFT/test/HitAnalysis/include/HitAnalysis/HitAnalysis.h:24: Wrong include format for external header FairTask.h [wrong-format-external]
 Detectors/ITSMFT/test/HitAnalysis/include/HitAnalysis/HitAnalysis.h:25: Wrong include format for external header Rtypes.h [wrong-format-external]
+```
+
+#### `Detectors/ITSMFT/test/HitAnalysis/src/HitAnalysis.cxx`
+
+```text
+Detectors/ITSMFT/test/HitAnalysis/src/HitAnalysis.cxx:23: Wrong include format for project header FairRootManager.h [wrong-format-local]
 ```
 
 #### `Detectors/MUON/MCH/Base/include/MCHBase/DecoderError.h`
@@ -6154,7 +5950,6 @@ Detectors/MUON/MCH/Simulation/src/Stepper.cxx:18: Wrong include format for exter
 Detectors/MUON/MCH/Simulation/src/Stepper.cxx:19: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
 Detectors/MUON/MCH/Simulation/src/Stepper.cxx:20: Wrong include format for external header TMCProcess.h [wrong-format-external]
 Detectors/MUON/MCH/Simulation/src/Stepper.cxx:22: Wrong include format for external header TArrayI.h [wrong-format-external]
-Detectors/MUON/MCH/Simulation/src/Stepper.cxx:24: Wrong include format for external header FairRootManager.h [wrong-format-external]
 ```
 
 #### `Detectors/MUON/MCH/Simulation/src/Stepper.h`
@@ -6321,20 +6116,13 @@ Detectors/MUON/MID/Simulation/include/MIDSimulation/Stepper.h:16: Wrong include 
 Detectors/MUON/MID/Simulation/macros/drawMIDGeometry.C:2: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/MUON/MID/Simulation/macros/drawMIDGeometry.C:3: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/MUON/MID/Simulation/macros/drawMIDGeometry.C:4: Wrong include format for external header TSystem.h [wrong-format-external]
-Detectors/MUON/MID/Simulation/macros/drawMIDGeometry.C:6: Wrong include format for external header FairRunSim.h [wrong-format-external]
-```
-
-#### `Detectors/MUON/MID/Simulation/src/Detector.cxx`
-
-```text
-Detectors/MUON/MID/Simulation/src/Detector.cxx:17: Wrong include format for external header FairVolume.h [wrong-format-external]
+Detectors/MUON/MID/Simulation/macros/drawMIDGeometry.C:7: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 ```
 
 #### `Detectors/MUON/MID/Simulation/src/Stepper.cxx`
 
 ```text
 Detectors/MUON/MID/Simulation/src/Stepper.cxx:18: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/MUON/MID/Simulation/src/Stepper.cxx:19: Wrong include format for external header FairRootManager.h [wrong-format-external]
 ```
 
 #### `Detectors/MUON/MID/Simulation/test/testGeometry.cxx`
@@ -6461,18 +6249,6 @@ Detectors/PHOS/calib/include/PHOSCalibWorkflow/PHOSRunbyrunCalibrator.h:24: Wron
 Detectors/PHOS/calib/include/PHOSCalibWorkflow/TurnOnHistos.h:24: Wrong include format for external header TObject.h [wrong-format-external]
 ```
 
-#### `Detectors/PHOS/calib/src/PHOSL1phaseCalibDevice.cxx`
-
-```text
-Detectors/PHOS/calib/src/PHOSL1phaseCalibDevice.cxx:20: Wrong include format for external header FairLogger.h [wrong-format-external]
-```
-
-#### `Detectors/PHOS/calib/src/PHOSL1phaseCalibrator.cxx`
-
-```text
-Detectors/PHOS/calib/src/PHOSL1phaseCalibrator.cxx:21: Wrong include format for external header FairLogger.h [wrong-format-external]
-```
-
 #### `Detectors/PHOS/calib/src/PHOSRunbyrunCalibrator.cxx`
 
 ```text
@@ -6548,9 +6324,6 @@ Detectors/PHOS/simulation/src/Detector.cxx:16: Wrong include format for external
 Detectors/PHOS/simulation/src/Detector.cxx:17: Wrong include format for external header TGeoVolume.h [wrong-format-external]
 Detectors/PHOS/simulation/src/Detector.cxx:18: Wrong include format for external header TVirtualMC.h [wrong-format-external]
 Detectors/PHOS/simulation/src/Detector.cxx:19: Wrong include format for external header TGeoPhysicalNode.h [wrong-format-external]
-Detectors/PHOS/simulation/src/Detector.cxx:21: Wrong include format for external header FairGeoNode.h [wrong-format-external]
-Detectors/PHOS/simulation/src/Detector.cxx:22: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/PHOS/simulation/src/Detector.cxx:23: Wrong include format for external header FairVolume.h [wrong-format-external]
 ```
 
 #### `Detectors/PHOS/simulation/src/GeometryParams.cxx`
@@ -6565,13 +6338,13 @@ Detectors/PHOS/simulation/src/GeometryParams.cxx:13: Wrong include format for ex
 Detectors/PHOS/testsimulation/PutPhosInTop.C:2: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/PHOS/testsimulation/PutPhosInTop.C:3: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/PHOS/testsimulation/PutPhosInTop.C:4: Wrong include format for external header TSystem.h [wrong-format-external]
-Detectors/PHOS/testsimulation/PutPhosInTop.C:8: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/PHOS/testsimulation/PutPhosInTop.C:9: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 ```
 
 #### `Detectors/PHOS/testsimulation/drawPHOSgeometry.C`
 
 ```text
-Detectors/PHOS/testsimulation/drawPHOSgeometry.C:4: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/PHOS/testsimulation/drawPHOSgeometry.C:5: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 Detectors/PHOS/testsimulation/drawPHOSgeometry.C:7: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/PHOS/testsimulation/drawPHOSgeometry.C:8: Wrong include format for external header TROOT.h [wrong-format-external]
 Detectors/PHOS/testsimulation/drawPHOSgeometry.C:9: Wrong include format for external header TString.h [wrong-format-external]
@@ -6615,7 +6388,6 @@ Detectors/PHOS/workflow/include/PHOSWorkflow/DigitReaderSpec.h:18: Wrong include
 #### `Detectors/Passive/include/DetectorsPassive/Cave.h`
 
 ```text
-Detectors/Passive/include/DetectorsPassive/Cave.h:28: Wrong include format for external header FairDetector.h [wrong-format-external]
 Detectors/Passive/include/DetectorsPassive/Cave.h:29: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
@@ -6637,29 +6409,10 @@ Detectors/Passive/include/DetectorsPassive/Dipole.h:16: Wrong include format for
 Detectors/Passive/include/DetectorsPassive/ExternalModule.h:16: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
-#### `Detectors/Passive/include/DetectorsPassive/Hall.h`
-
-```text
-Detectors/Passive/include/DetectorsPassive/Hall.h:15: Wrong include format for external header FairModule.h [wrong-format-external]
-```
-
 #### `Detectors/Passive/include/DetectorsPassive/Magnet.h`
 
 ```text
 Detectors/Passive/include/DetectorsPassive/Magnet.h:29: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
-#### `Detectors/Passive/include/DetectorsPassive/PassiveBase.h`
-
-```text
-Detectors/Passive/include/DetectorsPassive/PassiveBase.h:15: Wrong include format for external header FairModule.h [wrong-format-external]
-```
-
-#### `Detectors/Passive/include/DetectorsPassive/PassiveContFact.h`
-
-```text
-Detectors/Passive/include/DetectorsPassive/PassiveContFact.h:28: Wrong include format for external header FairContFact.h [wrong-format-external]
-Detectors/Passive/include/DetectorsPassive/PassiveContFact.h:29: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
 #### `Detectors/Passive/include/DetectorsPassive/Pipe.h`
@@ -6680,7 +6433,7 @@ Detectors/Passive/include/DetectorsPassive/PipeRun4.h:16: Wrong include format f
 Detectors/Passive/macro/PutFrameInTop.C:2: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/Passive/macro/PutFrameInTop.C:3: Wrong include format for external header TString.h [wrong-format-external]
 Detectors/Passive/macro/PutFrameInTop.C:4: Wrong include format for external header TSystem.h [wrong-format-external]
-Detectors/Passive/macro/PutFrameInTop.C:6: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/Passive/macro/PutFrameInTop.C:7: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 ```
 
 #### `Detectors/Passive/src/Absorber.cxx`
@@ -6732,6 +6485,7 @@ Detectors/Passive/src/ExternalModule.cxx:17: Wrong include format for project he
 Detectors/Passive/src/Hall.cxx:12: Wrong include format for project header DetectorsBase/Detector.h [wrong-format-local]
 Detectors/Passive/src/Hall.cxx:13: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
 Detectors/Passive/src/Hall.cxx:14: Wrong include format for project header DetectorsPassive/Hall.h [wrong-format-local]
+Detectors/Passive/src/Hall.cxx:15: Wrong include format for project header FairRunSim.h [wrong-format-local]
 Detectors/Passive/src/Hall.cxx:24: Wrong include format for project header DetectorsPassive/HallSimParam.h [wrong-format-local]
 ```
 
@@ -6741,14 +6495,6 @@ Detectors/Passive/src/Hall.cxx:24: Wrong include format for project header Detec
 Detectors/Passive/src/Magnet.cxx:24: Wrong include format for project header DetectorsBase/Detector.h [wrong-format-local]
 Detectors/Passive/src/Magnet.cxx:25: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
 Detectors/Passive/src/Magnet.cxx:26: Wrong include format for project header DetectorsPassive/Magnet.h [wrong-format-local]
-```
-
-#### `Detectors/Passive/src/PassiveContFact.cxx`
-
-```text
-Detectors/Passive/src/PassiveContFact.cxx:36: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/Passive/src/PassiveContFact.cxx:37: Wrong include format for external header TList.h [wrong-format-external]
-Detectors/Passive/src/PassiveContFact.cxx:38: Wrong include format for external header TString.h [wrong-format-external]
 ```
 
 #### `Detectors/Passive/src/Pipe.cxx`
@@ -7004,7 +6750,7 @@ Detectors/TOF/prototyping/convertTreeTo02object.C:4: Wrong include format for ex
 #### `Detectors/TOF/prototyping/drawTOFgeometry.C`
 
 ```text
-Detectors/TOF/prototyping/drawTOFgeometry.C:15: Wrong include format for external header FairRunSim.h [wrong-format-external]
+Detectors/TOF/prototyping/drawTOFgeometry.C:16: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 Detectors/TOF/prototyping/drawTOFgeometry.C:17: Wrong include format for external header TGeoManager.h [wrong-format-external]
 Detectors/TOF/prototyping/drawTOFgeometry.C:19: Wrong include format for external header TROOT.h [wrong-format-external]
 Detectors/TOF/prototyping/drawTOFgeometry.C:20: Wrong include format for external header TString.h [wrong-format-external]
@@ -7040,18 +6786,6 @@ Detectors/TOF/prototyping/testCCDB.C:4: Wrong include format for external header
 Detectors/TOF/prototyping/testCCDB.C:5: Wrong include format for external header TFile.h [wrong-format-external]
 ```
 
-#### `Detectors/TOF/reconstruction/include/TOFReconstruction/ClustererTask.h`
-
-```text
-Detectors/TOF/reconstruction/include/TOFReconstruction/ClustererTask.h:18: Wrong include format for external header FairTask.h [wrong-format-external]
-```
-
-#### `Detectors/TOF/reconstruction/src/ClustererTask.cxx`
-
-```text
-Detectors/TOF/reconstruction/src/ClustererTask.cxx:22: Wrong include format for external header FairRootManager.h [wrong-format-external]
-```
-
 #### `Detectors/TOF/reconstruction/src/Decoder.cxx`
 
 ```text
@@ -7074,8 +6808,6 @@ Detectors/TOF/simulation/src/Detector.cxx:15: Wrong include format for external 
 Detectors/TOF/simulation/src/Detector.cxx:16: Wrong include format for external header TGeoVolume.h [wrong-format-external]
 Detectors/TOF/simulation/src/Detector.cxx:17: Wrong include format for external header TMath.h [wrong-format-external]
 Detectors/TOF/simulation/src/Detector.cxx:18: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/TOF/simulation/src/Detector.cxx:21: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/TOF/simulation/src/Detector.cxx:22: Wrong include format for external header FairRootManager.h [wrong-format-external]
 ```
 
 #### `Detectors/TOF/simulation/src/Digitizer.cxx`
@@ -7235,13 +6967,6 @@ Detectors/TPC/base/include/TPCBase/CalDet.h:28: Wrong include format for project
 Detectors/TPC/base/include/TPCBase/CalDet.h:30: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
-#### `Detectors/TPC/base/include/TPCBase/ContainerFactory.h`
-
-```text
-Detectors/TPC/base/include/TPCBase/ContainerFactory.h:15: Wrong include format for external header FairContFact.h [wrong-format-external]
-Detectors/TPC/base/include/TPCBase/ContainerFactory.h:16: Wrong include format for external header Rtypes.h [wrong-format-external]
-```
-
 #### `Detectors/TPC/base/include/TPCBase/FEEConfig.h`
 
 ```text
@@ -7284,12 +7009,6 @@ Detectors/TPC/base/src/CRUCalibHelpers.cxx:18: Wrong include format for external
 Detectors/TPC/base/src/CommonModeCorrection.cxx:24: Wrong include format for external header TChain.h [wrong-format-external]
 Detectors/TPC/base/src/CommonModeCorrection.cxx:25: Wrong include format for external header TROOT.h [wrong-format-external]
 Detectors/TPC/base/src/CommonModeCorrection.cxx:26: Wrong include format for external header TFile.h [wrong-format-external]
-```
-
-#### `Detectors/TPC/base/src/ContainerFactory.cxx`
-
-```text
-Detectors/TPC/base/src/ContainerFactory.cxx:13: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/base/src/FEEConfig.cxx`
@@ -7390,7 +7109,7 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:3
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:44: Incomplete absolute path GPUTRDRecoParam.h to GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h [incomplete-absolute-path]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:46: Incomplete absolute path GPUTRDRecoParam.h to GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackResiduals.h`
@@ -7452,11 +7171,11 @@ Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:40: Wrong inclu
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:24: Wrong include format for external header TMatrixDSym.h [wrong-format-external]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:25: Wrong include format for external header TDecompChol.h [wrong-format-external]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:26: Wrong include format for external header TVectorD.h [wrong-format-external]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:33: Wrong include format for external header TStopwatch.h [wrong-format-external]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:34: Wrong include format for external header TSystem.h [wrong-format-external]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:25: Wrong include format for external header TMatrixDSym.h [wrong-format-external]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:26: Wrong include format for external header TDecompChol.h [wrong-format-external]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:27: Wrong include format for external header TVectorD.h [wrong-format-external]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:34: Wrong include format for external header TStopwatch.h [wrong-format-external]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:35: Wrong include format for external header TSystem.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/calibration/include/TPCCalibration/CMVContainer.h`
@@ -7475,9 +7194,11 @@ Detectors/TPC/calibration/include/TPCCalibration/CMVHelper.h:22: Wrong include f
 #### `Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h`
 
 ```text
-Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:23: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
-Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:24: Incomplete absolute path CalibdEdxContainer.h to GPU/GPUTracking/DataTypes/CalibdEdxContainer.h [incomplete-absolute-path]
-Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:27: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:26: Incomplete absolute path GPUO2InterfaceRefit.h to GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h [incomplete-absolute-path]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:27: Incomplete absolute path CalibdEdxContainer.h to GPU/GPUTracking/DataTypes/CalibdEdxContainer.h [incomplete-absolute-path]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:28: Incomplete absolute path CorrectionMapsHelper.h to GPU/TPCFastTransformation/CorrectionMapsHelper.h [incomplete-absolute-path]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:31: Incomplete absolute path TPCFastTransformPOD.h to GPU/TPCFastTransformation/TPCFastTransformPOD.h [incomplete-absolute-path]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:32: Incomplete absolute path GPUCommonRtypes.h to GPU/Common/GPUCommonRtypes.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/TPC/calibration/include/TPCCalibration/CalibPadGainTracks.h`
@@ -7644,6 +7365,14 @@ Detectors/TPC/calibration/include/TPCCalibration/TrackDump.h:27: Incomplete abso
 Detectors/TPC/calibration/include/TPCCalibration/VDriftHelper.h:19: Incomplete absolute path GPUCommonRtypes.h to GPU/Common/GPUCommonRtypes.h [incomplete-absolute-path]
 ```
 
+#### `Detectors/TPC/calibration/macro/calculatedEdx.C`
+
+```text
+Detectors/TPC/calibration/macro/calculatedEdx.C:33: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/TPC/calibration/macro/calculatedEdx.C:34: Wrong include format for external header TROOT.h [wrong-format-external]
+Detectors/TPC/calibration/macro/calculatedEdx.C:35: Wrong include format for external header TTree.h [wrong-format-external]
+```
+
 #### `Detectors/TPC/calibration/macro/comparePedestalsAndNoise.C`
 
 ```text
@@ -7756,9 +7485,10 @@ Detectors/TPC/calibration/src/CMVHelper.cxx:21: Wrong include format for externa
 #### `Detectors/TPC/calibration/src/CalculatedEdx.cxx`
 
 ```text
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:26: Incomplete absolute path CalibdEdxTrackTopologyPol.h to GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h [incomplete-absolute-path]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:28: Incomplete absolute path GPUO2InterfaceUtils.h to GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h [incomplete-absolute-path]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:29: Incomplete absolute path GPUTPCGMMergedTrackHit.h to GPU/GPUTracking/DataTypes/GPUTPCGMMergedTrackHit.h [incomplete-absolute-path]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:28: Wrong include format for external header TTree.h [wrong-format-external]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:29: Incomplete absolute path CalibdEdxTrackTopologyPol.h to GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h [incomplete-absolute-path]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:31: Incomplete absolute path GPUO2InterfaceUtils.h to GPU/GPUTracking/Interface/GPUO2InterfaceUtils.h [incomplete-absolute-path]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:32: Incomplete absolute path GPUTPCGMMergedTrackHit.h to GPU/GPUTracking/DataTypes/GPUTPCGMMergedTrackHit.h [incomplete-absolute-path]
 ```
 
 #### `Detectors/TPC/calibration/src/CalibLaserTracks.cxx`
@@ -8195,7 +7925,6 @@ Detectors/TPC/qc/src/Tracks.cxx:20: Wrong include format for external header TRa
 #### `Detectors/TPC/reconstruction/include/TPCReconstruction/ClustererTask.h`
 
 ```text
-Detectors/TPC/reconstruction/include/TPCReconstruction/ClustererTask.h:19: Wrong include format for external header FairTask.h [wrong-format-external]
 Detectors/TPC/reconstruction/include/TPCReconstruction/ClustererTask.h:20: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
@@ -8265,12 +7994,6 @@ Detectors/TPC/reconstruction/macro/readClusters.C:19: Wrong include format for e
 Detectors/TPC/reconstruction/macro/testRawRead.C:13: Wrong include format for external header TH1F.h [wrong-format-external]
 Detectors/TPC/reconstruction/macro/testRawRead.C:14: Wrong include format for external header TH2F.h [wrong-format-external]
 Detectors/TPC/reconstruction/macro/testRawRead.C:15: Wrong include format for external header TCanvas.h [wrong-format-external]
-```
-
-#### `Detectors/TPC/reconstruction/src/ClustererTask.cxx`
-
-```text
-Detectors/TPC/reconstruction/src/ClustererTask.cxx:18: Wrong include format for external header FairRootManager.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/reconstruction/src/RawReaderCRU.cxx`
@@ -8352,19 +8075,6 @@ Detectors/TPC/simulation/include/TPCSimulation/Point.h:19: Wrong include format 
 Detectors/TPC/simulation/include/TPCSimulation/SAMPAProcessing.h:29: Wrong include format for external header TSpline.h [wrong-format-external]
 ```
 
-#### `Detectors/TPC/simulation/macro/krGenerator.C`
-
-```text
-Detectors/TPC/simulation/macro/krGenerator.C:19: Wrong include format for external header FairGenerator.h [wrong-format-external]
-```
-
-#### `Detectors/TPC/simulation/macro/laserTrackGenerator.C`
-
-```text
-Detectors/TPC/simulation/macro/laserTrackGenerator.C:22: Wrong include format for external header FairGenerator.h [wrong-format-external]
-Detectors/TPC/simulation/macro/laserTrackGenerator.C:23: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
-```
-
 #### `Detectors/TPC/simulation/macro/plotCluster.C`
 
 ```text
@@ -8400,30 +8110,22 @@ Detectors/TPC/simulation/macro/toyCluster.C:54: Wrong include format for project
 #### `Detectors/TPC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TPC/simulation/src/Detector.cxx:23: Wrong include format for external header FairVolume.h [wrong-format-external]
 Detectors/TPC/simulation/src/Detector.cxx:25: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:29: Wrong include format for external header FairGeoVolume.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:30: Wrong include format for external header FairGeoNode.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:31: Wrong include format for external header FairGeoLoader.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:32: Wrong include format for external header FairGeoInterface.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:33: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:34: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:36: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:38: Wrong include format for external header TSystem.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:39: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:41: Wrong include format for external header TFile.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:44: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:45: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:46: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:47: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:48: Wrong include format for external header TGeoCone.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:49: Wrong include format for external header TGeoPgon.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:50: Wrong include format for external header TGeoTrd1.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:51: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:52: Wrong include format for external header TGeoPara.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:53: Wrong include format for external header TGeoPhysicalNode.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:54: Wrong include format for external header TGeoArb8.h [wrong-format-external]
-Detectors/TPC/simulation/src/Detector.cxx:55: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:33: Wrong include format for external header TSystem.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:34: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:36: Wrong include format for external header TFile.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:39: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:40: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:41: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:42: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:43: Wrong include format for external header TGeoCone.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:44: Wrong include format for external header TGeoPgon.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:45: Wrong include format for external header TGeoTrd1.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:46: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:47: Wrong include format for external header TGeoPara.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:48: Wrong include format for external header TGeoPhysicalNode.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:49: Wrong include format for external header TGeoArb8.h [wrong-format-external]
+Detectors/TPC/simulation/src/Detector.cxx:50: Wrong include format for external header TGeoMatrix.h [wrong-format-external]
 ```
 
 #### `Detectors/TPC/simulation/src/Digitizer.cxx`
@@ -9134,19 +8836,6 @@ Detectors/TRD/simulation/include/TRDSimulation/SimParam.h:18: Wrong include form
 Detectors/TRD/simulation/include/TRDSimulation/TrapConfig.h:22: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
-#### `Detectors/TRD/simulation/src/Detector.cxx`
-
-```text
-Detectors/TRD/simulation/src/Detector.cxx:22: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/TRD/simulation/src/Detector.cxx:23: Wrong include format for external header FairRootManager.h [wrong-format-external]
-```
-
-#### `Detectors/TRD/simulation/src/TRsim.cxx`
-
-```text
-Detectors/TRD/simulation/src/TRsim.cxx:51: Wrong include format for external header FairModule.h [wrong-format-external]
-```
-
 #### `Detectors/TRD/simulation/src/Trap2CRU.cxx`
 
 ```text
@@ -9285,10 +8974,10 @@ Detectors/TRD/workflow/io/src/TRDTrackletWriterSpec.cxx:17: Wrong include format
 #### `Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:19: Wrong include format for external header TStopwatch.h [wrong-format-external]
-Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:20: Wrong include format for external header TChain.h [wrong-format-external]
-Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:22: Wrong include format for project header SimulationDataFormat/MCCompLabel.h [wrong-format-local]
-Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:23: Wrong include format for project header SimulationDataFormat/ConstMCTruthContainer.h [wrong-format-local]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:20: Wrong include format for external header TStopwatch.h [wrong-format-external]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:21: Wrong include format for external header TChain.h [wrong-format-external]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:23: Wrong include format for project header SimulationDataFormat/MCCompLabel.h [wrong-format-local]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:24: Wrong include format for project header SimulationDataFormat/ConstMCTruthContainer.h [wrong-format-local]
 ```
 
 #### `Detectors/TRD/workflow/src/TRDEventDisplayFeedSpec.cxx`
@@ -9543,6 +9232,7 @@ Detectors/Upgrades/ALICE3/ECal/simulation/include/ECalSimulation/Digitizer.h:23:
 #### `Detectors/Upgrades/ALICE3/ECal/simulation/src/Detector.cxx`
 
 ```text
+Detectors/Upgrades/ALICE3/ECal/simulation/src/Detector.cxx:17: Wrong include format for project header FairVolume.h [wrong-format-local]
 Detectors/Upgrades/ALICE3/ECal/simulation/src/Detector.cxx:27: Wrong include format for project header DetectorsBase/Stack.h [wrong-format-local]
 Detectors/Upgrades/ALICE3/ECal/simulation/src/Detector.cxx:28: Wrong include format for project header ECalBase/Hit.h [wrong-format-local]
 Detectors/Upgrades/ALICE3/ECal/simulation/src/Detector.cxx:29: Wrong include format for project header ECalBase/ECalBaseParam.h [wrong-format-local]
@@ -9596,25 +9286,18 @@ Detectors/Upgrades/ALICE3/FCT/simulation/include/FCTSimulation/FCTLayer.h:18: Wr
 #### `Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:25: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:27: Wrong include format for external header FairModule.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:28: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:29: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:30: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:31: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:32: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoMedium.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:36: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:37: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:38: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:39: Wrong include format for external header TParticle.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:40: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:41: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:42: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:43: Wrong include format for external header TMath.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:44: Wrong include format for external header TCanvas.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:45: Wrong include format for external header TDatime.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:33: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoMedium.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:36: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:37: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:38: Wrong include format for external header TParticle.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:39: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:40: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:41: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:42: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:43: Wrong include format for external header TCanvas.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:44: Wrong include format for external header TDatime.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FCT/simulation/src/FCTLayer.cxx`
@@ -9641,16 +9324,10 @@ Detectors/Upgrades/ALICE3/FD3/simulation/include/FD3Simulation/Detector.h:26: Wr
 #### `Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:26: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:28: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:29: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:30: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:31: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:32: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:34: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:35: Wrong include format for external header TLorentzVector.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:36: Wrong include format for external header TVector3.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:43: Wrong include format for external header TRandom.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:33: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:34: Wrong include format for external header TLorentzVector.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:35: Wrong include format for external header TVector3.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:42: Wrong include format for external header TRandom.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/GlobalReconstruction/reconstruction/include/ALICE3GlobalReconstruction/TimeFrameGPU.h`
@@ -9721,6 +9398,12 @@ Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/Chip.h:23: Wr
 Detectors/Upgrades/ALICE3/IOTOF/simulation/include/IOTOFSimulation/TF3Chip.h:16: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
+#### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/IOTOF/simulation/src/Detector.cxx:12: Wrong include format for project header FairVolume.h [wrong-format-local]
+```
+
 #### `Detectors/Upgrades/ALICE3/IOTOF/simulation/src/TF3Chip.cxx`
 
 ```text
@@ -9753,10 +9436,10 @@ Detectors/Upgrades/ALICE3/MID/base/include/MI3Base/GeometryTGeo.h:15: Wrong incl
 Detectors/Upgrades/ALICE3/MID/base/src/GeometryTGeo.cxx:12: Wrong include format for project header MI3Base/GeometryTGeo.h [wrong-format-local]
 ```
 
-#### `Detectors/Upgrades/ALICE3/Passive/include/Alice3DetectorsPassive/PassiveBase.h`
+#### `Detectors/Upgrades/ALICE3/MID/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/Passive/include/Alice3DetectorsPassive/PassiveBase.h:15: Wrong include format for external header FairModule.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/MID/simulation/src/Detector.cxx:12: Wrong include format for project header FairVolume.h [wrong-format-local]
 ```
 
 #### `Detectors/Upgrades/ALICE3/Passive/include/Alice3DetectorsPassive/Pipe.h`
@@ -9810,6 +9493,12 @@ Detectors/Upgrades/ALICE3/RICH/base/include/RICHBase/GeometryTGeo.h:15: Wrong in
 Detectors/Upgrades/ALICE3/RICH/base/src/GeometryTGeo.cxx:12: Wrong include format for project header RICHBase/GeometryTGeo.h [wrong-format-local]
 ```
 
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:12: Wrong include format for project header FairVolume.h [wrong-format-local]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/src/GeometryTGeo.cxx`
 
 ```text
@@ -9842,19 +9531,13 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/FT3Layer.h
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:26: Wrong include format for external header FairDetector.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:27: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:28: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:29: Wrong include format for external header FairRun.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:30: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:31: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:33: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoPcon.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:36: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:37: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:38: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:39: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:32: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:33: Wrong include format for external header TGeoPcon.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:34: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:35: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:36: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:37: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:38: Wrong include format for external header TVirtualMCStack.h [wrong-format-external]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx`
@@ -9879,6 +9562,18 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h:16: Wro
 
 ```text
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:12: Wrong include format for project header TRKBase/GeometryTGeo.h [wrong-format-local]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/include/TRKSimulation/TRKServices.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/include/TRKSimulation/TRKServices.h:25: Wrong include format for project header FairModule.h [wrong-format-local]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:25: Wrong include format for project header FairVolume.h [wrong-format-local]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx`
@@ -10193,16 +9888,14 @@ Detectors/ZDC/simulation/include/ZDCSimulation/Detector.h:23: Wrong include form
 #### `Detectors/ZDC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ZDC/simulation/src/Detector.cxx:14: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:15: Wrong include format for external header FairVolume.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:21: Wrong include format for external header TMath.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:22: Wrong include format for external header TGeoManager.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:23: Wrong include format for external header TGeoVolume.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:24: Wrong include format for external header TGeoTube.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:25: Wrong include format for external header TGeoCone.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:26: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:27: Wrong include format for external header TVirtualMC.h [wrong-format-external]
-Detectors/ZDC/simulation/src/Detector.cxx:28: Wrong include format for external header TString.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:22: Wrong include format for external header TMath.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:23: Wrong include format for external header TGeoManager.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:24: Wrong include format for external header TGeoVolume.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:25: Wrong include format for external header TGeoTube.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:26: Wrong include format for external header TGeoCone.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:27: Wrong include format for external header TGeoCompositeShape.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:28: Wrong include format for external header TVirtualMC.h [wrong-format-external]
+Detectors/ZDC/simulation/src/Detector.cxx:29: Wrong include format for external header TString.h [wrong-format-external]
 ```
 
 #### `Detectors/ZDC/workflow/include/ZDCWorkflow/DigitReaderSpec.h`
@@ -10251,7 +9944,6 @@ Detectors/gconfig/commonConfig.C:8: Wrong include format for external header TVi
 ```text
 Detectors/gconfig/g3Config.C:14: Wrong include format for external header TGeant3.h [wrong-format-external]
 Detectors/gconfig/g3Config.C:15: Wrong include format for external header TGeant3TGeo.h [wrong-format-external]
-Detectors/gconfig/g3Config.C:16: Wrong include format for external header FairRunSim.h [wrong-format-external]
 Detectors/gconfig/g3Config.C:19: Wrong include format for external header commonConfig.C [wrong-format-external]
 ```
 
@@ -10266,12 +9958,13 @@ Detectors/gconfig/g3libs.C:11: Wrong include format for external header TSystem.
 ```text
 Detectors/gconfig/g4Config.C:57: Wrong include format for external header TGeant4.h [wrong-format-external]
 Detectors/gconfig/g4Config.C:58: Wrong include format for external header TString.h [wrong-format-external]
-Detectors/gconfig/g4Config.C:59: Wrong include format for external header FairRunSim.h [wrong-format-external]
 Detectors/gconfig/g4Config.C:60: Wrong include format for external header TSystem.h [wrong-format-external]
 Detectors/gconfig/g4Config.C:61: Wrong include format for external header TG4RunConfiguration.h [wrong-format-external]
 Detectors/gconfig/g4Config.C:66: Wrong include format for external header G4ScoringManager.hh [wrong-format-external]
 Detectors/gconfig/g4Config.C:67: Wrong include format for external header G4VScoringMesh.hh [wrong-format-external]
-Detectors/gconfig/g4Config.C:72: Wrong include format for external header commonConfig.C [wrong-format-external]
+Detectors/gconfig/g4Config.C:72: Wrong include format for external header CLHEP/Random/Random.h [wrong-format-external]
+Detectors/gconfig/g4Config.C:73: Wrong include format for external header TRandom.h [wrong-format-external]
+Detectors/gconfig/g4Config.C:75: Wrong include format for external header commonConfig.C [wrong-format-external]
 ```
 
 #### `Detectors/gconfig/include/SimSetup/G4LocalFieldConstruction.h`
@@ -10289,8 +9982,6 @@ Detectors/gconfig/include/SimSetup/G4RunConfiguration.h:15: Wrong include format
 #### `Detectors/gconfig/src/FlukaConfig.cxx`
 
 ```text
-Detectors/gconfig/src/FlukaConfig.cxx:12: Wrong include format for external header FairRunSim.h [wrong-format-external]
-Detectors/gconfig/src/FlukaConfig.cxx:17: Wrong include format for external header FairModule.h [wrong-format-external]
 Detectors/gconfig/src/FlukaConfig.cxx:20: Explicit relative path ../commonConfig.C [explicit-relative-path]
 Detectors/gconfig/src/FlukaConfig.cxx:20: Not a header suffix in ../commonConfig.C [suspicious-suffix]
 Detectors/gconfig/src/FlukaConfig.cxx:20: Wrong include format for external header ../commonConfig.C [wrong-format-external]
@@ -10299,10 +9990,8 @@ Detectors/gconfig/src/FlukaConfig.cxx:20: Wrong include format for external head
 #### `Detectors/gconfig/src/G3Config.cxx`
 
 ```text
-Detectors/gconfig/src/G3Config.cxx:12: Wrong include format for external header FairRunSim.h [wrong-format-external]
 Detectors/gconfig/src/G3Config.cxx:13: Wrong include format for external header TGeant3.h [wrong-format-external]
 Detectors/gconfig/src/G3Config.cxx:14: Wrong include format for external header TGeant3TGeo.h [wrong-format-external]
-Detectors/gconfig/src/G3Config.cxx:18: Wrong include format for external header FairModule.h [wrong-format-external]
 Detectors/gconfig/src/G3Config.cxx:29: Explicit relative path ../g3Config.C [explicit-relative-path]
 Detectors/gconfig/src/G3Config.cxx:29: Not a header suffix in ../g3Config.C [suspicious-suffix]
 Detectors/gconfig/src/G3Config.cxx:29: Wrong include format for external header ../g3Config.C [wrong-format-external]
@@ -10311,10 +10000,8 @@ Detectors/gconfig/src/G3Config.cxx:29: Wrong include format for external header 
 #### `Detectors/gconfig/src/G4Config.cxx`
 
 ```text
-Detectors/gconfig/src/G4Config.cxx:12: Wrong include format for external header FairRunSim.h [wrong-format-external]
 Detectors/gconfig/src/G4Config.cxx:17: Wrong include format for external header TGeant4.h [wrong-format-external]
 Detectors/gconfig/src/G4Config.cxx:18: Wrong include format for external header TG4RunConfiguration.h [wrong-format-external]
-Detectors/gconfig/src/G4Config.cxx:19: Wrong include format for external header FairModule.h [wrong-format-external]
 Detectors/gconfig/src/G4Config.cxx:31: Explicit relative path ../g4Config.C [explicit-relative-path]
 Detectors/gconfig/src/G4Config.cxx:31: Not a header suffix in ../g4Config.C [suspicious-suffix]
 Detectors/gconfig/src/G4Config.cxx:31: Wrong include format for external header ../g4Config.C [wrong-format-external]
@@ -10329,9 +10016,7 @@ Detectors/gconfig/src/G4LocalFieldConstruction.cxx:15: Wrong include format for 
 #### `Detectors/gconfig/src/MCReplayConfig.cxx`
 
 ```text
-Detectors/gconfig/src/MCReplayConfig.cxx:12: Wrong include format for external header FairRunSim.h [wrong-format-external]
 Detectors/gconfig/src/MCReplayConfig.cxx:13: Wrong include format for external header MCReplay/MCReplayEngine.h [wrong-format-external]
-Detectors/gconfig/src/MCReplayConfig.cxx:18: Wrong include format for external header FairModule.h [wrong-format-external]
 Detectors/gconfig/src/MCReplayConfig.cxx:20: Explicit relative path ../commonConfig.C [explicit-relative-path]
 Detectors/gconfig/src/MCReplayConfig.cxx:20: Not a header suffix in ../commonConfig.C [suspicious-suffix]
 Detectors/gconfig/src/MCReplayConfig.cxx:20: Wrong include format for external header ../commonConfig.C [wrong-format-external]
@@ -10346,8 +10031,6 @@ Detectors/gconfig/src/O2MonopolePhysics.cxx:41: Wrong include format for externa
 #### `Detectors/gconfig/src/O2TrivialMCConfig.cxx`
 
 ```text
-Detectors/gconfig/src/O2TrivialMCConfig.cxx:11: Wrong include format for external header FairRunSim.h [wrong-format-external]
-Detectors/gconfig/src/O2TrivialMCConfig.cxx:16: Wrong include format for external header FairModule.h [wrong-format-external]
 Detectors/gconfig/src/O2TrivialMCConfig.cxx:18: Explicit relative path ../commonConfig.C [explicit-relative-path]
 Detectors/gconfig/src/O2TrivialMCConfig.cxx:18: Not a header suffix in ../commonConfig.C [suspicious-suffix]
 Detectors/gconfig/src/O2TrivialMCConfig.cxx:18: Wrong include format for external header ../commonConfig.C [wrong-format-external]
@@ -10643,6 +10326,12 @@ Framework/AODMerger/src/aodThinner.cxx:30: Wrong include format for external hea
 Framework/AODNative/test/fuzz/fuzz_RootFile.cxx:19: Explicit relative path ../RootFraming.h [explicit-relative-path]
 ```
 
+#### `Framework/AODNative/test/test_Failover.cxx`
+
+```text
+Framework/AODNative/test/test_Failover.cxx:12: Incomplete absolute path FailoverByteSource.h to Framework/AODNative/src/FailoverByteSource.h [incomplete-absolute-path]
+```
+
 #### `Framework/AODNative/test/test_Objects.cxx`
 
 ```text
@@ -10678,6 +10367,7 @@ Framework/AnalysisSupport/src/DataInputDirector.cxx:26: Wrong include format for
 Framework/AnalysisSupport/src/DataInputDirector.cxx:27: Wrong include format for external header rapidjson/filereadstream.h [wrong-format-external]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:32: Wrong include format for external header TGrid.h [wrong-format-external]
 Framework/AnalysisSupport/src/DataInputDirector.cxx:33: Wrong include format for external header TFile.h [wrong-format-external]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:34: Wrong include format for external header TError.h [wrong-format-external]
 ```
 
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
@@ -11676,9 +11366,9 @@ GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:15: Incomplete relative path
 #### `GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h`
 
 ```text
-GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:35: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
-GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:38: Incomplete relative path GPUReconstructionIncludes.h to GPU/GPUTracking/Base/GPUReconstructionIncludes.h [incomplete-relative-path]
-GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:39: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:37: Incomplete absolute path GPULogging.h to GPU/GPUTracking/Definitions/GPULogging.h [incomplete-absolute-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:40: Incomplete relative path GPUReconstructionIncludes.h to GPU/GPUTracking/Base/GPUReconstructionIncludes.h [incomplete-relative-path]
+GPU/GPUTracking/Base/metal/GPUReconstructionMetalIncludesHost.h:41: Incomplete absolute path GPUCommonHelpers.h to GPU/Common/GPUCommonHelpers.h [incomplete-absolute-path]
 ```
 
 #### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
@@ -14635,7 +14325,6 @@ Generators/include/Generators/FlowMapper.h:17: Wrong include format for external
 #### `Generators/include/Generators/Generator.h`
 
 ```text
-Generators/include/Generators/Generator.h:17: Wrong include format for external header FairGenerator.h [wrong-format-external]
 Generators/include/Generators/Generator.h:18: Wrong include format for external header TParticle.h [wrong-format-external]
 ```
 
@@ -14645,25 +14334,12 @@ Generators/include/Generators/Generator.h:18: Wrong include format for external 
 Generators/include/Generators/GeneratorFileOrCmd.h:16: Wrong include format for project header Generators/GeneratorFileOrCmdParam.h [wrong-format-local]
 ```
 
-#### `Generators/include/Generators/GeneratorFromFile.h`
-
-```text
-Generators/include/Generators/GeneratorFromFile.h:17: Wrong include format for external header FairGenerator.h [wrong-format-external]
-```
-
-#### `Generators/include/Generators/GeneratorGeantinos.h`
-
-```text
-Generators/include/Generators/GeneratorGeantinos.h:25: Wrong include format for external header FairGenerator.h [wrong-format-external]
-```
-
 #### `Generators/include/Generators/GeneratorHybrid.h`
 
 ```text
 Generators/include/Generators/GeneratorHybrid.h:19: Wrong include format for project header Generators/GeneratorPythia8.h [wrong-format-local]
 Generators/include/Generators/GeneratorHybrid.h:20: Wrong include format for project header Generators/GeneratorHepMC.h [wrong-format-local]
 Generators/include/Generators/GeneratorHybrid.h:21: Wrong include format for project header Generators/GeneratorFromFile.h [wrong-format-local]
-Generators/include/Generators/GeneratorHybrid.h:33: Wrong include format for external header FairGenerator.h [wrong-format-external]
 Generators/include/Generators/GeneratorHybrid.h:34: Wrong include format for project header DetectorsBase/Stack.h [wrong-format-local]
 Generators/include/Generators/GeneratorHybrid.h:35: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 Generators/include/Generators/GeneratorHybrid.h:40: Wrong include format for external header TBufferJSON.h [wrong-format-external]
@@ -14688,15 +14364,10 @@ Generators/include/Generators/GeneratorService.h:23: Wrong include format for pr
 #### `Generators/include/Generators/GeneratorTParticle.h`
 
 ```text
+Generators/include/Generators/GeneratorTParticle.h:15: Wrong include format for project header FairGenerator.h [wrong-format-local]
 Generators/include/Generators/GeneratorTParticle.h:16: Wrong include format for project header Generators/Generator.h [wrong-format-local]
 Generators/include/Generators/GeneratorTParticle.h:17: Wrong include format for project header Generators/GeneratorFileOrCmd.h [wrong-format-local]
 Generators/include/Generators/GeneratorTParticle.h:18: Wrong include format for project header Generators/GeneratorTParticleParam.h [wrong-format-local]
-```
-
-#### `Generators/include/Generators/PrimaryGenerator.h`
-
-```text
-Generators/include/Generators/PrimaryGenerator.h:17: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
 ```
 
 #### `Generators/include/Generators/TPCLoopers.h`
@@ -14719,18 +14390,10 @@ Generators/include/Generators/Trigger.h:18: Wrong include format for external he
 Generators/share/egconfig/pythia8_userhooks_charm.C:14: Wrong include format for external header Pythia8/Pythia.h [wrong-format-external]
 ```
 
-#### `Generators/share/external/extgen.C`
-
-```text
-Generators/share/external/extgen.C:11: Wrong include format for external header FairGenerator.h [wrong-format-external]
-Generators/share/external/extgen.C:12: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
-```
-
 #### `Generators/share/external/tgenerator.C`
 
 ```text
 Generators/share/external/tgenerator.C:6: Wrong include format for external header TGenerator.h [wrong-format-external]
-Generators/share/external/tgenerator.C:7: Wrong include format for external header FairGenerator.h [wrong-format-external]
 ```
 
 #### `Generators/share/external/trigger_mpi.C`
@@ -14775,7 +14438,6 @@ Generators/src/FlowMapper.cxx:15: Wrong include format for external header TF1.h
 
 ```text
 Generators/src/Generator.cxx:20: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
-Generators/src/Generator.cxx:21: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
 Generators/src/Generator.cxx:24: Wrong include format for external header TClonesArray.h [wrong-format-external]
 Generators/src/Generator.cxx:25: Wrong include format for external header TParticle.h [wrong-format-external]
 Generators/src/Generator.cxx:26: Wrong include format for external header TString.h [wrong-format-external]
@@ -14788,7 +14450,6 @@ Generators/src/Generator.cxx:28: Wrong include format for external header TGrid.
 ```text
 Generators/src/GeneratorFactory.cxx:14: Wrong include format for project header SimulationDataFormat/O2DatabasePDG.h [wrong-format-local]
 Generators/src/GeneratorFactory.cxx:15: Wrong include format for project header Generators/GeneratorFactory.h [wrong-format-local]
-Generators/src/GeneratorFactory.cxx:16: Wrong include format for external header FairGenerator.h [wrong-format-external]
 Generators/src/GeneratorFactory.cxx:17: Wrong include format for project header Generators/BoxGenerator.h [wrong-format-local]
 Generators/src/GeneratorFactory.cxx:19: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 Generators/src/GeneratorFactory.cxx:20: Wrong include format for project header SimConfig/G4Params.h [wrong-format-local]
@@ -14817,6 +14478,18 @@ Generators/src/GeneratorFactory.cxx:51: Wrong include format for external header
 Generators/src/GeneratorFileOrCmd.cxx:29: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 ```
 
+#### `Generators/src/GeneratorFromFile.cxx`
+
+```text
+Generators/src/GeneratorFromFile.cxx:17: Wrong include format for project header FairPrimaryGenerator.h [wrong-format-local]
+```
+
+#### `Generators/src/GeneratorGeantinos.cxx`
+
+```text
+Generators/src/GeneratorGeantinos.cxx:21: Wrong include format for project header FairPrimaryGenerator.h [wrong-format-local]
+```
+
 #### `Generators/src/GeneratorHepMC.cxx`
 
 ```text
@@ -14830,7 +14503,6 @@ Generators/src/GeneratorHepMC.cxx:25: Wrong include format for external header H
 Generators/src/GeneratorHepMC.cxx:26: Wrong include format for external header HepMC3/Version.h [wrong-format-external]
 Generators/src/GeneratorHepMC.cxx:27: Wrong include format for external header TParticle.h [wrong-format-external]
 Generators/src/GeneratorHepMC.cxx:28: Wrong include format for external header TRandom.h [wrong-format-external]
-Generators/src/GeneratorHepMC.cxx:31: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
 ```
 
 #### `Generators/src/GeneratorHybrid.cxx`
@@ -14858,7 +14530,6 @@ Generators/src/GeneratorPythia8.cxx:35: Wrong include format for project header 
 #### `Generators/src/GeneratorTGenerator.cxx`
 
 ```text
-Generators/src/GeneratorTGenerator.cxx:17: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
 Generators/src/GeneratorTGenerator.cxx:18: Wrong include format for external header TGenerator.h [wrong-format-external]
 Generators/src/GeneratorTGenerator.cxx:19: Wrong include format for external header TClonesArray.h [wrong-format-external]
 Generators/src/GeneratorTGenerator.cxx:20: Wrong include format for external header TParticle.h [wrong-format-external]
@@ -14878,7 +14549,6 @@ Generators/src/GeneratorTParticle.cxx:16: Wrong include format for project heade
 
 ```text
 Generators/src/PrimaryGenerator.cxx:15: Wrong include format for project header Generators/PrimaryGeneratorParam.h [wrong-format-local]
-Generators/src/PrimaryGenerator.cxx:24: Wrong include format for external header FairGenericStack.h [wrong-format-external]
 Generators/src/PrimaryGenerator.cxx:25: Wrong include format for external header TFile.h [wrong-format-external]
 Generators/src/PrimaryGenerator.cxx:26: Wrong include format for external header TTree.h [wrong-format-external]
 Generators/src/PrimaryGenerator.cxx:28: Wrong include format for external header TDatabasePDG.h [wrong-format-external]
@@ -15078,15 +14748,17 @@ Steer/include/Steer/HitProcessingManager.h:25: Wrong include format for external
 #### `Steer/include/Steer/O2MCApplication.h`
 
 ```text
-Steer/include/Steer/O2MCApplication.h:15: Wrong include format for external header FairMCApplication.h [wrong-format-external]
 Steer/include/Steer/O2MCApplication.h:17: Wrong include format for external header Rtypes.h [wrong-format-external]
 Steer/include/Steer/O2MCApplication.h:21: Wrong include format for project header DetectorsBase/Stack.h [wrong-format-local]
 Steer/include/Steer/O2MCApplication.h:22: Wrong include format for project header SimulationDataFormat/PrimaryChunk.h [wrong-format-local]
+Steer/include/Steer/O2MCApplication.h:23: Wrong include format for project header FairRootManager.h [wrong-format-local]
+Steer/include/Steer/O2MCApplication.h:24: Wrong include format for project header FairDetector.h [wrong-format-local]
 ```
 
 #### `Steer/include/Steer/O2MCApplicationBase.h`
 
 ```text
+Steer/include/Steer/O2MCApplicationBase.h:22: Wrong include format for project header FairMCApplication.h [wrong-format-local]
 Steer/include/Steer/O2MCApplicationBase.h:23: Wrong include format for external header Rtypes.h [wrong-format-external]
 ```
 
@@ -15101,27 +14773,9 @@ Steer/include/Steer/O2MCApplicationEvalMat.h:24: Wrong include format for extern
 #### `Steer/include/Steer/O2RunSim.h`
 
 ```text
-Steer/include/Steer/O2RunSim.h:18: Wrong include format for external header FairRunSim.h [wrong-format-external]
 Steer/include/Steer/O2RunSim.h:19: Wrong include format for external header Rtypes.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:22: Wrong include format for external header FairBaseParSet.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:23: Wrong include format for external header FairGeoParSet.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:24: Wrong include format for external header FairField.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:25: Wrong include format for external header FairFileHeader.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:26: Wrong include format for external header FairGeoInterface.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:27: Wrong include format for external header FairGeoLoader.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:29: Wrong include format for external header FairMCEventHeader.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:30: Wrong include format for external header FairMesh.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:31: Wrong include format for external header FairModule.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:32: Wrong include format for external header FairParSet.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:33: Wrong include format for external header FairPrimaryGenerator.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:34: Wrong include format for external header FairRootManager.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:35: Wrong include format for external header FairRunIdGenerator.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:36: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:37: Wrong include format for external header FairTask.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:38: Wrong include format for external header FairTrajFilter.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:39: Wrong include format for external header TRandom.h [wrong-format-external]
-Steer/include/Steer/O2RunSim.h:41: Wrong include format for project header Steer/O2MCApplication.h [wrong-format-local]
-Steer/include/Steer/O2RunSim.h:43: Wrong include format for project header Steer/O2MCApplicationEvalMat.h [wrong-format-local]
+Steer/include/Steer/O2RunSim.h:32: Wrong include format for project header Steer/O2MCApplication.h [wrong-format-local]
+Steer/include/Steer/O2RunSim.h:34: Wrong include format for project header Steer/O2MCApplicationEvalMat.h [wrong-format-local]
 ```
 
 #### `Steer/src/CollisionContextTool.cxx`
@@ -15151,9 +14805,12 @@ Steer/src/O2MCApplication.cxx:22: Wrong include format for project header SimCon
 Steer/src/O2MCApplication.cxx:23: Wrong include format for project header DetectorsBase/Detector.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:26: Wrong include format for project header CommonUtils/ShmManager.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:28: Wrong include format for project header SimulationDataFormat/MCEventHeader.h [wrong-format-local]
+Steer/src/O2MCApplication.cxx:31: Wrong include format for project header FairVolume.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:32: Wrong include format for project header CommonUtils/NameConf.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:33: Wrong include format for project header CommonUtils/ConfigurationMacroHelper.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:36: Wrong include format for project header CommonUtils/FileSystemUtils.h [wrong-format-local]
+Steer/src/O2MCApplication.cxx:38: Wrong include format for project header FairRunSim.h [wrong-format-local]
+Steer/src/O2MCApplication.cxx:39: Wrong include format for project header FairField.h [wrong-format-local]
 Steer/src/O2MCApplication.cxx:46: Wrong include format for project header DetectorsBase/O2Tessellated.h [wrong-format-local]
 ```
 
@@ -15163,6 +14820,7 @@ Steer/src/O2MCApplication.cxx:46: Wrong include format for project header Detect
 Steer/src/O2MCApplicationEvalMat.cxx:12: Wrong include format for project header Steer/O2MCApplicationEvalMat.h [wrong-format-local]
 Steer/src/O2MCApplicationEvalMat.cxx:13: Wrong include format for project header SimConfig/MatMapParams.h [wrong-format-local]
 Steer/src/O2MCApplicationEvalMat.cxx:14: Wrong include format for project header Generators/GeneratorGeantinos.h [wrong-format-local]
+Steer/src/O2MCApplicationEvalMat.cxx:17: Wrong include format for project header FairPrimaryGenerator.h [wrong-format-local]
 ```
 
 ### Utilities
@@ -15374,6 +15032,8 @@ macro/build_geometry.C:41: Wrong include format for project header ExternalDetec
 macro/build_geometry.C:42: Wrong include format for project header DetectorsPassive/Cave.h [wrong-format-local]
 macro/build_geometry.C:43: Wrong include format for project header DetectorsPassive/FrameStructure.h [wrong-format-local]
 macro/build_geometry.C:44: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+macro/build_geometry.C:45: Wrong include format for project header FairRunSim.h [wrong-format-local]
+macro/build_geometry.C:46: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
 macro/build_geometry.C:50: Wrong include format for project header DetectorsBase/SimFieldUtils.h [wrong-format-local]
 macro/build_geometry.C:51: Wrong include format for project header SimConfig/SimDLLoader.h [wrong-format-local]
 macro/build_geometry.C:55: Wrong include format for project header FCTSimulation/Detector.h [wrong-format-local]
@@ -15443,14 +15103,14 @@ macro/o2sim.C:20: Wrong include format for project header SimConfig/SimConfig.h 
 macro/o2sim.C:21: Wrong include format for project header SimConfig/SimParams.h [wrong-format-local]
 macro/o2sim.C:22: Wrong include format for project header CommonUtils/ConfigurableParam.h [wrong-format-local]
 macro/o2sim.C:23: Wrong include format for project header CommonUtils/RngHelper.h [wrong-format-local]
-macro/o2sim.C:30: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-macro/o2sim.C:31: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
-macro/o2sim.C:32: Wrong include format for project header SimSetup/SimSetup.h [wrong-format-local]
-macro/o2sim.C:33: Wrong include format for project header Steer/O2RunSim.h [wrong-format-local]
-macro/o2sim.C:34: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
-macro/o2sim.C:35: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
-macro/o2sim.C:36: Wrong include format for project header CommonUtils/NameConf.h [wrong-format-local]
-macro/o2sim.C:43: Wrong include format for external header migrateSimFiles.C [wrong-format-external]
+macro/o2sim.C:31: Wrong include format for project header SimSetup/SimSetup.h [wrong-format-local]
+macro/o2sim.C:32: Wrong include format for project header Steer/O2RunSim.h [wrong-format-local]
+macro/o2sim.C:33: Wrong include format for project header DetectorsBase/MaterialManager.h [wrong-format-local]
+macro/o2sim.C:34: Wrong include format for project header CCDB/BasicCCDBManager.h [wrong-format-local]
+macro/o2sim.C:35: Wrong include format for project header CommonUtils/NameConf.h [wrong-format-local]
+macro/o2sim.C:37: Wrong include format for project header FairRootFileSink.h [wrong-format-local]
+macro/o2sim.C:38: Wrong include format for project header FairField.h [wrong-format-local]
+macro/o2sim.C:42: Wrong include format for external header migrateSimFiles.C [wrong-format-external]
 ```
 
 #### `macro/runTPCRefit.C`
@@ -15468,33 +15128,6 @@ macro/runTPCRefit.C:32: Incomplete absolute path TPCFastTransformPOD.h to GPU/TP
 macro/run_clus_emcal.C:2: Wrong include format for external header TStopwatch.h [wrong-format-external]
 ```
 
-#### `macro/run_clus_tof.C`
-
-```text
-macro/run_clus_tof.C:18: Wrong include format for external header FairRunAna.h [wrong-format-external]
-macro/run_clus_tof.C:19: Wrong include format for external header FairFileSource.h [wrong-format-external]
-macro/run_clus_tof.C:20: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-macro/run_clus_tof.C:21: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-macro/run_clus_tof.C:22: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
-macro/run_clus_tof.C:23: Wrong include format for external header TFile.h [wrong-format-external]
-macro/run_clus_tof.C:24: Wrong include format for external header TTree.h [wrong-format-external]
-macro/run_clus_tof.C:25: Wrong include format for external header TBranch.h [wrong-format-external]
-```
-
-#### `macro/run_clus_tpc.C`
-
-```text
-macro/run_clus_tpc.C:4: Wrong include format for external header Rtypes.h [wrong-format-external]
-macro/run_clus_tpc.C:5: Wrong include format for external header TString.h [wrong-format-external]
-macro/run_clus_tpc.C:6: Wrong include format for external header TStopwatch.h [wrong-format-external]
-macro/run_clus_tpc.C:7: Wrong include format for external header TGeoManager.h [wrong-format-external]
-macro/run_clus_tpc.C:10: Wrong include format for external header FairRunAna.h [wrong-format-external]
-macro/run_clus_tpc.C:11: Wrong include format for external header FairFileSource.h [wrong-format-external]
-macro/run_clus_tpc.C:12: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
-macro/run_clus_tpc.C:13: Wrong include format for external header FairRuntimeDb.h [wrong-format-external]
-macro/run_clus_tpc.C:14: Wrong include format for external header FairParRootFileIo.h [wrong-format-external]
-```
-
 ### run
 
 #### `run/O2HitMerger.cxx`
@@ -15505,7 +15138,6 @@ run/O2HitMerger.cxx:22: Wrong include format for project header DetectorsBase/St
 run/O2HitMerger.cxx:23: Wrong include format for project header SimulationDataFormat/PrimaryChunk.h [wrong-format-local]
 run/O2HitMerger.cxx:24: Wrong include format for project header DetectorsCommonDataFormats/DetID.h [wrong-format-local]
 run/O2HitMerger.cxx:25: Wrong include format for project header DetectorsCommonDataFormats/DetectorNameConf.h [wrong-format-local]
-run/O2HitMerger.cxx:40: Wrong include format for external header FairSystemInfo.h [wrong-format-external]
 run/O2HitMerger.cxx:43: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 run/O2HitMerger.cxx:44: Wrong include format for project header TPCSimulation/Detector.h [wrong-format-local]
 run/O2HitMerger.cxx:45: Wrong include format for project header ITSSimulation/Detector.h [wrong-format-local]
@@ -15549,6 +15181,7 @@ run/O2HitMerger.h:34: Wrong include format for project header SimulationDataForm
 #### `run/O2PrimaryServerDevice.cxx`
 
 ```text
+run/O2PrimaryServerDevice.cxx:17: Wrong include format for project header FairPrimaryGenerator.h [wrong-format-local]
 run/O2PrimaryServerDevice.cxx:18: Wrong include format for project header Generators/GeneratorFactory.h [wrong-format-local]
 run/O2PrimaryServerDevice.cxx:20: Wrong include format for project header DetectorsBase/Stack.h [wrong-format-local]
 run/O2PrimaryServerDevice.cxx:21: Wrong include format for project header SimulationDataFormat/MCEventHeader.h [wrong-format-local]
@@ -15590,8 +15223,14 @@ run/O2SimDevice.cxx:15: Wrong include format for external header ../macro/o2sim.
 run/O2SimDevice.cxx:16: Wrong include format for external header TVirtualMC.h [wrong-format-external]
 run/O2SimDevice.cxx:20: Wrong include format for project header DetectorsBase/Stack.h [wrong-format-local]
 run/O2SimDevice.cxx:21: Wrong include format for project header DetectorsBase/VMCSeederService.h [wrong-format-local]
-run/O2SimDevice.cxx:22: Wrong include format for project header SimulationDataFormat/PrimaryChunk.h [wrong-format-local]
-run/O2SimDevice.cxx:24: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+run/O2SimDevice.cxx:23: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+```
+
+#### `run/O2SimDevice.h`
+
+```text
+run/O2SimDevice.h:20: Wrong include format for project header FairRunSim.h [wrong-format-local]
+run/O2SimDevice.h:23: Wrong include format for project header SimulationDataFormat/PrimaryChunk.h [wrong-format-local]
 ```
 
 #### `run/O2SimDeviceRunner.cxx`
@@ -15599,15 +15238,16 @@ run/O2SimDevice.cxx:24: Wrong include format for project header SimConfig/SimCon
 ```text
 run/O2SimDeviceRunner.cxx:16: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
 run/O2SimDeviceRunner.cxx:17: Wrong include format for project header Steer/O2MCApplication.h [wrong-format-local]
-run/O2SimDeviceRunner.cxx:36: Wrong include format for external header rapidjson/document.h [wrong-format-external]
-run/O2SimDeviceRunner.cxx:37: Wrong include format for external header rapidjson/stringbuffer.h [wrong-format-external]
-run/O2SimDeviceRunner.cxx:38: Wrong include format for external header rapidjson/filereadstream.h [wrong-format-external]
+run/O2SimDeviceRunner.cxx:39: Wrong include format for external header rapidjson/document.h [wrong-format-external]
+run/O2SimDeviceRunner.cxx:40: Wrong include format for external header rapidjson/stringbuffer.h [wrong-format-external]
+run/O2SimDeviceRunner.cxx:41: Wrong include format for external header rapidjson/filereadstream.h [wrong-format-external]
 ```
 
 #### `run/PrimaryServerState.cxx`
 
 ```text
 run/PrimaryServerState.cxx:13: Wrong include format for project header SimConfig/SimConfig.h [wrong-format-local]
+run/PrimaryServerState.cxx:17: Wrong include format for project header FairLogger.h [wrong-format-local]
 ```
 
 #### `run/checkStack.cxx`

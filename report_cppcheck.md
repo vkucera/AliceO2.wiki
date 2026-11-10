@@ -27,27 +27,27 @@ To access the full raw file, add `.md` in the URL.
 | `constParameter`                      | 6 |
 | `constParameterCallback`              | 52 |
 | `constParameterPointer`               | 42 |
-| `constParameterReference`             | 255 |
+| `constParameterReference`             | 256 |
 | `constStatement`                      | 4 |
-| `constVariable`                       | 39 |
-| `constVariablePointer`                | 217 |
-| `constVariableReference`              | 655 |
+| `constVariable`                       | 43 |
+| `constVariablePointer`                | 214 |
+| `constVariableReference`              | 685 |
 | `containerOutOfBounds`                | 48 |
-| `cstyleCast`                          | 2173 |
+| `cstyleCast`                          | 2184 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 322 |
+| `dangerousTypeCast`                   | 325 |
 | `danglingLifetime`                    | 3 |
 | `danglingTempReference`               | 32 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
 | `directiveAsMacroParameter`           | 1 |
 | `doubleFree`                          | 1 |
-| `duplInheritedMember`                 | 96 |
+| `duplInheritedMember`                 | 100 |
 | `duplicateAssignExpression`           | 4 |
-| `duplicateBreak`                      | 88 |
-| `duplicateCondition`                  | 14 |
+| `duplicateBreak`                      | 89 |
+| `duplicateCondition`                  | 16 |
 | `duplicateConditionalAssign`          | 15 |
 | `duplicateExpression`                 | 37 |
-| `duplicateExpressionTernary`          | 8 |
+| `duplicateExpressionTernary`          | 9 |
 | `exceptRethrowCopy`                   | 3 |
 | `funcArgOrderDifferent`               | 1 |
 | `identicalConditionAfterEarlyExit`    | 4 |
@@ -74,7 +74,7 @@ To access the full raw file, add `.md` in the URL.
 | `memleak`                             | 1 |
 | `memleakOnRealloc`                    | 3 |
 | `memsetZeroBytes`                     | 1 |
-| `missingOverride`                     | 4 |
+| `missingOverride`                     | 126 |
 | `missingReturn`                       | 6 |
 | `moduloofone`                         | 1 |
 | `multiCondition`                      | 6 |
@@ -82,7 +82,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 20 |
 | `noCopyConstructor`                   | 11 |
-| `noExplicitConstructor`               | 1091 |
+| `noExplicitConstructor`               | 1105 |
 | `noOperatorEq`                        | 11 |
 | `nullPointer`                         | 23 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -92,27 +92,28 @@ To access the full raw file, add `.md` in the URL.
 | `nullPointerOutOfResources`           | 35 |
 | `nullPointerRedundantCheck`           | 51 |
 | `objectIndex`                         | 2 |
-| `operatorEqVarError`                  | 56 |
+| `operatorEqToSelf`                    | 1 |
+| `operatorEqVarError`                  | 80 |
 | `oppositeExpression`                  | 3 |
-| `passedByValue`                       | 586 |
+| `passedByValue`                       | 588 |
 | `passedByValueCallback`               | 2 |
 | `pointerSize`                         | 1 |
-| `postfixOperator`                     | 16 |
+| `postfixOperator`                     | 14 |
 | `preprocessorErrorDirective`          | 2 |
 | `redundantAssignInSwitch`             | 3 |
-| `redundantAssignment`                 | 63 |
+| `redundantAssignment`                 | 64 |
 | `redundantCondition`                  | 2 |
 | `redundantContinue`                   | 1 |
-| `redundantInitialization`             | 35 |
+| `redundantInitialization`             | 38 |
 | `redundantPointerOp`                  | 1 |
-| `returnByReference`                   | 118 |
+| `returnByReference`                   | 119 |
 | `returnStdMoveLocal`                  | 14 |
 | `sameIteratorExpression`              | 1 |
 | `selfAssignment`                      | 1 |
 | `shadowArgument`                      | 15 |
-| `shadowFunction`                      | 138 |
+| `shadowFunction`                      | 142 |
 | `shadowMember`                        | 33 |
-| `shadowVariable`                      | 367 |
+| `shadowVariable`                      | 366 |
 | `shiftNegativeLHS`                    | 1 |
 | `shiftTooManyBitsSigned`              | 15 |
 | `stlFindInsert`                       | 7 |
@@ -120,16 +121,16 @@ To access the full raw file, add `.md` in the URL.
 | `stlcstrAssignment`                   | 2 |
 | `stlcstrConcat`                       | 2 |
 | `stlcstrParam`                        | 4 |
-| `stlcstrStream`                       | 6 |
+| `stlcstrStream`                       | 5 |
 | `suspiciousFloatingPointCast`         | 1 |
 | `throwInEntryPoint`                   | 18 |
 | `throwInNoexceptFunction`             | 5 |
 | `truncLongCastAssignment`             | 13 |
 | `unassignedVariable`                  | 2 |
-| `uninitMemberVar`                     | 1016 |
-| `uninitMemberVarNoCtor`               | 717 |
+| `uninitMemberVar`                     | 1014 |
+| `uninitMemberVarNoCtor`               | 737 |
 | `uninitMemberVarPrivate`              | 48 |
-| `uninitvar`                           | 28 |
+| `uninitvar`                           | 26 |
 | `unknownEvaluationOrder`              | 3 |
 | `unpreciseMathCall`                   | 6 |
 | `unreachableCode`                     | 20 |
@@ -139,7 +140,7 @@ To access the full raw file, add `.md` in the URL.
 | `unusedPrivateFunction`               | 2 |
 | `unusedScopedObject`                  | 4 |
 | `unusedStructMember`                  | 64 |
-| `unusedVariable`                      | 209 |
+| `unusedVariable`                      | 208 |
 | `useInitializationList`               | 50 |
 | `uselessAssignmentArg`                | 1 |
 | `uselessAssignmentPtrArg`             | 3 |
@@ -148,7 +149,7 @@ To access the full raw file, add `.md` in the URL.
 | `virtualCallInConstructor`            | 6 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9695 |
+| total                                 | 9932 |
 
 ### Per directory, per line
 
@@ -156,19 +157,19 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 5.08 |
 | [`CCDB`](#ccdb)                             | 113 | 19.1 |
-| [`Common`](#common)                         | 266 | 10.4 |
-| [`DataFormats`](#dataformats)               | 488 | 9.46 |
-| [`Detectors`](#detectors)                   | 5241 | 7.96 |
+| [`Common`](#common)                         | 265 | 10.4 |
+| [`DataFormats`](#dataformats)               | 486 | 9.41 |
+| [`Detectors`](#detectors)                   | 5480 | 8.08 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1928 | 16.8 |
+| [`Framework`](#framework)                   | 1936 | 16.7 |
 | [`GPU`](#gpu)                               | 1074 | 12.2 |
 | [`Generators`](#generators)                 | 36 | 3.63 |
 | [`Steer`](#steer)                           | 93 | 11.2 |
 | [`Utilities`](#utilities)                   | 160 | 7.45 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
-| [`macro`](#macro)                           | 108 | 26.6 |
-| [`run`](#run)                               | 53 | 9.23 |
-| total                                       | 9695 | 9.67 |
+| [`macro`](#macro)                           | 100 | 25.6 |
+| [`run`](#run)                               | 54 | 9.35 |
+| total                                       | 9932 | 9.71 |
 
 ## Issues
 
@@ -273,43 +274,43 @@ CCDB/src/CCDBDownloader.cxx:508:20: style: Variable 'p' can be declared as refer
 #### `CCDB/src/CcdbApi.cxx`
 
 ```text
-CCDB/src/CcdbApi.cxx:2300:5: warning: Class 'CCDBSemaphore' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
-CCDB/src/CcdbApi.cxx:2300:5: warning: Class 'CCDBSemaphore' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
-CCDB/src/CcdbApi.cxx:928:5: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:1855:7: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:1918:5: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:2301:5: style: Exception should be caught by reference. [catchExceptionByValue]
-CCDB/src/CcdbApi.cxx:878:12: error: Return value of allocation function 'malloc' is not stored. [leakReturnValNotUsed]
-CCDB/src/CcdbApi.cxx:640:15: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:642:17: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:681:19: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:814:24: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:814:136: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:821:24: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:821:131: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:878:5: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:883:30: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:891:14: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1008:38: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1014:35: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1127:22: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1128:43: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1132:53: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1298:13: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1298:30: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1853:21: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1896:43: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1898:53: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1899:50: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:2217:23: style: C-style pointer casting [cstyleCast]
-CCDB/src/CcdbApi.cxx:1744:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-CCDB/src/CcdbApi.cxx:580:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:607:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:1142:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:1723:16: style: Variable 'sub' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:1769:18: style: Variable 'kv' can be declared as reference to const [constVariableReference]
-CCDB/src/CcdbApi.cxx:637:41: style: Parameter 'contents' can be declared as pointer to const. However it seems that 'WriteMemoryCallback' is a callback function, if 'contents' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
-CCDB/src/CcdbApi.cxx:666:41: style: Parameter 'ptr' can be declared as pointer to const. However it seems that 'WriteToFileCallback' is a callback function, if 'ptr' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
+CCDB/src/CcdbApi.cxx:2306:5: warning: Class 'CCDBSemaphore' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+CCDB/src/CcdbApi.cxx:2306:5: warning: Class 'CCDBSemaphore' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+CCDB/src/CcdbApi.cxx:931:5: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:1861:7: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:1924:5: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:2307:5: style: Exception should be caught by reference. [catchExceptionByValue]
+CCDB/src/CcdbApi.cxx:881:12: error: Return value of allocation function 'malloc' is not stored. [leakReturnValNotUsed]
+CCDB/src/CcdbApi.cxx:643:15: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:645:17: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:684:19: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:817:24: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:817:136: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:824:24: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:824:131: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:881:5: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:886:30: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:894:14: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1014:38: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1020:35: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1133:22: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1134:43: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1138:53: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1304:13: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1304:30: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1859:21: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1902:43: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1904:53: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1905:50: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:2223:23: style: C-style pointer casting [cstyleCast]
+CCDB/src/CcdbApi.cxx:1750:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+CCDB/src/CcdbApi.cxx:583:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:610:14: style: Variable 'kv' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:1148:18: style: Variable 'p' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:1729:16: style: Variable 'sub' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:1775:18: style: Variable 'kv' can be declared as reference to const [constVariableReference]
+CCDB/src/CcdbApi.cxx:640:41: style: Parameter 'contents' can be declared as pointer to const. However it seems that 'WriteMemoryCallback' is a callback function, if 'contents' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
+CCDB/src/CcdbApi.cxx:669:41: style: Parameter 'ptr' can be declared as pointer to const. However it seems that 'WriteToFileCallback' is a callback function, if 'ptr' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
 ```
 
 #### `CCDB/src/IdPath.cxx`
@@ -431,22 +432,15 @@ Common/Field/include/Field/MagFieldFast.h:47:3: style: Class 'MagFieldFast' has 
 Common/Field/include/Field/MagFieldFast.h:48:3: style: Class 'MagFieldFast' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
-#### `Common/Field/include/Field/MagFieldParam.h`
-
-```text
-Common/Field/include/Field/MagFieldParam.h:48:3: style: Class 'MagFieldParam' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
 #### `Common/Field/include/Field/MagneticField.h`
 
 ```text
-Common/Field/include/Field/MagneticField.h:66:3: style: Class 'MagneticField' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Common/Field/include/Field/MagneticField.h:94:12: style: Variable 'xyz' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:102:12: style: Variable 'xyz' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:110:12: style: Variable 'xyz' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:120:12: style: Variable 'xyzd' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:129:12: style: Variable 'xyzd' can be declared as const array [constVariable]
-Common/Field/include/Field/MagneticField.h:140:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:90:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:98:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:106:12: style: Variable 'xyz' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:116:12: style: Variable 'xyzd' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:125:12: style: Variable 'xyzd' can be declared as const array [constVariable]
+Common/Field/include/Field/MagneticField.h:136:12: style: Variable 'xyz' can be declared as const array [constVariable]
 ```
 
 #### `Common/Field/include/Field/MagneticWrapperChebyshev.h`
@@ -469,12 +463,6 @@ Common/Field/macro/createMapsFromText.C:19:42: performance: Function parameter '
 ```text
 Common/Field/macro/extractMapsAsText.C:17:41: performance: Function parameter 'inpFileName' should be passed by const reference. [passedByValue]
 Common/Field/macro/extractMapsAsText.C:18:41: performance: Function parameter 'prefix' should be passed by const reference. [passedByValue]
-```
-
-#### `Common/Field/src/MagFieldFact.cxx`
-
-```text
-Common/Field/src/MagFieldFact.cxx:36:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Common/Field/src/MagFieldFast.cxx`
@@ -544,8 +532,10 @@ Common/MathUtils/include/MathUtils/Chebyshev3D.h:189:12: warning: Potentially in
 #### `Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h`
 
 ```text
-Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:148:8: style: Virtual function 'Clear' is called from destructor '~Chebyshev3DCalc()' at line 53. Dynamic binding is not used. [virtualCallInConstructor]
-Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:48:3: style: Class 'Chebyshev3DCalc' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:150:8: style: Virtual function 'Clear' is called from destructor '~Chebyshev3DCalc()' at line 55. Dynamic binding is not used. [virtualCallInConstructor]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:50:3: style: Class 'Chebyshev3DCalc' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:187:43: style: Local variable 'rows' shadows outer function [shadowFunction]
+Common/MathUtils/include/MathUtils/Chebyshev3DCalc.h:187:49: style: Local variable 'cols' shadows outer function [shadowFunction]
 ```
 
 #### `Common/MathUtils/include/MathUtils/LegendrePols.h`
@@ -844,8 +834,8 @@ Common/Utils/src/DebugStreamer.cxx:156:19: style: C-style pointer casting [cstyl
 #### `Common/Utils/src/FileFetcher.cxx`
 
 ```text
-Common/Utils/src/FileFetcher.cxx:264:36: style: Local variable 'e' shadows outer variable [shadowVariable]
-Common/Utils/src/FileFetcher.cxx:107:17: warning: Either the condition 'line.empty()' is redundant or expression 'line[0]' causes access out of bounds. [containerOutOfBounds]
+Common/Utils/src/FileFetcher.cxx:279:36: style: Local variable 'e' shadows outer variable [shadowVariable]
+Common/Utils/src/FileFetcher.cxx:108:17: warning: Either the condition 'line.empty()' is redundant or expression 'line[0]' causes access out of bounds. [containerOutOfBounds]
 ```
 
 #### `Common/Utils/src/FileSystemUtils.cxx`
@@ -1553,7 +1543,6 @@ DataFormats/Detectors/TPC/include/DataFormatsTPC/CalibdEdxCorrection.h:129:3: wa
 #### `DataFormats/Detectors/TPC/include/DataFormatsTPC/ClusterNativeHelper.h`
 
 ```text
-DataFormats/Detectors/TPC/include/DataFormatsTPC/ClusterNativeHelper.h:96:16: warning: Member variable 'ClusterIndexBuffer::nClusters' has no initializer. [uninitMemberVarNoCtor]
 DataFormats/Detectors/TPC/include/DataFormatsTPC/ClusterNativeHelper.h:365:14: style: C-style pointer casting [cstyleCast]
 DataFormats/Detectors/TPC/include/DataFormatsTPC/ClusterNativeHelper.h:358:10: style: Instance of 'std::runtime_error' object is destroyed immediately. [unusedScopedObject]
 ```
@@ -2076,7 +2065,6 @@ DataFormats/simulation/include/SimulationDataFormat/IOMCTruthContainerView.h:48:
 #### `DataFormats/simulation/include/SimulationDataFormat/LabelContainer.h`
 
 ```text
-DataFormats/simulation/include/SimulationDataFormat/LabelContainer.h:71:73: style: Parameter 'v' can be declared as reference to const [constParameterReference]
 DataFormats/simulation/include/SimulationDataFormat/LabelContainer.h:225:16: style: Variable 'e' can be declared as reference to const [constVariableReference]
 ```
 
@@ -2151,6 +2139,524 @@ DataFormats/simulation/src/MCEventHeader.cxx:42:19: style: C-style pointer casti
 ```
 
 ### Detectors
+
+#### `Detectors/3rdparty/FairRootBase/include/FairBaseMCGenerator.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairBaseMCGenerator.h:50:20: style: The function 'Init' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairBaseMCGenerator.h:51:14: style: The destructor '~FairBaseMCGenerator' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairBoxGenerator.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairBoxGenerator.h:54:5: style: Class 'FairBoxGenerator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/3rdparty/FairRootBase/include/FairBoxGenerator.h:57:14: style: The destructor '~FairBoxGenerator' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairBoxGenerator.h:121:12: style: The function 'Init' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairBoxGenerator.h:126:20: style: The function 'ReadEvent' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairBoxGenerator.h:129:28: style: The function 'CloneGenerator' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairDetector.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairDetector.h:42:14: style: The destructor '~FairDetector' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairField.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairField.h:44:5: style: Class 'FairField' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:38:12: style: The function 'open' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:39:12: style: The function 'isOpen' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:40:12: style: The function 'isWritable' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:41:10: style: The function 'close' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:42:10: style: The function 'print' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:43:12: style: The function 'read' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:44:12: style: The function 'read' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:45:12: style: The function 'write' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:46:12: style: The function 'write' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:47:12: style: The function 'readGeomConfig' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:49:12: style: The function 'setSimulRefRun' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAsciiIo.h:50:12: style: The function 'setHistoryDate' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h:24:6: style: The destructor '~FairGeoAssembly' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h:25:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h:26:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h:27:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h:28:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoAssembly.h:29:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoBrik.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoBrik.h:23:6: style: The destructor '~FairGeoBrik' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoBrik.h:24:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoBrik.h:25:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoCone.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoCone.h:27:6: style: The destructor '~FairGeoCone' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCone.h:28:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCone.h:29:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCone.h:30:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCone.h:31:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCone.h:32:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoCons.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoCons.h:27:6: style: The destructor '~FairGeoCons' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCons.h:28:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCons.h:29:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCons.h:30:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCons.h:31:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoCons.h:32:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h:28:6: style: The destructor '~FairGeoEltu' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h:29:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h:30:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h:31:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h:32:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoEltu.h:33:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::ca' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::cz' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::cw' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::ppckov' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::absco' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::effic' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:46:20: warning: Member variable 'FairGeoMedium::rindex' is not assigned a value in 'FairGeoMedium::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairGeoMedium.h:45:5: style: Class 'FairGeoMedium' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoNode.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoNode.h:74:20: warning: The class 'FairGeoNode' defines member function with name 'getMedium' also defined in its parent class 'FairGeoVolume'. [duplInheritedMember]
+Detectors/3rdparty/FairRootBase/include/FairGeoNode.h:79:23: warning: The class 'FairGeoNode' defines member function with name 'getLabTransform' also defined in its parent class 'FairGeoVolume'. [duplInheritedMember]
+Detectors/3rdparty/FairRootBase/include/FairGeoNode.h:120:26: warning: The class 'FairGeoNode' defines member function with name 'setName' also defined in its parent class 'FairGeoVolume'. [duplInheritedMember]
+Detectors/3rdparty/FairRootBase/include/FairGeoNode.h:63:14: style: The destructor '~FairGeoNode' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoNode.h:100:10: style: The function 'clear' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoNode.h:101:10: style: The function 'print' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h:28:6: style: The destructor '~FairGeoPcon' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h:29:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h:30:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h:31:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h:32:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPcon.h:33:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h:28:6: style: The destructor '~FairGeoPgon' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h:29:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h:30:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h:31:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h:32:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoPgon.h:33:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoRootBuilder.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoRootBuilder.h:35:6: style: The destructor '~FairGeoRootBuilder' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoRootBuilder.h:37:12: style: The function 'createNode' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoRootBuilder.h:38:11: style: The function 'createMedium' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoRootBuilder.h:39:10: style: The function 'finalize' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoRotation.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoRotation.h:31:12: style: Class 'FairGeoRotation' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h:28:6: style: The destructor '~FairGeoSphe' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h:29:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h:30:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h:31:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h:32:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoSphe.h:33:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h:24:6: style: The destructor '~FairGeoTorus' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h:25:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h:26:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h:27:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h:28:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTorus.h:29:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoTrap.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoTrap.h:27:6: style: The destructor '~FairGeoTrap' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTrap.h:28:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTrap.h:29:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoTrd1.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoTrd1.h:27:6: style: The destructor '~FairGeoTrd1' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTrd1.h:28:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTrd1.h:29:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoTube.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoTube.h:24:6: style: The destructor '~FairGeoTube' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTube.h:25:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTube.h:26:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTube.h:27:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTube.h:28:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTube.h:29:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h:24:6: style: The destructor '~FairGeoTubs' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h:25:14: style: The function 'calcVoluParam' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h:26:10: style: The function 'calcVoluPosition' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h:27:11: style: The function 'readPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h:28:12: style: The function 'writePoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairGeoTubs.h:29:10: style: The function 'printPoints' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairGeoVector.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairGeoVector.h:28:5: style: Class 'FairGeoVector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairLinkManager.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairLinkManager.h:28:21: performance: Function 'GetIgnoreTypes()' should return member 'fIgnoreTypes' by const reference. [returnByReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairMCEventHeader.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairMCEventHeader.h:38:5: style: Class 'FairMCEventHeader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairMesh.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairMesh.h:31:5: style: Class 'FairMesh' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairMultiLinkedData.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairMultiLinkedData.h:32:5: style: Class 'FairMultiLinkedData' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairMultiLinkedData_Interface.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairMultiLinkedData_Interface.h:26:5: style: Class 'FairMultiLinkedData_Interface' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairParticle.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairParticle.h:93:19: warning: Member variable 'FairParticle::fParticle' is not assigned a value in 'FairParticle::operator='. [operatorEqVarError]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairPrimaryGenerator.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairPrimaryGenerator.h:47:5: style: Class 'FairPrimaryGenerator' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairRadLenPoint.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairRadLenPoint.h:47:14: style: The destructor '~FairRadLenPoint' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRadLenPoint.h:62:18: style: The function 'Print' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairRadMapPoint.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairRadMapPoint.h:50:14: style: The destructor '~FairRadMapPoint' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRadMapPoint.h:65:18: style: The function 'Print' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:36:5: style: Class 'FairRootFileSink' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:37:5: style: Class 'FairRootFileSink' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:38:5: style: Class 'FairRootFileSink' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:40:14: style: The destructor '~FairRootFileSink' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:42:20: style: The function 'InitSink' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:43:18: style: The function 'Close' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:44:18: style: The function 'Reset' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:46:23: style: The function 'GetSinkType' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:52:21: style: The function 'GetFileName' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:54:18: style: The function 'SetOutTree' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:57:18: style: The function 'Fill' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:59:19: style: The function 'Write' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:61:18: style: The function 'RegisterImpl' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:62:18: style: The function 'RegisterAny' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:64:18: style: The function 'WriteFolder' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:65:18: style: The function 'CreatePersistentBranchesAny' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:67:18: style: The function 'WriteObject' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:68:18: style: The function 'WriteGeometry' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRootFileSink.h:70:23: style: The function 'CloneSink' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairRootManager.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairRootManager.h:442:100: style: C-style pointer casting [cstyleCast]
+Detectors/3rdparty/FairRootBase/include/FairRootManager.h:508:49: style: C-style pointer casting [cstyleCast]
+Detectors/3rdparty/FairRootBase/include/FairRootManager.h:440:15: style: Variable 'ot' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/include/FairRootManager.h:441:15: style: Variable 'pt' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/include/FairRootManager.h:471:15: style: Variable 'ot' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/include/FairRootManager.h:472:15: style: Variable 'pt' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairRun.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairRun.h:180:14: warning: Member variable 'FairRun::fTask' is not assigned a value in 'FairRun::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRun.h:180:14: warning: Member variable 'FairRun::fRootManager' is not assigned a value in 'FairRun::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRun.h:180:14: warning: Member variable 'FairRun::fSink' is not assigned a value in 'FairRun::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRun.h:180:14: warning: Member variable 'FairRun::fEvtHeader' is not assigned a value in 'FairRun::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRun.h:180:14: warning: Member variable 'FairRun::fFileHeader' is not assigned a value in 'FairRun::operator='. [operatorEqVarError]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairRunSim.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fApp' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fGen' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fMCEvHead' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fField' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fMapName' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fIons' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fParticles' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::ListOfModules' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fLoaderName' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fMeshList' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:189:17: warning: Member variable 'FairRunSim::fSimulationConfig' is not assigned a value in 'FairRunSim::operator='. [operatorEqVarError]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:44:24: warning: The class 'FairRunSim' defines member function with name 'Instance' also defined in its parent class 'FairRun'. [duplInheritedMember]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:40:5: style: Class 'FairRunSim' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:42:14: style: The destructor '~FairRunSim' overrides a destructor in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:69:18: style: The function 'Init' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairRunSim.h:113:16: style: The function 'GetField' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairSource.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairSource.h:94:38: style: C-style pointer casting [cstyleCast]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairTSBufferFunctional.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairTSBufferFunctional.h:63:10: style: The function 'Call' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairTSBufferFunctional.h:70:10: style: The function 'TimeOut' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairTSBufferFunctional.h:93:10: style: The function 'ResetTimeOut' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+Detectors/3rdparty/FairRootBase/include/FairTSBufferFunctional.h:115:10: style: The function 'Call' overrides a function in a base class but is not marked with a 'override' specifier. [missingOverride]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairTask.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairTask.h:50:5: style: Class 'FairTask' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairTimeStamp.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairTimeStamp.h:37:5: style: Class 'FairTimeStamp' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/3rdparty/FairRootBase/include/FairTimeStamp.h:54:24: style: Variable 'tsobj' can be declared as pointer to const [constVariablePointer]
+```
+
+#### `Detectors/3rdparty/FairRootBase/include/FairVolume.h`
+
+```text
+Detectors/3rdparty/FairRootBase/include/FairVolume.h:30:5: style: Class 'FairVolume' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGenericVMCConfig.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGenericVMCConfig.cxx:89:21: style: Redundant initialization for 'g3Macro'. The initialized value is overwritten before it is read. [redundantInitialization]
+Detectors/3rdparty/FairRootBase/src/FairGenericVMCConfig.cxx:123:21: style: Redundant initialization for 'flMacro'. The initialized value is overwritten before it is read. [redundantInitialization]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoAsciiIo.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoAsciiIo.cxx:263:61: style: Condition 'mod' is always true [knownConditionTrueFalse]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoAssembly.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoAssembly.cxx:80:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoAssembly.cxx:91:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoBasicShape.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoBasicShape.cxx:94:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoBasicShape.cxx:105:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoCone.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoCone.cxx:112:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoCone.cxx:127:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoCons.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoCons.cxx:116:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoCons.cxx:131:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoEltu.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoEltu.cxx:110:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoEltu.cxx:125:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoPcon.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoPcon.cxx:110:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoPcon.cxx:130:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoPcon.cxx:163:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoPgon.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoPgon.cxx:105:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoPgon.cxx:120:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoPgon.cxx:149:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoSphe.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoSphe.cxx:97:28: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoSphe.cxx:109:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoTorus.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoTorus.cxx:113:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoTorus.cxx:124:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoTube.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoTube.cxx:104:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoTube.cxx:119:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairGeoTubs.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairGeoTubs.cxx:106:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+Detectors/3rdparty/FairRootBase/src/FairGeoTubs.cxx:121:24: style: Variable 'v' can be declared as reference to const [constVariableReference]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairMCApplication.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairMCApplication.cxx:914:29: style: C-style pointer casting [cstyleCast]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairModule.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairModule.cxx:273:13: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairRootFileSink.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairRootFileSink.cxx:246:17: style: C-style pointer casting [cstyleCast]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairRootManager.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairRootManager.cxx:550:13: style: Variable 'Obj' is reassigned a value before the old one has been used. [redundantAssignment]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairRunIdGenerator.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairRunIdGenerator.cxx:156:32: style: C-style pointer casting [cstyleCast]
+Detectors/3rdparty/FairRootBase/src/FairRunIdGenerator.cxx:150:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/3rdparty/FairRootBase/src/FairRunIdGenerator.cxx:156:16: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairRunSim.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairRunSim.cxx:271:13: style: Redundant initialization for 'Mat'. The initialized value is overwritten before it is read. [redundantInitialization]
+```
+
+#### `Detectors/3rdparty/FairRootBase/src/FairWriteoutBuffer.cxx`
+
+```text
+Detectors/3rdparty/FairRootBase/src/FairWriteoutBuffer.cxx:174:26: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/3rdparty/FairRootBase/src/FairWriteoutBuffer.cxx:193:34: style: The if condition is the same as the previous if condition [duplicateCondition]
+```
 
 #### `Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h`
 
@@ -2532,13 +3038,13 @@ Detectors/Base/src/O2Tessellated.cxx:1617:14: style: Variable 'facet' can be dec
 #### `Detectors/Base/src/Propagator.cxx`
 
 ```text
-Detectors/Base/src/Propagator.cxx:122:23: style: Local variable 'name' shadows outer variable [shadowVariable]
+Detectors/Base/src/Propagator.cxx:120:23: style: Local variable 'name' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/Base/src/Stack.cxx`
 
 ```text
-Detectors/Base/src/Stack.cxx:697:11: style: Variable 'mother' can be declared as reference to const [constVariableReference]
+Detectors/Base/src/Stack.cxx:698:11: style: Variable 'mother' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Base/src/TGeoGeometryUtils.cxx`
@@ -2794,34 +3300,6 @@ Detectors/CPV/simulation/include/CPVSimulation/RawWriter.h:78:3: style: Class 'R
 Detectors/CPV/testsimulation/drawCPVgeometry.C:59:20: style: C-style pointer casting [cstyleCast]
 Detectors/CPV/testsimulation/drawCPVgeometry.C:67:20: style: C-style pointer casting [cstyleCast]
 Detectors/CPV/testsimulation/drawCPVgeometry.C:79:20: style: C-style pointer casting [cstyleCast]
-```
-
-#### `Detectors/CPV/testsimulation/plot_clu_cpv.C`
-
-```text
-Detectors/CPV/testsimulation/plot_clu_cpv.C:29:20: style: C-style pointer casting [cstyleCast]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:22:31: performance: Function parameter 'inputfile' should be passed by const reference. [passedByValue]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:27:10: style: Variable 'file0' can be declared as pointer to const [constVariablePointer]
-Detectors/CPV/testsimulation/plot_clu_cpv.C:74:69: performance: Prefer prefix ++/-- operators for non-primitive types. [postfixOperator]
-```
-
-#### `Detectors/CPV/testsimulation/plot_dig_cpv.C`
-
-```text
-Detectors/CPV/testsimulation/plot_dig_cpv.C:74:9: style: Condition '!found' is always true [knownConditionTrueFalse]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:30:20: style: C-style pointer casting [cstyleCast]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:23:47: performance: Function parameter 'inputfile' should be passed by const reference. [passedByValue]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:28:10: style: Variable 'file0' can be declared as pointer to const [constVariablePointer]
-Detectors/CPV/testsimulation/plot_dig_cpv.C:55:63: performance: Prefer prefix ++/-- operators for non-primitive types. [postfixOperator]
-```
-
-#### `Detectors/CPV/testsimulation/plot_hit_cpv.C`
-
-```text
-Detectors/CPV/testsimulation/plot_hit_cpv.C:31:20: style: C-style pointer casting [cstyleCast]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:52:14: style: Local variable 'it' shadows outer variable [shadowVariable]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:29:10: style: Variable 'file0' can be declared as pointer to const [constVariablePointer]
-Detectors/CPV/testsimulation/plot_hit_cpv.C:47:39: style: Unused variable: it [unusedVariable]
 ```
 
 #### `Detectors/CPV/workflow/include/CPVWorkflow/ClusterReaderSpec.h`
@@ -3778,12 +4256,6 @@ Detectors/EMCAL/calibration/run/runCalibOffline.cxx:200:31: style: C-style point
 Detectors/EMCAL/calibration/run/runCalibOffline.cxx:259:28: style: C-style pointer casting [cstyleCast]
 ```
 
-#### `Detectors/EMCAL/calibration/src/EMCALCalibExtractor.cxx`
-
-```text
-Detectors/EMCAL/calibration/src/EMCALCalibExtractor.cxx:76:11: warning: Uninitialized variable: vecCol [uninitvar]
-```
-
 #### `Detectors/EMCAL/calibration/src/EMCALChannelData.cxx`
 
 ```text
@@ -4077,13 +4549,6 @@ Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDCSDataProcessorSpec.h:112:1
 Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDCSDataProcessorSpec.h:78:46: style: Variable 'dpid2DataDesc' can be declared as pointer to const [constVariablePointer]
 ```
 
-#### `Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDigitizerSpec.h`
-
-```text
-Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDigitizerSpec.h:60:3: warning: Member variable 'DigitizerSpec::mCTPConfig' is not initialized in the constructor. [uninitMemberVar]
-Detectors/EMCAL/workflow/include/EMCALWorkflow/EMCALDigitizerSpec.h:60:3: warning: Member variable 'DigitizerSpec::mcReader' is not initialized in the constructor. [uninitMemberVar]
-```
-
 #### `Detectors/EMCAL/workflow/include/EMCALWorkflow/EntropyEncoderSpec.h`
 
 ```text
@@ -4212,7 +4677,7 @@ Detectors/FIT/FDD/reconstruction/src/test-raw2digit.cxx:73:37: style: C-style po
 #### `Detectors/FIT/FDD/simulation/include/FDDSimulation/Detector.h`
 
 ```text
-Detectors/FIT/FDD/simulation/include/FDDSimulation/Detector.h:37:3: style: Class 'Detector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/FIT/FDD/simulation/include/FDDSimulation/Detector.h:38:3: style: Class 'Detector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/FIT/FDD/simulation/include/FDDSimulation/Digitizer.h`
@@ -4228,7 +4693,7 @@ Detectors/FIT/FDD/simulation/include/FDDSimulation/Digitizer.h:114:18: warning: 
 #### `Detectors/FIT/FDD/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FIT/FDD/simulation/src/Detector.cxx:188:16: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FDD/simulation/src/Detector.cxx:183:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FDD/workflow/include/FDDWorkflow/DigitReaderSpec.h`
@@ -4376,13 +4841,13 @@ Detectors/FIT/FT0/simulation/include/FT0Simulation/Digitizer.h:66:70: style: Par
 #### `Detectors/FIT/FT0/simulation/src/Detector.cxx`
 
 ```text
-Detectors/FIT/FT0/simulation/src/Detector.cxx:1190:16: style: C-style pointer casting [cstyleCast]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:425:13: style: Local variable 'volPath' shadows outer variable [shadowVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:946:21: style: Local variable 'rotC' shadows outer variable [shadowVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:949:23: style: Local variable 'comC' shadows outer variable [shadowVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:375:10: style: Unused variable: xcell [unusedVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:375:25: style: Unused variable: ycell [unusedVariable]
-Detectors/FIT/FT0/simulation/src/Detector.cxx:375:40: style: Unused variable: zcell [unusedVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:1191:16: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:426:13: style: Local variable 'volPath' shadows outer variable [shadowVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:947:21: style: Local variable 'rotC' shadows outer variable [shadowVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:950:23: style: Local variable 'comC' shadows outer variable [shadowVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:376:10: style: Unused variable: xcell [unusedVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:376:25: style: Unused variable: ycell [unusedVariable]
+Detectors/FIT/FT0/simulation/src/Detector.cxx:376:40: style: Unused variable: zcell [unusedVariable]
 ```
 
 #### `Detectors/FIT/FT0/workflow/include/FT0Workflow/EntropyDecoderSpec.h`
@@ -5156,6 +5621,13 @@ Detectors/GRP/workflows/src/grp-dcs-dps-workflow.cxx:19:61: style: Parameter 'wo
 Detectors/GRP/workflows/src/rct-updater-workflow.cxx:37:3: style: Class 'RCTUpdaterSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
+#### `Detectors/GenericTracking/include/GenericTracking/BoundedAllocator.h`
+
+```text
+Detectors/GenericTracking/include/GenericTracking/BoundedAllocator.h:53:3: style: Class 'BoundedMemoryResource' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GenericTracking/include/GenericTracking/BoundedAllocator.h:56:3: style: Class 'BoundedMemoryResource' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h`
 
 ```text
@@ -5394,7 +5866,7 @@ Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:1
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsExtendedReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsExtendedReaderSpec.cxx:68:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsExtendedReaderSpec.cxx:65:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx`
@@ -5414,7 +5886,6 @@ Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:99:15: st
 
 ```text
 Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:1637:16: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:1026:25: warning: Uninitialized variable: candidates [uninitvar]
 Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx:981:10: style: struct member 'Candidate::matched' is never used. [unusedStructMember]
 ```
 
@@ -5804,7 +6275,7 @@ Detectors/HMPID/simulation/include/HMPIDSimulation/HmpidCoder2.h:89:3: style: Cl
 #### `Detectors/HMPID/simulation/src/Detector.cxx`
 
 ```text
-Detectors/HMPID/simulation/src/Detector.cxx:74:16: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/simulation/src/Detector.cxx:75:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/HMPID/simulation/src/HMPIDDigitizer.cxx`
@@ -6074,12 +6545,6 @@ Detectors/ITSMFT/ITS/base/include/ITSBase/DescriptorInnerBarrel.h:34:3: style: C
 
 ```text
 Detectors/ITSMFT/ITS/base/include/ITSBase/GeometryTGeo.h:85:3: style: Class 'GeometryTGeo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `Detectors/ITSMFT/ITS/base/include/ITSBase/MisalignmentParameter.h`
-
-```text
-Detectors/ITSMFT/ITS/base/include/ITSBase/MisalignmentParameter.h:33:3: style: Class 'MisalignmentParameter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/ITSMFT/ITS/base/src/GeometryTGeo.cxx`
@@ -6684,19 +7149,19 @@ Detectors/ITSMFT/ITS/simulation/include/ITSSimulation/V3Services.h:46:3: style: 
 #### `Detectors/ITSMFT/ITS/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:387:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:347:16: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:819:14: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:942:25: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:384:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:344:16: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:816:14: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:939:25: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:992:6: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:1139:8: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:830:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:845:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:111:21: style: Unused variable: turbo [unusedVariable]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:942:10: style: C-style pointer casting [cstyleCast]
 Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:995:6: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:1142:8: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:833:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:848:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:112:21: style: Unused variable: turbo [unusedVariable]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:945:10: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:998:6: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:1137:10: style: C-style pointer casting [cstyleCast]
-Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:1139:10: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:1134:10: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/simulation/src/Detector.cxx:1136:10: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/simulation/src/V1Layer.cxx`
@@ -7598,13 +8063,6 @@ Detectors/ITSMFT/common/simulation/src/MC2RawEncoder.cxx:225:99: style: C-style 
 
 ```text
 Detectors/ITSMFT/common/simulation/test/testAlpideSimResponse.cxx:28:29: style: C-style pointer casting [cstyleCast]
-```
-
-#### `Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/BoundedAllocator.h`
-
-```text
-Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/BoundedAllocator.h:49:3: style: Class 'BoundedMemoryResource' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/BoundedAllocator.h:52:3: style: Class 'BoundedMemoryResource' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/DetectorConfiguration.h`
@@ -9970,7 +10428,7 @@ Detectors/Passive/include/DetectorsPassive/Shil.h:24:3: style: Class 'Shil' has 
 #### `Detectors/Passive/src/Cave.cxx`
 
 ```text
-Detectors/Passive/src/Cave.cxx:139:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
+Detectors/Passive/src/Cave.cxx:140:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/Passive/src/Compensator.cxx`
@@ -10112,7 +10570,7 @@ Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:348:75: style: Parameter 'toA
 
 ```text
 Detectors/Raw/src/HBFUtilsInitializer.cxx:153:15: style: C-style pointer casting [cstyleCast]
-Detectors/Raw/src/HBFUtilsInitializer.cxx:169:15: style: C-style pointer casting [cstyleCast]
+Detectors/Raw/src/HBFUtilsInitializer.cxx:172:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Raw/src/RawDumpSpec.cxx`
@@ -10872,11 +11330,11 @@ Detectors/TPC/calibration/SpacePoints/include/SpacePoints/ResidualAggregator.h:1
 #### `Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:168:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:168:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:168:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:297:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:297:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:180:3: warning: Member variable 'TrackDataCompact::idxFirstResidual' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:180:3: warning: Member variable 'TrackDataCompact::nResiduals' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:180:3: warning: Member variable 'TrackDataCompact::sourceId' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:309:3: warning: Member variable 'TrackInterpolation::mGeoTRD' is not initialized in the constructor. [uninitMemberVar]
+Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h:309:3: warning: Member variable 'TrackInterpolation::mBz' is not initialized in the constructor. [uninitMemberVar]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/macro/SmoothingExtrapolate.C`
@@ -10938,17 +11396,38 @@ Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1276:18: style:
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
 
 ```text
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1048:60: style: Variable 'cmatD' can be declared as const array [constVariableReference]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1462:61: style: Parameter 'x' can be declared as const array [constParameterReference]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1462:100: style: Parameter 'y' can be declared as const array [constParameterReference]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:901:18: warning: Out of bounds access in expression 'currVox[nbOK]' because 'currVox' is empty. [containerOutOfBounds]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:902:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxX]' because 'currCache' is empty. [containerOutOfBounds]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:903:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxF]' because 'currCache' is empty. [containerOutOfBounds]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:904:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxZ]' because 'currCache' is empty. [containerOutOfBounds]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:905:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxV]' because 'currCache' is empty. [containerOutOfBounds]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:890:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:891:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
-Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:892:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1056:60: style: Variable 'cmatD' can be declared as const array [constVariableReference]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1470:61: style: Parameter 'x' can be declared as const array [constParameterReference]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:1470:100: style: Parameter 'y' can be declared as const array [constParameterReference]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:909:18: warning: Out of bounds access in expression 'currVox[nbOK]' because 'currVox' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:910:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxX]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:911:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxF]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:912:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxZ]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:913:20: warning: Out of bounds access in expression 'currCache[nbOK*VoxHDim+VoxV]' because 'currCache' is empty. [containerOutOfBounds]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:898:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:899:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx:900:20: style: float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information. [truncLongCastAssignment]
+```
+
+#### `Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h`
+
+```text
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:396:19: warning: Member variable 'RowFragment::pad' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:397:11: warning: Member variable 'RowFragment::threshold' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:398:11: warning: Member variable 'RowFragment::gain' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:399:11: warning: Member variable 'RowFragment::gainResidual' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:400:18: warning: Member variable 'RowFragment::occupancy' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:401:10: warning: Member variable 'RowFragment::isShared' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:410:10: warning: Member variable 'RowClusterData::mergeable' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:413:19: warning: Member variable 'RowClusterData::sectorIndex' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:414:19: warning: Member variable 'RowClusterData::rowIndex' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:415:18: warning: Member variable 'RowClusterData::region' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:417:9: warning: Member variable 'RowClusterData::stackNumber' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:419:10: warning: Member variable 'RowClusterData::propagationFailed' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:420:10: warning: Member variable 'RowClusterData::refitFellBack' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:421:9: warning: Member variable 'RowClusterData::missingClusters' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:423:10: warning: Member variable 'RowClusterData::sameSectorAsPrevRow' has no initializer. [uninitMemberVarNoCtor]
+Detectors/TPC/calibration/include/TPCCalibration/CalculatedEdx.h:424:10: warning: Member variable 'RowClusterData::missingClusterGapDeadOrEdge' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `Detectors/TPC/calibration/include/TPCCalibration/CalibPadGainTracks.h`
@@ -11173,6 +11652,21 @@ Detectors/TPC/calibration/include/TPCCalibration/TrackDump.h:56:5: style: Struct
 Detectors/TPC/calibration/include/TPCCalibration/TrackDump.h:88:5: style: Struct 'TrackInfo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
+#### `Detectors/TPC/calibration/macro/calculatedEdx.C`
+
+```text
+Detectors/TPC/calibration/macro/calculatedEdx.C:70:31: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/macro/calculatedEdx.C:113:38: performance: Function parameter 'dir' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:115:38: performance: Function parameter 'outFile' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:116:38: performance: Function parameter 'localCCDBFolder' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:117:52: performance: Function parameter 'settingsList' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:124:38: performance: Function parameter 'tfIDFileName' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:125:38: performance: Function parameter 'tpcTracksFileName' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:126:38: performance: Function parameter 'clusterNativeFileName' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:127:38: performance: Function parameter 'itsTracksFileName' should be passed by const reference. [passedByValue]
+Detectors/TPC/calibration/macro/calculatedEdx.C:128:38: performance: Function parameter 'matchFileName' should be passed by const reference. [passedByValue]
+```
+
 #### `Detectors/TPC/calibration/macro/comparePedestalsAndNoise.C`
 
 ```text
@@ -11250,12 +11744,14 @@ Detectors/TPC/calibration/macro/runPulser.C:21:46: performance: Function paramet
 #### `Detectors/TPC/calibration/src/CalculatedEdx.cxx`
 
 ```text
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:619:39: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:629:80: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:639:55: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:649:91: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:659:45: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/calibration/src/CalculatedEdx.cxx:673:85: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1377:63: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1395:18: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1413:39: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1423:80: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1433:55: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1443:91: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1453:45: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/calibration/src/CalculatedEdx.cxx:1467:85: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/calibration/src/CalibPadGainTracks.cxx`
@@ -11778,8 +12274,8 @@ Detectors/TPC/simulation/include/TPCSimulation/Detector.h:69:3: style: Class 'De
 #### `Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h`
 
 ```text
-Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h:96:9: style: Variable 'gasParam' can be declared as reference to const [constVariableReference]
-Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h:97:9: style: Variable 'eleParam' can be declared as reference to const [constVariableReference]
+Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h:113:9: style: Variable 'gasParam' can be declared as reference to const [constVariableReference]
+Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h:114:9: style: Variable 'eleParam' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/TPC/simulation/include/TPCSimulation/DigitGlobalPad.h`
@@ -11851,8 +12347,8 @@ Detectors/TPC/simulation/macro/toyCluster.C:675:11: performance: Prefer prefix +
 #### `Detectors/TPC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TPC/simulation/src/Detector.cxx:3251:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
-Detectors/TPC/simulation/src/Detector.cxx:174:28: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/simulation/src/Detector.cxx:3246:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
+Detectors/TPC/simulation/src/Detector.cxx:169:28: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/simulation/src/GEMAmplification.cxx`
@@ -11906,6 +12402,15 @@ Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceChargeHelpers.h:69:3: styl
 
 ```text
 Detectors/TPC/spacecharge/include/TPCSpaceCharge/Vector.h:38:3: style: Class 'Vector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/TPC/spacecharge/macro/createResidualDistortionObject.C`
+
+```text
+Detectors/TPC/spacecharge/macro/createResidualDistortionObject.C:160:17: style: Variable 'xyzDistRes' can be declared as const array [constVariable]
+Detectors/TPC/spacecharge/macro/createResidualDistortionObject.C:161:17: style: Variable 'distRes' can be declared as const array [constVariable]
+Detectors/TPC/spacecharge/macro/createResidualDistortionObject.C:176:17: style: Variable 'xyzDistResTrue' can be declared as const array [constVariable]
+Detectors/TPC/spacecharge/macro/createResidualDistortionObject.C:177:17: style: Variable 'distResTrue' can be declared as const array [constVariable]
 ```
 
 #### `Detectors/TPC/spacecharge/macro/createSCHistosFromHits.C`
@@ -12970,8 +13475,8 @@ Detectors/TRD/simulation/macros/CheckTRDFST.C:50:76: performance: Function param
 #### `Detectors/TRD/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TRD/simulation/src/Detector.cxx:193:28: style: C-style pointer casting [cstyleCast]
-Detectors/TRD/simulation/src/Detector.cxx:321:30: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/simulation/src/Detector.cxx:194:28: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/simulation/src/Detector.cxx:322:30: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/simulation/src/Trap2CRU.cxx`
@@ -13119,6 +13624,17 @@ Detectors/TRD/workflow/src/EntropyDecoderSpec.cxx:33:3: style: Class 'EntropyDec
 Detectors/TRD/workflow/src/EntropyEncoderSpec.cxx:33:3: style: Class 'EntropyEncoderSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
+#### `Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx`
+
+```text
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:215:34: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:220:29: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:225:59: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:233:31: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:238:37: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx:211:42: style: Parameter 'matcher' can be declared as reference to const [constParameterReference]
+```
+
 #### `Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx`
 
 ```text
@@ -13206,8 +13722,8 @@ Detectors/Upgrades/ALICE3/FCT/simulation/include/FCTSimulation/Detector.h:64:3: 
 #### `Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:369:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:335:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:368:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/Upgrades/ALICE3/FCT/simulation/src/Detector.cxx:334:16: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ALICE3/FD3/base/include/FD3Base/GeometryTGeo.h`
@@ -13242,19 +13758,19 @@ Detectors/Upgrades/ALICE3/FD3/simulation/include/FD3Simulation/Detector.h:48:3: 
 #### `Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:160:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:145:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:326:17: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:374:17: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:9: style: Unused variable: density [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:18: style: Unused variable: as [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:26: style: Unused variable: zs [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:34: style: Unused variable: ws [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:237:10: style: Unused variable: radLength [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:237:21: style: Unused variable: absLength [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:237:32: style: Unused variable: a_ad [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:237:38: style: Unused variable: z_ad [unusedVariable]
-Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:238:7: style: Unused variable: id [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:159:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:144:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:325:17: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:373:17: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:235:9: style: Unused variable: density [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:235:18: style: Unused variable: as [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:235:26: style: Unused variable: zs [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:235:34: style: Unused variable: ws [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:10: style: Unused variable: radLength [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:21: style: Unused variable: absLength [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:32: style: Unused variable: a_ad [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:236:38: style: Unused variable: z_ad [unusedVariable]
+Detectors/Upgrades/ALICE3/FD3/simulation/src/Detector.cxx:237:7: style: Unused variable: id [unusedVariable]
 ```
 
 #### `Detectors/Upgrades/ALICE3/GlobalReconstruction/macros/CheckTracksALICE3.C`
@@ -13580,20 +14096,20 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/include/FT3Simulation/Detector.h
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:459:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:575:7: style: The if condition is the same as the previous if condition [duplicateCondition]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:425:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:633:25: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:92:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:137:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:184:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:249:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:299:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:344:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:645:20: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:645:45: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:645:70: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:246:66: warning: Uninitialized variable: z [uninitvar]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:458:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:574:7: style: The if condition is the same as the previous if condition [duplicateCondition]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:424:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:632:25: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:91:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:136:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:183:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:248:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:298:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:343:13: style: Variable 'thisLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:644:20: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:644:45: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:644:70: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/Detector.cxx:245:66: warning: Uninitialized variable: z [uninitvar]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx`
@@ -13621,11 +14137,11 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h:34:3: s
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:1146:10: style: Redundant initialization for 'mlot'. The initialized value is overwritten before it is read. [redundantInitialization]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:225:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:256:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:283:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:315:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:1149:10: style: Redundant initialization for 'mlot'. The initialized value is overwritten before it is read. [redundantInitialization]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:228:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:259:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:286:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/src/GeometryTGeo.cxx:318:9: style: Local variable 'lay' shadows outer variable [shadowVariable]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/macros/test/CheckBandwidth.C`
@@ -13775,6 +14291,21 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:139:18
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:197:11: style: Variable 'cut' can be declared as pointer to const [constVariablePointer]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C:128:9: warning: Member variable 'Segment::track' has no initializer. [uninitMemberVarNoCtor]
+Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C:128:16: warning: Member variable 'Segment::chip' has no initializer. [uninitMemberVarNoCtor]
+Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C:163:26: warning: Member variable 'Candidate::cluster' has no initializer. [uninitMemberVarNoCtor]
+Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C:164:28: warning: Member variable 'Candidate::pattern' has no initializer. [uninitMemberVarNoCtor]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/BuildTopologyDictionary.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/BuildTopologyDictionary.cxx:56:60: style: Parameter 'values' can be declared as reference to const [constParameterReference]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/ClustererACTS.cxx`
 
 ```text
@@ -13786,6 +14317,12 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/ClustererACTS.cxx:131
 
 ```text
 Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/ChipSimResponse.h:27:3: style: Class 'ChipSimResponse' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/DPLDigitizerParam.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/DPLDigitizerParam.h:57:49: style: Same expression in both branches of ternary operator. [duplicateExpressionTernary]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/PreDigit.h`
@@ -14753,17 +15290,17 @@ Detectors/ZDC/simulation/include/ZDCSimulation/Digits2Raw.h:50:37: performance: 
 #### `Detectors/ZDC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/ZDC/simulation/src/Detector.cxx:407:16: style: C-style pointer casting [cstyleCast]
-Detectors/ZDC/simulation/src/Detector.cxx:2570:16: style: C-style pointer casting [cstyleCast]
-Detectors/ZDC/simulation/src/Detector.cxx:2349:76: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:2349:85: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:2352:36: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:2356:60: style: Same expression on both sides of '/'. [duplicateExpression]
-Detectors/ZDC/simulation/src/Detector.cxx:154:15: style: Unused variable: data [unusedVariable]
-Detectors/ZDC/simulation/src/Detector.cxx:2107:9: style: Unused variable: dimPb [unusedVariable]
-Detectors/ZDC/simulation/src/Detector.cxx:2107:19: style: Unused variable: dimVoid [unusedVariable]
-Detectors/ZDC/simulation/src/Detector.cxx:79:22: style: Condition 'simparam.useZDCFastSim' is always true [knownConditionTrueFalse]
-Detectors/ZDC/simulation/src/Detector.cxx:2556:18: style: Variable 'result' can be declared as reference to const [constVariableReference]
+Detectors/ZDC/simulation/src/Detector.cxx:408:16: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/simulation/src/Detector.cxx:2571:16: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/simulation/src/Detector.cxx:2350:76: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2350:85: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2353:36: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:2357:60: style: Same expression on both sides of '/'. [duplicateExpression]
+Detectors/ZDC/simulation/src/Detector.cxx:155:15: style: Unused variable: data [unusedVariable]
+Detectors/ZDC/simulation/src/Detector.cxx:2108:9: style: Unused variable: dimPb [unusedVariable]
+Detectors/ZDC/simulation/src/Detector.cxx:2108:19: style: Unused variable: dimVoid [unusedVariable]
+Detectors/ZDC/simulation/src/Detector.cxx:80:22: style: Condition 'simparam.useZDCFastSim' is always true [knownConditionTrueFalse]
+Detectors/ZDC/simulation/src/Detector.cxx:2557:18: style: Variable 'result' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/ZDC/simulation/src/Digitizer.cxx`
@@ -14893,7 +15430,7 @@ Detectors/gconfig/src/O2MonopolePhysics.cxx:312:3: style: Class 'O2MonopoleTrans
 #### `Detectors/gconfig/src/SimSetup.cxx`
 
 ```text
-Detectors/gconfig/src/SimSetup.cxx:46:15: style: C-style pointer casting [cstyleCast]
+Detectors/gconfig/src/SimSetup.cxx:37:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/gconfig/src/VecGeomG4Map.h`
@@ -15304,7 +15841,7 @@ Framework/AODNative/src/Codecs.cxx:217:64: style: C-style pointer casting [cstyl
 #### `Framework/AODNative/src/Container.cxx`
 
 ```text
-Framework/AODNative/src/Container.cxx:130:13: style: Condition 'nkeys<0' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/Container.cxx:128:13: style: Condition 'nkeys<0' is always false [knownConditionTrueFalse]
 ```
 
 #### `Framework/AODNative/src/Cursor.h`
@@ -15317,7 +15854,13 @@ Framework/AODNative/src/Cursor.h:93:13: style: C-style pointer casting [cstyleCa
 #### `Framework/AODNative/src/Decoder.cxx`
 
 ```text
-Framework/AODNative/src/Decoder.cxx:283:28: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/src/Decoder.cxx:274:28: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
+#### `Framework/AODNative/src/FailoverByteSource.cxx`
+
+```text
+Framework/AODNative/src/FailoverByteSource.cxx:112:22: style: Condition 'generation!=mGeneration' is always false [knownConditionTrueFalse]
 ```
 
 #### `Framework/AODNative/src/HttpByteSource.cxx`
@@ -15349,25 +15892,26 @@ Framework/AODNative/src/LocalByteSource.cxx:49:11: style: Variable 'p' can be de
 #### `Framework/AODNative/src/Objects.cxx`
 
 ```text
-Framework/AODNative/src/Objects.cxx:170:12: style: Condition 'size<0' is always false [knownConditionTrueFalse]
-Framework/AODNative/src/Objects.cxx:297:14: style: Condition 'nevbuf<0' is always false [knownConditionTrueFalse]
-Framework/AODNative/src/Objects.cxx:360:18: style: Condition 'maxBaskets<0' is always false [knownConditionTrueFalse]
-Framework/AODNative/src/Objects.cxx:360:37: style: Condition 'writeBasket<0' is always false [knownConditionTrueFalse]
-Framework/AODNative/src/Objects.cxx:425:16: style: Variable 'o' can be declared as reference to const [constVariableReference]
-Framework/AODNative/src/Objects.cxx:471:14: style: Variable 'o' can be declared as reference to const [constVariableReference]
-Framework/AODNative/src/Objects.cxx:73:9: style: struct member 'Versioned::version' is never used. [unusedStructMember]
+Framework/AODNative/src/Objects.cxx:168:12: style: Condition 'size<0' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/Objects.cxx:350:18: style: Condition 'maxBaskets<0' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/Objects.cxx:350:37: style: Condition 'writeBasket<0' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/Objects.cxx:281:8: style: Local variable 'header' shadows outer function [shadowFunction]
+Framework/AODNative/src/Objects.cxx:415:16: style: Variable 'o' can be declared as reference to const [constVariableReference]
+Framework/AODNative/src/Objects.cxx:461:14: style: Variable 'o' can be declared as reference to const [constVariableReference]
+Framework/AODNative/src/Objects.cxx:71:9: style: struct member 'Versioned::version' is never used. [unusedStructMember]
 ```
 
 #### `Framework/AODNative/src/ReadPlan.cxx`
 
 ```text
-Framework/AODNative/src/ReadPlan.cxx:126:14: style: Variable 'chunk' can be declared as reference to const [constVariableReference]
+Framework/AODNative/src/ReadPlan.cxx:44:45: style: C-style pointer casting [cstyleCast]
+Framework/AODNative/src/ReadPlan.cxx:162:14: style: Variable 'chunk' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/AODNative/src/XRootDByteSource.cxx`
 
 ```text
-Framework/AODNative/src/XRootDByteSource.cxx:166:56: style: C-style pointer casting [cstyleCast]
+Framework/AODNative/src/XRootDByteSource.cxx:221:65: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Framework/AODNative/test/RootFraming.h`
@@ -15375,7 +15919,7 @@ Framework/AODNative/src/XRootDByteSource.cxx:166:56: style: C-style pointer cast
 ```text
 Framework/AODNative/test/RootFraming.h:61:41: style: C-style pointer casting [cstyleCast]
 Framework/AODNative/test/RootFraming.h:61:65: style: C-style pointer casting [cstyleCast]
-Framework/AODNative/test/RootFraming.h:169:16: style: Variable 'r' can be declared as reference to const [constVariableReference]
+Framework/AODNative/test/RootFraming.h:174:16: style: Variable 'r' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/AODNative/test/fuzz/fuzz_RootFile.cxx`
@@ -15389,14 +15933,22 @@ Framework/AODNative/test/fuzz/fuzz_RootFile.cxx:32:14: style: Variable 'b' can b
 ```text
 Framework/AODNative/test/test_Decoder.cxx:39:3: style: Struct 'BranchBuilder' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/AODNative/test/test_Decoder.cxx:100:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:123:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:138:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:140:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:202:51: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:220:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:227:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:233:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/AODNative/test/test_Decoder.cxx:241:45: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:121:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:142:38: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:157:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:159:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:221:51: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:239:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:246:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:252:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/AODNative/test/test_Decoder.cxx:260:45: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+```
+
+#### `Framework/AODNative/test/test_Failover.cxx`
+
+```text
+Framework/AODNative/test/test_Failover.cxx:52:10: style: C-style pointer casting [cstyleCast]
+Framework/AODNative/test/test_Failover.cxx:50:16: style: Variable 'r' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/AODNative/test/test_Memory.cxx`
@@ -15453,17 +16005,17 @@ Framework/AnalysisSupport/src/AODWriterHelpers.cxx:142:24: style: Local variable
 #### `Framework/AnalysisSupport/src/DataInputDirector.cxx`
 
 ```text
-Framework/AnalysisSupport/src/DataInputDirector.cxx:528:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:528:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:369:109: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:562:119: style: Argument 'treename' shadows outer member [shadowMember]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:49:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:369:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:689:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:75:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:210:16: style: Variable 'key' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:217:23: performance: Searching before insertion is not necessary. [stlFindInsert]
-Framework/AnalysisSupport/src/DataInputDirector.cxx:559:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:566:3: warning: Member variable 'CalculateDelta::stop' is not initialized in the constructor. [uninitMemberVar]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:566:3: style: Struct 'CalculateDelta' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:407:109: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:600:119: style: Argument 'treename' shadows outer member [shadowMember]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:51:47: performance: Function parameter 'fileName' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:407:109: performance: Function parameter 'treename' should be passed by const reference. [passedByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:739:15: performance: Range variable 'inputFile' should be declared as const reference. [iterateByValue]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:113:16: style: Variable 'extra' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:248:16: style: Variable 'key' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:255:23: performance: Searching before insertion is not necessary. [stlFindInsert]
+Framework/AnalysisSupport/src/DataInputDirector.cxx:597:12: style: struct member 'CalculateDelta::stop' is never used. [unusedStructMember]
 ```
 
 #### `Framework/AnalysisSupport/src/DataInputDirector.h`
@@ -15479,20 +16031,22 @@ Framework/AnalysisSupport/src/DataInputDirector.h:194:38: performance: Function 
 #### `Framework/AnalysisSupport/src/NativeAOD.cxx`
 
 ```text
-Framework/AnalysisSupport/src/NativeAOD.cxx:84:16: style: Local variable 'name' shadows outer function [shadowFunction]
-Framework/AnalysisSupport/src/NativeAOD.cxx:135:15: style: Local variable 'name' shadows outer function [shadowFunction]
-Framework/AnalysisSupport/src/NativeAOD.cxx:84:16: style: Variable 'name' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:226:16: style: Variable 'k' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:273:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:298:16: style: Variable 'key' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:339:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:341:18: style: Variable 'key' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:85:18: style: Local variable 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.cxx:103:16: style: Local variable 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.cxx:162:15: style: Local variable 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.cxx:85:18: style: Variable 'name' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:103:16: style: Variable 'name' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:269:16: style: Variable 'k' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:316:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:346:16: style: Variable 'key' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:387:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:389:18: style: Variable 'key' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/AnalysisSupport/src/NativeAOD.h`
 
 ```text
-Framework/AnalysisSupport/src/NativeAOD.h:67:28: style: Argument 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.h:71:28: style: Argument 'name' shadows outer function [shadowFunction]
 ```
 
 #### `Framework/AnalysisSupport/src/NativeAODPlugin.cxx`
@@ -15500,9 +16054,9 @@ Framework/AnalysisSupport/src/NativeAOD.h:67:28: style: Argument 'name' shadows 
 ```text
 Framework/AnalysisSupport/src/NativeAODPlugin.cxx:175:3: style: Class 'NativeAODFileWriteOptions' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 Framework/AnalysisSupport/src/NativeAODPlugin.cxx:273:64: style: C-style pointer casting [cstyleCast]
-Framework/AnalysisSupport/src/NativeAODPlugin.cxx:334:19: style: C-style pointer casting [cstyleCast]
+Framework/AnalysisSupport/src/NativeAODPlugin.cxx:336:19: style: C-style pointer casting [cstyleCast]
 Framework/AnalysisSupport/src/NativeAODPlugin.cxx:319:40: performance: Function parameter 's' should be passed by const reference. [passedByValue]
-Framework/AnalysisSupport/src/NativeAODPlugin.cxx:338:34: style: Variable 'factory' can be declared as pointer to const [constVariablePointer]
+Framework/AnalysisSupport/src/NativeAODPlugin.cxx:340:34: style: Variable 'factory' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `Framework/AnalysisSupport/src/Plugin.cxx`
@@ -15510,7 +16064,7 @@ Framework/AnalysisSupport/src/NativeAODPlugin.cxx:338:34: style: Variable 'facto
 ```text
 Framework/AnalysisSupport/src/Plugin.cxx:33:8: warning: Member variable 'ROOTTypeInfo::suffix' has no initializer. [uninitMemberVarNoCtor]
 Framework/AnalysisSupport/src/Plugin.cxx:34:7: warning: Member variable 'ROOTTypeInfo::size' has no initializer. [uninitMemberVarNoCtor]
-Framework/AnalysisSupport/src/Plugin.cxx:263:18: style: Local variable 'tables' shadows outer variable [shadowVariable]
+Framework/AnalysisSupport/src/Plugin.cxx:262:18: style: Local variable 'tables' shadows outer variable [shadowVariable]
 Framework/AnalysisSupport/src/Plugin.cxx:33:8: style: struct member 'ROOTTypeInfo::suffix' is never used. [unusedStructMember]
 ```
 
@@ -15621,7 +16175,7 @@ Framework/CCDBSupport/src/CCDBFetcherHelper.cxx:167:62: style: Parameter 'dtc' c
 Framework/CCDBSupport/src/CCDBHelpers.cxx:189:66: style: C-style pointer casting [cstyleCast]
 Framework/CCDBSupport/src/CCDBHelpers.cxx:243:15: style: C-style pointer casting [cstyleCast]
 Framework/CCDBSupport/src/CCDBHelpers.cxx:121:15: style: Variable 'state' is reassigned a value before the old one has been used. 'break;' missing? [redundantAssignInSwitch]
-Framework/CCDBSupport/src/CCDBHelpers.cxx:271:43: style: Parameter 'dtc' can be declared as reference to const [constParameterReference]
+Framework/CCDBSupport/src/CCDBHelpers.cxx:272:43: style: Parameter 'dtc' can be declared as reference to const [constParameterReference]
 Framework/CCDBSupport/src/CCDBHelpers.cxx:243:9: style: Variable 'ctp' can be declared as pointer to const [constVariablePointer]
 Framework/CCDBSupport/src/CCDBHelpers.cxx:49:17: style: struct member 'RemapMatcher::path' is never used. [unusedStructMember]
 Framework/CCDBSupport/src/CCDBHelpers.cxx:53:17: style: struct member 'RemapTarget::url' is never used. [unusedStructMember]
@@ -15760,11 +16314,11 @@ Framework/Core/include/Framework/AnalysisManagers.h:209:24: style: C-style point
 #### `Framework/Core/include/Framework/AnalysisTask.h`
 
 ```text
-Framework/Core/include/Framework/AnalysisTask.h:447:3: style: Struct 'TaskName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/AnalysisTask.h:454:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/AnalysisTask.h:469:91: performance: Function parameter 'second' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/AnalysisTask.h:500:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
-Framework/Core/include/Framework/AnalysisTask.h:710:105: style: Parameter 'x' can be declared as reference to const [constParameterReference]
+Framework/Core/include/Framework/AnalysisTask.h:448:3: style: Struct 'TaskName' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/AnalysisTask.h:473:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/AnalysisTask.h:488:91: performance: Function parameter 'second' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/AnalysisTask.h:519:64: performance: Function parameter 'first' should be passed by const reference. [passedByValue]
+Framework/Core/include/Framework/AnalysisTask.h:733:105: style: Parameter 'x' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Framework/Core/include/Framework/Array2D.h`
@@ -16746,8 +17300,8 @@ Framework/Core/src/DataProcessingHelpers.cxx:163:15: style: C-style pointer cast
 #### `Framework/Core/src/DataRefUtils.cxx`
 
 ```text
-Framework/Core/src/DataRefUtils.cxx:60:38: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/DataRefUtils.cxx:66:35: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/DataRefUtils.cxx:68:38: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/DataRefUtils.cxx:74:35: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Framework/Core/src/DataRelayer.cxx`
@@ -17158,9 +17712,9 @@ Framework/Core/src/WSDriverClient.cxx:219:13: style: Variable 'target' can be de
 #### `Framework/Core/src/WorkflowHelpers.cxx`
 
 ```text
-Framework/Core/src/WorkflowHelpers.cxx:674:16: style: Variable 'input' can be declared as reference to const [constVariableReference]
-Framework/Core/src/WorkflowHelpers.cxx:1051:11: style: Variable 'output' can be declared as reference to const [constVariableReference]
-Framework/Core/src/WorkflowHelpers.cxx:1057:13: style: Variable 'input' can be declared as reference to const [constVariableReference]
+Framework/Core/src/WorkflowHelpers.cxx:675:16: style: Variable 'input' can be declared as reference to const [constVariableReference]
+Framework/Core/src/WorkflowHelpers.cxx:1052:11: style: Variable 'output' can be declared as reference to const [constVariableReference]
+Framework/Core/src/WorkflowHelpers.cxx:1058:13: style: Variable 'input' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/Core/src/WorkflowHelpers.h`
@@ -17204,64 +17758,64 @@ Framework/Core/src/o2NullSink.cxx:53:41: style: Parameter 'ctx' can be declared 
 #### `Framework/Core/src/runDataProcessing.cxx`
 
 ```text
-Framework/Core/src/runDataProcessing.cxx:530:7: warning: Member variable 'StreamConfigContext::fd' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/src/runDataProcessing.cxx:2498:13: warning: Member variable 'PipelineSpec::pipeline' has no initializer. [uninitMemberVarNoCtor]
-Framework/Core/src/runDataProcessing.cxx:252:9: style: The statement 'if (!once) once=true' is logically equivalent to 'once=true'. [duplicateConditionalAssign]
-Framework/Core/src/runDataProcessing.cxx:1983:11: style: Exception should be caught by reference. [catchExceptionByValue]
-Framework/Core/src/runDataProcessing.cxx:614:5: warning: If memory allocation fails, then there is a possible null pointer dereference: req [nullPointerOutOfMemory]
-Framework/Core/src/runDataProcessing.cxx:1551:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
-Framework/Core/src/runDataProcessing.cxx:465:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:502:15: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:518:18: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:535:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:613:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:630:25: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1268:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1432:59: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1487:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1550:38: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:1553:21: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2835:19: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2836:97: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2843:17: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2844:26: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:2862:99: style: C-style pointer casting [cstyleCast]
-Framework/Core/src/runDataProcessing.cxx:474:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:484:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:520:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:521:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:522:19: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:524:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Framework/Core/src/runDataProcessing.cxx:1983:49: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2001:28: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2121:50: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:2165:23: style: Local variable 'ref' shadows outer variable [shadowVariable]
-Framework/Core/src/runDataProcessing.cxx:1304:95: performance: Function parameter 'frameworkId' should be passed by const reference. [passedByValue]
-Framework/Core/src/runDataProcessing.cxx:272:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:294:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:750:16: style: Variable 'env' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:845:40: style: Parameter 'driverInfo' can be declared as reference to const [constParameterReference]
-Framework/Core/src/runDataProcessing.cxx:928:55: style: Parameter 'specs' can be declared as reference to const [constParameterReference]
-Framework/Core/src/runDataProcessing.cxx:1299:14: style: Variable 'summary' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:1627:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2015:22: style: Variable 'processor' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2018:22: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2105:22: style: Variable 'option' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2153:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2177:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2370:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2471:37: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2585:14: style: Variable 'spec' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2788:14: style: Variable 'edge' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2808:14: style: Variable 'ti' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2820:14: style: Variable 'e' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2823:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2896:14: style: Variable 'extra' can be declared as reference to const [constVariableReference]
-Framework/Core/src/runDataProcessing.cxx:2846:11: style: Variable 'last' can be declared as pointer to const [constVariablePointer]
-Framework/Core/src/runDataProcessing.cxx:1856:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:1869:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:1882:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
-Framework/Core/src/runDataProcessing.cxx:2935:27: style: Unused variable: plugins [unusedVariable]
+Framework/Core/src/runDataProcessing.cxx:531:7: warning: Member variable 'StreamConfigContext::fd' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/src/runDataProcessing.cxx:2500:13: warning: Member variable 'PipelineSpec::pipeline' has no initializer. [uninitMemberVarNoCtor]
+Framework/Core/src/runDataProcessing.cxx:253:9: style: The statement 'if (!once) once=true' is logically equivalent to 'once=true'. [duplicateConditionalAssign]
+Framework/Core/src/runDataProcessing.cxx:1984:11: style: Exception should be caught by reference. [catchExceptionByValue]
+Framework/Core/src/runDataProcessing.cxx:615:5: warning: If memory allocation fails, then there is a possible null pointer dereference: req [nullPointerOutOfMemory]
+Framework/Core/src/runDataProcessing.cxx:1552:16: warning: If memory allocation fails, then there is a possible null pointer dereference: serverContext.asyncLogProcessing [nullPointerOutOfMemory]
+Framework/Core/src/runDataProcessing.cxx:466:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:503:15: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:519:18: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:536:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:614:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:631:25: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1269:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1433:59: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1488:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1551:38: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:1554:21: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2837:19: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2838:97: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2845:17: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2846:26: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:2864:99: style: C-style pointer casting [cstyleCast]
+Framework/Core/src/runDataProcessing.cxx:475:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/src/runDataProcessing.cxx:485:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/src/runDataProcessing.cxx:521:25: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/src/runDataProcessing.cxx:522:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/src/runDataProcessing.cxx:523:19: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/src/runDataProcessing.cxx:525:14: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Framework/Core/src/runDataProcessing.cxx:1984:49: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2002:28: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2123:50: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:2167:23: style: Local variable 'ref' shadows outer variable [shadowVariable]
+Framework/Core/src/runDataProcessing.cxx:1305:95: performance: Function parameter 'frameworkId' should be passed by const reference. [passedByValue]
+Framework/Core/src/runDataProcessing.cxx:273:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:295:14: style: Variable 'info' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:751:16: style: Variable 'env' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:846:40: style: Parameter 'driverInfo' can be declared as reference to const [constParameterReference]
+Framework/Core/src/runDataProcessing.cxx:929:55: style: Parameter 'specs' can be declared as reference to const [constParameterReference]
+Framework/Core/src/runDataProcessing.cxx:1300:14: style: Variable 'summary' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:1628:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2016:22: style: Variable 'processor' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2019:22: style: Variable 'spec' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2107:22: style: Variable 'option' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2155:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2179:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2372:20: style: Variable 'callback' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2473:37: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2587:14: style: Variable 'spec' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2790:14: style: Variable 'edge' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2810:14: style: Variable 'ti' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2822:14: style: Variable 'e' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2825:14: style: Variable 'd' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2898:14: style: Variable 'extra' can be declared as reference to const [constVariableReference]
+Framework/Core/src/runDataProcessing.cxx:2848:11: style: Variable 'last' can be declared as pointer to const [constVariablePointer]
+Framework/Core/src/runDataProcessing.cxx:1857:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:1870:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:1883:51: style: Using find with iterator 'matchingServices.begin()' that is always empty. [knownEmptyContainer]
+Framework/Core/src/runDataProcessing.cxx:2937:27: style: Unused variable: plugins [unusedVariable]
 ```
 
 #### `Framework/Core/test/TestClasses.h`
@@ -17502,20 +18056,20 @@ Framework/Core/test/test_DataRefUtils.cxx:54:17: style: C-style pointer casting 
 Framework/Core/test/test_DataRelayer.cxx:1091:19: error: Using reference to dangling temporary. [danglingTempReference]
 Framework/Core/test/test_DataRelayer.cxx:1092:19: error: Using reference to dangling temporary. [danglingTempReference]
 Framework/Core/test/test_DataRelayer.cxx:1094:25: error: Using reference to dangling temporary. [danglingTempReference]
-Framework/Core/test/test_DataRelayer.cxx:1208:15: error: Using reference to dangling temporary. [danglingTempReference]
-Framework/Core/test/test_DataRelayer.cxx:1210:21: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_DataRelayer.cxx:1293:15: error: Using reference to dangling temporary. [danglingTempReference]
+Framework/Core/test/test_DataRelayer.cxx:1295:21: error: Using reference to dangling temporary. [danglingTempReference]
 Framework/Core/test/test_DataRelayer.cxx:169:10: style: Local variable 'specs' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1222:32: style: Local variable 'specs' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1223:33: style: Local variable 'inputs' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1244:39: style: Local variable 'infos' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1245:24: style: Local variable 'index' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1248:14: style: Local variable 'policy' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1249:21: style: Local variable 'relayer' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1252:14: style: Local variable 'transport' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1253:14: style: Local variable 'channelAlloc' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1227:21: style: Local variable 'i' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1232:21: style: Local variable 'i' shadows outer variable [shadowVariable]
-Framework/Core/test/test_DataRelayer.cxx:1289:16: style: Local variable 'result' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1307:32: style: Local variable 'specs' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1308:33: style: Local variable 'inputs' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1329:39: style: Local variable 'infos' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1330:24: style: Local variable 'index' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1333:14: style: Local variable 'policy' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1334:21: style: Local variable 'relayer' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1337:14: style: Local variable 'transport' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1338:14: style: Local variable 'channelAlloc' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1312:21: style: Local variable 'i' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1317:21: style: Local variable 'i' shadows outer variable [shadowVariable]
+Framework/Core/test/test_DataRelayer.cxx:1374:16: style: Local variable 'result' shadows outer variable [shadowVariable]
 Framework/Core/test/test_DataRelayer.cxx:124:31: style: Unused variable: forwards [unusedVariable]
 Framework/Core/test/test_DataRelayer.cxx:174:31: style: Unused variable: forwards [unusedVariable]
 Framework/Core/test/test_DataRelayer.cxx:235:31: style: Unused variable: forwards [unusedVariable]
@@ -17910,6 +18464,12 @@ Framework/DataInspector/src/DIMessages.h:36:14: warning: Member variable 'Output
 Framework/DataInspector/src/DIMessages.h:37:14: warning: Member variable 'Output::maxTimeslices' has no initializer. [uninitMemberVarNoCtor]
 Framework/DataInspector/src/DIMessages.h:46:14: warning: Member variable 'Forward::timeslice' has no initializer. [uninitMemberVarNoCtor]
 Framework/DataInspector/src/DIMessages.h:47:14: warning: Member variable 'Forward::maxTimeslices' has no initializer. [uninitMemberVarNoCtor]
+```
+
+#### `Framework/DataInspector/src/DISocket.cxx`
+
+```text
+Framework/DataInspector/src/DISocket.cxx:58:23: warning: 'operator=' should check for assignment to self to avoid problems with dynamic memory. [operatorEqToSelf]
 ```
 
 #### `Framework/DataInspector/src/DISocket.h`
@@ -20867,11 +21427,11 @@ Steer/src/MCKinematicsReader.cxx:46:14: style: Variable 'perSource' can be decla
 #### `Steer/src/O2MCApplication.cxx`
 
 ```text
-Steer/src/O2MCApplication.cxx:65:19: style: C-style pointer casting [cstyleCast]
-Steer/src/O2MCApplication.cxx:297:8: style: C-style pointer casting [cstyleCast]
-Steer/src/O2MCApplication.cxx:331:10: style: C-style pointer casting [cstyleCast]
-Steer/src/O2MCApplication.cxx:1825:8: style: C-style pointer casting [cstyleCast]
-Steer/src/O2MCApplication.cxx:1876:8: style: C-style pointer casting [cstyleCast]
+Steer/src/O2MCApplication.cxx:66:19: style: C-style pointer casting [cstyleCast]
+Steer/src/O2MCApplication.cxx:300:8: style: C-style pointer casting [cstyleCast]
+Steer/src/O2MCApplication.cxx:334:10: style: C-style pointer casting [cstyleCast]
+Steer/src/O2MCApplication.cxx:1828:8: style: C-style pointer casting [cstyleCast]
+Steer/src/O2MCApplication.cxx:1879:8: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Steer/test/testHitProcessingManager.cxx`
@@ -21518,8 +22078,8 @@ macro/migrateSimFiles.C:40:16: style: Variable 'br' can be declared as reference
 #### `macro/o2sim.C`
 
 ```text
-macro/o2sim.C:201:14: style: Local variable 'runStart' shadows outer variable [shadowVariable]
-macro/o2sim.C:158:11: style: Variable 'modulelist' can be declared as reference to const [constVariableReference]
+macro/o2sim.C:209:14: style: Local variable 'runStart' shadows outer variable [shadowVariable]
+macro/o2sim.C:166:11: style: Variable 'modulelist' can be declared as reference to const [constVariableReference]
 ```
 
 #### `macro/readEMCHits.C`
@@ -21552,24 +22112,6 @@ macro/run_CRUDataSkimming_its.C:43:19: style: C-style pointer casting [cstyleCas
 macro/run_calib_tof.C:72:7: style: Condition '!onlymerge' is always true [knownConditionTrueFalse]
 macro/run_calib_tof.C:49:35: style: C-style pointer casting [cstyleCast]
 macro/run_calib_tof.C:50:35: style: C-style pointer casting [cstyleCast]
-```
-
-#### `macro/run_clus_tof.C`
-
-```text
-macro/run_clus_tof.C:56:34: style: C-style pointer casting [cstyleCast]
-macro/run_clus_tof.C:38:31: performance: Function parameter 'outputfile' should be passed by const reference. [passedByValue]
-macro/run_clus_tof.C:38:76: performance: Function parameter 'inputfile' should be passed by const reference. [passedByValue]
-macro/run_clus_tof.C:41:15: style: Variable 'logger' can be declared as pointer to const [constVariablePointer]
-```
-
-#### `macro/run_clus_tpc.C`
-
-```text
-macro/run_clus_tpc.C:33:31: performance: Function parameter 'outputfile' should be passed by const reference. [passedByValue]
-macro/run_clus_tpc.C:33:55: performance: Function parameter 'inputfile' should be passed by const reference. [passedByValue]
-macro/run_clus_tpc.C:33:78: performance: Function parameter 'paramfile' should be passed by const reference. [passedByValue]
-macro/run_clus_tpc.C:97:34: performance: Passing the result of c_str() to a stream is slow and redundant. [stlcstrStream]
 ```
 
 #### `macro/run_cmp2digit_tof.C`
@@ -21670,19 +22212,25 @@ run/O2PrimaryServerDeviceRunner.cxx:27:68: style: Parameter 'config' can be decl
 
 ```text
 run/O2SimDevice.cxx:105:21: style: C-style pointer casting [cstyleCast]
-run/O2SimDevice.cxx:184:22: style: C-style pointer casting [cstyleCast]
+run/O2SimDevice.cxx:248:18: style: C-style pointer casting [cstyleCast]
+```
+
+#### `run/O2SimDevice.h`
+
+```text
+run/O2SimDevice.h:72:17: warning: Member variable 'FetchedChunk::status' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `run/O2SimDeviceRunner.cxx`
 
 ```text
-run/O2SimDeviceRunner.cxx:283:25: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
-run/O2SimDeviceRunner.cxx:84:49: style: Parameter 'options' can be declared as reference to const [constParameterReference]
-run/O2SimDeviceRunner.cxx:46:47: style: Parameter 'signal_info' can be declared as pointer to const. However it seems that 'sigaction_handler' is a callback function, if 'signal_info' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
-run/O2SimDeviceRunner.cxx:88:26: style: Parameter 'data' can be declared as pointer to const [constParameterPointer]
-run/O2SimDeviceRunner.cxx:192:8: style: Variable 'affinity' can be declared as pointer to const [constVariablePointer]
-run/O2SimDeviceRunner.cxx:306:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
-run/O2SimDeviceRunner.cxx:383:10: style: Variable 'f' can be declared as pointer to const [constVariablePointer]
+run/O2SimDeviceRunner.cxx:287:25: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+run/O2SimDeviceRunner.cxx:87:49: style: Parameter 'options' can be declared as reference to const [constParameterReference]
+run/O2SimDeviceRunner.cxx:49:47: style: Parameter 'signal_info' can be declared as pointer to const. However it seems that 'sigaction_handler' is a callback function, if 'signal_info' is declared with const you might also need to cast function pointer(s). [constParameterCallback]
+run/O2SimDeviceRunner.cxx:91:26: style: Parameter 'data' can be declared as pointer to const [constParameterPointer]
+run/O2SimDeviceRunner.cxx:196:8: style: Variable 'affinity' can be declared as pointer to const [constVariablePointer]
+run/O2SimDeviceRunner.cxx:310:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
+run/O2SimDeviceRunner.cxx:387:10: style: Variable 'f' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `run/checkStack.cxx`
@@ -21727,5 +22275,5 @@ run/o2sim_geometry_doctor.cxx:1527:16: style: Variable 'global' can be declared 
 run/o2sim_parallel.cxx:518:34: style: C-style pointer casting [cstyleCast]
 run/o2sim_parallel.cxx:597:34: style: C-style pointer casting [cstyleCast]
 run/o2sim_parallel.cxx:310:27: performance: Function parameter 'text' should be passed by const reference. [passedByValue]
-run/o2sim_parallel.cxx:637:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
+run/o2sim_parallel.cxx:695:8: style: Variable 'internalfork' can be declared as pointer to const [constVariablePointer]
 ```
