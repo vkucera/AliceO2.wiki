@@ -8,21 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 190 |
-| total  | 190 |
+| `none` | 189 |
+| total  | 189 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 129 | 0.19 |
+| [`Detectors`](#detectors) | 128 | 0.188 |
 | [`Framework`](#framework) | 43 | 0.371 |
-| [`GPU`](#gpu)             | 8 | 0.091 |
+| [`GPU`](#gpu)             | 8 | 0.0884 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
-| [`run`](#run)             | 1 | 0.173 |
-| total                     | 190 | 0.186 |
+| [`run`](#run)             | 1 | 0.169 |
+| total                     | 189 | 0.184 |
 
 ## Issues
 
@@ -770,12 +770,6 @@ Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx
 
 ```text
 Detectors/Upgrades/ALICE3/GlobalReconstruction/reconstruction/src/TimeFrameGPU.cxx
-```
-
-#### `Detectors/Upgrades/ALICE3/GlobalReconstruction/reconstruction/src/TrackerACTS.cxx`
-
-```text
-Detectors/Upgrades/ALICE3/GlobalReconstruction/reconstruction/src/TrackerACTS.cxx
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/digit-reader-workflow.cxx`
