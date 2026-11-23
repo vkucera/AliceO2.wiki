@@ -8,21 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 189 |
-| total  | 189 |
+| `none` | 190 |
+| total  | 190 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 128 | 0.188 |
+| [`Detectors`](#detectors) | 129 | 0.189 |
 | [`Framework`](#framework) | 43 | 0.371 |
-| [`GPU`](#gpu)             | 8 | 0.0884 |
+| [`GPU`](#gpu)             | 8 | 0.0869 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.169 |
-| total                     | 189 | 0.184 |
+| total                     | 190 | 0.184 |
 
 ## Issues
 
@@ -764,6 +764,12 @@ Detectors/MUON/MCH/Mapping/Impl4/src/GenCathodeSegmentationCreatorForSegType9.cx
 
 ```text
 Detectors/MUON/MCH/Raw/ElecMap/src/CH.cxx
+```
+
+#### `Detectors/TRD/simulation/macros/makeIonisationTables.cxx`
+
+```text
+Detectors/TRD/simulation/macros/makeIonisationTables.cxx
 ```
 
 #### `Detectors/Upgrades/ALICE3/GlobalReconstruction/reconstruction/src/TimeFrameGPU.cxx`
