@@ -26,16 +26,16 @@ To access the full raw file, add `.md` in the URL.
 | `comparisonOfFuncReturningBoolError`  | 1 |
 | `constParameter`                      | 6 |
 | `constParameterCallback`              | 52 |
-| `constParameterPointer`               | 43 |
+| `constParameterPointer`               | 44 |
 | `constParameterReference`             | 258 |
 | `constStatement`                      | 4 |
 | `constVariable`                       | 43 |
 | `constVariablePointer`                | 213 |
 | `constVariableReference`              | 695 |
 | `containerOutOfBounds`                | 47 |
-| `cstyleCast`                          | 2179 |
+| `cstyleCast`                          | 2183 |
 | `ctunullpointer`                      | 2 |
-| `dangerousTypeCast`                   | 348 |
+| `dangerousTypeCast`                   | 347 |
 | `danglingLifetime`                    | 4 |
 | `danglingTempReference`               | 32 |
 | `derefInvalidIteratorRedundantCheck`  | 3 |
@@ -66,7 +66,7 @@ To access the full raw file, add `.md` in the URL.
 | `invalidPrintfArgType_uint`           | 19 |
 | `invalidscanf`                        | 2 |
 | `iterateByValue`                      | 15 |
-| `knownConditionTrueFalse`             | 151 |
+| `knownConditionTrueFalse`             | 152 |
 | `knownEmptyContainer`                 | 8 |
 | `knownPointerToBool`                  | 2 |
 | `leakReturnValNotUsed`                | 6 |
@@ -82,7 +82,7 @@ To access the full raw file, add `.md` in the URL.
 | `negativeIndex`                       | 2 |
 | `noConstructor`                       | 17 |
 | `noCopyConstructor`                   | 10 |
-| `noExplicitConstructor`               | 1108 |
+| `noExplicitConstructor`               | 1107 |
 | `noOperatorEq`                        | 10 |
 | `nullPointer`                         | 26 |
 | `nullPointerArithmeticOutOfMemory`    | 1 |
@@ -104,16 +104,16 @@ To access the full raw file, add `.md` in the URL.
 | `redundantAssignment`                 | 64 |
 | `redundantCondition`                  | 2 |
 | `redundantContinue`                   | 1 |
-| `redundantInitialization`             | 38 |
+| `redundantInitialization`             | 39 |
 | `redundantPointerOp`                  | 1 |
 | `returnByReference`                   | 119 |
 | `returnStdMoveLocal`                  | 14 |
 | `sameIteratorExpression`              | 1 |
 | `selfAssignment`                      | 1 |
 | `shadowArgument`                      | 15 |
-| `shadowFunction`                      | 145 |
+| `shadowFunction`                      | 147 |
 | `shadowMember`                        | 33 |
-| `shadowVariable`                      | 366 |
+| `shadowVariable`                      | 367 |
 | `shiftNegativeLHS`                    | 1 |
 | `shiftTooManyBitsSigned`              | 15 |
 | `stlFindInsert`                       | 7 |
@@ -127,8 +127,8 @@ To access the full raw file, add `.md` in the URL.
 | `throwInNoexceptFunction`             | 5 |
 | `truncLongCastAssignment`             | 13 |
 | `unassignedVariable`                  | 2 |
-| `uninitMemberVar`                     | 1002 |
-| `uninitMemberVarNoCtor`               | 756 |
+| `uninitMemberVar`                     | 992 |
+| `uninitMemberVarNoCtor`               | 747 |
 | `uninitMemberVarPrivate`              | 48 |
 | `uninitvar`                           | 26 |
 | `unknownEvaluationOrder`              | 3 |
@@ -146,30 +146,30 @@ To access the full raw file, add `.md` in the URL.
 | `uselessAssignmentPtrArg`             | 3 |
 | `uselessCallsSubstr`                  | 14 |
 | `uselessOverride`                     | 28 |
-| `virtualCallInConstructor`            | 6 |
+| `virtualCallInConstructor`            | 8 |
 | `wrongPrintfScanfArgNum`              | 5 |
 | `zerodivcond`                         | 2 |
-| total                                 | 9967 |
+| total                                 | 9958 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 3 | 5.08 |
-| [`CCDB`](#ccdb)                             | 113 | 19.1 |
-| [`Common`](#common)                         | 265 | 10.6 |
-| [`DataFormats`](#dataformats)               | 486 | 9.38 |
-| [`Detectors`](#detectors)                   | 5476 | 8.03 |
+| [`CCDB`](#ccdb)                             | 113 | 19 |
+| [`Common`](#common)                         | 266 | 10.6 |
+| [`DataFormats`](#dataformats)               | 486 | 9.35 |
+| [`Detectors`](#detectors)                   | 5472 | 8.01 |
 | [`EventVisualisation`](#eventvisualisation) | 126 | 16.8 |
-| [`Framework`](#framework)                   | 1934 | 16.7 |
-| [`GPU`](#gpu)                               | 1110 | 12.1 |
-| [`Generators`](#generators)                 | 36 | 3.63 |
+| [`Framework`](#framework)                   | 1930 | 16.4 |
+| [`GPU`](#gpu)                               | 1107 | 12 |
+| [`Generators`](#generators)                 | 37 | 3.71 |
 | [`Steer`](#steer)                           | 96 | 10.8 |
 | [`Utilities`](#utilities)                   | 160 | 7.45 |
 | [`cmake`](#cmake)                           | 6 | 92.3 |
 | [`macro`](#macro)                           | 100 | 25.6 |
-| [`run`](#run)                               | 56 | 9.49 |
-| total                                       | 9967 | 9.66 |
+| [`run`](#run)                               | 56 | 8.26 |
+| total                                       | 9958 | 9.63 |
 
 ## Issues
 
@@ -356,13 +356,13 @@ CCDB/test/testBasicCCDBManager.cxx:163:65: warning: Either the condition 'objA' 
 #### `CCDB/test/testCcdbApi.cxx`
 
 ```text
-CCDB/test/testCcdbApi.cxx:201:10: style: Local variable 'tree' shadows outer variable [shadowVariable]
-CCDB/test/testCcdbApi.cxx:480:13: style: Local variable 'h' shadows outer variable [shadowVariable]
-CCDB/test/testCcdbApi.cxx:493:13: style: Local variable 'h' shadows outer variable [shadowVariable]
-CCDB/test/testCcdbApi.cxx:587:16: warning: inconclusive: Out of bounds access in 'contexts.at(i)', if 'contexts' size is 1 and 'i' is 4 [containerOutOfBounds]
-CCDB/test/testCcdbApi.cxx:588:16: warning: inconclusive: Out of bounds access in 'contexts.at(i)', if 'contexts' size is 1 and 'i' is 4 [containerOutOfBounds]
-CCDB/test/testCcdbApi.cxx:589:16: warning: inconclusive: Out of bounds access in 'contexts.at(i)', if 'contexts' size is 1 and 'i' is 4 [containerOutOfBounds]
-CCDB/test/testCcdbApi.cxx:80:42: style: Unused variable: metadata [unusedVariable]
+CCDB/test/testCcdbApi.cxx:202:10: style: Local variable 'tree' shadows outer variable [shadowVariable]
+CCDB/test/testCcdbApi.cxx:523:13: style: Local variable 'h' shadows outer variable [shadowVariable]
+CCDB/test/testCcdbApi.cxx:536:13: style: Local variable 'h' shadows outer variable [shadowVariable]
+CCDB/test/testCcdbApi.cxx:630:16: warning: inconclusive: Out of bounds access in 'contexts.at(i)', if 'contexts' size is 1 and 'i' is 4 [containerOutOfBounds]
+CCDB/test/testCcdbApi.cxx:631:16: warning: inconclusive: Out of bounds access in 'contexts.at(i)', if 'contexts' size is 1 and 'i' is 4 [containerOutOfBounds]
+CCDB/test/testCcdbApi.cxx:632:16: warning: inconclusive: Out of bounds access in 'contexts.at(i)', if 'contexts' size is 1 and 'i' is 4 [containerOutOfBounds]
+CCDB/test/testCcdbApi.cxx:81:42: style: Unused variable: metadata [unusedVariable]
 ```
 
 #### `CCDB/test/testCcdbApiMultipleUrls.cxx`
@@ -855,6 +855,12 @@ Common/Utils/src/IRFrameSelector.cxx:216:13: style: Redundant initialization for
 Common/Utils/src/IRFrameSelector.cxx:221:13: style: Redundant initialization for 'irmax'. The initialized value is overwritten before it is read. [redundantInitialization]
 ```
 
+#### `Common/Utils/src/RootSerializableKeyValueStore.cxx`
+
+```text
+Common/Utils/src/RootSerializableKeyValueStore.cxx:20:34: style: Parameter 'buffer' can be declared as pointer to const [constParameterPointer]
+```
+
 #### `Common/Utils/src/ShmManager.cxx`
 
 ```text
@@ -1029,8 +1035,8 @@ DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/DetMatrixCache.h
 #### `DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h`
 
 ```text
-DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1158:19: warning: Either the condition 'buffer' is redundant or there is possible null pointer dereference: buffer. [nullPointerRedundantCheck]
-DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1158:19: warning: Null pointer dereference: buffer [ctunullpointer]
+DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1160:19: warning: Either the condition 'buffer' is redundant or there is possible null pointer dereference: buffer. [nullPointerRedundantCheck]
+DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/EncodedBlocks.h:1160:19: warning: Null pointer dereference: buffer [ctunullpointer]
 ```
 
 #### `DataFormats/Detectors/Common/include/DetectorsCommonDataFormats/internal/ExternalEntropyCoder.h`
@@ -2044,9 +2050,9 @@ DataFormats/simulation/include/SimulationDataFormat/BaseHits.h:29:3: style: Clas
 #### `DataFormats/simulation/include/SimulationDataFormat/ConstMCTruthContainer.h`
 
 ```text
-DataFormats/simulation/include/SimulationDataFormat/ConstMCTruthContainer.h:135:3: style: Class 'ConstMCTruthContainerView' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 DataFormats/simulation/include/SimulationDataFormat/ConstMCTruthContainer.h:136:3: style: Class 'ConstMCTruthContainerView' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-DataFormats/simulation/include/SimulationDataFormat/ConstMCTruthContainer.h:140:5: warning: Redundant code: Found unused cast in expression '(void)0'. [constStatement]
+DataFormats/simulation/include/SimulationDataFormat/ConstMCTruthContainer.h:137:3: style: Class 'ConstMCTruthContainerView' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+DataFormats/simulation/include/SimulationDataFormat/ConstMCTruthContainer.h:141:5: warning: Redundant code: Found unused cast in expression '(void)0'. [constStatement]
 ```
 
 #### `DataFormats/simulation/include/SimulationDataFormat/DigitizationContext.h`
@@ -3335,13 +3341,13 @@ Detectors/CPV/workflow/include/CPVWorkflow/EntropyEncoderSpec.h:31:3: style: Cla
 #### `Detectors/CPV/workflow/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/CPV/workflow/src/ClusterReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
+Detectors/CPV/workflow/src/ClusterReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/CPV/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/CPV/workflow/src/DigitReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
+Detectors/CPV/workflow/src/DigitReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/CPV/workflow/src/RawToDigitConverterSpec.cxx`
@@ -3664,8 +3670,8 @@ Detectors/CTP/workflow/src/RawDecoderSpec.cxx:109:45: style: Unused variable: di
 #### `Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:42:3: style: Class 'DigitReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:154:15: style: C-style pointer casting [cstyleCast]
+Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:44:3: style: Class 'DigitReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/CTP/workflowIO/src/DigitReaderSpec.cxx:156:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/CTP/workflowLumi/include/CTPWorkflowLumi/RawDecoderSpec.h`
@@ -4742,13 +4748,13 @@ Detectors/FIT/FDD/workflow/include/FDDWorkflow/ReconstructorSpec.h:34:3: warning
 #### `Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:50:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FDD/workflow/src/DigitReaderSpec.cxx:52:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FDD/workflow/src/RecPointReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FDD/workflow/src/RecPointReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FDD/workflow/src/RecPointReaderSpec.cxx:81:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FT0/calibration/include/FT0Calibration/FT0TimeOffsetSlotContainer.h`
@@ -4881,7 +4887,7 @@ Detectors/FIT/FT0/workflow/include/FT0Workflow/RecoQCworkflow.h:49:3: warning: M
 #### `Detectors/FIT/FT0/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FT0/workflow/src/DigitReaderSpec.cxx:42:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FT0/workflow/src/DigitReaderSpec.cxx:44:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/FT0DataDecoderDPLSpec.cxx`
@@ -4909,7 +4915,7 @@ Detectors/FIT/FT0/workflow/src/FT0DigitWriterSpec.cxx:36:20: style: C-style poin
 #### `Detectors/FIT/FT0/workflow/src/RecPointReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FT0/workflow/src/RecPointReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FT0/workflow/src/RecPointReaderSpec.cxx:81:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FT0/workflow/src/ReconstructionSpec.cxx`
@@ -5037,7 +5043,7 @@ Detectors/FIT/FV0/workflow/include/FV0Workflow/ReconstructionSpec.h:37:75: perfo
 #### `Detectors/FIT/FV0/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FV0/workflow/src/DigitReaderSpec.cxx:42:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FV0/workflow/src/DigitReaderSpec.cxx:44:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/FV0DigitWriterSpec.cxx`
@@ -5049,7 +5055,7 @@ Detectors/FIT/FV0/workflow/src/FV0DigitWriterSpec.cxx:36:20: style: C-style poin
 #### `Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx`
 
 ```text
-Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx:79:15: style: C-style pointer casting [cstyleCast]
+Detectors/FIT/FV0/workflow/src/RecPointReaderSpec.cxx:81:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/FIT/FV0/workflow/src/ReconstructionSpec.cxx`
@@ -5372,7 +5378,7 @@ Detectors/FOCAL/simulation/src/Detector.cxx:1237:18: style: Unused variable: zp 
 #### `Detectors/Filtering/src/FilteredTFReaderSpec.cxx`
 
 ```text
-Detectors/Filtering/src/FilteredTFReaderSpec.cxx:78:15: style: C-style pointer casting [cstyleCast]
+Detectors/Filtering/src/FilteredTFReaderSpec.cxx:80:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Filtering/src/FilteredTFReaderSpec.h`
@@ -5593,7 +5599,7 @@ Detectors/GRP/workflows/src/GRPLHCIFfileSpec.cxx:199:16: style: Variable 'el' ca
 #### `Detectors/GRP/workflows/src/create-aligned-geometry.cxx`
 
 ```text
-Detectors/GRP/workflows/src/create-aligned-geometry.cxx:67:11: style: Variable 'stfDist' can be declared as reference to const [constVariableReference]
+Detectors/GRP/workflows/src/create-aligned-geometry.cxx:73:11: style: Variable 'stfDist' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Detectors/GRP/workflows/src/create-grp-ecs.cxx`
@@ -5667,9 +5673,9 @@ Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:515:41: performanc
 #### `Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:36:38: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:37:39: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:38:37: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:37:38: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:38:39: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTracking/include/GlobalTracking/TrackMethods.h:39:37: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTracking/src/MatchGlobalFwd.cxx`
@@ -5818,68 +5824,68 @@ Detectors/GlobalTrackingWorkflow/readers/include/GlobalTrackingWorkflowReaders/T
 #### `Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:39:3: style: Class 'GlobalFwdTrackReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:93:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:41:3: style: Class 'GlobalFwdTrackReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTrackingWorkflow/readers/src/GlobalFwdTrackReaderSpec.cxx:95:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:88:15: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:98:27: style: Unused variable: outputSpec [unusedVariable]
+Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:90:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/IRFrameReaderSpec.cxx:100:27: style: Unused variable: outputSpec [unusedVariable]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:39:3: style: Class 'MatchMCHMIDReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:93:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:41:3: style: Class 'MatchMCHMIDReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTrackingWorkflow/readers/src/MatchedMCHMIDReaderSpec.cxx:95:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:39:3: style: Class 'MatchMFTMCHReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:90:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:41:3: style: Class 'MatchMFTMCHReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTrackingWorkflow/readers/src/MatchedMFTMCHReaderSpec.cxx:92:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:45:3: style: Class 'PrimaryVertexReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:163:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:47:3: style: Class 'PrimaryVertexReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTrackingWorkflow/readers/src/PrimaryVertexReaderSpec.cxx:165:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/SecondaryVertexReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/SecondaryVertexReaderSpec.cxx:127:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/SecondaryVertexReaderSpec.cxx:134:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:41:3: style: Class 'StrangenessTrackingReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:108:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:43:3: style: Class 'StrangenessTrackingReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTrackingWorkflow/readers/src/StrangenessTrackingReaderSpec.cxx:110:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsExtendedReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsExtendedReaderSpec.cxx:65:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsExtendedReaderSpec.cxx:67:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx:69:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackCosmicsReaderSpec.cxx:71:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:39:3: style: Class 'TrackTPCITSReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:99:15: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:41:3: style: Class 'TrackTPCITSReader' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/GlobalTrackingWorkflow/readers/src/TrackTPCITSReaderSpec.cxx:101:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx`
@@ -5918,11 +5924,11 @@ Detectors/GlobalTrackingWorkflow/src/ReaderDriverSpec.cxx:86:27: style: Unused v
 #### `Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:164:41: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:168:50: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:169:29: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:178:34: style: C-style pointer casting [cstyleCast]
-Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:184:41: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:176:41: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:180:50: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:181:29: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:190:34: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx:196:41: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx`
@@ -6117,7 +6123,7 @@ Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCResidualReaderS
 #### `Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCUnbinnedResidualReaderSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCUnbinnedResidualReaderSpec.cxx:43:17: style: C-style pointer casting [cstyleCast]
+Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCUnbinnedResidualReaderSpec.cxx:45:17: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/HMPID/base/include/HMPIDBase/Common.h`
@@ -6398,10 +6404,10 @@ Detectors/HMPID/workflow/include/HMPIDWorkflow/WriteRawFileSpec.h:32:3: warning:
 #### `Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx`
 
 ```text
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:111:7: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:112:17: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:113:14: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:113:7: style: C-style pointer casting [cstyleCast]
 Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:114:17: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:115:14: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/ClustersReaderSpec.cxx:116:17: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/HMPID/workflow/src/DataDecoderSpec.cxx`
@@ -6424,10 +6430,10 @@ Detectors/HMPID/workflow/src/DataDecoderSpec2.cxx:322:12: style: Local variable 
 #### `Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx`
 
 ```text
-Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:72:7: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:73:17: style: C-style pointer casting [cstyleCast]
-Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:74:14: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:74:7: style: C-style pointer casting [cstyleCast]
 Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:75:17: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:76:14: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/DigitsReaderSpec.cxx:77:17: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/HMPID/workflow/src/DigitsToRawSpec.cxx`
@@ -6463,7 +6469,7 @@ Detectors/HMPID/workflow/src/EntropyEncoderSpec.cxx:33:3: style: Class 'EntropyE
 #### `Detectors/HMPID/workflow/src/HMPMatchedReaderSpec.cxx`
 
 ```text
-Detectors/HMPID/workflow/src/HMPMatchedReaderSpec.cxx:49:15: style: C-style pointer casting [cstyleCast]
+Detectors/HMPID/workflow/src/HMPMatchedReaderSpec.cxx:51:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/HMPID/workflow/src/PedestalsCalculationSpec.cxx`
@@ -7345,13 +7351,13 @@ Detectors/ITSMFT/ITS/workflow/src/ThresholdCalibratorSpec.cxx:35:37: style: Para
 #### `Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:70:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/workflow/src/TrackReaderSpec.cxx:72:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx:67:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/ITS/workflow/src/VertexReaderSpec.cxx:69:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/MFT/alignment/include/MFTAlignment/AlignPointHelper.h`
@@ -7834,7 +7840,7 @@ Detectors/ITSMFT/MFT/workflow/src/RecoWorkflow.cxx:51:11: style: Variable 'track
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/MFT/workflow/src/TrackReaderSpec.cxx:77:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx`
@@ -8086,8 +8092,8 @@ Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/GlobalMeasurement.h:60:1
 #### `Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/ROFLookupTables.h`
 
 ```text
-Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/ROFLookupTables.h:406:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
-Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/ROFLookupTables.h:413:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
+Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/ROFLookupTables.h:430:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
+Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/ROFLookupTables.h:437:5: warning: The class 'ROFMaskTable' defines member function with name 'assert' also defined in its parent class 'LayerTimingBase'. [duplInheritedMember]
 ```
 
 #### `Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/Tracker.h`
@@ -8199,7 +8205,7 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DigitReaderSpec.h:98:3: 
 #### `Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:108:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/ClusterReaderSpec.cxx:110:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx`
@@ -8211,7 +8217,7 @@ Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:260:33: style: C-style po
 #### `Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:247:15: style: C-style pointer casting [cstyleCast]
+Detectors/ITSMFT/common/workflow/src/DigitReaderSpec.cxx:249:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/DigitWriterSpec.cxx`
@@ -10338,13 +10344,13 @@ Detectors/PHOS/workflow/include/PHOSWorkflow/RawToCellConverterSpec.h:43:3: styl
 #### `Detectors/PHOS/workflow/src/CellReaderSpec.cxx`
 
 ```text
-Detectors/PHOS/workflow/src/CellReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
+Detectors/PHOS/workflow/src/CellReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/PHOS/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/PHOS/workflow/src/DigitReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
+Detectors/PHOS/workflow/src/DigitReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/PHOS/workflow/src/RawToCellConverterSpec.cxx`
@@ -10560,11 +10566,11 @@ Detectors/Raw/include/DetectorsRaw/RawFileReader.h:224:3: style: Class 'RawFileR
 #### `Detectors/Raw/include/DetectorsRaw/RawFileWriter.h`
 
 ```text
-Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:168:3: style: Class 'RawFileWriter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:324:42: style: Parameter 'trailer' can be declared as reference to const [constParameterReference]
-Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:324:70: style: Parameter 'header' can be declared as reference to const [constParameterReference]
-Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:336:61: style: Parameter 'toAdd' can be declared as reference to const [constParameterReference]
-Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:348:75: style: Parameter 'toAdd' can be declared as reference to const [constParameterReference]
+Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:169:3: style: Class 'RawFileWriter' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:325:42: style: Parameter 'trailer' can be declared as reference to const [constParameterReference]
+Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:325:70: style: Parameter 'header' can be declared as reference to const [constParameterReference]
+Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:337:61: style: Parameter 'toAdd' can be declared as reference to const [constParameterReference]
+Detectors/Raw/include/DetectorsRaw/RawFileWriter.h:349:75: style: Parameter 'toAdd' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Detectors/Raw/src/HBFUtilsInitializer.cxx`
@@ -10864,9 +10870,6 @@ Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Mem
 Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Member variable 'Compressor::mEncoderBufferSize' is not initialized in the constructor. [uninitMemberVar]
 Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Member variable 'Compressor::mEncoderBufferSizeInt' is not initialized in the constructor. [uninitMemberVar]
 Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Member variable 'Compressor::mEncoderRDH' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Member variable 'Compressor::mEventCounter' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Member variable 'Compressor::mFatalCounter' is not initialized in the constructor. [uninitMemberVar]
-Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:3: warning: Member variable 'Compressor::mErrorCounter' is not initialized in the constructor. [uninitMemberVar]
 Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:18: warning: Class 'Compressor' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
 Detectors/TOF/compression/include/TOFCompression/Compressor.h:37:18: warning: Class 'Compressor' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
 ```
@@ -11139,7 +11142,7 @@ Detectors/TOF/workflowIO/include/TOFWorkflowIO/TOFDigitWriterSplitterSpec.h:46:3
 #### `Detectors/TOF/workflowIO/src/CalibClusReaderSpec.cxx`
 
 ```text
-Detectors/TOF/workflowIO/src/CalibClusReaderSpec.cxx:71:15: style: C-style pointer casting [cstyleCast]
+Detectors/TOF/workflowIO/src/CalibClusReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TOF/workflowIO/src/CalibInfoReaderSpec.cxx`
@@ -11152,19 +11155,19 @@ Detectors/TOF/workflowIO/src/CalibInfoReaderSpec.cxx:60:15: style: C-style point
 #### `Detectors/TOF/workflowIO/src/ClusterReaderSpec.cxx`
 
 ```text
-Detectors/TOF/workflowIO/src/ClusterReaderSpec.cxx:73:15: style: C-style pointer casting [cstyleCast]
+Detectors/TOF/workflowIO/src/ClusterReaderSpec.cxx:75:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TOF/workflowIO/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/TOF/workflowIO/src/DigitReaderSpec.cxx:62:34: style: C-style pointer casting [cstyleCast]
+Detectors/TOF/workflowIO/src/DigitReaderSpec.cxx:63:34: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TOF/workflowIO/src/TOFMatchedReaderSpec.cxx`
 
 ```text
-Detectors/TOF/workflowIO/src/TOFMatchedReaderSpec.cxx:54:15: style: C-style pointer casting [cstyleCast]
+Detectors/TOF/workflowIO/src/TOFMatchedReaderSpec.cxx:56:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TOF/workflowIO/src/test-ccdb-request.cxx`
@@ -12287,14 +12290,14 @@ Detectors/TPC/simulation/include/TPCSimulation/DigitGlobalPad.h:257:18: style: V
 #### `Detectors/TPC/simulation/include/TPCSimulation/Digitizer.h`
 
 ```text
-Detectors/TPC/simulation/include/TPCSimulation/Digitizer.h:162:35: style: Argument 'flush' shadows outer function [shadowFunction]
+Detectors/TPC/simulation/include/TPCSimulation/Digitizer.h:169:35: style: Argument 'flush' shadows outer function [shadowFunction]
 ```
 
 #### `Detectors/TPC/simulation/include/TPCSimulation/GEMAmplification.h`
 
 ```text
-Detectors/TPC/simulation/include/TPCSimulation/GEMAmplification.h:123:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Detectors/TPC/simulation/include/TPCSimulation/GEMAmplification.h:130:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Detectors/TPC/simulation/include/TPCSimulation/GEMAmplification.h:124:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Detectors/TPC/simulation/include/TPCSimulation/GEMAmplification.h:131:7: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
 ```
 
 #### `Detectors/TPC/simulation/include/TPCSimulation/IDCSim.h`
@@ -12353,7 +12356,7 @@ Detectors/TPC/simulation/macro/toyCluster.C:675:11: performance: Prefer prefix +
 #### `Detectors/TPC/simulation/src/Detector.cxx`
 
 ```text
-Detectors/TPC/simulation/src/Detector.cxx:3246:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
+Detectors/TPC/simulation/src/Detector.cxx:3249:18: style: Condition 'k>=0.4' is always true [knownConditionTrueFalse]
 Detectors/TPC/simulation/src/Detector.cxx:169:28: style: C-style pointer casting [cstyleCast]
 ```
 
@@ -12389,25 +12392,19 @@ Detectors/TPC/simworkflow/src/TPCDigitRootWriterSpec.cxx:132:50: performance: Fu
 #### `Detectors/TPC/spacecharge/include/TPCSpaceCharge/PoissonSolver.h`
 
 ```text
-Detectors/TPC/spacecharge/include/TPCSpaceCharge/PoissonSolver.h:56:3: style: Class 'PoissonSolver' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/TPC/spacecharge/include/TPCSpaceCharge/PoissonSolver.h:59:3: style: Class 'PoissonSolver' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceCharge.h`
 
 ```text
-Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceCharge.h:88:3: style: Class 'SpaceCharge' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceCharge.h:90:3: style: Class 'SpaceCharge' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceChargeHelpers.h`
 
 ```text
 Detectors/TPC/spacecharge/include/TPCSpaceCharge/SpaceChargeHelpers.h:69:3: style: Class 'AnalyticalFields' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-```
-
-#### `Detectors/TPC/spacecharge/include/TPCSpaceCharge/Vector.h`
-
-```text
-Detectors/TPC/spacecharge/include/TPCSpaceCharge/Vector.h:38:3: style: Class 'Vector' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/TPC/spacecharge/macro/createResidualDistortionObject.C`
@@ -12452,7 +12449,7 @@ Detectors/TPC/spacecharge/macro/createSCHistosFromHits.C:481:15: performance: Pa
 #### `Detectors/TPC/spacecharge/src/DataContainer3D.cxx`
 
 ```text
-Detectors/TPC/spacecharge/src/DataContainer3D.cxx:233:17: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/spacecharge/src/DataContainer3D.cxx:256:17: style: C-style pointer casting [cstyleCast]
 Detectors/TPC/spacecharge/src/DataContainer3D.cxx:130:83: style: Parameter 'val' can be declared as reference to const [constParameterReference]
 ```
 
@@ -12560,13 +12557,13 @@ Detectors/TPC/workflow/readers/src/PublisherSpec.cxx:104:13: style: Variable 'se
 #### `Detectors/TPC/workflow/readers/src/TrackReaderSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/readers/src/TrackReaderSpec.cxx:137:15: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/readers/src/TrackReaderSpec.cxx:139:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/workflow/readers/src/TriggerReaderSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/readers/src/TriggerReaderSpec.cxx:53:15: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/readers/src/TriggerReaderSpec.cxx:61:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TPC/workflow/src/CMVToVectorSpec.cxx`
@@ -12784,29 +12781,29 @@ Detectors/TPC/workflow/src/TrackAndClusterFilterSpec.cxx:122:66: performance: Fu
 #### `Detectors/TPC/workflow/src/ZSSpec.cxx`
 
 ```text
-Detectors/TPC/workflow/src/ZSSpec.cxx:282:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-Detectors/TPC/workflow/src/ZSSpec.cxx:190:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
-Detectors/TPC/workflow/src/ZSSpec.cxx:79:72: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:81:11: style: Variable 'zsoutput' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:83:11: style: Variable 'verify' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:84:11: style: Variable 'sizes' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:85:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:99:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:244:49: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:247:11: style: Variable 'outDigits' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:250:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:262:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
-Detectors/TPC/workflow/src/ZSSpec.cxx:257:55: style: Unused variable: sizes [unusedVariable]
+Detectors/TPC/workflow/src/ZSSpec.cxx:287:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+Detectors/TPC/workflow/src/ZSSpec.cxx:195:5: style: Consecutive return, break, continue, goto or throw statements are unnecessary. [duplicateBreak]
+Detectors/TPC/workflow/src/ZSSpec.cxx:80:72: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:82:11: style: Variable 'zsoutput' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:84:11: style: Variable 'verify' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:85:11: style: Variable 'sizes' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:86:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:100:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:249:49: style: Parameter 'ic' can be declared as reference to const [constParameterReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:252:11: style: Variable 'outDigits' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:255:11: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:267:13: style: Variable 'verbosity' can be declared as reference to const [constVariableReference]
+Detectors/TPC/workflow/src/ZSSpec.cxx:262:55: style: Unused variable: sizes [unusedVariable]
 ```
 
 #### `Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx`
 
 ```text
-Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:292:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
-Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:104:18: style: C-style pointer casting [cstyleCast]
-Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:82:45: style: struct member 'ProcessAttributes::zsoutput' is never used. [unusedStructMember]
-Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:83:29: style: struct member 'ProcessAttributes::sizes' is never used. [unusedStructMember]
-Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:86:20: style: struct member 'ProcessAttributes::inputIds' is never used. [unusedStructMember]
+Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:293:3: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:105:18: style: C-style pointer casting [cstyleCast]
+Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:83:45: style: struct member 'ProcessAttributes::zsoutput' is never used. [unusedStructMember]
+Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:84:29: style: struct member 'ProcessAttributes::sizes' is never used. [unusedStructMember]
+Detectors/TPC/workflow/src/convertDigitsToRawZS.cxx:87:20: style: struct member 'ProcessAttributes::inputIds' is never used. [unusedStructMember]
 ```
 
 #### `Detectors/TPC/workflow/src/tpc-krypton-clusterer.cxx`
@@ -13597,13 +13594,13 @@ Detectors/TRD/workflow/io/include/TRDWorkflowIO/KrClusterWriterSpec.h:55:17: per
 #### `Detectors/TRD/workflow/io/src/TRDCalibReaderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/io/src/TRDCalibReaderSpec.cxx:44:15: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDCalibReaderSpec.cxx:46:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/workflow/io/src/TRDDigitReaderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/io/src/TRDDigitReaderSpec.cxx:43:21: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDDigitReaderSpec.cxx:45:21: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/workflow/io/src/TRDDigitWriterSpec.cxx`
@@ -13615,20 +13612,20 @@ Detectors/TRD/workflow/io/src/TRDDigitWriterSpec.cxx:43:20: style: C-style point
 #### `Detectors/TRD/workflow/io/src/TRDPHReaderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/io/src/TRDPHReaderSpec.cxx:44:15: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDPHReaderSpec.cxx:46:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/workflow/io/src/TRDTrackReaderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/io/src/TRDTrackReaderSpec.cxx:88:15: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDTrackReaderSpec.cxx:90:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/workflow/io/src/TRDTrackletReaderSpec.cxx`
 
 ```text
-Detectors/TRD/workflow/io/src/TRDTrackletReaderSpec.cxx:46:21: style: C-style pointer casting [cstyleCast]
-Detectors/TRD/workflow/io/src/TRDTrackletReaderSpec.cxx:58:20: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDTrackletReaderSpec.cxx:48:21: style: C-style pointer casting [cstyleCast]
+Detectors/TRD/workflow/io/src/TRDTrackletReaderSpec.cxx:60:20: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/TRD/workflow/src/EntropyDecoderSpec.cxx`
@@ -13927,7 +13924,7 @@ Detectors/Upgrades/ALICE3/IOTOF/workflow/include/IOTOFWorkflow/ClustererSpec.h:2
 #### `Detectors/Upgrades/ALICE3/IOTOF/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/IOTOF/workflow/src/DigitReaderSpec.cxx:92:15: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/IOTOF/workflow/src/DigitReaderSpec.cxx:99:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/workflow/src/DigitWriterSpec.cxx`
@@ -14120,11 +14117,11 @@ Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Layer.cxx:122:18: style: 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1310:18: style: Local variable 'inactive_width' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1451:20: style: Local variable 'active_x_shift_sensor' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:898:23: style: Unused variable: sensor [unusedVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1311:18: style: Unused variable: left_inactive_x_shift [unusedVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1312:18: style: Unused variable: right_inactive_x_shift [unusedVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1331:18: style: Local variable 'inactive_width' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1472:20: style: Local variable 'active_x_shift_sensor' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:940:23: style: Unused variable: sensor [unusedVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1332:18: style: Unused variable: left_inactive_x_shift [unusedVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/FT3/simulation/src/FT3Module.cxx:1333:18: style: Unused variable: right_inactive_x_shift [unusedVariable]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/GeometryTGeo.h`
@@ -14238,11 +14235,11 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/include/TRKSimulation/TRKService
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:623:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:582:16: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:495:17: style: Local variable 'v' shadows outer variable [shadowVariable]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:544:14: style: Variable 'firstOrLastLayer' can be declared as reference to const [constVariableReference]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:641:11: style: Variable 'trkPars' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:627:18: style: inconclusive: Boolean expression 'startHit' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:586:16: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:499:17: style: Local variable 'v' shadows outer variable [shadowVariable]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:548:14: style: Variable 'firstOrLastLayer' can be declared as reference to const [constVariableReference]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:645:11: style: Variable 'trkPars' can be declared as reference to const [constVariableReference]
 Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/Detector.cxx:182:11: style: Unused variable: val [unusedVariable]
 ```
 
@@ -14284,10 +14281,10 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/TRKServices.cxx:1014:14: sty
 #### `Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:644:15: style: Condition 'L_inVac>0' is always true [knownConditionTrueFalse]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:663:16: style: Condition 'L_outVac>0' is always true [knownConditionTrueFalse]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:139:18: style: C-style pointer casting [cstyleCast]
-Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:197:11: style: Variable 'cut' can be declared as pointer to const [constVariablePointer]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:654:15: style: Condition 'L_inVac>0' is always true [knownConditionTrueFalse]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:673:16: style: Condition 'L_outVac>0' is always true [knownConditionTrueFalse]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:145:18: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDGeometryBuilder.cxx:203:11: style: Variable 'cut' can be declared as pointer to const [constVariablePointer]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C`
@@ -14359,7 +14356,7 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClustererSpec.cxx:83:9: sty
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:120:15: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitReaderSpec.cxx:122:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/DigitWriterSpec.cxx`
@@ -14673,7 +14670,7 @@ Detectors/Upgrades/ITS3/workflow/src/ClustererSpec.cxx:240:33: style: C-style po
 #### `Detectors/Upgrades/ITS3/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/Upgrades/ITS3/workflow/src/DigitReaderSpec.cxx:109:15: style: C-style pointer casting [cstyleCast]
+Detectors/Upgrades/ITS3/workflow/src/DigitReaderSpec.cxx:111:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/Upgrades/ITS3/workflow/src/DigitWriterSpec.cxx`
@@ -14721,7 +14718,7 @@ Detectors/Vertexing/include/DetectorsVertexing/SVertexHypothesis.h:114:9: warnin
 #### `Detectors/Vertexing/include/DetectorsVertexing/SVertexer.h`
 
 ```text
-Detectors/Vertexing/include/DetectorsVertexing/SVertexer.h:112:3: style: Class 'SVertexer' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Detectors/Vertexing/include/DetectorsVertexing/SVertexer.h:145:3: style: Class 'SVertexer' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Detectors/Vertexing/src/PVertexer.cxx`
@@ -14752,7 +14749,7 @@ Detectors/Vertexing/src/PVertexerHelpers.cxx:26:24: style: Unused variable: rmsT
 #### `Detectors/Vertexing/src/SVertexer.cxx`
 
 ```text
-Detectors/Vertexing/src/SVertexer.cxx:783:16: style: Local variable 'v0XYZ' shadows outer variable [shadowVariable]
+Detectors/Vertexing/src/SVertexer.cxx:806:16: style: Local variable 'v0XYZ' shadows outer variable [shadowVariable]
 Detectors/Vertexing/src/SVertexer.cxx:195:13: style: Variable 'strClust' can be declared as reference to const [constVariableReference]
 Detectors/Vertexing/src/SVertexer.cxx:196:13: style: Variable 'stcTrMCLab' can be declared as reference to const [constVariableReference]
 ```
@@ -15380,7 +15377,7 @@ Detectors/ZDC/workflow/src/DigitParserSpec.cxx:71:20: style: C-style pointer cas
 #### `Detectors/ZDC/workflow/src/DigitReaderSpec.cxx`
 
 ```text
-Detectors/ZDC/workflow/src/DigitReaderSpec.cxx:46:15: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/workflow/src/DigitReaderSpec.cxx:48:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ZDC/workflow/src/DigitRecoSpec.cxx`
@@ -15399,13 +15396,13 @@ Detectors/ZDC/workflow/src/DigitRecoSpec.cxx:244:63: performance: Prefer prefix 
 #### `Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx`
 
 ```text
-Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx:86:15: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/workflow/src/RecEventReaderSpec.cxx:88:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ZDC/workflow/src/RecoReaderSpec.cxx`
 
 ```text
-Detectors/ZDC/workflow/src/RecoReaderSpec.cxx:44:15: style: C-style pointer casting [cstyleCast]
+Detectors/ZDC/workflow/src/RecoReaderSpec.cxx:46:15: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `Detectors/ZDC/workflow/src/ZDCDataReaderDPLSpec.cxx`
@@ -15449,7 +15446,7 @@ Detectors/gconfig/src/VecGeomParallelWorld.cxx:33:54: style: Either there is a m
 #### `Detectors/gconfig/test/testVecGeomG4Navigator.cxx`
 
 ```text
-Detectors/gconfig/test/testVecGeomG4Navigator.cxx:118:10: warning: Member variable 'Visit::length' has no initializer. [uninitMemberVarNoCtor]
+Detectors/gconfig/test/testVecGeomG4Navigator.cxx:148:10: warning: Member variable 'Visit::length' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `Detectors/gconfig/test/testVecGeomParallelWorld.cxx`
@@ -15800,6 +15797,14 @@ Framework/AODMerger/src/aodThinner.cxx:333:18: style: Local variable 'br' shadow
 Framework/AODMerger/src/aodThinner.cxx:107:7: performance: Inefficient usage of string::find() in condition; string::starts_with() could be faster. [stlIfStrFind]
 ```
 
+#### `Framework/AODMerger/src/aodValidator.cxx`
+
+```text
+Framework/AODMerger/src/aodValidator.cxx:75:37: style: C-style pointer casting [cstyleCast]
+Framework/AODMerger/src/aodValidator.cxx:88:35: style: C-style pointer casting [cstyleCast]
+Framework/AODMerger/src/aodValidator.cxx:100:20: style: C-style pointer casting [cstyleCast]
+```
+
 #### `Framework/AODNative/include/AODNative/ArrowTable.h`
 
 ```text
@@ -15862,7 +15867,8 @@ Framework/AODNative/src/Codecs.cxx:217:64: style: C-style pointer casting [cstyl
 #### `Framework/AODNative/src/Container.cxx`
 
 ```text
-Framework/AODNative/src/Container.cxx:128:13: style: Condition 'nkeys<0' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/Container.cxx:135:13: style: Condition 'nkeys<0' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/Container.cxx:322:10: style: Local variable 'offset' shadows outer variable [shadowVariable]
 ```
 
 #### `Framework/AODNative/src/Cursor.h`
@@ -15881,7 +15887,7 @@ Framework/AODNative/src/Decoder.cxx:274:28: warning: Potentially invalid type co
 #### `Framework/AODNative/src/FailoverByteSource.cxx`
 
 ```text
-Framework/AODNative/src/FailoverByteSource.cxx:112:22: style: Condition 'generation!=mGeneration' is always false [knownConditionTrueFalse]
+Framework/AODNative/src/FailoverByteSource.cxx:129:22: style: Condition 'generation!=mGeneration' is always false [knownConditionTrueFalse]
 ```
 
 #### `Framework/AODNative/src/HttpByteSource.cxx`
@@ -16052,16 +16058,16 @@ Framework/AnalysisSupport/src/DataInputDirector.h:194:38: performance: Function 
 #### `Framework/AnalysisSupport/src/NativeAOD.cxx`
 
 ```text
-Framework/AnalysisSupport/src/NativeAOD.cxx:85:18: style: Local variable 'name' shadows outer function [shadowFunction]
-Framework/AnalysisSupport/src/NativeAOD.cxx:103:16: style: Local variable 'name' shadows outer function [shadowFunction]
-Framework/AnalysisSupport/src/NativeAOD.cxx:162:15: style: Local variable 'name' shadows outer function [shadowFunction]
-Framework/AnalysisSupport/src/NativeAOD.cxx:85:18: style: Variable 'name' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:103:16: style: Variable 'name' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:86:18: style: Local variable 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.cxx:101:16: style: Local variable 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.cxx:160:15: style: Local variable 'name' shadows outer function [shadowFunction]
+Framework/AnalysisSupport/src/NativeAOD.cxx:86:18: style: Variable 'name' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:101:16: style: Variable 'name' can be declared as reference to const [constVariableReference]
 Framework/AnalysisSupport/src/NativeAOD.cxx:269:16: style: Variable 'k' can be declared as reference to const [constVariableReference]
 Framework/AnalysisSupport/src/NativeAOD.cxx:316:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:346:16: style: Variable 'key' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:387:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
-Framework/AnalysisSupport/src/NativeAOD.cxx:389:18: style: Variable 'key' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:354:16: style: Variable 'key' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:401:14: style: Variable 'k' can be declared as reference to const [constVariableReference]
+Framework/AnalysisSupport/src/NativeAOD.cxx:403:18: style: Variable 'key' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Framework/AnalysisSupport/src/NativeAOD.h`
@@ -16212,13 +16218,6 @@ Framework/CCDBSupport/src/CCDBPathTable.h:32:13: warning: Member variable 'Range
 #### `Framework/Core/include/Framework/ASoA.h`
 
 ```text
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mCurrent' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mCurrentPos' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mGlobalOffset' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mLast' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mColumn' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mFirstIndex' is not initialized in the constructor. [uninitMemberVar]
-Framework/Core/include/Framework/ASoA.h:522:3: warning: Member variable 'ColumnIterator::mCurrentChunk' is not initialized in the constructor. [uninitMemberVar]
 Framework/Core/include/Framework/ASoA.h:3975:12: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:3980:18: warning: The class 'Filtered' defines member function with name 'begin' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
 Framework/Core/include/Framework/ASoA.h:4039:23: warning: The class 'Filtered' defines member function with name 'rawIteratorAt' also defined in its parent class 'FilteredBase'. [duplInheritedMember]
@@ -16396,6 +16395,13 @@ Framework/Core/include/Framework/BinningPolicy.h:289:21: style: Condition 'globa
 Framework/Core/include/Framework/BinningPolicy.h:317:21: style: Condition 'globalIndex!=-1' is always true [knownConditionTrueFalse]
 ```
 
+#### `Framework/Core/include/Framework/BlockSparseArray.h`
+
+```text
+Framework/Core/include/Framework/BlockSparseArray.h:364:25: style: Argument 'bytes' shadows outer function [shadowFunction]
+Framework/Core/include/Framework/BlockSparseArray.h:373:33: style: Argument 'bytes' shadows outer function [shadowFunction]
+```
+
 #### `Framework/Core/include/Framework/Capability.h`
 
 ```text
@@ -16429,6 +16435,13 @@ Framework/Core/include/Framework/ChannelSpec.h:69:10: warning: Member variable '
 
 ```text
 Framework/Core/include/Framework/CommandInfo.h:22:3: style: Struct 'CommandInfo' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+```
+
+#### `Framework/Core/include/Framework/CompactTHnSparse.h`
+
+```text
+Framework/Core/include/Framework/CompactTHnSparse.h:261:8: style: Virtual function 'InitStorage' is called from constructor 'CompactTHnSparseT(const char*name,const char*title,Int_t dim,const Int_t*nbins,const Double_t*xmin=nullptr,const Double_t*xmax=nullptr,Int_t blockBits=o2::framework::BlockSparseArray<T>::kDefaultBlockBits)' at line 104. Dynamic binding is not used. [virtualCallInConstructor]
+Framework/Core/include/Framework/CompactTHnSparse.h:261:8: style: Virtual function 'InitStorage' is called from constructor 'CompactTHnSparseT(const char*name,const char*title,const std::vector<TAxis>&axes,Int_t blockBits=o2::framework::BlockSparseArray<T>::kDefaultBlockBits)' at line 113. Dynamic binding is not used. [virtualCallInConstructor]
 ```
 
 #### `Framework/Core/include/Framework/ComputingQuotaEvaluator.h`
@@ -16711,8 +16724,8 @@ Framework/Core/include/Framework/HistogramRegistry.h:141:15: style: Struct 'Hist
 #### `Framework/Core/include/Framework/HistogramSpec.h`
 
 ```text
-Framework/Core/include/Framework/HistogramSpec.h:95:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/HistogramSpec.h:100:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramSpec.h:99:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/HistogramSpec.h:104:3: style: Struct 'AxisSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/IndexBuilderHelpers.h`
@@ -16810,8 +16823,8 @@ Framework/Core/include/Framework/OutputRoute.h:31:24: warning: Member variable '
 #### `Framework/Core/include/Framework/OutputSpec.h`
 
 ```text
-Framework/Core/include/Framework/OutputSpec.h:68:3: style: Struct 'OutputSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-Framework/Core/include/Framework/OutputSpec.h:80:3: style: Struct 'OutputSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/OutputSpec.h:71:3: style: Struct 'OutputSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+Framework/Core/include/Framework/OutputSpec.h:83:3: style: Struct 'OutputSpec' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `Framework/Core/include/Framework/PluginManager.h`
@@ -17750,8 +17763,8 @@ Framework/Core/src/WorkflowHelpers.h:148:8: warning: Member variable 'OutputObj:
 #### `Framework/Core/src/WorkflowSerializationHelpers.cxx`
 
 ```text
-Framework/Core/src/WorkflowSerializationHelpers.cxx:1123:20: style: Local variable 'metadata' shadows outer argument [shadowArgument]
-Framework/Core/src/WorkflowSerializationHelpers.cxx:1172:20: style: Local variable 'metadata' shadows outer argument [shadowArgument]
+Framework/Core/src/WorkflowSerializationHelpers.cxx:1156:20: style: Local variable 'metadata' shadows outer argument [shadowArgument]
+Framework/Core/src/WorkflowSerializationHelpers.cxx:1207:20: style: Local variable 'metadata' shadows outer argument [shadowArgument]
 ```
 
 #### `Framework/Core/src/WorkflowSpec.cxx`
@@ -18585,13 +18598,8 @@ Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1301:22: warning: Mem
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1302:22: warning: Member variable 'BenchmarkInfo::resamples' has no initializer. [uninitMemberVarNoCtor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1303:16: warning: Member variable 'BenchmarkInfo::clockResolution' has no initializer. [uninitMemberVarNoCtor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1304:16: warning: Member variable 'BenchmarkInfo::clockCost' has no initializer. [uninitMemberVarNoCtor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1798:17: warning: Member variable 'Timing::iterations' has no initializer. [uninitMemberVarNoCtor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1876:17: warning: Member variable 'ExecutionPlan::iterations_per_sample' has no initializer. [uninitMemberVarNoCtor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:1880:17: warning: Member variable 'ExecutionPlan::warmup_iterations' has no initializer. [uninitMemberVarNoCtor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:2167:20: warning: Member variable 'SampleAnalysis::outlier_variance' has no initializer. [uninitMemberVarNoCtor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:3417:34: warning: Member variable 'AssertionInfo::resultDisposition' has no initializer. [uninitMemberVarNoCtor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4031:20: warning: Member variable 'ProcessedReporterSpec::colourMode' has no initializer. [uninitMemberVarNoCtor]
-Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4421:16: warning: Member variable 'SectionEndInfo::durationInSeconds' has no initializer. [uninitMemberVarNoCtor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:4531:27: warning: Member variable 'Token::type' has no initializer. [uninitMemberVarNoCtor]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:5414:9: warning: Member variable 'ITransientExpression::m_isBinaryExpression' is not initialized in the constructor. [uninitMemberVar]
 Framework/Foundation/3rdparty/catch2/catch_amalgamated.hpp:5414:9: warning: Member variable 'ITransientExpression::m_result' is not initialized in the constructor. [uninitMemberVar]
@@ -19281,18 +19289,18 @@ GPU/Common/GPUCommonAlgorithm.h:84:3: style: Variable '*b' is assigned an expres
 #### `GPU/Common/GPUCommonAlignedAlloc.h`
 
 ```text
-GPU/Common/GPUCommonAlignedAlloc.h:46:20: portability: Returning an integer in a function with pointer return type is not portable. [CastIntegerToAddressAtReturn]
-GPU/Common/GPUCommonAlignedAlloc.h:47:32: portability: Returning an integer in a function with pointer return type is not portable. [CastIntegerToAddressAtReturn]
-GPU/Common/GPUCommonAlignedAlloc.h:44:3: style: Struct 'aligned_unique_buffer_ptr' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/Common/GPUCommonAlignedAlloc.h:47:20: portability: Returning an integer in a function with pointer return type is not portable. [CastIntegerToAddressAtReturn]
+GPU/Common/GPUCommonAlignedAlloc.h:48:32: portability: Returning an integer in a function with pointer return type is not portable. [CastIntegerToAddressAtReturn]
 GPU/Common/GPUCommonAlignedAlloc.h:45:3: style: Struct 'aligned_unique_buffer_ptr' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/Common/GPUCommonAlignedAlloc.h:54:55: style: C-style pointer casting [cstyleCast]
-GPU/Common/GPUCommonAlignedAlloc.h:45:89: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/Common/GPUCommonAlignedAlloc.h:46:3: style: Struct 'aligned_unique_buffer_ptr' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/Common/GPUCommonAlignedAlloc.h:55:55: style: C-style pointer casting [cstyleCast]
+GPU/Common/GPUCommonAlignedAlloc.h:46:89: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/Common/GPUCommonMath.h`
 
 ```text
-GPU/Common/GPUCommonMath.h:375:1: error: failed to expand 'GPUCA_DETERMINISTIC_CODE', it is invalid to use a preprocessor directive as macro parameter [directiveAsMacroParameter]
+GPU/Common/GPUCommonMath.h:362:1: error: failed to expand 'GPUCA_DETERMINISTIC_CODE', it is invalid to use a preprocessor directive as macro parameter [directiveAsMacroParameter]
 ```
 
 #### `GPU/Common/GPUCommonTransform3D.h`
@@ -19312,24 +19320,20 @@ GPU/GPUTracking/Base/GPUParam.h:52:9: warning: Member variable 'GPUParam_t < GPU
 GPU/GPUTracking/Base/GPUParam.h:54:10: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::dodEdxEnabled' has no initializer. [uninitMemberVarNoCtor]
 GPU/GPUTracking/Base/GPUParam.h:55:11: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::continuousMaxTimeBin' has no initializer. [uninitMemberVarNoCtor]
 GPU/GPUTracking/Base/GPUParam.h:56:11: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::tpcCutTimeBin' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:59:19: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::occupancyMap' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:60:12: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::occupancyTotal' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:61:12: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::occupancyMapSize' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:65:9: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::ParamErrors' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:67:9: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::ParamErrorsSeeding0' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:68:9: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::ParamS0Par' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:50:9: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::bzkG' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:51:9: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::bzCLight' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:52:9: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::qptB5Scaler' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:54:10: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::dodEdxEnabled' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:55:11: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::continuousMaxTimeBin' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:56:11: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::tpcCutTimeBin' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:59:19: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::occupancyMap' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:60:12: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::occupancyTotal' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:61:12: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::occupancyMapSize' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:65:9: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::ParamErrors' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:67:9: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::ParamErrorsSeeding0' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUParam.h:68:9: warning: Member variable 'GPUParam_t < gpu_rtc :: GPUSettingsRec , gpu_rtc :: GPUSettingsParam >::ParamS0Par' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:64:5: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::occupancy' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:68:9: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::ParamErrors' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:70:9: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::ParamErrorsSeeding0' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:71:9: warning: Member variable 'GPUParam_t < GPUSettingsRec , GPUSettingsParam >::ParamS0Par' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:50:9: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::bzkG' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:51:9: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::bzCLight' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:52:9: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::qptB5Scaler' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:54:10: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::dodEdxEnabled' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:55:11: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::continuousMaxTimeBin' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:56:11: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::tpcCutTimeBin' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:64:5: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::occupancy' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:68:9: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::ParamErrors' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:70:9: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::ParamErrorsSeeding0' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUParam.h:71:9: warning: Member variable 'GPUParam_t < internal :: rtc :: GPUSettingsRec , internal :: rtc :: GPUSettingsParam >::ParamS0Par' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionCPU.h`
@@ -19341,42 +19345,42 @@ GPU/GPUTracking/Base/GPUReconstructionCPU.h:62:3: style: Class 'GPUReconstructio
 #### `GPU/GPUTracking/Base/GPUReconstructionConvert.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:430:11: warning: Member variable 'zsEncoderLinkBased::inverseChannelMapping' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:53:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:113:91: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:116:28: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:118:44: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:119:27: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:177:36: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:653:30: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:872:27: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:874:80: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:883:28: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:890:94: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:897:40: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:906:30: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:995:31: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:995:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:431:11: warning: Member variable 'zsEncoderLinkBased::inverseChannelMapping' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:54:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:114:91: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:117:28: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:119:44: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:120:27: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:178:36: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:654:30: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:873:27: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:875:80: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:884:28: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:891:94: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:898:40: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:907:30: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:996:31: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:996:72: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1435:45: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1445:32: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1360:16: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1226:120: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1226:142: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:122:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:354:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:566:55: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:583:28: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:611:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:634:57: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:669:35: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:788:65: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:820:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:832:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:855:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:856:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:873:26: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1002:56: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1006:56: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:123:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:355:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:567:55: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:584:28: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:612:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:635:57: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:670:35: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:789:65: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:821:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:833:32: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:856:34: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:857:50: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:874:26: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1003:56: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1007:56: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1385:54: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1104:26: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1105:67: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
@@ -19390,10 +19394,10 @@ GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1142:169: warning: Potentially
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1146:121: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1146:170: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1152:44: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:895:20: style: Local variable 'i' shadows outer variable [shadowVariable]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:788:158: style: Clarify calculation precedence for '&' and '?'. [clarifyCalculation]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:51:192: style: Parameter 'nRawClusters' can be declared as pointer to const [constParameterPointer]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:189:46: style: Parameter 'bufIn' can be declared as pointer to const [constParameterPointer]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:896:20: style: Local variable 'i' shadows outer variable [shadowVariable]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:789:158: style: Clarify calculation precedence for '&' and '?'. [clarifyCalculation]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:52:192: style: Parameter 'nRawClusters' can be declared as pointer to const [constParameterPointer]
+GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:190:46: style: Parameter 'bufIn' can be declared as pointer to const [constParameterPointer]
 GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1251:15: style: Variable 'decPage' can be declared as pointer to const [constVariablePointer]
 ```
 
@@ -19415,11 +19419,11 @@ GPU/GPUTracking/Base/GPUReconstructionDeviceBase.h:32:5: style: Struct 'deviceCo
 #### `GPU/GPUTracking/Base/GPUReconstructionIO.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionIO.h:36:18: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:36:52: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:44:72: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:142:13: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:143:5: style: Variable 'r' is reassigned a value before the old one has been used. [redundantAssignment]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:37:18: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:37:52: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:49:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:147:13: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Base/GPUReconstructionIO.h:148:5: style: Variable 'r' is reassigned a value before the old one has been used. [redundantAssignment]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx`
@@ -19431,16 +19435,16 @@ GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:92:5: warning: %d in format
 #### `GPU/GPUTracking/Base/GPUReconstructionProcessing.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:195:13: warning: Member variable 'timerMeta::num' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:196:13: warning: Member variable 'timerMeta::type' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:197:14: warning: Member variable 'timerMeta::count' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:199:12: warning: Member variable 'timerMeta::memSize' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:182:3: style: Class 'GPUReconstructionProcessing' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:106:15: style: Struct 'krnlRunRange' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:110:15: style: Struct 'krnlEvent' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:117:5: style: Struct 'krnlProperties' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:125:5: style: Struct 'krnlSetup' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:227:12: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:186:13: warning: Member variable 'timerMeta::num' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:187:13: warning: Member variable 'timerMeta::type' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:188:14: warning: Member variable 'timerMeta::count' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:190:12: warning: Member variable 'timerMeta::memSize' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:173:3: style: Class 'GPUReconstructionProcessing' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:97:15: style: Struct 'krnlRunRange' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:101:15: style: Struct 'krnlEvent' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:108:5: style: Struct 'krnlProperties' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:116:5: style: Struct 'krnlSetup' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/Base/GPUReconstructionProcessing.h:218:12: style: C-style pointer casting [cstyleCast]
 ```
 
 #### `GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx`
@@ -19471,7 +19475,7 @@ GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:106:26: warning: P
 GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:400:9: style: Variable 'x' can be declared as reference to const [constVariableReference]
 GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:401:9: style: Variable 'y' can be declared as reference to const [constVariableReference]
 GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:402:9: style: Variable 'z' can be declared as reference to const [constVariableReference]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:448:78: style: Parameter 'kernels' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:448:81: style: Parameter 'kernels' can be declared as reference to const [constParameterReference]
 ```
 
 #### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.h`
@@ -19553,8 +19557,8 @@ GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:308:77: performance:
 #### `GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h:81:16: warning: Member variable 'GPUSharedMemory::warpOffset' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h:88:9: warning: Member variable 'GPUSharedMemory::unbuffered' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h:77:16: warning: Member variable 'GPUSharedMemory::warpOffset' has no initializer. [uninitMemberVarNoCtor]
+GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h:84:9: warning: Member variable 'GPUSharedMemory::unbuffered' has no initializer. [uninitMemberVarNoCtor]
 ```
 
 #### `GPU/GPUTracking/DataCompression/GPUTPCCompressionTrackModel.h`
@@ -19661,57 +19665,57 @@ GPU/GPUTracking/Global/GPUChainITS.h:49:3: style: Class 'GPUChainITS' has a cons
 #### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.cxx:395:24: warning: Return value of function mDebugFileBuffer.open() is not used. [ignoredReturnValue]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:129:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:129:53: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:142:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:142:52: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:320:180: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:328:176: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:384:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:413:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:413:67: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:417:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:417:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:401:24: warning: Return value of function mDebugFileBuffer.open() is not used. [ignoredReturnValue]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:130:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:130:53: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:143:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:143:52: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:326:180: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:334:176: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:390:49: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTracking.cxx:418:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:418:58: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:424:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:424:60: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:425:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:425:53: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:431:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:431:65: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:435:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:435:66: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:438:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:438:64: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:441:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:441:70: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:444:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:444:66: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:449:10: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:449:52: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:454:47: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:504:29: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:511:7: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:542:11: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:549:15: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:554:12: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:586:46: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:638:25: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:639:19: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:660:34: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:661:40: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:663:53: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:663:137: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:978:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:987:25: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:988:19: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:384:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:454:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:758:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:978:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:310:68: style: Opposite expression on both sides of '&&'. [oppositeExpression]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:418:67: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:422:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:422:72: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:423:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:423:58: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:429:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:429:60: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:430:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:430:53: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:436:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:436:65: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:440:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:440:66: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:443:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:443:64: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:446:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:446:70: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:449:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:449:66: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:454:10: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:454:52: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:459:47: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:509:29: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:515:7: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:546:11: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:553:15: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:558:12: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:590:46: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:642:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:643:19: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:664:34: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:665:40: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:667:53: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:667:137: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:986:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:995:25: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:996:19: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:390:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:459:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:762:40: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:986:84: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTracking.cxx:316:68: style: Opposite expression on both sides of '&&'. [oppositeExpression]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTracking.h`
@@ -19726,25 +19730,25 @@ GPU/GPUTracking/Global/GPUChainTracking.h:235:3: style: Class 'GPUChainTracking'
 #### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:619:44: style: Condition 'doGPU' is always true [knownConditionTrueFalse]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:621:44: style: Condition 'doGPU' is always true [knownConditionTrueFalse]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1124:47: style: Condition 'mIOPtrs.tpcZS' is always true [knownConditionTrueFalse]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:337:249: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:344:36: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:345:36: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:369:43: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:370:43: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:373:38: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:380:37: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:416:20: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:439:56: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:478:55: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:481:56: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:629:23: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:630:27: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:687:40: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:688:40: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:809:56: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:812:56: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:339:249: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:346:36: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:347:36: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:371:43: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:372:43: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:375:38: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:382:37: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:418:20: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:441:56: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:480:55: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:483:56: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:631:23: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:632:27: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:689:40: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:690:40: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:811:56: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:814:56: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1091:257: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1445:60: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1445:117: style: C-style pointer casting [cstyleCast]
@@ -19752,32 +19756,32 @@ GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1448:58: style: C-style p
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1448:96: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1476:48: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1476:86: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1579:56: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1662:44: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1662:89: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:374:48: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:396:64: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:401:64: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:412:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:414:39: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:428:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:479:65: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:631:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:809:87: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:812:92: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1594:56: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1677:44: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1677:89: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:376:48: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:398:64: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:403:64: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:414:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:416:39: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:430:42: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:481:65: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:633:77: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:811:87: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:814:92: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1474:60: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1474:99: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1553:29: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1579:87: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:162:108: style: Parameter 'clustererShadow' can be declared as reference to const [constParameterReference]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:208:110: style: Parameter 'clustererShadow' can be declared as reference to const [constParameterReference]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:596:11: style: Variable 'nIn' can be declared as reference to const [constVariableReference]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:618:26: style: Variable 'clusterer' can be declared as reference to const [constVariableReference]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:619:26: style: Variable 'clustererShadow' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1568:29: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1594:87: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:164:108: style: Parameter 'clustererShadow' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:210:110: style: Parameter 'clustererShadow' can be declared as reference to const [constParameterReference]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:598:11: style: Variable 'nIn' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:620:26: style: Variable 'clusterer' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:621:26: style: Variable 'clustererShadow' can be declared as reference to const [constVariableReference]
 GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1428:28: style: Variable 'clustererShadow' can be declared as reference to const [constVariableReference]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:629:17: style: Variable 'src' can be declared as pointer to const [constVariablePointer]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:930:58: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:930:97: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:631:17: style: Variable 'src' can be declared as pointer to const [constVariablePointer]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:932:58: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:932:97: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx`
@@ -19818,8 +19822,9 @@ GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:308:19: style: Variable '
 
 ```text
 GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:126:10: warning: Member variable 'GPUChainTrackingMemUsage::nMax' has no initializer. [uninitMemberVarNoCtor]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:320:20: style: Condition 'keep' is always true [knownConditionTrueFalse]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:362:85: style: Parameter 'cls' can be declared as pointer to const [constParameterPointer]
+GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:352:20: style: Condition 'keep' is always true [knownConditionTrueFalse]
+GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:225:16: style: Redundant initialization for 'outputType'. The initialized value is overwritten before it is read. [redundantInitialization]
+GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:394:85: style: Parameter 'cls' can be declared as pointer to const [constParameterPointer]
 GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:201:49: style: C-style pointer casting [cstyleCast]
 GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:201:85: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:70:36: warning: If resource allocation fails, then there is a possible null pointer dereference: fp2 [nullPointerOutOfResources]
@@ -19839,32 +19844,32 @@ GPU/GPUTracking/Global/GPUChainTrackingGetters.inc:35:120: style: C-style pointe
 #### `GPU/GPUTracking/Global/GPUChainTrackingIO.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:136:17: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:241:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:178:5: style: Redundant initialization for 'r'. The initialized value is overwritten before it is read. [redundantInitialization]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:136:11: style: Variable 'ptr' can be declared as pointer to const [constVariablePointer]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:102:20: warning: Uninitialized variable: ptrs [uninitvar]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:102:26: warning: Uninitialized variable: sizes [uninitvar]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:138:17: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:243:37: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:180:5: style: Redundant initialization for 'r'. The initialized value is overwritten before it is read. [redundantInitialization]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:138:11: style: Variable 'ptr' can be declared as pointer to const [constVariablePointer]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:104:20: warning: Uninitialized variable: ptrs [uninitvar]
+GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:104:26: warning: Uninitialized variable: sizes [uninitvar]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:238:14: style: Expression is always false because 'else if' condition matches previous condition at line 233. [multiCondition]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:116:47: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:216:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:251:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:310:22: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:310:41: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:348:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:362:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:408:49: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:116:81: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:216:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:251:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:348:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:362:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:408:80: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:261:14: style: Expression is always false because 'else if' condition matches previous condition at line 256. [multiCondition]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:119:47: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:239:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:274:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:347:22: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:347:41: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:387:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:401:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:448:49: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:119:81: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:239:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:274:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:387:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:401:83: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:448:80: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx`
@@ -19877,10 +19882,10 @@ GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx:36:80: warning: Potentially inv
 #### `GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:230:7: style: Condition 'error' is always false [knownConditionTrueFalse]
-GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:113:56: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:127:20: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:113:91: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
+GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:227:7: style: Condition 'error' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:110:56: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:124:20: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:110:91: warning: Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast [dangerousTypeCast]
 ```
 
 #### `GPU/GPUTracking/Global/GPUChainTrackingTRD.cxx`
@@ -20024,14 +20029,14 @@ GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.h:44:25: warning: Member
 #### `GPU/GPUTracking/Standalone/Benchmark/standalone.cxx`
 
 ```text
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:175:214: style: Condition 'detMode' is always false [knownConditionTrueFalse]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:175:227: style: Condition '!noFTZMode' is always true [knownConditionTrueFalse]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:861:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:103:47: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:746:39: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:752:59: style: C-style pointer casting [cstyleCast]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:175:214: style: Condition 'detMode' is always true [knownConditionTrueFalse]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:175:227: style: Condition '!noFTZMode' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:219:214: style: Condition 'detMode' is always false [knownConditionTrueFalse]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:219:227: style: Condition '!noFTZMode' is always true [knownConditionTrueFalse]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:963:7: error: Unhandled exception thrown in function that is an entry point. [throwInEntryPoint]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:106:47: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:832:39: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:838:59: style: C-style pointer casting [cstyleCast]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:219:214: style: Condition 'detMode' is always true [knownConditionTrueFalse]
+GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:219:227: style: Condition '!noFTZMode' is always false [knownConditionTrueFalse]
 ```
 
 #### `GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h`
@@ -20793,11 +20798,11 @@ GPU/GPUTracking/utils/pthread_mutex_win32_wrapper.h:77:15: style: C-style pointe
 #### `GPU/GPUTracking/utils/qconfig.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig.cxx:422:17: style: The if condition is the same as the previous if condition [duplicateCondition]
+GPU/GPUTracking/utils/qconfig.cxx:435:17: style: The if condition is the same as the previous if condition [duplicateCondition]
 GPU/GPUTracking/utils/qconfig.cxx:90:5: style: Local variable 'def' shadows outer function [shadowFunction]
 GPU/GPUTracking/utils/qconfig.cxx:249:128: style: Argument 'def' shadows outer function [shadowFunction]
 GPU/GPUTracking/utils/qconfig.cxx:249:128: performance: Function parameter 'def' should be passed by const reference. [passedByValue]
-GPU/GPUTracking/utils/qconfig.cxx:523:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
+GPU/GPUTracking/utils/qconfig.cxx:536:14: style: Variable 'f' can be declared as reference to const [constVariableReference]
 GPU/GPUTracking/utils/qconfig.cxx:249:61: style: Parameter 'settings' can be declared as reference to const [constParameterReference]
 GPU/GPUTracking/utils/qconfig.cxx:126:25: style: struct member 'qConfigArgType::isTuple' is never used. [unusedStructMember]
 GPU/GPUTracking/utils/qconfig.cxx:126:41: style: struct member 'qConfigArgType::optional' is never used. [unusedStructMember]
@@ -20811,21 +20816,21 @@ GPU/GPUTracking/utils/qconfig_internal_helpers.h:44:1: style: Struct 'qmin_t' ha
 GPU/GPUTracking/utils/qconfig_internal_helpers.h:45:1: style: Struct 'qmax_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 GPU/GPUTracking/utils/qconfig_internal_helpers.h:46:1: style: Struct 'qset_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 GPU/GPUTracking/utils/qconfig_internal_helpers.h:47:1: style: Struct 'qdef_t' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:44: performance: Function parameter 'v' should be passed by const reference. [passedByValue]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < bool >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < int8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < uint8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < int32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < uint32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < int16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < uint16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < int64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < uint64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < float >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < double >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < const char * >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:53:3: style: Struct 'qConfigSettings < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:44: performance: Function parameter 'v' should be passed by const reference. [passedByValue]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < bool >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < int8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < uint8_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < int32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < uint32_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < int16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < uint16_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < int64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < uint64_t >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < float >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < double >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < const char * >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:3: style: Struct 'qConfigSettings < std :: string >' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
 ```
 
 #### `GPU/GPUTracking/utils/qconfig_wrapinclude.h`
@@ -21114,18 +21119,18 @@ GPU/Workflow/src/GPUWorkflowPipeline.cxx:181:23: style: Local variable 'lk' shad
 #### `GPU/Workflow/src/GPUWorkflowSpec.cxx`
 
 ```text
-GPU/Workflow/src/GPUWorkflowSpec.cxx:580:120: style: Boolean result is used in bitwise operation. Clarify expression with parentheses. [clarifyCondition]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:502:27: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:757:41: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:822:12: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:822:35: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:933:44: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:933:91: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:946:41: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:946:87: style: C-style pointer casting [cstyleCast]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:631:98: style: Redundant pointer operation on 'ptrEp' - it's already a variable. [redundantPointerOp]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:546:38: style: Unused variable: inputs [unusedVariable]
-GPU/Workflow/src/GPUWorkflowSpec.cxx:617:72: style: Variable 'trdInputContainer' is not assigned a value. [unassignedVariable]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:578:120: style: Boolean result is used in bitwise operation. Clarify expression with parentheses. [clarifyCondition]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:503:27: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:755:41: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:820:12: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:820:35: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:931:44: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:931:91: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:944:41: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:944:87: style: C-style pointer casting [cstyleCast]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:629:98: style: Redundant pointer operation on 'ptrEp' - it's already a variable. [redundantPointerOp]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:544:38: style: Unused variable: inputs [unusedVariable]
+GPU/Workflow/src/GPUWorkflowSpec.cxx:615:72: style: Variable 'trdInputContainer' is not assigned a value. [unassignedVariable]
 ```
 
 #### `GPU/Workflow/src/GPUWorkflowTPC.cxx`
@@ -21168,7 +21173,7 @@ Generators/include/Generators/EventDecayer.h:44:8: warning: Member variable 'G4P
 #### `Generators/include/Generators/Generator.h`
 
 ```text
-Generators/include/Generators/Generator.h:98:45: style: Parameter 'n' can be declared as reference to const [constParameterReference]
+Generators/include/Generators/Generator.h:100:45: style: Parameter 'n' can be declared as reference to const [constParameterReference]
 ```
 
 #### `Generators/include/Generators/GeneratorFromFile.h`
@@ -21228,6 +21233,12 @@ Generators/share/external/extgen.C:19:3: style: Class 'MyGenerator' has a constr
 Generators/share/external/trigger_mpi.C:15:48: performance: Function parameter 'name' should be passed by const reference. [passedByValue]
 ```
 
+#### `Generators/src/GeneratorFactory.cxx`
+
+```text
+Generators/src/GeneratorFactory.cxx:419:73: style: Condition '!triggerInHybridConfig' is always true [knownConditionTrueFalse]
+```
+
 #### `Generators/src/GeneratorFromFile.cxx`
 
 ```text
@@ -21241,7 +21252,7 @@ Generators/src/GeneratorFromFile.cxx:465:14: style: Variable 'fn' can be declare
 #### `Generators/src/GeneratorHybrid.cxx`
 
 ```text
-Generators/src/GeneratorHybrid.cxx:301:18: style: Variable 'f' can be declared as reference to const [constVariableReference]
+Generators/src/GeneratorHybrid.cxx:307:18: style: Variable 'f' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Generators/src/GeneratorTGenerator.cxx`
@@ -21408,7 +21419,7 @@ Steer/DigitizerWorkflow/src/TOFDigitizerSpec.cxx:190:32: style: Variable 'diagno
 
 ```text
 Steer/DigitizerWorkflow/src/TPCDigitizerMTSpec.cxx:129:13: style: Variable 'worker' can be declared as reference to const [constVariableReference]
-Steer/DigitizerWorkflow/src/TPCDigitizerMTSpec.cxx:158:18: style: Variable 'worker' can be declared as reference to const [constVariableReference]
+Steer/DigitizerWorkflow/src/TPCDigitizerMTSpec.cxx:159:18: style: Variable 'worker' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx`
@@ -21489,7 +21500,7 @@ Steer/src/O2MCApplication.cxx:353:10: style: C-style pointer casting [cstyleCast
 Steer/src/O2MCApplication.cxx:1878:8: style: C-style pointer casting [cstyleCast]
 Steer/src/O2MCApplication.cxx:1929:8: style: C-style pointer casting [cstyleCast]
 Steer/src/O2MCApplication.cxx:197:13: style: Variable 'beginTrack' can be declared as reference to const [constVariableReference]
-Steer/src/O2MCApplication.cxx:2007:13: style: Variable 'hook' can be declared as reference to const [constVariableReference]
+Steer/src/O2MCApplication.cxx:2010:13: style: Variable 'hook' can be declared as reference to const [constVariableReference]
 ```
 
 #### `Steer/test/testHitProcessingManager.cxx`
@@ -22315,18 +22326,18 @@ run/o2sim_evalmat.cxx:30:9: style: Variable 'matmapP' can be declared as referen
 #### `run/o2sim_geometry_doctor.cxx`
 
 ```text
-run/o2sim_geometry_doctor.cxx:274:10: warning: Member variable 'Band::zlo' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:274:15: warning: Member variable 'Band::zhi' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:1294:10: warning: Member variable 'ContainerProposal::zlo' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:1294:15: warning: Member variable 'ContainerProposal::zhi' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:1294:20: warning: Member variable 'ContainerProposal::rmax' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:1295:7: warning: Member variable 'ContainerProposal::nDaughters' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:1296:8: warning: Member variable 'ContainerProposal::clearedByStrictMargin' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:1297:8: warning: Member variable 'ContainerProposal::sensitive' has no initializer. [uninitMemberVarNoCtor]
-run/o2sim_geometry_doctor.cxx:2105:7: style: Condition 'supportFromCache' is always false [knownConditionTrueFalse]
-run/o2sim_geometry_doctor.cxx:1872:53: style: Parameter 'doctor' can be declared as reference to const [constParameterReference]
-run/o2sim_geometry_doctor.cxx:1494:20: style: Variable 'global' can be declared as const array [constVariable]
-run/o2sim_geometry_doctor.cxx:1527:16: style: Variable 'global' can be declared as const array [constVariable]
+run/o2sim_geometry_doctor.cxx:282:10: warning: Member variable 'Band::zlo' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:282:15: warning: Member variable 'Band::zhi' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2002:10: warning: Member variable 'ContainerProposal::zlo' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2002:15: warning: Member variable 'ContainerProposal::zhi' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2002:20: warning: Member variable 'ContainerProposal::rmax' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2003:7: warning: Member variable 'ContainerProposal::nDaughters' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2004:8: warning: Member variable 'ContainerProposal::clearedByStrictMargin' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2005:8: warning: Member variable 'ContainerProposal::sensitive' has no initializer. [uninitMemberVarNoCtor]
+run/o2sim_geometry_doctor.cxx:2836:7: style: Condition 'supportFromCache' is always false [knownConditionTrueFalse]
+run/o2sim_geometry_doctor.cxx:2580:53: style: Parameter 'doctor' can be declared as reference to const [constParameterReference]
+run/o2sim_geometry_doctor.cxx:2202:20: style: Variable 'global' can be declared as const array [constVariable]
+run/o2sim_geometry_doctor.cxx:2235:16: style: Variable 'global' can be declared as const array [constVariable]
 ```
 
 #### `run/o2sim_parallel.cxx`
