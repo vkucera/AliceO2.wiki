@@ -8,21 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 190 |
-| total  | 190 |
+| `none` | 193 |
+| total  | 193 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 129 | 0.189 |
-| [`Framework`](#framework) | 43 | 0.366 |
-| [`GPU`](#gpu)             | 8 | 0.087 |
+| [`Detectors`](#detectors) | 129 | 0.188 |
+| [`Framework`](#framework) | 43 | 0.365 |
+| [`GPU`](#gpu)             | 11 | 0.119 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.147 |
-| total                     | 190 | 0.184 |
+| total                     | 193 | 0.186 |
 
 ## Issues
 
@@ -1092,6 +1092,24 @@ GPU/GPUTracking/utils/EmptyFile.cxx
 
 ```text
 GPU/GPUTracking/utils/qconfig.cxx
+```
+
+#### `GPU/GPUTracking/utils/qconfig_help.cxx`
+
+```text
+GPU/GPUTracking/utils/qconfig_help.cxx
+```
+
+#### `GPU/GPUTracking/utils/qconfig_print.cxx`
+
+```text
+GPU/GPUTracking/utils/qconfig_print.cxx
+```
+
+#### `GPU/GPUTracking/utils/qconfig_rtti.cxx`
+
+```text
+GPU/GPUTracking/utils/qconfig_rtti.cxx
 ```
 
 #### `GPU/GPUTracking/utils/qsem.cxx`
