@@ -8,21 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 193 |
-| total  | 193 |
+| `none` | 195 |
+| total  | 195 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 129 | 0.188 |
-| [`Framework`](#framework) | 43 | 0.365 |
-| [`GPU`](#gpu)             | 11 | 0.119 |
+| [`Detectors`](#detectors) | 129 | 0.187 |
+| [`Framework`](#framework) | 45 | 0.378 |
+| [`GPU`](#gpu)             | 11 | 0.118 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.147 |
-| total                     | 193 | 0.186 |
+| total                     | 195 | 0.187 |
 
 ## Issues
 
@@ -942,6 +942,12 @@ Framework/Core/test/test_ParallelPipeline.cxx
 Framework/Core/test/test_ParallelProducer.cxx
 ```
 
+#### `Framework/Core/test/test_PipelinedSourceEndOfStream.cxx`
+
+```text
+Framework/Core/test/test_PipelinedSourceEndOfStream.cxx
+```
+
 #### `Framework/Core/test/test_RegionInfoCallbackService.cxx`
 
 ```text
@@ -1024,6 +1030,12 @@ Framework/Core/test/test_Task.cxx
 
 ```text
 Framework/Core/test/test_TimePipeline.cxx
+```
+
+#### `Framework/Core/test/test_TimerForwardingEndOfStream.cxx`
+
+```text
+Framework/Core/test/test_TimerForwardingEndOfStream.cxx
 ```
 
 #### `Framework/Core/test/test_VariablePayloadSequenceWorkflow.cxx`
