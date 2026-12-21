@@ -8,21 +8,21 @@ To access the full raw file, add `.md` in the URL.
 
 | category | issues |
 |---|---|
-| `none` | 195 |
-| total  | 195 |
+| `none` | 201 |
+| total  | 201 |
 
 ### Per directory, per line
 
 | directory | issues | issues per 1000 lines |
 |---|---|---|
-| [`Detectors`](#detectors) | 129 | 0.187 |
-| [`Framework`](#framework) | 45 | 0.378 |
+| [`Detectors`](#detectors) | 135 | 0.193 |
+| [`Framework`](#framework) | 45 | 0.373 |
 | [`GPU`](#gpu)             | 11 | 0.118 |
 | [`Utilities`](#utilities) | 3 | 0.14 |
 | [`build`](#build)         | 1 | 62.5 |
 | [`cmake`](#cmake)         | 5 | 76.9 |
 | [`run`](#run)             | 1 | 0.147 |
-| total                     | 195 | 0.187 |
+| total                     | 201 | 0.19 |
 
 ## Issues
 
@@ -778,6 +778,42 @@ Detectors/TRD/simulation/macros/makeIonisationTables.cxx
 Detectors/Upgrades/ALICE3/GlobalReconstruction/reconstruction/src/TimeFrameGPU.cxx
 ```
 
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/test/testRICHGasReconstruction.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/test/testRICHGasReconstruction.cxx
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/test/testRICHReconstruction.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/test/testRICHReconstruction.cxx
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHElectronics.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHElectronics.cxx
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHResponse.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHResponse.cxx
+```
+
 #### `Detectors/Upgrades/ITS3/workflow/src/digit-reader-workflow.cxx`
 
 ```text
@@ -1076,64 +1112,64 @@ Framework/Utils/test/benchmark_RawParser.cxx
 
 ### GPU
 
-#### `GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx
 ```
 
-#### `GPU/GPUTracking/qa/genEvents.cxx`
+#### `GPU/GPUUtilities/qa/genEvents.cxx`
 
 ```text
-GPU/GPUTracking/qa/genEvents.cxx
+GPU/GPUUtilities/qa/genEvents.cxx
 ```
 
-#### `GPU/GPUTracking/utils/EmptyFile.cxx`
+#### `GPU/GPUUtilities/utils/EmptyFile.cxx`
 
 ```text
-GPU/GPUTracking/utils/EmptyFile.cxx
+GPU/GPUUtilities/utils/EmptyFile.cxx
 ```
 
-#### `GPU/GPUTracking/utils/qconfig.cxx`
+#### `GPU/GPUUtilities/utils/qconfig.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig.cxx
+GPU/GPUUtilities/utils/qconfig.cxx
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_help.cxx`
+#### `GPU/GPUUtilities/utils/qconfig_help.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_help.cxx
+GPU/GPUUtilities/utils/qconfig_help.cxx
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_print.cxx`
+#### `GPU/GPUUtilities/utils/qconfig_print.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_print.cxx
+GPU/GPUUtilities/utils/qconfig_print.cxx
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_rtti.cxx`
+#### `GPU/GPUUtilities/utils/qconfig_rtti.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_rtti.cxx
+GPU/GPUUtilities/utils/qconfig_rtti.cxx
 ```
 
-#### `GPU/GPUTracking/utils/qsem.cxx`
+#### `GPU/GPUUtilities/utils/qsem.cxx`
 
 ```text
-GPU/GPUTracking/utils/qsem.cxx
+GPU/GPUUtilities/utils/qsem.cxx
 ```
 
-#### `GPU/GPUTracking/utils/threadserver.cxx`
+#### `GPU/GPUUtilities/utils/threadserver.cxx`
 
 ```text
-GPU/GPUTracking/utils/threadserver.cxx
+GPU/GPUUtilities/utils/threadserver.cxx
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastTransformQA.cxx`

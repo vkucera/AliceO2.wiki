@@ -9,15 +9,15 @@ To access the full raw file, add `.md` in the URL.
 | category | issues |
 |---|---|
 | `build/explicit_make_pair`      | 6 |
-| `build/include`                 | 424 |
-| `build/include_subdir`          | 132 |
-| `build/include_what_you_use`    | 6186 |
+| `build/include`                 | 425 |
+| `build/include_subdir`          | 135 |
+| `build/include_what_you_use`    | 6249 |
 | `build/printf_format`           | 8 |
 | `build/storage_class`           | 80 |
 | `legal/copyright`               | 105 |
-| `readability/braces`            | 1308 |
-| `readability/casting`           | 4726 |
-| `readability/check`             | 202 |
+| `readability/braces`            | 1321 |
+| `readability/casting`           | 4820 |
+| `readability/check`             | 243 |
 | `readability/inheritance`       | 19 |
 | `readability/multiline_comment` | 7 |
 | `readability/multiline_string`  | 4 |
@@ -25,20 +25,20 @@ To access the full raw file, add `.md` in the URL.
 | `runtime/arrays`                | 197 |
 | `runtime/casting`               | 1 |
 | `runtime/explicit`              | 837 |
-| `runtime/int`                   | 4000 |
+| `runtime/int`                   | 4040 |
 | `runtime/operator`              | 2 |
 | `runtime/printf`                | 156 |
 | `runtime/string`                | 147 |
 | `runtime/threadsafe_fn`         | 43 |
-| `whitespace/comma`              | 6219 |
+| `whitespace/comma`              | 6220 |
 | `whitespace/empty_if_body`      | 3 |
 | `whitespace/end_of_line`        | 1 |
-| `whitespace/ending_newline`     | 351 |
-| `whitespace/forcolon`           | 3 |
+| `whitespace/ending_newline`     | 350 |
+| `whitespace/forcolon`           | 6 |
 | `whitespace/indent`             | 218 |
-| `whitespace/operators`          | 20 |
+| `whitespace/operators`          | 35 |
 | `whitespace/tab`                | 27 |
-| total                           | 25491 |
+| total                           | 25764 |
 
 ### Per directory, per line
 
@@ -46,12 +46,12 @@ To access the full raw file, add `.md` in the URL.
 |---|---|---|
 | [`Algorithm`](#algorithm)                   | 6 | 10.2 |
 | [`CCDB`](#ccdb)                             | 288 | 46.7 |
-| [`Common`](#common)                         | 362 | 14.4 |
-| [`DataFormats`](#dataformats)               | 1249 | 23.9 |
-| [`Detectors`](#detectors)                   | 18135 | 26.3 |
+| [`Common`](#common)                         | 382 | 13.3 |
+| [`DataFormats`](#dataformats)               | 1250 | 23.9 |
+| [`Detectors`](#detectors)                   | 18332 | 26.2 |
 | [`EventVisualisation`](#eventvisualisation) | 207 | 27.6 |
 | [`Examples`](#examples)                     | 1 | 4.55 |
-| [`Framework`](#framework)                   | 2661 | 22.4 |
+| [`Framework`](#framework)                   | 2716 | 22.5 |
 | [`GPU`](#gpu)                               | 1457 | 15.6 |
 | [`Generators`](#generators)                 | 193 | 19.2 |
 | [`Steer`](#steer)                           | 143 | 16 |
@@ -59,7 +59,7 @@ To access the full raw file, add `.md` in the URL.
 | [`build`](#build)                           | 1 | 62.5 |
 | [`macro`](#macro)                           | 128 | 32.7 |
 | [`run`](#run)                               | 183 | 27 |
-| total                                       | 25491 | 24.4 |
+| total                                       | 25764 | 24.3 |
 
 ## Issues
 
@@ -535,10 +535,11 @@ Common/DCAFitter/GPU/cuda/test/testDCAFitterNGPU.cxx:1086:  Could not find a new
 #### `Common/DCAFitter/include/DCAFitter/DCAFitterN.h`
 
 ```text
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1422:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1350:  Add #include <string> for string  [build/include_what_you_use] [4]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1471:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-Common/DCAFitter/include/DCAFitter/DCAFitterN.h:1490:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:302:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:2188:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:2104:  Add #include <string> for string  [build/include_what_you_use] [4]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:2237:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+Common/DCAFitter/include/DCAFitter/DCAFitterN.h:2256:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h`
@@ -556,8 +557,10 @@ Common/DCAFitter/include/DCAFitter/FwdDCAFitterN.h:365:  Add #include <utility> 
 #### `Common/DCAFitter/test/testDCAFitterN.cxx`
 
 ```text
-Common/DCAFitter/test/testDCAFitterN.cxx:539:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Common/DCAFitter/test/testDCAFitterN.cxx:551:  Add #include <string> for string  [build/include_what_you_use] [4]
+Common/DCAFitter/test/testDCAFitterN.cxx:297:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Common/DCAFitter/test/testDCAFitterN.cxx:463:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Common/DCAFitter/test/testDCAFitterN.cxx:654:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Common/DCAFitter/test/testDCAFitterN.cxx:666:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Common/Field/include/Field/MagFieldFast.h`
@@ -831,7 +834,29 @@ Common/SimConfig/src/SimConfig.cxx:564:  Add #include <string> for string  [buil
 #### `Common/TrackTools/include/TrackTools/TrackGeometry.h`
 
 ```text
-Common/TrackTools/include/TrackTools/TrackGeometry.h:821:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Common/TrackTools/include/TrackTools/TrackGeometry.h:849:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Common/TrackTools/include/TrackTools/TrackGeometry.h:3732:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+```
+
+#### `Common/TrackTools/test/testTrackGeometry.C`
+
+```text
+Common/TrackTools/test/testTrackGeometry.C:209:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:226:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:227:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:277:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:311:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:322:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:368:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:400:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:436:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:465:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:547:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:553:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:698:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:701:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:808:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Common/TrackTools/test/testTrackGeometry.C:837:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Common/Utils/include/CommonUtils/BoostHistogramUtils.h`
@@ -2389,16 +2414,17 @@ DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:36: 
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:36:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:46:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:63:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:64:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:66:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:66:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:64:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:65:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:67:  You don't need a ; after a }  [readability/braces] [4]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:67:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:68:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:69:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:70:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:72:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:68:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:69:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:70:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:71:  You don't need a ; after a }  [readability/braces] [4]
 DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:73:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:78:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:74:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TimeDeadMap.h:79:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/include/DataFormatsITSMFT/TopologyDictionary.h`
@@ -2481,15 +2507,16 @@ DataFormats/Detectors/ITSMFT/common/src/ROFRecord.cxx:36:  Add #include <string>
 
 ```text
 DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:38:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:52:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:77:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:79:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:85:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:89:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:95:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:45:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:60:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:86:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:88:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:94:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:98:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:80:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
-DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:85:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:104:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:107:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:89:  Add #include <algorithm> for transform  [build/include_what_you_use] [4]
+DataFormats/Detectors/ITSMFT/common/src/TimeDeadMap.cxx:94:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/Detectors/ITSMFT/common/src/TopologyDictionary.cxx`
@@ -3437,14 +3464,14 @@ DataFormats/Headers/include/Headers/DataHeader.h:220:  Single-parameter construc
 DataFormats/Headers/include/Headers/DataHeader.h:245:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 DataFormats/Headers/include/Headers/DataHeader.h:263:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 DataFormats/Headers/include/Headers/DataHeader.h:366:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-DataFormats/Headers/include/Headers/DataHeader.h:512:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:518:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:520:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:526:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:537:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:542:  You don't need a ; after a }  [readability/braces] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:544:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-DataFormats/Headers/include/Headers/DataHeader.h:549:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:513:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:519:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:521:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:527:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:538:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:543:  You don't need a ; after a }  [readability/braces] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:545:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+DataFormats/Headers/include/Headers/DataHeader.h:550:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
 #### `DataFormats/Headers/include/Headers/DataHeaderHelpers.h`
@@ -3513,18 +3540,17 @@ DataFormats/Headers/src/STFHeader.cxx:17:  Add #include <string> for string  [bu
 #### `DataFormats/Headers/test/testDataHeader.cxx`
 
 ```text
-DataFormats/Headers/test/testDataHeader.cxx:39:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-DataFormats/Headers/test/testDataHeader.cxx:224:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:226:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:229:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:231:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:233:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:236:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:238:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-DataFormats/Headers/test/testDataHeader.cxx:138:  Add #include <string> for string  [build/include_what_you_use] [4]
-DataFormats/Headers/test/testDataHeader.cxx:183:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
-DataFormats/Headers/test/testDataHeader.cxx:197:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-DataFormats/Headers/test/testDataHeader.cxx:198:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+DataFormats/Headers/test/testDataHeader.cxx:40:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+DataFormats/Headers/test/testDataHeader.cxx:225:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:227:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:230:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:232:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:234:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:237:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:239:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+DataFormats/Headers/test/testDataHeader.cxx:139:  Add #include <string> for string  [build/include_what_you_use] [4]
+DataFormats/Headers/test/testDataHeader.cxx:184:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+DataFormats/Headers/test/testDataHeader.cxx:199:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 ```
 
 #### `DataFormats/MemoryResources/include/MemoryResources/MemoryResources.h`
@@ -5378,7 +5404,7 @@ Detectors/Align/include/O2Align/DOFSet.h:112:  Single-parameter constructors sho
 #### `Detectors/Align/include/O2Align/Detector.h`
 
 ```text
-Detectors/Align/include/O2Align/Detector.h:107:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/include/O2Align/Detector.h:108:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Detectors/Align/include/O2Align/DetectorPVT.h`
@@ -5403,7 +5429,7 @@ Detectors/Align/include/O2Align/DetectorTRD.h:54:  Add #include <memory> for uni
 #### `Detectors/Align/include/O2Align/Params.h`
 
 ```text
-Detectors/Align/include/O2Align/Params.h:195:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Align/include/O2Align/Params.h:210:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/include/O2Align/SensorTPC.h`
@@ -5434,13 +5460,41 @@ Detectors/Align/scripts/CreateTimeSlots.C:122:  Use int16_t/int64_t/etc, rather 
 Detectors/Align/scripts/CreateTimeSlots.C:124:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
+#### `Detectors/Align/scripts/MFTResid.C`
+
+```text
+Detectors/Align/scripts/MFTResid.C:244:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:249:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:250:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:351:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:358:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:359:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:360:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:443:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:457:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:497:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:498:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/MFTResid.C:606:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+```
+
+#### `Detectors/Align/scripts/ResidHistoUtils.h`
+
+```text
+Detectors/Align/scripts/ResidHistoUtils.h:115:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/scripts/ResidHistoUtils.h:139:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
+Detectors/Align/scripts/ResidHistoUtils.h:140:  Using C-style cast.  Use reinterpret_cast<TH1*>(...) instead  [readability/casting] [4]
+Detectors/Align/scripts/ResidHistoUtils.h:279:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Align/scripts/ResidHistoUtils.h:394:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Align/scripts/ResidHistoUtils.h:395:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+```
+
 #### `Detectors/Align/scripts/TRDTOFResid.C`
 
 ```text
-Detectors/Align/scripts/TRDTOFResid.C:290:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Align/scripts/TRDTOFResid.C:295:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Align/scripts/TRDTOFResid.C:296:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Align/scripts/TRDTOFResid.C:531:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/TRDTOFResid.C:238:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/TRDTOFResid.C:243:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/TRDTOFResid.C:244:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/scripts/TRDTOFResid.C:369:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
 #### `Detectors/Align/scripts/algDump.C`
@@ -5467,29 +5521,45 @@ Detectors/Align/src/AlignGeomUtils.cxx:380:  Add #include <vector> for vector<> 
 #### `Detectors/Align/src/AlignmentSpec.cxx`
 
 ```text
-Detectors/Align/src/AlignmentSpec.cxx:472:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Align/src/AlignmentSpec.cxx:901:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:914:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:928:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:953:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:965:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1084:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1613:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1663:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1808:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1962:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1981:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2169:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2290:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2682:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/Align/src/AlignmentSpec.cxx:846:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1445:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:1890:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2319:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2477:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2507:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2611:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Align/src/AlignmentSpec.cxx:2662:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:713:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:726:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:740:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:765:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:777:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:896:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1358:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1408:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1553:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1707:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1726:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1914:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2035:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2446:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Align/src/AlignmentSpec.cxx:653:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:1635:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2064:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2233:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2263:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2367:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpec.cxx:2425:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Align/src/AlignmentSpecFwd.cxx`
+
+```text
+Detectors/Align/src/AlignmentSpecFwd.cxx:665:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpecFwd.cxx:691:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Align/src/AlignmentSpecImpl.h`
+
+```text
+Detectors/Align/src/AlignmentSpecImpl.h:400:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Align/src/AlignmentSpecImpl.h:203:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpecImpl.h:335:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpecImpl.h:362:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpecImpl.h:438:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Align/src/AlignmentSpecImpl.h:443:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/src/AlignmentTypes.cxx`
@@ -5521,6 +5591,13 @@ Detectors/Align/src/DetectorITS.cxx:63:  If an else has a brace on one side, it 
 Detectors/Align/src/DetectorITS.cxx:609:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/Align/src/DetectorMFT.cxx`
+
+```text
+Detectors/Align/src/DetectorMFT.cxx:41:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/Align/src/DetectorMFT.cxx:170:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Align/src/DetectorPVT.cxx`
 
 ```text
@@ -5549,6 +5626,12 @@ Detectors/Align/src/DetectorTPC.cxx:310:  Add #include <vector> for vector<>  [b
 Detectors/Align/src/DetectorTRD.cxx:252:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/Align/src/FwdTrackFit.cxx`
+
+```text
+Detectors/Align/src/FwdTrackFit.cxx:203:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Align/src/MisalignmentUtils.cxx`
 
 ```text
@@ -5558,7 +5641,7 @@ Detectors/Align/src/MisalignmentUtils.cxx:318:  Add #include <string> for string
 #### `Detectors/Align/src/ProcessingStats.cxx`
 
 ```text
-Detectors/Align/src/ProcessingStats.cxx:149:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Align/src/ProcessingStats.cxx:171:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/src/SensorITS.cxx`
@@ -5601,19 +5684,19 @@ Detectors/Align/src/Volume.cxx:2050:  Add #include <string> for string  [build/i
 #### `Detectors/Align/src/WeakModes.cxx`
 
 ```text
-Detectors/Align/src/WeakModes.cxx:312:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Align/src/WeakModes.cxx:437:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/Align/src/WeakModes.cxx:494:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Detectors/Align/src/WeakModes.cxx:558:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/Align/src/WeakModes.cxx:585:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Align/src/WeakModes.cxx:316:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Align/src/WeakModes.cxx:441:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Align/src/WeakModes.cxx:498:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Detectors/Align/src/WeakModes.cxx:562:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/Align/src/WeakModes.cxx:589:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/src/alignment-workflow.cxx`
 
 ```text
-Detectors/Align/src/alignment-workflow.cxx:61:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Align/src/alignment-workflow.cxx:74:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Align/src/alignment-workflow.cxx:117:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Align/src/alignment-workflow.cxx:63:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Align/src/alignment-workflow.cxx:79:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Align/src/alignment-workflow.cxx:156:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Align/src/milleReplay.cxx`
@@ -5963,6 +6046,19 @@ Detectors/Base/test/testMatBudLUT.cxx:27:  Add #include <string> for string  [bu
 Detectors/Base/test/testO2Tessellated.cxx:36:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/Base/test/testO2Tessellated.cxx:45:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/Base/test/testO2Tessellated.cxx:111:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Base/test/testPropagateToR.cxx`
+
+```text
+Detectors/Base/test/testPropagateToR.cxx:103:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:104:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:111:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:112:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:113:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:115:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:133:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Base/test/testPropagateToR.cxx:197:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 ```
 
 #### `Detectors/CADSupport/include/CADSupport/O2BVHSurfaceSolid.h`
@@ -11690,24 +11786,24 @@ Detectors/ForwardAlign/src/millerecord-writer-workflow.cxx:41:  Could not find a
 #### `Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h`
 
 ```text
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:33:  Do not include .inc files from other packages  [build/include] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:263:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:264:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:270:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:271:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:438:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:309:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:442:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:34:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:265:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:266:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:272:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:273:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:443:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:313:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GLOQC/include/GLOQC/MatchITSTPCQC.h:447:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GLOQC/src/MatchITSTPCQC.cxx`
 
 ```text
-Detectors/GLOQC/src/MatchITSTPCQC.cxx:1031:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GLOQC/src/MatchITSTPCQC.cxx:1124:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GLOQC/src/MatchITSTPCQC.cxx:1032:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GLOQC/src/MatchITSTPCQC.cxx:1125:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GLOQC/src/MatchITSTPCQC.cxx:470:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/GLOQC/src/MatchITSTPCQC.cxx:1115:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GLOQC/src/MatchITSTPCQC.cxx:1214:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GLOQC/src/MatchITSTPCQC.cxx:1116:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GLOQC/src/MatchITSTPCQC.cxx:1252:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GRP/calibration/include/GRPCalibration/GRPDCSDPsProcessor.h`
@@ -11977,10 +12073,9 @@ Detectors/GlobalTracking/include/GlobalTracking/MatchTOF.h:338:  Add #include <m
 #### `Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h`
 
 ```text
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:458:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:589:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:596:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:798:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:447:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:578:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/include/GlobalTracking/MatchTPCITS.h:773:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTracking/include/GlobalTracking/TrackCuts.h`
@@ -12139,29 +12234,28 @@ Detectors/GlobalTracking/src/MatchTPCITS.cxx:636:  Using C-style cast.  Use stat
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:777:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:778:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:786:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:959:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:979:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1050:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1051:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1502:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1510:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1577:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1578:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1933:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2024:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2083:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2192:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:957:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:977:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1048:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1049:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1500:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1508:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1575:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1576:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1931:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2022:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2081:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2190:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2254:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:2256:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2258:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2275:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2314:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2774:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:3237:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2273:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2312:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:3228:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/GlobalTracking/src/MatchTPCITS.cxx:546:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:1483:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2366:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2492:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTracking/src/MatchTPCITS.cxx:2792:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:1481:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2364:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2490:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTracking/src/MatchTPCITS.cxx:2784:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/helpers/src/GlobalTrackClusterReader.cxx`
@@ -12188,17 +12282,17 @@ Detectors/GlobalTrackingWorkflow/include/GlobalTrackingWorkflow/StrangenessTrack
 #### `Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h`
 
 ```text
-Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h:32:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h:42:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h:52:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h:33:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h:43:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/qc/include/GlobalTrackingWorkflowQC/ITSTPCMatchingQCSpec.h:54:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx`
 
 ```text
-Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx:129:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx:131:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx:142:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx:139:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx:141:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/qc/src/ITSTPCMatchingQCSpec.cxx:153:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/qc/src/itstpc-matching-qc-workflow.cxx`
@@ -12446,15 +12540,15 @@ Detectors/GlobalTrackingWorkflow/src/TOFMatcherSpec.cxx:263:  Add #include <memo
 ```text
 Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:46:  "GlobalTracking/MatchTPCITSParams.h" already included at ./Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:18  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:108:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:288:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx:290:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx`
 
 ```text
 Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:42:  You don't need a ; after a }  [readability/braces] [4]
-Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:150:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:157:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:149:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/src/VertexTrackMatcherSpec.cxx:156:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/src/cosmic-ext-reader-workflow.cxx`
@@ -12659,9 +12753,9 @@ Detectors/GlobalTrackingWorkflow/study/src/CheckResidSpec.cxx:1646:  Add #includ
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:71:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:96:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:245:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:301:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:95:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:242:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/DumpTracks.cxx:298:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/HistoManager.cxx`
@@ -12687,24 +12781,24 @@ Detectors/GlobalTrackingWorkflow/study/src/ITSOffsStudy.cxx:161:  Add #include <
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:42:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:32  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:81:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:231:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:709:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:719:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:730:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:752:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:818:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:848:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:869:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:947:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:956:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:980:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1069:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1078:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1086:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1116:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1133:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1138:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1153:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1313:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:713:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:723:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:734:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:756:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:822:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:852:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:873:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:951:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:960:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:984:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1073:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1082:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1090:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1120:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1137:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1142:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1157:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/SVStudy.cxx:1317:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TPCClusSelector.cxx`
@@ -12729,12 +12823,12 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCDataFilter.cxx:311:  Add #include 
 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:147:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:172:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:298:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:171:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:297:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:300:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:301:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:302:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:97:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:414:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:413:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx`
@@ -12742,32 +12836,32 @@ Detectors/GlobalTrackingWorkflow/study/src/TPCTrackStudy.cxx:414:  Add #include 
 ```text
 Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:48:  "DataFormatsFT0/RecPoints.h" already included at ./Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:32  [build/include] [4]
 Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:59:  Do not include .inc files from other packages  [build/include] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:126:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:321:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:367:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:375:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:380:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:398:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:410:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:416:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:419:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:456:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:739:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:776:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:787:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:914:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:947:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1064:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1065:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1193:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1311:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1312:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1376:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1377:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1505:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:832:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1554:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1631:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:127:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:323:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:369:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:377:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:382:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:400:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:412:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:418:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:421:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:458:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:741:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:778:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:789:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:916:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:949:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1066:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1067:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1195:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1313:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1314:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1378:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1379:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1536:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:834:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1585:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/GlobalTrackingWorkflow/study/src/TrackMCStudy.cxx:1662:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/GlobalTrackingWorkflow/study/src/TrackingStudy.cxx`
@@ -15965,9 +16059,10 @@ Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/ChipMappingM
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:85:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:204:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:255:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:86:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:146:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:221:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/Clusterer.h:268:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/include/ITSMFTReconstruction/DecodingStat.h`
@@ -16160,10 +16255,10 @@ Detectors/ITSMFT/common/reconstruction/src/ChipMappingMFT.cxx:1760:  Add #includ
 ```text
 Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:92:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:171:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:276:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:278:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:255:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:257:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:83:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:273:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/src/Clusterer.cxx:252:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/reconstruction/src/DecodingStat.cxx`
@@ -16252,8 +16347,8 @@ Detectors/ITSMFT/common/reconstruction/src/TopologyFastSimulation.cxx:26:  Add #
 #### `Detectors/ITSMFT/common/reconstruction/test/testClusterer.cxx`
 
 ```text
-Detectors/ITSMFT/common/reconstruction/test/testClusterer.cxx:59:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/reconstruction/test/testClusterer.cxx:135:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/reconstruction/test/testClusterer.cxx:62:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/reconstruction/test/testClusterer.cxx:146:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/AlpideSignalTrapezoid.h`
@@ -16704,9 +16799,9 @@ Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClusterReaderSpec.h:77: 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h`
 
 ```text
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:43:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:48:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:51:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:44:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:49:  Add #include <memory> for shared_ptr<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/ClustererSpec.h:52:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/include/ITSMFTWorkflow/DeadMapBuilderSpec.h`
@@ -16768,12 +16863,12 @@ Detectors/ITSMFT/common/workflow/src/ClusterWriterSpec.cxx:65:  Add #include <st
 #### `Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx`
 
 ```text
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:157:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:234:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:241:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:56:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:296:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:297:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:158:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:235:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:242:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:57:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:306:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/ITSMFT/common/workflow/src/ClustererSpec.cxx:307:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/ITSMFT/common/workflow/src/DeadMapBuilderSpec.cxx`
@@ -20152,10 +20247,10 @@ Detectors/MUON/MID/Simulation/test/testGeometry.cxx:63:  Add #include <vector> f
 #### `Detectors/MUON/MID/Simulation/test/testSimulation.cxx`
 
 ```text
-Detectors/MUON/MID/Simulation/test/testSimulation.cxx:552:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/MUON/MID/Simulation/test/testSimulation.cxx:556:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/MUON/MID/Simulation/test/testSimulation.cxx:567:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
-Detectors/MUON/MID/Simulation/test/testSimulation.cxx:590:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/MUON/MID/Simulation/test/testSimulation.cxx:551:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/MUON/MID/Simulation/test/testSimulation.cxx:555:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/MUON/MID/Simulation/test/testSimulation.cxx:566:  Add #include <algorithm> for copy  [build/include_what_you_use] [4]
+Detectors/MUON/MID/Simulation/test/testSimulation.cxx:589:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/MUON/MID/TestingSimTools/src/TrackGenerator.cxx`
@@ -23443,25 +23538,25 @@ Detectors/TPC/calibration/SpacePoints/src/ResidualAggregator.cxx:391:  Add #incl
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:40:  Do not include .inc files from other packages  [build/include] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:99:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:247:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:530:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:556:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:677:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:724:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:767:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:832:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:916:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1036:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1037:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1040:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1089:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1150:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1220:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1236:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1311:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:532:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:558:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:679:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:726:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:771:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:840:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:924:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1044:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1045:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1048:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1097:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1159:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1232:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1248:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1323:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:159:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1014:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1333:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1523:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1022:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1345:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx:1535:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx`
@@ -26184,14 +26279,14 @@ Detectors/TPC/workflow/src/TPCPressureTemperatureSpec.cxx:96:  Add #include <mem
 #### `Detectors/TPC/workflow/src/TPCRefitter.cxx`
 
 ```text
-Detectors/TPC/workflow/src/TPCRefitter.cxx:163:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:420:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:424:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:637:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:640:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:641:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:171:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/TPC/workflow/src/TPCRefitter.cxx:755:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:162:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:418:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:422:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:635:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:638:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:639:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:170:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TPC/workflow/src/TPCRefitter.cxx:753:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TPC/workflow/src/TPCScalerSpec.cxx`
@@ -27751,7 +27846,7 @@ Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingQCSpec.h:143:  Add #
 #### `Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h`
 
 ```text
-Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:114:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h:113:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/include/TRDWorkflow/TRDPulseHeightSpec.h`
@@ -27958,13 +28053,13 @@ Detectors/TRD/workflow/src/TRDEventDisplayFeedWorkflow.cxx:35:  Add #include <st
 
 ```text
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:49:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:484:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:485:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:486:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:139:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:242:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:984:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1010:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
-Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1086:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:241:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:983:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1009:  Add #include <memory> for make_shared<>  [build/include_what_you_use] [4]
+Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx:1085:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/TRD/workflow/src/TRDTrackletTransformerSpec.cxx`
@@ -28360,20 +28455,20 @@ Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:40:  "DataFormatsIOT
 Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:41:  "IOTOFReconstruction/TopologyClassifier.h" already included at ./Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:27  [build/include] [4]
 Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:42:  "ITSMFTSimulation/Hit.h" already included at ./Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:28  [build/include] [4]
 Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:103:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:144:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:145:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:174:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:262:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:298:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:148:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:149:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:178:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:266:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckClustersIOTOF.C:302:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C`
 
 ```text
 Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:89:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:129:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:165:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:194:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:133:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:169:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/IOTOF/macros/CheckDigitsIOTOF.C:198:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/IOTOF/macros/CheckTimeResolutionIOTOF.C`
@@ -28631,6 +28726,20 @@ Detectors/Upgrades/ALICE3/RICH/base/include/RICHBase/GeometryTGeo.h:55:  Add #in
 Detectors/Upgrades/ALICE3/RICH/base/include/RICHBase/GeometryTGeo.h:60:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
+#### `Detectors/Upgrades/ALICE3/RICH/base/include/RICHBase/ResolutionTable.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/base/include/RICHBase/ResolutionTable.h:63:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/base/src/DigitizationGeometry.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/base/src/DigitizationGeometry.cxx:57:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/base/src/DigitizationGeometry.cxx:108:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/base/src/DigitizationGeometry.cxx:56:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Upgrades/ALICE3/RICH/base/src/GeometryTGeo.cxx`
 
 ```text
@@ -28651,12 +28760,117 @@ Detectors/Upgrades/ALICE3/RICH/base/src/GeometryTGeo.cxx:90:  Could not find a n
 Detectors/Upgrades/ALICE3/RICH/base/src/RICHBaseParam.cxx:14:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
+#### `Detectors/Upgrades/ALICE3/RICH/base/src/Segmentation.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/base/src/Segmentation.cxx:44:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/ForeignTruth.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/ForeignTruth.h:25:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/ForeignTruth.h:49:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/GasReconstruction.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/GasReconstruction.h:36:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/GasReconstruction.h:56:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/ReadoutCalibration.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/ReadoutCalibration.h:158:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/include/RICHReconstruction/ReadoutCalibration.h:100:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/src/CherenkovReconstruction.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/CherenkovReconstruction.cxx:47:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/CherenkovReconstruction.cxx:106:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/CherenkovReconstruction.cxx:186:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/src/clusterizeRICH.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/clusterizeRICH.cxx:29:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/src/debugRICHReconstruction.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/debugRICHReconstruction.cxx:133:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/debugRICHReconstruction.cxx:152:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:467:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:659:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:681:  You don't need a ; after a }  [readability/braces] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:730:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:894:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:559:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:566:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHAerogel.cxx:879:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:160:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:165:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:322:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:393:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:407:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:408:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:410:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:411:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:641:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:884:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:581:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:630:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:687:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:883:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/reconstruction/src/reconstructRICHGas.cxx:894:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/reconstruction/test/testRICHReconstruction.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/reconstruction/test/testRICHReconstruction.cxx:88:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h:177:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h:247:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h:146:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h:212:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h:244:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ContinuousPulseSpool.h:249:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h`
 
 ```text
-Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:35:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:105:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:130:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:36:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:74:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:125:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Detector.h:150:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ElectronicsResponse.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/ElectronicsResponse.h:118:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/RICHRing.h`
@@ -28666,41 +28880,192 @@ Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/RICHRing.h:123:
 Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/RICHRing.h:144:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 ```
 
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Readout.h`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Readout.h:81:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Readout.h:117:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/include/RICHSimulation/Readout.h:139:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
 #### `Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:361:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:672:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:673:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:674:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:676:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:677:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:679:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:680:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:681:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:682:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:938:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:939:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:940:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:941:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:943:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:944:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:945:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:946:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:948:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:949:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:950:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:951:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1080:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:209:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:473:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:784:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:785:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:786:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:788:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:789:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:791:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:792:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:793:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:794:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:823:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1123:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1124:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1125:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1126:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1128:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1129:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1130:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1131:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1133:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1134:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1135:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:1136:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Detector.cxx:171:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/Digitizer.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Digitizer.cxx:31:  Do not include .inc files from other packages  [build/include] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Digitizer.cxx:41:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Digitizer.cxx:82:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/Digitizer.cxx:162:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:96:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:646:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:648:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:664:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:678:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:910:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:544:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:715:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:780:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:840:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:860:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/ElectronicsResponse.cxx:972:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:386:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:161:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:593:  Add #include <string> for string  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:694:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:416:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:172:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:632:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/RICHRing.cxx:733:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:225:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:228:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:231:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:234:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:397:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:406:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:711:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:862:  Missing space around colon in range-based for loop  [whitespace/forcolon] [2]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:863:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:864:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:865:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:866:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:866:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:867:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:868:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:869:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:870:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:871:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:872:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:873:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:874:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:875:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:878:  Missing space around colon in range-based for loop  [whitespace/forcolon] [2]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:880:  Missing space around colon in range-based for loop  [whitespace/forcolon] [2]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:880:  Missing space after ,  [whitespace/comma] [3]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:882:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:929:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:989:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1007:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1014:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1090:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1117:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1171:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1181:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1184:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1224:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1227:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1335:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1353:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:65:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1189:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICH.cxx:1257:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:180:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:187:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:204:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:206:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:219:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:343:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/digitizeRICHTracks.cxx:387:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:99:  Missing spaces around ==  [whitespace/operators] [3]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:100:  Missing spaces around =  [whitespace/operators] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:139:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:147:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:151:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:157:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:161:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:167:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:170:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:171:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:179:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:184:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:195:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:199:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:203:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:223:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:83:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:84:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/src/scanRICHElectronics.cxx:182:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHElectronics.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHElectronics.cxx:161:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHElectronics.cxx:270:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHElectronics.cxx:264:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:72:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:73:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:80:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:81:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:186:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:199:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:228:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:92:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:108:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:113:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:218:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHReadout.cxx:240:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHResponse.cxx`
+
+```text
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHResponse.cxx:43:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/RICH/simulation/test/testRICHResponse.cxx:71:  Using deprecated casting style.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/FT3/base/include/FT3Base/GeometryTGeo.h`
@@ -28987,6 +29352,13 @@ Detectors/Upgrades/ALICE3/TRKFT3/TRK/simulation/src/VDLayer.cxx:601:  Could not 
 Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C:78:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
+#### `Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/Clusterer.h`
+
+```text
+Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/Clusterer.h:124:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/Clusterer.h:130:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+```
+
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/ClustererACTS.h`
 
 ```text
@@ -29010,11 +29382,10 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/BuildTopologyDictiona
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:304:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:376:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:378:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:306:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:308:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:83:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:440:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx:370:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/ClustererACTS.cxx`
@@ -29059,10 +29430,15 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digi
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:111:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:166:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:167:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:188:  Add #include <string> for string  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:136:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:191:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:192:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:193:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:196:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:197:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:198:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:199:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/Digitizer.h:222:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/PreDigit.h`
@@ -29089,16 +29465,17 @@ Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/DigiParams.cxx:93:  Add #
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx`
 
 ```text
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:110:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:172:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:294:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:295:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:296:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:297:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:331:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:397:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:404:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:475:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:116:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:178:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:317:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:318:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:319:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:320:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:355:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:356:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:431:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:438:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/src/Digitizer.cxx:752:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/include/TRKWorkflow/ClustererSpec.h`
@@ -29428,8 +29805,9 @@ Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/BuildTopologyD
 #### `Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/Clusterer.h`
 
 ```text
-Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/Clusterer.h:86:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/Clusterer.h:205:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/Clusterer.h:88:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/Clusterer.h:139:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/Clusterer.h:214:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/reconstruction/include/ITS3Reconstruction/IOUtils.h`
@@ -29511,10 +29889,10 @@ Detectors/Upgrades/ITS3/reconstruction/src/BuildTopologyDictionary.cxx:357:  Add
 ```text
 Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:94:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:172:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:275:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:277:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:254:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:256:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:85:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:272:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Upgrades/ITS3/reconstruction/src/Clusterer.cxx:251:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Upgrades/ITS3/reconstruction/src/IOUtils.cxx`
@@ -29834,8 +30212,8 @@ Detectors/Vertexing/include/DetectorsVertexing/SVertexerParams.h:48:  Using depr
 #### `Detectors/Vertexing/include/DetectorsVertexing/VertexTrackMatcher.h`
 
 ```text
-Detectors/Vertexing/include/DetectorsVertexing/VertexTrackMatcher.h:72:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Detectors/Vertexing/include/DetectorsVertexing/VertexTrackMatcher.h:74:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/include/DetectorsVertexing/VertexTrackMatcher.h:71:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/include/DetectorsVertexing/VertexTrackMatcher.h:73:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/src/PVertexer.cxx`
@@ -29875,12 +30253,12 @@ Detectors/Vertexing/src/SVertexer.cxx:137:  Using C-style cast.  Use static_cast
 Detectors/Vertexing/src/SVertexer.cxx:223:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Vertexing/src/SVertexer.cxx:232:  Using deprecated casting style.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Vertexing/src/SVertexer.cxx:259:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Detectors/Vertexing/src/SVertexer.cxx:937:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Detectors/Vertexing/src/SVertexer.cxx:945:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Detectors/Vertexing/src/SVertexer.cxx:252:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Vertexing/src/SVertexer.cxx:494:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Detectors/Vertexing/src/SVertexer.cxx:500:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-Detectors/Vertexing/src/SVertexer.cxx:843:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Detectors/Vertexing/src/SVertexer.cxx:954:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/src/SVertexer.cxx:495:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/src/SVertexer.cxx:501:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
+Detectors/Vertexing/src/SVertexer.cxx:851:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Detectors/Vertexing/src/SVertexer.cxx:962:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/src/VertexTrackMatcher.cxx`
@@ -29889,7 +30267,7 @@ Detectors/Vertexing/src/SVertexer.cxx:954:  Add #include <unordered_map> for uno
 Detectors/Vertexing/src/VertexTrackMatcher.cxx:65:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/Vertexing/src/VertexTrackMatcher.cxx:66:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 Detectors/Vertexing/src/VertexTrackMatcher.cxx:78:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Detectors/Vertexing/src/VertexTrackMatcher.cxx:233:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Detectors/Vertexing/src/VertexTrackMatcher.cxx:232:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
 ```
 
 #### `Detectors/Vertexing/test/PVFromPool.C`
@@ -37996,13 +38374,13 @@ Framework/AODNative/src/Codecs.cxx:313:  Add #include <algorithm> for min  [buil
 
 ```text
 Framework/AODNative/src/Container.cxx:135:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/AODNative/src/Container.cxx:199:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/AODNative/src/Container.cxx:214:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/AODNative/src/Container.cxx:321:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/AODNative/src/Container.cxx:368:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/AODNative/src/Container.cxx:386:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/AODNative/src/Container.cxx:413:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Framework/AODNative/src/Container.cxx:413:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/AODNative/src/Container.cxx:204:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/AODNative/src/Container.cxx:219:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/AODNative/src/Container.cxx:326:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/AODNative/src/Container.cxx:373:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/AODNative/src/Container.cxx:391:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/AODNative/src/Container.cxx:418:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Framework/AODNative/src/Container.cxx:418:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/AODNative/src/Cursor.h`
@@ -39009,7 +39387,7 @@ Framework/Core/include/Framework/DataOutputDirector.h:117:  Add #include <tuple>
 #### `Framework/Core/include/Framework/DataProcessingContext.h`
 
 ```text
-Framework/Core/include/Framework/DataProcessingContext.h:128:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/DataProcessingContext.h:139:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/DataProcessingDevice.h`
@@ -39076,8 +39454,8 @@ Framework/Core/include/Framework/DataRefUtils.h:191:  Add #include <string> for 
 #### `Framework/Core/include/Framework/DataRelayer.h`
 
 ```text
-Framework/Core/include/Framework/DataRelayer.h:205:  You don't need a ; after a }  [readability/braces] [4]
-Framework/Core/include/Framework/DataRelayer.h:140:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/DataRelayer.h:217:  You don't need a ; after a }  [readability/braces] [4]
+Framework/Core/include/Framework/DataRelayer.h:152:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/DataSender.h`
@@ -39525,9 +39903,9 @@ Framework/Core/include/Framework/TableBuilder.h:397:  Add #include <utility> for
 #### `Framework/Core/include/Framework/TimesliceIndex.h`
 
 ```text
-Framework/Core/include/Framework/TimesliceIndex.h:80:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/include/Framework/TimesliceIndex.h:169:  Do not include .inc files from other packages  [build/include] [4]
-Framework/Core/include/Framework/TimesliceIndex.h:115:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+Framework/Core/include/Framework/TimesliceIndex.h:83:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/include/Framework/TimesliceIndex.h:179:  Do not include .inc files from other packages  [build/include] [4]
+Framework/Core/include/Framework/TimesliceIndex.h:122:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/include/Framework/TimingInfo.h`
@@ -39765,7 +40143,7 @@ Framework/Core/src/CommonDriverServices.cxx:28:  Add #include <vector> for vecto
 #### `Framework/Core/src/CommonMessageBackends.cxx`
 
 ```text
-Framework/Core/src/CommonMessageBackends.cxx:60:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/CommonMessageBackends.cxx:61:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/CommonServices.cxx`
@@ -39865,6 +40243,13 @@ Framework/Core/src/CommonServices.cxx:714:  Add #include <algorithm> for max  [b
 Framework/Core/src/CommonServices.cxx:941:  Add #include <utility> for move  [build/include_what_you_use] [4]
 Framework/Core/src/CommonServices.cxx:1457:  Add #include <string> for string  [build/include_what_you_use] [4]
 Framework/Core/src/CommonServices.cxx:1487:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+```
+
+#### `Framework/Core/src/CompletedSlots.cxx`
+
+```text
+Framework/Core/src/CompletedSlots.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
+Framework/Core/src/CompletedSlots.cxx:67:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/CompletionPolicy.cxx`
@@ -40093,83 +40478,84 @@ Framework/Core/src/DataProcessingDevice.cxx:430:  Using C-style cast.  Use stati
 Framework/Core/src/DataProcessingDevice.cxx:445:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:515:  Using C-style cast.  Use reinterpret_cast<ServiceRegistry*>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:550:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:652:  Using C-style cast.  Use reinterpret_cast<int*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:664:  Using C-style cast.  Use reinterpret_cast<DeviceState*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:711:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:718:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:765:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:773:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:792:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:811:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:815:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:821:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:824:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:828:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:843:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:848:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:855:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:859:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:864:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:898:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:934:  Using C-style cast.  Use reinterpret_cast<uv_signal_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:953:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1031:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1046:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1180:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1194:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1286:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1317:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1378:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1379:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1380:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1585:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1777:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1932:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2023:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2165:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2169:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2193:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2221:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2222:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2416:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataProcessingDevice.cxx:2422:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2422:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2423:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2428:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2430:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2432:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2433:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2434:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2436:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2437:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2439:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2447:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataProcessingDevice.cxx:2453:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2453:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2468:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:649:  Using C-style cast.  Use reinterpret_cast<int*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:661:  Using C-style cast.  Use reinterpret_cast<DeviceState*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:708:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:715:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:762:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:770:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:789:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:808:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:812:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:818:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:821:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:825:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:840:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:845:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:852:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:856:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:861:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:895:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:931:  Using C-style cast.  Use reinterpret_cast<uv_signal_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:950:  Using C-style cast.  Use reinterpret_cast<DataProcessorContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1028:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1043:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1177:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1191:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1283:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1314:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1375:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1376:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1377:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1582:  Using C-style cast.  Use reinterpret_cast<PollerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1774:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1925:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2037:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2179:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2183:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2207:  Using deprecated casting style.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2236:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2237:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2457:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataProcessingDevice.cxx:2463:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2463:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2464:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/DataProcessingDevice.cxx:2469:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2573:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2610:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2616:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2624:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2689:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingDevice.cxx:1473:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2205:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2447:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingDevice.cxx:2701:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2471:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2473:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2474:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2475:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2477:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2478:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2480:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2488:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataProcessingDevice.cxx:2494:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2494:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2509:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2510:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2614:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2651:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2657:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2665:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2731:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingDevice.cxx:1470:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2220:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2488:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingDevice.cxx:2743:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataProcessingHelpers.cxx`
 
 ```text
-Framework/Core/src/DataProcessingHelpers.cxx:35:  "Headers/DataHeader.h" already included at ./Framework/Core/src/DataProcessingHelpers.cxx:18  [build/include] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:139:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:182:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:201:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:146:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:207:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:372:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessingHelpers.cxx:438:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:38:  "Headers/DataHeader.h" already included at ./Framework/Core/src/DataProcessingHelpers.cxx:21  [build/include] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:71:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:237:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:280:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:299:  Using C-style cast.  Use reinterpret_cast<ServiceRegistryRef*>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:244:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:305:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:474:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessingHelpers.cxx:544:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataProcessingStates.cxx`
@@ -40205,15 +40591,15 @@ Framework/Core/src/DataProcessingStatus.h:45:  Namespace should be terminated wi
 #### `Framework/Core/src/DataProcessor.cxx`
 
 ```text
-Framework/Core/src/DataProcessor.cxx:111:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessor.cxx:136:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataProcessor.cxx:148:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessor.cxx:149:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataProcessor.cxx:41:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessor.cxx:99:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessor.cxx:109:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessor.cxx:121:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/DataProcessor.cxx:136:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessor.cxx:114:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessor.cxx:140:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataProcessor.cxx:152:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessor.cxx:153:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataProcessor.cxx:42:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessor.cxx:102:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessor.cxx:112:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessor.cxx:124:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataProcessor.cxx:140:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataProcessorMatchers.cxx`
@@ -40234,59 +40620,60 @@ Framework/Core/src/DataRefUtils.cxx:222:  Add #include <string> for string  [bui
 #### `Framework/Core/src/DataRelayer.cxx`
 
 ```text
-Framework/Core/src/DataRelayer.cxx:108:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:117:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:119:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:311:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:311:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:312:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:561:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:561:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:564:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:564:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:565:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:565:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:568:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:568:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:571:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:571:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:572:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:572:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:637:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:637:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:660:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:660:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:661:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:661:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:670:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:670:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:671:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:671:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:704:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:704:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:705:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:705:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:774:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:997:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:1007:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:1054:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1054:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-Framework/Core/src/DataRelayer.cxx:1068:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1069:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/DataRelayer.cxx:1069:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DataRelayer.cxx:274:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:457:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:479:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:936:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayer.cxx:1054:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:109:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:118:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:120:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:340:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:340:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:341:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:591:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:591:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:594:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:594:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:595:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:595:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:598:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:598:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:601:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:601:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:602:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:602:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:667:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:667:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:690:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:690:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:691:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:691:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:700:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:700:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:701:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:701:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:734:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:734:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:735:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:735:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:804:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1027:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:1037:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:1084:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1084:  If you can, use sizeof(relayerSlotState) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+Framework/Core/src/DataRelayer.cxx:1098:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1099:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayer.cxx:1099:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DataRelayer.cxx:280:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:486:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:509:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:966:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayer.cxx:1084:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataRelayerHelpers.cxx`
 
 ```text
-Framework/Core/src/DataRelayerHelpers.cxx:34:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayerHelpers.cxx:35:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataRelayerHelpers.cxx:58:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayerHelpers.cxx:98:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/DataRelayerHelpers.cxx:36:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayerHelpers.cxx:37:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataRelayerHelpers.cxx:75:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DataSender.cxx`
@@ -40302,10 +40689,10 @@ Framework/Core/src/DataSender.cxx:95:  Add #include <memory> for unique_ptr<>  [
 #### `Framework/Core/src/DataSpecUtils.cxx`
 
 ```text
-Framework/Core/src/DataSpecUtils.cxx:562:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Framework/Core/src/DataSpecUtils.cxx:691:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/src/DataSpecUtils.cxx:824:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
-Framework/Core/src/DataSpecUtils.cxx:829:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/DataSpecUtils.cxx:572:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Framework/Core/src/DataSpecUtils.cxx:701:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DataSpecUtils.cxx:835:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Framework/Core/src/DataSpecUtils.cxx:840:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DefaultsHelpers.cxx`
@@ -40359,26 +40746,26 @@ Framework/Core/src/DeviceSpecHelpers.cxx:96:  Using C-style cast.  Use reinterpr
 Framework/Core/src/DeviceSpecHelpers.cxx:142:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
 Framework/Core/src/DeviceSpecHelpers.cxx:171:  Using C-style cast.  Use reinterpret_cast<uv_signal_t*>(...) instead  [readability/casting] [4]
 Framework/Core/src/DeviceSpecHelpers.cxx:263:  Using C-style cast.  Use reinterpret_cast<uv_poll_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1118:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1317:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1331:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1397:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1433:  Using C-style cast.  Use reinterpret_cast<char**>(...) instead  [readability/casting] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1162:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1369:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1383:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1449:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1485:  Using C-style cast.  Use reinterpret_cast<char**>(...) instead  [readability/casting] [4]
 Framework/Core/src/DeviceSpecHelpers.cxx:195:  Add #include <limits> for numeric_limits<>  [build/include_what_you_use] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1186:  Add #include <map> for map<>  [build/include_what_you_use] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1692:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
-Framework/Core/src/DeviceSpecHelpers.cxx:1833:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1238:  Add #include <map> for map<>  [build/include_what_you_use] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1744:  Add #include <utility> for make_pair  [build/include_what_you_use] [4]
+Framework/Core/src/DeviceSpecHelpers.cxx:1885:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/DeviceSpecHelpers.h`
 
 ```text
 Framework/Core/src/DeviceSpecHelpers.h:62:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.h:77:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.h:114:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.h:115:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.h:116:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Framework/Core/src/DeviceSpecHelpers.h:126:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.h:81:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.h:118:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.h:119:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.h:120:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Framework/Core/src/DeviceSpecHelpers.h:130:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 ```
 
 #### `Framework/Core/src/DeviceStateHelpers.cxx`
@@ -40442,15 +40829,15 @@ Framework/Core/src/Expressions.cxx:1360:  Add #include <vector> for vector<>  [b
 
 ```text
 Framework/Core/src/ExternalFairMQDeviceProxy.cxx:13:  "Framework/AlgorithmSpec.h" already included at ./Framework/Core/src/ExternalFairMQDeviceProxy.cxx:11  [build/include] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:844:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:878:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:907:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1024:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1156:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:817:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:957:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1152:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1178:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:859:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:893:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:922:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1039:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1171:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:832:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:972:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1167:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/src/ExternalFairMQDeviceProxy.cxx:1193:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/src/FairMQDeviceProxy.cxx`
@@ -40694,6 +41081,13 @@ Framework/Core/src/OptionsHelpers.cxx:50:  Add #include <string> for string  [bu
 Framework/Core/src/OptionsHelpers.h:30:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Framework/Core/src/OutboundQueue.cxx`
+
+```text
+Framework/Core/src/OutboundQueue.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
+Framework/Core/src/OutboundQueue.cxx:65:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
 #### `Framework/Core/src/OutputSpec.cxx`
 
 ```text
@@ -40869,6 +41263,12 @@ Framework/Core/src/SimpleResourceManager.h:38:  Add #include <vector> for vector
 Framework/Core/src/SlotArena.cxx:90:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
+#### `Framework/Core/src/SlotPool.cxx`
+
+```text
+Framework/Core/src/SlotPool.cxx:14:  Include the directory when naming header files  [build/include_subdir] [4]
+```
+
 #### `Framework/Core/src/StatusWebSocketHandler.cxx`
 
 ```text
@@ -40912,8 +41312,8 @@ Framework/Core/src/TimerParamSpec.cxx:19:  Add #include <vector> for vector<>  [
 #### `Framework/Core/src/TimesliceIndex.cxx`
 
 ```text
-Framework/Core/src/TimesliceIndex.cxx:221:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/TimesliceIndex.cxx:258:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/TimesliceIndex.cxx:232:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/TimesliceIndex.cxx:276:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 Framework/Core/src/TimesliceIndex.cxx:20:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Framework/Core/src/TimesliceIndex.cxx:68:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 ```
@@ -41069,33 +41469,33 @@ Framework/Core/src/runDataProcessing.cxx:813:  Use int16_t/int64_t/etc, rather t
 Framework/Core/src/runDataProcessing.cxx:818:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/runDataProcessing.cxx:826:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/runDataProcessing.cxx:835:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:1193:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1211:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1276:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1344:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1352:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1365:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1373:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1400:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1440:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1495:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1558:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:1561:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2167:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2387:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1194:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1212:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1277:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1345:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1353:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1366:  Using C-style cast.  Use reinterpret_cast<sockaddr_in*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1374:  Using C-style cast.  Use reinterpret_cast<uv_stream_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1401:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1441:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1496:  Using C-style cast.  Use reinterpret_cast<uv_timer_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1559:  Using C-style cast.  Use reinterpret_cast<uv_async_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:1562:  Using C-style cast.  Use reinterpret_cast<DriverServerContext*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2168:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2388:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2775:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2845:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2853:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
-Framework/Core/src/runDataProcessing.cxx:2980:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:2389:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2776:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2846:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
+Framework/Core/src/runDataProcessing.cxx:2854:  Using C-style cast.  Use reinterpret_cast<_o2_log_t*>(...) instead  [readability/casting] [4]
 Framework/Core/src/runDataProcessing.cxx:2981:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:2999:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:3001:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:3286:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/src/runDataProcessing.cxx:3288:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:2982:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:3000:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:3002:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:3287:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/src/runDataProcessing.cxx:3289:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
 Framework/Core/src/runDataProcessing.cxx:732:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
-Framework/Core/src/runDataProcessing.cxx:1697:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-Framework/Core/src/runDataProcessing.cxx:3146:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/src/runDataProcessing.cxx:1698:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+Framework/Core/src/runDataProcessing.cxx:3147:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/Mocking.h`
@@ -41273,6 +41673,26 @@ Framework/Core/test/test_CompactTHnSparse.cxx:377:  Using deprecated casting sty
 Framework/Core/test/test_CompactTHnSparse.cxx:251:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
+#### `Framework/Core/test/test_CompletedSlots.cxx`
+
+```text
+Framework/Core/test/test_CompletedSlots.cxx:98:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:100:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:101:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:102:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:105:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:106:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:130:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:149:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:156:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:171:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:172:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:175:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:183:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:191:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_CompletedSlots.cxx:254:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+```
+
 #### `Framework/Core/test/test_CompletionPolicy.cxx`
 
 ```text
@@ -41402,7 +41822,7 @@ Framework/Core/test/test_DataDescriptorMatcherWorkflow.cxx:133:  Add #include <s
 #### `Framework/Core/test/test_DataModelViews.cxx`
 
 ```text
-Framework/Core/test/test_DataModelViews.cxx:164:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/test/test_DataModelViews.cxx:250:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/test_DataOutputDirector.cxx`
@@ -41477,14 +41897,16 @@ Framework/Core/test/test_DataRefUtils.cxx:91:  Add #include <string> for string 
 #### `Framework/Core/test/test_DataRelayer.cxx`
 
 ```text
-Framework/Core/test/test_DataRelayer.cxx:100:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/test/test_DataRelayer.cxx:101:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/test/test_DataRelayer.cxx:102:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/test/test_DataRelayer.cxx:103:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-Framework/Core/test/test_DataRelayer.cxx:716:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/test_DataRelayer.cxx:725:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/test_DataRelayer.cxx:819:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/test/test_DataRelayer.cxx:1351:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/test/test_DataRelayer.cxx:104:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/test/test_DataRelayer.cxx:105:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/test/test_DataRelayer.cxx:106:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/test/test_DataRelayer.cxx:107:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/test/test_DataRelayer.cxx:720:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_DataRelayer.cxx:729:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_DataRelayer.cxx:1567:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+Framework/Core/test/test_DataRelayer.cxx:1571:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+Framework/Core/test/test_DataRelayer.cxx:823:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/test/test_DataRelayer.cxx:1547:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/test_DeviceConfigInfo.cxx`
@@ -41504,8 +41926,9 @@ Framework/Core/test/test_DeviceMetricsInfo.cxx:281:  Add #include <string> for s
 
 ```text
 Framework/Core/test/test_DeviceSpec.cxx:549:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/test/test_DeviceSpec.cxx:745:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 Framework/Core/test/test_DeviceSpec.cxx:776:  Add #include <algorithm> for sort  [build/include_what_you_use] [4]
+Framework/Core/test/test_DeviceSpec.cxx:860:  Add #include <utility> for swap  [build/include_what_you_use] [4]
+Framework/Core/test/test_DeviceSpec.cxx:861:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/test_DeviceSpecHelpers.cxx`
@@ -41692,6 +42115,17 @@ Framework/Core/test/test_MessageSet.cxx:158:  Add #include <utility> for move  [
 Framework/Core/test/test_MessageSet.cxx:332:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `Framework/Core/test/test_MultipartIngress.cxx`
+
+```text
+Framework/Core/test/test_MultipartIngress.cxx:139:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+Framework/Core/test/test_MultipartIngress.cxx:211:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_MultipartIngress.cxx:212:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_MultipartIngress.cxx:270:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_MultipartIngress.cxx:324:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/test/test_MultipartIngress.cxx:345:  Add #include <utility> for move  [build/include_what_you_use] [4]
+```
+
 #### `Framework/Core/test/test_O2DataModelHelpers.cxx`
 
 ```text
@@ -41702,6 +42136,29 @@ Framework/Core/test/test_O2DataModelHelpers.cxx:192:  Add #include <vector> for 
 
 ```text
 Framework/Core/test/test_OptionsHelpers.cxx:20:  Add #include <string> for string  [build/include_what_you_use] [4]
+```
+
+#### `Framework/Core/test/test_OutboundQueue.cxx`
+
+```text
+Framework/Core/test/test_OutboundQueue.cxx:58:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:59:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:64:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:65:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:68:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:69:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:90:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:95:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:100:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:101:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:104:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:121:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:122:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:128:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:177:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:184:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:186:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_OutboundQueue.cxx:32:  Add #include <utility> for move  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/test_OverrideLabels.cxx`
@@ -41869,6 +42326,17 @@ Framework/Core/test/test_SlotArena.cxx:396:  Add #include <utility> for move  [b
 Framework/Core/test/test_SlotArena.cxx:416:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
+#### `Framework/Core/test/test_SlotPool.cxx`
+
+```text
+Framework/Core/test/test_SlotPool.cxx:32:  Consider using CHECK_LT instead of CHECK(a < b)  [readability/check] [2]
+Framework/Core/test/test_SlotPool.cxx:35:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_SlotPool.cxx:43:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_SlotPool.cxx:50:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_SlotPool.cxx:51:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/test_SlotPool.cxx:90:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+```
+
 #### `Framework/Core/test/test_StaggeringWorkflow.cxx`
 
 ```text
@@ -41960,8 +42428,8 @@ Framework/Core/test/test_Variants.cxx:616:  Add #include <string> for string  [b
 #### `Framework/Core/test/test_WorkflowHelpers.cxx`
 
 ```text
-Framework/Core/test/test_WorkflowHelpers.cxx:377:  Add #include <string> for string  [build/include_what_you_use] [4]
-Framework/Core/test/test_WorkflowHelpers.cxx:641:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/test/test_WorkflowHelpers.cxx:378:  Add #include <string> for string  [build/include_what_you_use] [4]
+Framework/Core/test/test_WorkflowHelpers.cxx:704:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/test_WorkflowSerialization.cxx`
@@ -41998,29 +42466,29 @@ Framework/Core/test/unittest_DataSpecUtils.cxx:151:  Consider using CHECK_EQ ins
 Framework/Core/test/unittest_DataSpecUtils.cxx:152:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
 Framework/Core/test/unittest_DataSpecUtils.cxx:153:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
 Framework/Core/test/unittest_DataSpecUtils.cxx:184:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:282:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:286:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:290:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:293:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:294:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:297:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:298:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:322:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:408:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:420:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:421:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:426:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:427:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:589:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:593:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:597:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:601:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:605:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:607:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:610:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
-Framework/Core/test/unittest_DataSpecUtils.cxx:383:  Add #include <utility> for move  [build/include_what_you_use] [4]
-Framework/Core/test/unittest_DataSpecUtils.cxx:555:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-Framework/Core/test/unittest_DataSpecUtils.cxx:587:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Framework/Core/test/unittest_DataSpecUtils.cxx:292:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:296:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:300:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:303:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:304:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:307:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:308:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:332:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:418:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:430:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:431:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:436:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:437:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:604:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:608:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:612:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:616:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:620:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:622:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:625:  Consider using CHECK_EQ instead of CHECK(a == b)  [readability/check] [2]
+Framework/Core/test/unittest_DataSpecUtils.cxx:393:  Add #include <utility> for move  [build/include_what_you_use] [4]
+Framework/Core/test/unittest_DataSpecUtils.cxx:570:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+Framework/Core/test/unittest_DataSpecUtils.cxx:602:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Framework/Core/test/unittest_SimpleOptionsRetriever.cxx`
@@ -43035,1484 +43503,871 @@ GPU/Common/GPUCommonRtypes.h:25:  Missing space after ,  [whitespace/comma] [3]
 GPU/Common/GPUCommonTransform3D.h:26:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUConstantMem.h`
+#### `GPU/GPUChains/GPUChain.cxx`
+
+```text
+GPU/GPUChains/GPUChain.cxx:26:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.cxx:31:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.cxx:36:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.cxx:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.cxx:46:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/GPUChains/GPUChain.h`
+
+```text
+GPU/GPUChains/GPUChain.h:52:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUChains/GPUChain.h:58:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUChains/GPUChain.h:85:  Using C-style cast.  Use reinterpret_cast<GPUReconstructionCPU*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.h:85:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUChains/GPUChain.h:140:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.h:319:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChain.h:163:  Add #include <cstdio> for FILE  [build/include_what_you_use] [4]
+```
+
+#### `GPU/GPUChains/GPUChainITS.cxx`
+
+```text
+GPU/GPUChains/GPUChainITS.cxx:77:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+```
+
+#### `GPU/GPUChains/GPUChainTracking.cxx`
+
+```text
+GPU/GPUChains/GPUChainTracking.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUChains/GPUChainTracking.cxx:79:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:151:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:164:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:286:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:294:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:295:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:324:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:353:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:353:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:361:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:361:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:376:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:450:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:454:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:455:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:461:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:462:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:468:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:472:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:475:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:478:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:481:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:486:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:491:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:542:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:548:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:579:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:586:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:590:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:622:  Using C-style cast.  Use reinterpret_cast<TPCFastTransformPOD*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:690:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:691:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:693:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:730:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:788:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:856:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:897:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:991:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTracking.cxx:385:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/GPUChains/GPUChainTracking.h`
+
+```text
+GPU/GPUChains/GPUChainTracking.h:248:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+```
+
+#### `GPU/GPUChains/GPUChainTrackingClusterizer.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUConstantMem.h:82:  Using C-style cast.  Use reinterpret_cast<int32_t*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:267:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:345:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:373:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:374:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:377:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:382:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:397:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:424:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:445:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:451:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:454:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:488:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:541:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:605:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:606:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:700:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:702:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:785:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:786:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:938:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:942:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1141:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1176:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1179:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1205:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1207:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1211:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1214:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1287:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1287:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingClusterizer.cxx:1391:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUGeneralKernels.cxx`
+#### `GPU/GPUChains/GPUChainTrackingCompression.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUGeneralKernels.cxx:25:  Using C-style cast.  Use reinterpret_cast<int4*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:30:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:73:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:80:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:91:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:141:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:146:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:218:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:360:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:450:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingCompression.cxx:517:  Using C-style cast.  Use reinterpret_cast<ClusterNative*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUKernelDebugOutput.h`
+#### `GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUKernelDebugOutput.h:60:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:45:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:50:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:303:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:337:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingDebugAndProfiling.cxx:522:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUMemoryResource.h`
+#### `GPU/GPUChains/GPUChainTrackingIO.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUMemoryResource.h:43:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:149:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:192:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:281:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:282:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:287:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:288:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:291:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:292:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingIO.cxx:273:  Add #include <cstdio> for ftell  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUParam.cxx`
+#### `GPU/GPUChains/GPUChainTrackingMerger.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUParam.cxx:37:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUParam.cxx:161:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingMerger.cxx:50:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingMerger.cxx:155:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingMerger.cxx:167:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingMerger.cxx:269:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingMerger.cxx:340:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingMerger.cxx:340:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUParam.h`
+#### `GPU/GPUChains/GPUChainTrackingNN.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUParam.h:86:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUParam.h:89:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUParam.h:92:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingNN.cxx:260:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingNN.cxx:262:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingNN.cxx:130:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+GPU/GPUChains/GPUChainTrackingNN.cxx:198:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUChains/GPUChainTrackingNN.cxx:200:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUProcessor.h`
+#### `GPU/GPUChains/GPUChainTrackingRefit.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUProcessor.h:60:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:62:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:123:  Using C-style cast.  Use reinterpret_cast<S*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:131:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:133:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:140:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:142:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:148:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:149:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:151:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUProcessor.h:153:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingRefit.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstruction.cxx`
+#### `GPU/GPUChains/GPUChainTrackingSectorTracker.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstruction.cxx:22:  "mutex" already included at ./GPU/GPUTracking/Base/GPUReconstruction.cxx:18  [build/include] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:99:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:178:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:179:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:188:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:401:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:559:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:595:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:665:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:666:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:671:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:676:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:680:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:682:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:684:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:701:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:701:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:704:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:720:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:736:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:736:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:749:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:771:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:820:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:820:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:824:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:825:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:826:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1021:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1022:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1049:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1050:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1058:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1059:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1104:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1105:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1173:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1174:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.cxx:1430:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingSectorTracker.cxx:78:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingSectorTracker.cxx:119:  Using C-style cast.  Use reinterpret_cast<GPUTPCClusterOccupancyMapBin*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstruction.h`
+#### `GPU/GPUChains/GPUChainTrackingTRD.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstruction.h:279:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstruction.h:456:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.h:481:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstruction.h:482:  Using C-style cast.  Use reinterpret_cast<GPUReconstruction*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingTRD.cxx:177:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingTRD.cxx:182:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionCPU.cxx`
+#### `GPU/GPUChains/GPUChainTrackingTransformation.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:133:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:134:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:137:  Using C-style cast.  Use reinterpret_cast<GPUProcessor*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:165:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:238:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:240:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:319:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPU.cxx:427:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUChains/GPUChainTrackingTransformation.cxx:96:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionCPU.h`
+#### `GPU/GPUDataTypes/CalibdEdxContainer.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionCPU.h:62:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/CalibdEdxContainer.cxx:57:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/CalibdEdxContainer.cxx:260:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h`
+#### `GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h:44:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h:47:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionCPUKernels.h:50:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.cxx:25:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionConvert.cxx`
+#### `GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:52:  "DataFormatsTPC/Digit.h" already included at ./GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:18  [build/include] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:65:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:131:  Using C-style cast.  Use reinterpret_cast<TPCZSHDR*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:134:  Using C-style cast.  Use reinterpret_cast<TPCZSHDRV2*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:279:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:283:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:349:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:375:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:380:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:392:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:497:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:544:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:577:  Using C-style cast.  Use reinterpret_cast<uint64_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:582:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:613:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:643:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:643:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:712:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:773:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:812:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:843:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:844:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:875:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:896:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:896:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:942:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1085:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1086:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1090:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1091:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1106:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1109:  Using C-style cast.  Use reinterpret_cast<TPCZSHDRV2*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1111:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1121:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1123:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1127:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1130:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1130:  If/else bodies with multiple statements require braces  [readability/braces] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1189:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1209:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1240:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1245:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1251:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1343:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1368:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionConvert.cxx:1250:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:55:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:55:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:118:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:122:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:126:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:130:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:144:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologyPol.h:149:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionDebug.cxx`
+#### `GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:67:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:240:  If you can, use sizeof(bandwidth) instead of 256 as the 2nd arg to snprintf.  [runtime/printf] [3]
-GPU/GPUTracking/Base/GPUReconstructionDebug.cxx:260:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:86:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:136:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:141:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:145:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:149:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:153:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:156:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:159:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:163:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:167:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:207:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUDataTypes/CalibdEdxTrackTopologySpline.h:211:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionDeviceBase.cxx`
+#### `GPU/GPUDataTypes/Definitions/GPUDefParametersRuntime.template.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionDeviceBase.cxx:56:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionDeviceBase.cxx:153:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/Definitions/GPUDefParametersRuntime.template.h:21:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/Definitions/GPUDefParametersRuntime.template.h:22:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/Definitions/GPUDefParametersRuntime.template.h:23:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/Definitions/GPUDefParametersRuntime.template.h:24:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/Definitions/GPUDefParametersRuntime.template.h:26:  Missing space after ,  [whitespace/comma] [3]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionDeviceBase.h`
+#### `GPU/GPUDataTypes/Definitions/GPULogging.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionDeviceBase.h:33:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionDeviceBase.h:46:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+GPU/GPUDataTypes/Definitions/GPULogging.h:57:  "cstdio" already included at ./GPU/GPUDataTypes/Definitions/GPULogging.h:30  [build/include] [4]
+GPU/GPUDataTypes/Definitions/GPULogging.h:79:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionIO.h`
+#### `GPU/GPUDataTypes/GPUConfigDump.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionIO.h:41:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:41:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:53:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:111:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:152:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionIO.h:249:  Add #include <cstdio> for fread  [build/include_what_you_use] [4]
+GPU/GPUDataTypes/GPUConfigDump.cxx:39:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUDataTypes/GPUConfigDump.cxx:40:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUDataTypes/GPUConfigDump.cxx:58:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUConfigDump.cxx:61:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionIncludesDeviceAll.template.h`
+#### `GPU/GPUDataTypes/GPUMemoryResource.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionIncludesDeviceAll.template.h:26:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/GPUMemoryResource.h:43:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionKernelIncludes.template.h`
+#### `GPU/GPUDataTypes/GPUMemorySizeScalers.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionKernelIncludes.template.h:16:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:27:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:31:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:32:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:33:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:34:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:35:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:36:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:37:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:38:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:39:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:40:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUMemorySizeScalers.cxx:41:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionKernelList.template.h`
+#### `GPU/GPUDataTypes/GPUOutputControl.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionKernelList.template.h:19:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUDataTypes/GPUOutputControl.h:79:  Using C-style cast.  Use reinterpret_cast<GPUOutputControl*>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUOutputControl.h:81:  Using C-style cast.  Use reinterpret_cast<GPUTrackingOutputs*>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUOutputControl.h:81:  Are you taking an address of a cast?  This is dangerous: could be a temp var.  Take the address before doing the cast, rather than after  [runtime/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionLibrary.cxx`
+#### `GPU/GPUDataTypes/GPUROOTDump.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionLibrary.cxx:117:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionLibrary.cxx:121:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionLibrary.cxx:170:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionLibrary.cxx:170:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUROOTDump.h:60:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/GPUROOTDump.h:71:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx`
+#### `GPU/GPUDataTypes/GPUROOTDumpCore.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:54:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:111:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.cxx:96:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUDataTypes/GPUROOTDumpCore.h:55:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionProcessing.h`
+#### `GPU/GPUDataTypes/GPUTRDInterfaceO2Track.h`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:44:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:44:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:105:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:109:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:116:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:145:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:176:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:181:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/GPUReconstructionProcessing.h:227:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUTRDInterfaceO2Track.h:53:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/GPUTRDInterfaceO2Track.h:54:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/GPUTRDInterfaceO2Track.h:83:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUTRDInterfaceO2Track.h:88:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx`
+#### `GPU/GPUDataTypes/GPUTRDRecoParam.cxx`
 
 ```text
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:59:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:73:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:138:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:189:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:191:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:194:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:212:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:221:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:282:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:283:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:289:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:316:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/GPUReconstructionTimeframe.cxx:319:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUTRDRecoParam.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUDataTypes/GPUTRDRecoParam.cxx:36:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
-#### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx`
+#### `GPU/GPUDataTypes/GPUTRDTrack.cxx`
 
 ```text
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:70:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:113:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:118:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:120:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:129:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.cxx:386:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/GPUTRDTrack.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.h`
+#### `GPU/GPUDataTypes/GPUTRDTrack.h`
 
 ```text
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDevice.h:41:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/GPUTRDTrack.h:49:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx`
+#### `GPU/GPUDataTypes/GPUTRDTrackO2.cxx`
 
 ```text
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:139:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:86:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
+GPU/GPUDataTypes/GPUTRDTrackO2.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceKernels.cxx`
+#### `GPU/GPUDataTypes/TPCPadBitMap.h`
 
 ```text
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceKernels.cxx:64:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUDataTypes/TPCPadBitMap.h:37:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceKernelsRTC.cxx`
+#### `GPU/GPUDataTypes/TPCPadGainCalib.h`
 
 ```text
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceKernelsRTC.cxx:29:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/GPUTracking/Base/cpudevice/GPUReconstructionCPUDeviceKernelsRTC.cxx:29:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUDataTypes/TPCPadGainCalib.h:37:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUDataTypes/TPCPadGainCalib.h:125:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUDataTypes/TPCPadGainCalib.h:132:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h`
+#### `GPU/GPUDataTypes/TPCZSLinkMapping.h`
 
 ```text
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h:42:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h:47:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+GPU/GPUDataTypes/TPCZSLinkMapping.h:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx`
+#### `GPU/GPUInterface/GPUO2Interface.cxx`
 
 ```text
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/cuda/GPUReconstructionCUDAGenRTC.cxx:76:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUInterface/GPUO2Interface.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUInterface/GPUO2Interface.cxx:24:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUInterface/GPUO2Interface.cxx:52:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h`
+#### `GPU/GPUInterface/GPUO2InterfaceDisplay.h`
 
 ```text
-GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:27:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/metal/GPUReconstructionMetal.h:37:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+GPU/GPUInterface/GPUO2InterfaceDisplay.h:34:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx`
+#### `GPU/GPUInterface/GPUO2InterfaceQA.cxx`
 
 ```text
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:178:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:259:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:261:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:306:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:307:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:308:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:309:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:310:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:311:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:312:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:317:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:435:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:439:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:442:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:445:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:450:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:495:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:500:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:502:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:620:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:620:  If/else bodies with multiple statements require braces  [readability/braces] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:302:  Add #include <cstdio> for sscanf  [build/include_what_you_use] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx:19:  GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.cxx should include its header file GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h  [build/include] [5]
+GPU/GPUInterface/GPUO2InterfaceQA.cxx:29:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h`
+#### `GPU/GPUInterface/GPUO2InterfaceQA.h`
 
 ```text
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h:36:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCL.h:46:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+GPU/GPUInterface/GPUO2InterfaceQA.h:47:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCLGenRTC.cxx`
+#### `GPU/GPUInterface/GPUO2InterfaceRefit.cxx`
 
 ```text
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLGenRTC.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLGenRTC.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLGenRTC.cxx:101:  Add #include <cstdio> for fread  [build/include_what_you_use] [4]
+GPU/GPUInterface/GPUO2InterfaceRefit.cxx:67:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx`
+#### `GPU/GPUInterface/GPUO2InterfaceUtils.cxx`
 
 ```text
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:39:  Using C-style cast.  Use reinterpret_cast<cl_event*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Base/opencl/GPUReconstructionOCLKernels.cxx:41:  Using C-style cast.  Use reinterpret_cast<cl_event*>(...) instead  [readability/casting] [4]
+GPU/GPUInterface/GPUO2InterfaceUtils.cxx:24:  "DataFormatsTPC/Digit.h" already included at ./GPU/GPUInterface/GPUO2InterfaceUtils.cxx:21  [build/include] [4]
+GPU/GPUInterface/GPUO2InterfaceUtils.cxx:132:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUInterface/GPUO2InterfaceUtils.cxx:135:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx`
+#### `GPU/GPUReconstruction/GPUConstantMem.h`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:43:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:139:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:140:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:191:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:199:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:205:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:217:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:223:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:288:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:311:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:324:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:341:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCClusterStatistics.cxx:271:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/GPUConstantMem.h:82:  Using C-style cast.  Use reinterpret_cast<int32_t*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCCompression.cxx`
+#### `GPU/GPUReconstruction/GPUGeneralKernels.cxx`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCCompression.cxx:164:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompression.cxx:174:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompression.cxx:182:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompression.cxx:184:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUGeneralKernels.cxx:25:  Using C-style cast.  Use reinterpret_cast<int4*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx`
+#### `GPU/GPUReconstruction/GPUKernelDebugOutput.h`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:126:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:250:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:281:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:341:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.cxx:417:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUKernelDebugOutput.h:60:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h`
+#### `GPU/GPUReconstruction/GPUParam.cxx`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCCompressionKernels.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUParam.cxx:37:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUParam.cxx:161:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCCompressionTrackModel.cxx`
+#### `GPU/GPUReconstruction/GPUParam.h`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCCompressionTrackModel.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUParam.h:86:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUParam.h:89:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUParam.h:92:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCDecompression.cxx`
+#### `GPU/GPUReconstruction/GPUProcessor.h`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCDecompression.cxx:85:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:60:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:62:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:123:  Using C-style cast.  Use reinterpret_cast<S*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:131:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:133:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:140:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:142:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:148:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:149:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:151:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUProcessor.h:153:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/GPUTPCDecompressionKernels.cxx`
+#### `GPU/GPUReconstruction/GPUReconstruction.cxx`
 
 ```text
-GPU/GPUTracking/DataCompression/GPUTPCDecompressionKernels.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:22:  "mutex" already included at ./GPU/GPUReconstruction/GPUReconstruction.cxx:18  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:99:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:178:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:179:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:188:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:401:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:559:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:595:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:665:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:666:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:671:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:676:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:680:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:682:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:684:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:701:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:701:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:704:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:720:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:736:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:736:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:749:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:771:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:820:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:820:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:824:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:825:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:826:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1021:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1022:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1049:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1050:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1058:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1059:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1104:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1105:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1173:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1174:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.cxx:1430:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx`
+#### `GPU/GPUReconstruction/GPUReconstruction.h`
 
 ```text
-GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:72:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataCompression/TPCClusterDecompressor.cxx:80:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.h:279:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstruction.h:456:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.h:481:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstruction.h:482:  Using C-style cast.  Use reinterpret_cast<GPUReconstruction*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/CalibdEdxContainer.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionCPU.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/CalibdEdxContainer.cxx:57:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxContainer.cxx:260:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:133:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:134:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:137:  Using C-style cast.  Use reinterpret_cast<GPUProcessor*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:165:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:238:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:240:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:319:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.cxx:427:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionCPU.h`
 
 ```text
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.cxx:25:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionCPU.h:62:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h`
+#### `GPU/GPUReconstruction/GPUReconstructionCPUKernels.h`
 
 ```text
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:55:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:55:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:118:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:122:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:126:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:130:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:144:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologyPol.h:149:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUReconstruction/GPUReconstructionCPUKernels.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPUKernels.h:44:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPUKernels.h:47:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionCPUKernels.h:50:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h`
+#### `GPU/GPUReconstruction/GPUReconstructionConvert.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:86:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:136:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:141:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:145:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:149:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:153:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:156:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:159:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:163:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:167:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:207:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/DataTypes/CalibdEdxTrackTopologySpline.h:211:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:52:  "DataFormatsTPC/Digit.h" already included at ./GPU/GPUReconstruction/GPUReconstructionConvert.cxx:18  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:65:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:131:  Using C-style cast.  Use reinterpret_cast<TPCZSHDR*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:134:  Using C-style cast.  Use reinterpret_cast<TPCZSHDRV2*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:279:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:283:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:349:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:375:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:380:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:392:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:497:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:544:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:577:  Using C-style cast.  Use reinterpret_cast<uint64_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:582:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:613:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:643:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:643:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:712:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:773:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:812:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:843:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:844:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:875:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:896:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:896:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:942:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1085:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1086:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1090:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1091:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1106:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1109:  Using C-style cast.  Use reinterpret_cast<TPCZSHDRV2*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1111:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1121:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1123:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1127:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1130:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1130:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1189:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1209:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1240:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1245:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1251:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1343:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1368:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionConvert.cxx:1250:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUConfigDump.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionDebug.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:39:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:40:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:58:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUConfigDump.cxx:61:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionDebug.cxx:67:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionDebug.cxx:240:  If you can, use sizeof(bandwidth) instead of 256 as the 2nd arg to snprintf.  [runtime/printf] [3]
+GPU/GPUReconstruction/GPUReconstructionDebug.cxx:260:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionDeviceBase.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:27:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:31:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:32:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:33:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:34:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:35:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:36:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:37:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:38:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:39:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:40:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUMemorySizeScalers.cxx:41:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionDeviceBase.cxx:56:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionDeviceBase.cxx:153:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUOutputControl.h`
+#### `GPU/GPUReconstruction/GPUReconstructionDeviceBase.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUOutputControl.h:79:  Using C-style cast.  Use reinterpret_cast<GPUOutputControl*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUOutputControl.h:81:  Using C-style cast.  Use reinterpret_cast<GPUTrackingOutputs*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUOutputControl.h:81:  Are you taking an address of a cast?  This is dangerous: could be a temp var.  Take the address before doing the cast, rather than after  [runtime/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionDeviceBase.h:33:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionDeviceBase.h:46:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h`
+#### `GPU/GPUReconstruction/GPUReconstructionIO.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:53:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:54:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:83:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/GPUTRDInterfaceO2Track.h:88:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionIO.h:41:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionIO.h:41:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionIO.h:53:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionIO.h:111:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionIO.h:152:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionIO.h:249:  Add #include <cstdio> for fread  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionIncludesDeviceAll.template.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx:36:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUReconstruction/GPUReconstructionIncludesDeviceAll.template.h:26:  Missing space after ,  [whitespace/comma] [3]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUTRDTrack.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionKernelIncludes.template.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTRDTrack.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionKernelIncludes.template.h:16:  Missing space after ,  [whitespace/comma] [3]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUTRDTrack.h`
+#### `GPU/GPUReconstruction/GPUReconstructionKernelList.template.h`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTRDTrack.h:49:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionKernelList.template.h:19:  Missing space after ,  [whitespace/comma] [3]
 ```
 
-#### `GPU/GPUTracking/DataTypes/GPUTRDTrackO2.cxx`
+#### `GPU/GPUReconstruction/GPUReconstructionLibrary.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/GPUTRDTrackO2.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionLibrary.cxx:117:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionLibrary.cxx:121:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionLibrary.cxx:170:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionLibrary.cxx:170:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/TPCPadBitMap.h`
+#### `GPU/GPUReconstruction/GPUReconstructionProcessing.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/TPCPadBitMap.h:37:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.cxx:54:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.cxx:111:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.cxx:96:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/TPCPadGainCalib.h`
+#### `GPU/GPUReconstruction/GPUReconstructionProcessing.h`
 
 ```text
-GPU/GPUTracking/DataTypes/TPCPadGainCalib.h:37:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/DataTypes/TPCPadGainCalib.h:125:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/DataTypes/TPCPadGainCalib.h:132:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:44:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:44:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:105:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:109:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:116:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:145:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:176:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:181:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionProcessing.h:227:  Using C-style cast.  Use reinterpret_cast<T*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/DataTypes/TPCZSLinkMapping.h`
+#### `GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx`
 
 ```text
-GPU/GPUTracking/DataTypes/TPCZSLinkMapping.h:34:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:59:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:73:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:138:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:189:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:191:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:194:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:212:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:221:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:282:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:283:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:289:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:316:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/GPUReconstructionTimeframe.cxx:319:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Debug/GPUROOTDump.h`
+#### `GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx`
 
 ```text
-GPU/GPUTracking/Debug/GPUROOTDump.h:60:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Debug/GPUROOTDump.h:71:  Add #include <tuple> for tuple<>  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx:70:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx:113:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx:118:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx:120:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx:129:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.cxx:386:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Debug/GPUROOTDumpCore.h`
+#### `GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.h`
 
 ```text
-GPU/GPUTracking/Debug/GPUROOTDumpCore.h:55:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDevice.h:41:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h`
+#### `GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx`
 
 ```text
-GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h:21:  Missing space after ,  [whitespace/comma] [3]
-GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h:22:  Missing space after ,  [whitespace/comma] [3]
-GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h:23:  Missing space after ,  [whitespace/comma] [3]
-GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h:24:  Missing space after ,  [whitespace/comma] [3]
-GPU/GPUTracking/Definitions/GPUDefParametersRuntime.template.h:26:  Missing space after ,  [whitespace/comma] [3]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:139:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceGenRTC.cxx:86:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Definitions/GPULogging.h`
+#### `GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceKernels.cxx`
 
 ```text
-GPU/GPUTracking/Definitions/GPULogging.h:57:  "cstdio" already included at ./GPU/GPUTracking/Definitions/GPULogging.h:30  [build/include] [4]
-GPU/GPUTracking/Definitions/GPULogging.h:79:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceKernels.cxx:64:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChain.cxx`
+#### `GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceKernelsRTC.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChain.cxx:26:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.cxx:31:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.cxx:36:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.cxx:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.cxx:46:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceKernelsRTC.cxx:29:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/cpudevice/GPUReconstructionCPUDeviceKernelsRTC.cxx:29:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChain.h`
+#### `GPU/GPUReconstruction/cuda/GPUReconstructionCUDA.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChain.h:52:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/Global/GPUChain.h:58:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/Global/GPUChain.h:85:  Using C-style cast.  Use reinterpret_cast<GPUReconstructionCPU*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.h:85:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/Global/GPUChain.h:140:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.h:319:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChain.h:163:  Add #include <cstdio> for FILE  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/cuda/GPUReconstructionCUDA.h:42:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/cuda/GPUReconstructionCUDA.h:47:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainITS.cxx`
+#### `GPU/GPUReconstruction/cuda/GPUReconstructionCUDAGenRTC.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainITS.cxx:77:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/cuda/GPUReconstructionCUDAGenRTC.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/cuda/GPUReconstructionCUDAGenRTC.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/cuda/GPUReconstructionCUDAGenRTC.cxx:76:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTracking.cxx`
+#### `GPU/GPUReconstruction/metal/GPUReconstructionMetal.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:79:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:151:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:164:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:286:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:294:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:295:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:324:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:353:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:353:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:361:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:361:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:376:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:450:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:454:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:455:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:461:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:462:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:468:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:472:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:475:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:478:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:481:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:486:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:491:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:542:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:548:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:579:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:586:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:590:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:622:  Using C-style cast.  Use reinterpret_cast<TPCFastTransformPOD*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:690:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:691:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:693:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:730:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:788:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:856:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:897:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:991:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTracking.cxx:385:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/metal/GPUReconstructionMetal.h:27:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/metal/GPUReconstructionMetal.h:37:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTracking.h`
+#### `GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTracking.h:248:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:178:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:259:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:261:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:306:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:307:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:308:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:309:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:310:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:311:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:312:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:317:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:435:  Using C-style cast.  Use reinterpret_cast<void**>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:439:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:442:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:445:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:450:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:495:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:500:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:502:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:620:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:620:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:302:  Add #include <cstdio> for sscanf  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx:19:  GPU/GPUReconstruction/opencl/GPUReconstructionOCL.cxx should include its header file GPU/GPUReconstruction/opencl/GPUReconstructionOCL.h  [build/include] [5]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx`
+#### `GPU/GPUReconstruction/opencl/GPUReconstructionOCL.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:267:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:345:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:373:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:374:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:377:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:382:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:397:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:424:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:445:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:451:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:454:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:488:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:541:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:605:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:606:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:700:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:702:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:785:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:786:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:938:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:942:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1141:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1176:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1179:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1205:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1207:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1211:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1214:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1287:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1287:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx:1391:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.h:36:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCL.h:46:  "virtual" is redundant since function is already declared as "override"  [readability/inheritance] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx`
+#### `GPU/GPUReconstruction/opencl/GPUReconstructionOCLGenRTC.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:30:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:73:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:80:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:91:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:141:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:146:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:218:  Using C-style cast.  Use reinterpret_cast<GPUChainTracking*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:360:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:450:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingCompression.cxx:517:  Using C-style cast.  Use reinterpret_cast<ClusterNative*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLGenRTC.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLGenRTC.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLGenRTC.cxx:101:  Add #include <cstdio> for fread  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx`
+#### `GPU/GPUReconstruction/opencl/GPUReconstructionOCLKernels.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:45:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:50:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:303:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:337:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingDebugAndProfiling.cxx:522:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLKernels.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLKernels.cxx:19:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLKernels.cxx:39:  Using C-style cast.  Use reinterpret_cast<cl_event*>(...) instead  [readability/casting] [4]
+GPU/GPUReconstruction/opencl/GPUReconstructionOCLKernels.cxx:41:  Using C-style cast.  Use reinterpret_cast<cl_event*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingIO.cxx`
+#### `GPU/GPUStandalone/Benchmark/standalone.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:149:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:192:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:281:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:282:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:287:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:288:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:291:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:292:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingIO.cxx:273:  Add #include <cstdio> for ftell  [build/include_what_you_use] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:99:  Static/global string variables are not permitted.  [runtime/string] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:447:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:490:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:734:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:735:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:985:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:1108:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standalone.cxx:1152:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx`
+#### `GPU/GPUStandalone/Benchmark/standaloneMultiProcess.cxx`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:50:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:155:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:167:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:269:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:340:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingMerger.cxx:340:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standaloneMultiProcess.cxx:93:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/Benchmark/standaloneMultiProcess.cxx:148:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingNN.cxx`
+#### `GPU/GPUStandalone/tools/GPUExtractPbPbCollision.h`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingNN.cxx:260:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingNN.cxx:262:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingNN.cxx:130:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingNN.cxx:198:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/Global/GPUChainTrackingNN.cxx:200:  Add #include <algorithm> for max  [build/include_what_you_use] [4]
+GPU/GPUStandalone/tools/GPUExtractPbPbCollision.h:79:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/tools/GPUExtractPbPbCollision.h:131:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx`
+#### `GPU/GPUStandalone/tools/createGeo.C`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingRefit.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUStandalone/tools/createGeo.C:23:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx`
+#### `GPU/GPUStandalone/tools/createLUT.C`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:78:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingSectorTracker.cxx:119:  Using C-style cast.  Use reinterpret_cast<GPUTPCClusterOccupancyMapBin*>(...) instead  [readability/casting] [4]
+GPU/GPUStandalone/tools/createLUT.C:21:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingTRD.cxx`
+#### `GPU/GPUStandalone/tools/dumpGPUDefParam.C`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingTRD.cxx:177:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Global/GPUChainTrackingTRD.cxx:182:  Add #include <algorithm> for min  [build/include_what_you_use] [4]
+GPU/GPUStandalone/tools/dumpGPUDefParam.C:21:  Missing spaces around =  [whitespace/operators] [4]
+GPU/GPUStandalone/tools/dumpGPUDefParam.C:27:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUStandalone/tools/dumpGPUDefParam.C:34:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Global/GPUChainTrackingTransformation.cxx`
+#### `GPU/GPUStandalone/tools/dumpTRDClusterMatrices.C`
 
 ```text
-GPU/GPUTracking/Global/GPUChainTrackingTransformation.cxx:96:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
+GPU/GPUStandalone/tools/dumpTRDClusterMatrices.C:93:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/Interface/GPUO2Interface.cxx`
+#### `GPU/GPUTPCBase/dEdx/GPUdEdx.cxx`
 
 ```text
-GPU/GPUTracking/Interface/GPUO2Interface.cxx:18:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Interface/GPUO2Interface.cxx:24:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Interface/GPUO2Interface.cxx:52:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `GPU/GPUTracking/Interface/GPUO2InterfaceDisplay.h`
-
-```text
-GPU/GPUTracking/Interface/GPUO2InterfaceDisplay.h:34:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `GPU/GPUTracking/Interface/GPUO2InterfaceQA.cxx`
-
-```text
-GPU/GPUTracking/Interface/GPUO2InterfaceQA.cxx:29:  Add #include <memory> for make_unique<>  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Interface/GPUO2InterfaceQA.h`
-
-```text
-GPU/GPUTracking/Interface/GPUO2InterfaceQA.h:47:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `GPU/GPUTracking/Interface/GPUO2InterfaceRefit.cxx`
-
-```text
-GPU/GPUTracking/Interface/GPUO2InterfaceRefit.cxx:67:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx`
-
-```text
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:24:  "DataFormatsTPC/Digit.h" already included at ./GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:21  [build/include] [4]
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:132:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Interface/GPUO2InterfaceUtils.cxx:135:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:116:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:118:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:138:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:231:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:286:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:413:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:413:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:417:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:417:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:427:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:427:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:430:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:430:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:443:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:584:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:784:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:989:  If/else bodies with multiple statements require braces  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1117:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1288:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1454:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1491:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1613:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1621:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1762:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1807:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1939:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1954:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:1964:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2150:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2194:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2196:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2351:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2352:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.cxx:2420:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMMerger.h`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:72:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:73:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:74:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:75:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:76:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:77:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:78:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:79:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:80:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:81:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:83:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:84:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:166:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:173:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:178:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:281:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:313:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:314:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:315:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:316:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:317:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:318:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:319:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:320:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:321:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:336:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMerger.h:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:89:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:94:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:200:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:243:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:255:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:302:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:324:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:390:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:391:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerDump.cxx:423:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMMergerRebuildInternal.h`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMMergerRebuildInternal.h:28:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerRebuildInternal.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMMergerRebuildInternal.h:197:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMMergerTypes.h`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMMergerTypes.h:55:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMO2Output.cxx:82:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Merger/GPUTPCGMPropagator.cxx:564:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMSectorTrack.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMSectorTrack.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:36:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:116:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:147:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:160:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:178:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:179:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:184:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:352:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:355:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:366:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:368:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:377:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:379:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:406:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:491:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:511:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:524:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:525:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:572:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:573:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:587:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:588:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:589:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:590:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:591:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:592:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:605:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:606:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:823:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:825:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:843:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:844:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:845:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:846:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:933:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:951:  If/else bodies with multiple statements require braces  [readability/braces] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:951:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:957:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:962:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1218:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1234:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1248:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1301:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1313:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1372:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1477:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1602:  Consider using strtok_r(...) instead of strtok(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1614:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1633:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.cxx:1633:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGMTrackParam.h`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGMTrackParam.h:122:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/GPUTPCGlobalDebugSortKernels.cxx`
-
-```text
-GPU/GPUTracking/Merger/GPUTPCGlobalDebugSortKernels.cxx:27:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Merger/macros/checkPropagation.C`
-
-```text
-GPU/GPUTracking/Merger/macros/checkPropagation.C:83:  If you can, use sizeof(name) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-GPU/GPUTracking/Merger/macros/checkPropagation.C:84:  If you can, use sizeof(title) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-GPU/GPUTracking/Merger/macros/checkPropagation.C:84:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Refit/GPUTrackingRefit.cxx`
-
-```text
-GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:259:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:270:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:292:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Refit/GPUTrackingRefit.cxx:356:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCDef.h`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCDef.h:29:  Namespace should be terminated with "// namespace o2::gpu"  [readability/namespace] [5]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationCandidate.h`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationCandidate.h:27:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationCandidate.h:31:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationCandidate.h:35:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:53:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCExtrapolationTracking.cxx:74:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCGrid.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCGrid.cxx:92:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCGrid.cxx:93:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCGrid.cxx:95:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCGrid.cxx:96:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCNeighboursFinder.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCNeighboursFinder.cxx:35:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCNeighboursFinder.cxx:272:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCStartHitsFinder.h`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCStartHitsFinder.h:37:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:92:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:95:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.cxx:97:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTracker.h`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:63:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:64:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:65:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:66:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:68:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:70:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:71:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:173:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:180:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:181:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:182:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:192:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:194:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:196:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:197:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:222:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:232:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:233:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:234:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:235:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:236:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:237:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTracker.h:238:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.cxx:162:  Using C-style cast.  Use reinterpret_cast<float2*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.cxx:163:  Using C-style cast.  Use reinterpret_cast<calink*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.cxx:284:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.cxx:331:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.h`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.h:113:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackingData.h:144:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTracklet.h`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTracklet.h:33:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:60:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:114:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:130:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:136:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:168:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:239:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:290:  Using C-style cast.  Use reinterpret_cast<GPUTPCTrackParam*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:346:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:413:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:474:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletConstructor.cxx:447:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/SectorTracker/GPUTPCTrackletSelector.cxx`
-
-```text
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletSelector.cxx:33:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletSelector.cxx:93:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletSelector.cxx:112:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/SectorTracker/GPUTPCTrackletSelector.cxx:132:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/Benchmark/standalone.cxx`
-
-```text
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:99:  Static/global string variables are not permitted.  [runtime/string] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:447:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:490:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:734:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:735:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:985:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:1108:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standalone.cxx:1152:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/Benchmark/standaloneMultiProcess.cxx`
-
-```text
-GPU/GPUTracking/Standalone/Benchmark/standaloneMultiProcess.cxx:93:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/Benchmark/standaloneMultiProcess.cxx:148:  Add #include <utility> for pair<>  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h`
-
-```text
-GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h:79:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/Standalone/tools/GPUExtractPbPbCollision.h:131:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/tools/createGeo.C`
-
-```text
-GPU/GPUTracking/Standalone/tools/createGeo.C:23:  Do not include .inc files from other packages  [build/include] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/tools/createLUT.C`
-
-```text
-GPU/GPUTracking/Standalone/tools/createLUT.C:21:  Do not include .inc files from other packages  [build/include] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C`
-
-```text
-GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C:21:  Missing spaces around =  [whitespace/operators] [4]
-GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C:27:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/Standalone/tools/dumpGPUDefParam.C:34:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/Standalone/tools/dumpTRDClusterMatrices.C`
-
-```text
-GPU/GPUTracking/Standalone/tools/dumpTRDClusterMatrices.C:93:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/CfUtils.h`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/CfUtils.h:160:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:61:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:85:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:88:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:94:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:107:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:108:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:235:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:424:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:652:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:653:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:654:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:655:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:656:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:721:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:722:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:723:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:724:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:725:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:770:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:780:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:847:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:853:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:879:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:36:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFClusterizer.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFClusterizer.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:115:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:130:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:172:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:228:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:309:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:550:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:655:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:603:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.h`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDecodeZS.h:128:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDeconvolution.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFDeconvolution.cxx:109:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFNoiseSuppression.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFNoiseSuppression.cxx:159:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFNoiseSuppression.cxx:217:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:45:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:123:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:124:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:128:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinder.cxx:194:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:53:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:71:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:74:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:75:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:76:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:77:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:78:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:79:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:80:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:81:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:82:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:83:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:132:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizer.cxx:145:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:141:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:145:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:228:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:309:  Using C-style cast.  Use reinterpret_cast<OrtMemoryInfo*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:311:  Using C-style cast.  Use reinterpret_cast<OrtEnv*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:313:  Using C-style cast.  Use reinterpret_cast<OrtEnv*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:388:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.h`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerHost.h:49:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:35:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:51:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:58:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:59:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:61:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:63:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:65:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:119:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:130:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:138:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:203:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:219:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:293:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:297:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:309:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:316:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:339:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:475:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:481:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:517:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:546:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/MCLabelAccumulator.cxx`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/MCLabelAccumulator.cxx:43:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TPCClusterFinder/MCLabelAccumulator.cxx:73:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TPCClusterFinder/MCLabelAccumulator.h`
-
-```text
-GPU/GPUTracking/TPCClusterFinder/MCLabelAccumulator.h:45:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-```
-
-#### `GPU/GPUTracking/TRDTracking/GPUTRDGeometry.h`
-
-```text
-GPU/GPUTracking/TRDTracking/GPUTRDGeometry.h:68:  Using C-style cast.  Use reinterpret_cast<GPUTRDpadPlane*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDGeometry.h:69:  Using C-style cast.  Use reinterpret_cast<GPUTRDpadPlane*>(...) instead  [readability/casting] [4]
-```
-
-#### `GPU/GPUTracking/TRDTracking/GPUTRDInterfaces.h`
-
-```text
-GPU/GPUTracking/TRDTracking/GPUTRDInterfaces.h:51:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx`
-
-```text
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1059:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:1069:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx:995:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h`
-
-```text
-GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h:39:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h:40:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h:85:  You don't need a ; after a }  [readability/braces] [4]
-```
-
-#### `GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C`
-
-```text
-GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:771:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
-GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1331:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/TRDTracking/macros/checkDbgOutput.C:1803:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-```
-
-#### `GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C`
-
-```text
-GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:170:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUTPCBase/dEdx/GPUdEdx.cxx:70:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
 #### `GPU/GPUTracking/cmake/GPUNoFastMathKernels.template.h`
@@ -44521,725 +44376,719 @@ GPU/GPUTracking/TRDTracking/macros/run_trd_tracker.C:170:  Add #include <cstdio>
 GPU/GPUTracking/cmake/GPUNoFastMathKernels.template.h:24:  Missing space after ,  [whitespace/comma] [3]
 ```
 
-#### `GPU/GPUTracking/dEdx/GPUdEdx.cxx`
+#### `GPU/GPUUtilities/display/3rdparty/GL/gl3w.h`
 
 ```text
-GPU/GPUTracking/dEdx/GPUdEdx.cxx:70:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/GL/gl3w.h:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
 ```
 
-#### `GPU/GPUTracking/display/3rdparty/GL/gl3w.h`
+#### `GPU/GPUUtilities/display/3rdparty/GL/glcorearb.h`
 
 ```text
-GPU/GPUTracking/display/3rdparty/GL/gl3w.h:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
+GPU/GPUUtilities/display/3rdparty/GL/glcorearb.h:4638:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/display/3rdparty/GL/glcorearb.h`
+#### `GPU/GPUUtilities/display/3rdparty/HandMadeMath.h`
 
 ```text
-GPU/GPUTracking/display/3rdparty/GL/glcorearb.h:4638:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:640:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:641:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:661:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:662:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:663:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:689:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:691:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:692:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:693:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath.h:694:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/3rdparty/HandMadeMath.h`
+#### `GPU/GPUUtilities/display/3rdparty/HandMadeMath/HandMadeMathImpl.cxx`
 
 ```text
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:640:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:641:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:661:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:662:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:663:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:689:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:691:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:692:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:693:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/3rdparty/HandMadeMath.h:694:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/3rdparty/HandMadeMath/HandMadeMathImpl.cxx:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
 ```
 
-#### `GPU/GPUTracking/display/3rdparty/HandMadeMath/HandMadeMathImpl.cxx`
+#### `GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h`
 
 ```text
-GPU/GPUTracking/display/3rdparty/HandMadeMath/HandMadeMathImpl.cxx:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:189:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:190:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:192:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:193:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:228:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:229:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:237:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:238:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:239:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:240:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:242:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:243:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:244:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/3rdparty/KHR/khrplatform.h:245:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
-#### `GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h`
+#### `GPU/GPUUtilities/display/GPUDisplay.cxx`
 
 ```text
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:189:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:190:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:192:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:193:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:228:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:229:  Use int16_t/int64_t/etc, rather than the C type short  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:237:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:238:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:239:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:240:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:242:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:243:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:244:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/3rdparty/KHR/khrplatform.h:245:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:46:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:302:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:303:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:304:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:311:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:312:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:314:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:315:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:317:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:318:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:401:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:408:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:674:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:685:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:711:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:712:  If you can, use sizeof(info) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+GPU/GPUUtilities/display/GPUDisplay.cxx:747:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/GPUDisplay.cxx:712:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/display/GPUDisplay.cxx`
+#### `GPU/GPUUtilities/display/backend/GPUDisplayBackend.cxx`
 
 ```text
-GPU/GPUTracking/display/GPUDisplay.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:46:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:302:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:303:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:304:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:311:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:312:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:314:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:315:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:317:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:318:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:401:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:408:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:674:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:685:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:711:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:712:  If you can, use sizeof(info) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
-GPU/GPUTracking/display/GPUDisplay.cxx:747:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/GPUDisplay.cxx:712:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.cxx:60:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.cxx:65:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.cxx:109:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.cxx:138:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.cxx:245:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx`
+#### `GPU/GPUUtilities/display/backend/GPUDisplayBackend.h`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:60:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:65:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:109:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:138:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.cxx:245:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.h:43:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.h:64:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.h:81:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackend.h:82:  You don't need a ; after a }  [readability/braces] [4]
 ```
 
-#### `GPU/GPUTracking/display/backend/GPUDisplayBackend.h`
+#### `GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:43:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:64:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:81:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackend.h:82:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:80:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:137:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:183:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:183:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:276:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:588:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:596:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:641:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:730:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:732:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:733:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:734:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:735:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendOpenGL.cxx:250:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx`
+#### `GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:80:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:137:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:183:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:183:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:276:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:588:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:596:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:641:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:730:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:732:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:733:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:734:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:735:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendOpenGL.cxx:250:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:47:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:48:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:110:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:126:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:411:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:588:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:590:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:591:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:592:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:593:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:655:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:1231:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:1321:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:1411:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkan.cxx:1412:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx`
+#### `GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:47:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:48:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:110:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:126:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:411:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:588:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:590:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:591:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:592:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:593:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:655:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1231:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1321:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1411:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkan.cxx:1412:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:45:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:46:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:271:  Using C-style cast.  Use reinterpret_cast<VkDebugUtilsMessengerCreateInfoEXT*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:327:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:354:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:355:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/backend/GPUDisplayBackendVulkanInit.cxx:358:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayConsole.cxx`
 
 ```text
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:45:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:46:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:271:  Using C-style cast.  Use reinterpret_cast<VkDebugUtilsMessengerCreateInfoEXT*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:327:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:354:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:355:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/backend/GPUDisplayBackendVulkanInit.cxx:358:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayConsole.cxx:59:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayConsole.cxx:60:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayConsole.cxx:121:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayConsole.cxx:253:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayConsole.cxx:286:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayConsole.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayConsole.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayConsole.cxx:59:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayConsole.cxx:60:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayConsole.cxx:121:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayConsole.cxx:253:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayConsole.cxx:286:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayConsole.h:43:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayConsole.h`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayConsole.h:43:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx:287:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx:292:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx:296:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx:301:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx:306:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.cxx:311:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:287:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:292:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:296:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:301:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:306:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.cxx:311:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.h:76:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.h:130:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontend.h:139:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:76:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:130:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontend.h:139:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:23:  "GPUDisplayFrontendConfig.h" already included at ./GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:15  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:48:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:54:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:108:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:150:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:247:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:319:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:325:  Using C-style cast.  Use reinterpret_cast<float*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:343:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:350:  Using C-style cast.  Use reinterpret_cast<bool*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:352:  Using C-style cast.  Use reinterpret_cast<int8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:354:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:356:  Using C-style cast.  Use reinterpret_cast<int32_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:358:  Using C-style cast.  Use reinterpret_cast<uint32_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:360:  Using C-style cast.  Use reinterpret_cast<int64_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.cxx:362:  Using C-style cast.  Use reinterpret_cast<uint64_t*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:23:  "GPUDisplayFrontendConfig.h" already included at ./GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:15  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:48:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:54:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:108:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:150:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:247:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:319:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:325:  Using C-style cast.  Use reinterpret_cast<float*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:343:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:350:  Using C-style cast.  Use reinterpret_cast<bool*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:352:  Using C-style cast.  Use reinterpret_cast<int8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:354:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:356:  Using C-style cast.  Use reinterpret_cast<int32_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:358:  Using C-style cast.  Use reinterpret_cast<uint32_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:360:  Using C-style cast.  Use reinterpret_cast<int64_t*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.cxx:362:  Using C-style cast.  Use reinterpret_cast<uint64_t*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfig.h:193:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.h`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfig.h:193:  Using C-style cast.  Use static_cast<char>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:61:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:64:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:82:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:122:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:186:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigConsole.cxx:187:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:61:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:64:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:82:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:122:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:186:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigConsole.cxx:187:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:64:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:105:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:108:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:146:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:234:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:323:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:327:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:329:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:339:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigGUI.cxx:379:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:64:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:105:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:108:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:146:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:234:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:323:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:327:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:329:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:339:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigGUI.cxx:379:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:109:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:110:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:113:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:114:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:115:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:116:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigInfo.cxx:117:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigKeys.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:109:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:110:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:113:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:114:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:115:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:116:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigInfo.cxx:117:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigKeys.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendConfigKeys.cxx:342:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigKeys.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlfw.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigKeys.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendConfigKeys.cxx:342:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlfw.cxx:245:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlfw.cxx:320:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlfw.cxx:375:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlfw.cxx:420:  Using C-style cast.  Use reinterpret_cast<VkInstance*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlut.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:245:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:320:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:375:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlfw.cxx:420:  Using C-style cast.  Use reinterpret_cast<VkInstance*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlut.cxx:159:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlut.cxx:166:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlut.cxx:167:  Using C-style cast.  Use reinterpret_cast<Atom*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendGlut.cxx:168:  Using C-style cast.  Use reinterpret_cast<Atom*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendKeyTranslation.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:159:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:166:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:167:  Using C-style cast.  Use reinterpret_cast<Atom*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendGlut.cxx:168:  Using C-style cast.  Use reinterpret_cast<Atom*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendKeyTranslation.cxx:24:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendKeyTranslation.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendKeyTranslation.cxx:24:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:39:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:40:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:41:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:162:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:171:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:175:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:180:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:185:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:187:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:200:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:216:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:217:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:240:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:245:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:258:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:264:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:270:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:287:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:298:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:309:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:316:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:324:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:346:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:353:  Using C-style cast.  Use reinterpret_cast<wl_output*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:357:  Using C-style cast.  Use reinterpret_cast<wl_compositor*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:359:  Using C-style cast.  Use reinterpret_cast<xdg_wm_base*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:363:  Using C-style cast.  Use reinterpret_cast<wl_seat*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:366:  Using C-style cast.  Use reinterpret_cast<zxdg_decoration_manager_v1*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:368:  Using C-style cast.  Use reinterpret_cast<wp_cursor_shape_manager_v1*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:370:  Using C-style cast.  Use reinterpret_cast<wp_viewporter*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:372:  Using C-style cast.  Use reinterpret_cast<wp_fractional_scale_manager_v1*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:376:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:409:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:414:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:420:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:438:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:455:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:480:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:502:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:506:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:513:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:742:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:753:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:754:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:796:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.cxx:819:  Using C-style cast.  Use reinterpret_cast<VkInstance*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.h`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:39:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:40:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:41:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:162:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:171:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:175:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:180:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:185:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:187:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:200:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:216:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:217:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:240:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:245:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:258:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:264:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:270:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:287:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:298:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:309:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:316:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:324:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:346:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:353:  Using C-style cast.  Use reinterpret_cast<wl_output*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:357:  Using C-style cast.  Use reinterpret_cast<wl_compositor*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:359:  Using C-style cast.  Use reinterpret_cast<xdg_wm_base*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:363:  Using C-style cast.  Use reinterpret_cast<wl_seat*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:366:  Using C-style cast.  Use reinterpret_cast<zxdg_decoration_manager_v1*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:368:  Using C-style cast.  Use reinterpret_cast<wp_cursor_shape_manager_v1*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:370:  Using C-style cast.  Use reinterpret_cast<wp_viewporter*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:372:  Using C-style cast.  Use reinterpret_cast<wp_fractional_scale_manager_v1*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:376:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:409:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:414:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:420:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:438:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:455:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:480:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:502:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:506:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:513:  Using C-style cast.  Use reinterpret_cast<GPUDisplayFrontendWayland*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:742:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:753:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:754:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:796:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.cxx:819:  Using C-style cast.  Use reinterpret_cast<VkInstance*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.h:20:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWayland.h:21:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:20:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWayland.h:21:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx:86:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx:87:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx:88:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendWindows.cxx:89:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx:86:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx:87:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx:88:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendWindows.cxx:89:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx:289:  Using C-style cast.  Use reinterpret_cast<Window*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx:445:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx:452:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx:453:  Using C-style cast.  Use reinterpret_cast<Atom*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx:493:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayFrontendX11.cxx:517:  Using C-style cast.  Use reinterpret_cast<VkInstance*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:289:  Using C-style cast.  Use reinterpret_cast<Window*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:445:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:452:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:453:  Using C-style cast.  Use reinterpret_cast<Atom*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:493:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayFrontendX11.cxx:517:  Using C-style cast.  Use reinterpret_cast<VkInstance*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:303:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:340:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:341:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:352:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:400:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:401:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:482:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:683:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:840:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:852:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayGUI.cxx:937:  Using C-style cast.  Use reinterpret_cast<QFormLayout*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx`
+#### `GPU/GPUUtilities/display/frontend/GPUDisplayHelp.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:303:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:340:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:341:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:352:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:400:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:401:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:482:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:683:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:840:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:852:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayGUI.cxx:937:  Using C-style cast.  Use reinterpret_cast<QFormLayout*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayHelp.cxx:38:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/frontend/GPUDisplayHelp.cxx:43:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/frontend/GPUDisplayHelp.cxx`
+#### `GPU/GPUUtilities/display/helpers/GPUDisplayAnimation.cxx`
 
 ```text
-GPU/GPUTracking/display/frontend/GPUDisplayHelp.cxx:38:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/frontend/GPUDisplayHelp.cxx:43:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayAnimation.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayAnimation.cxx:150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayAnimation.cxx:152:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayAnimation.cxx:170:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayAnimation.cxx:210:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx`
+#### `GPU/GPUUtilities/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:152:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:170:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayAnimation.cxx:210:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:46:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:122:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx`
+#### `GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:46:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayBackendOpenGLMagneticField.cxx:122:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:24:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:112:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:130:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:132:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:139:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:156:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:238:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayHelpers.cxx:197:  Add #include <cstdio> for fwrite  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx`
+#### `GPU/GPUUtilities/display/helpers/GPUDisplayMagneticField.h`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:24:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:112:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:130:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:132:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:139:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:156:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:238:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayHelpers.cxx:197:  Add #include <cstdio> for fwrite  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayMagneticField.h:35:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h`
+#### `GPU/GPUUtilities/display/helpers/GPUDisplayROOT.cxx`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayMagneticField.h:35:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayROOT.cxx:46:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayROOT.cxx:53:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayROOT.cxx:76:  Add #include <utility> for move  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/helpers/GPUDisplayROOT.cxx:80:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/display/helpers/GPUDisplayROOT.cxx`
+#### `GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx`
 
 ```text
-GPU/GPUTracking/display/helpers/GPUDisplayROOT.cxx:46:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayROOT.cxx:53:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayROOT.cxx:76:  Add #include <utility> for move  [build/include_what_you_use] [4]
-GPU/GPUTracking/display/helpers/GPUDisplayROOT.cxx:80:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:50:  Using C-style cast.  Use reinterpret_cast<GPUTRDGeometry*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:71:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:131:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:149:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:149:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:203:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:420:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:698:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayDraw.cxx:702:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/render/GPUDisplayDraw.cxx`
+#### `GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx`
 
 ```text
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:50:  Using C-style cast.  Use reinterpret_cast<GPUTRDGeometry*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:71:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:131:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:149:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:149:  If/else bodies with multiple statements require braces  [readability/braces] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:203:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:420:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:698:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayDraw.cxx:702:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:26:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:86:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:97:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:129:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:138:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:145:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:176:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:180:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:214:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:243:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/display/render/GPUDisplayImportEvent.cxx:251:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx`
+#### `GPU/GPUUtilities/qa/GPUQA.cxx`
 
 ```text
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:26:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:86:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:97:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:129:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:138:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:145:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:176:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:180:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:214:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:243:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/display/render/GPUDisplayImportEvent.cxx:251:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:38:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:46:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:207:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:208:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:209:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:400:  Using C-style cast.  Use reinterpret_cast<TPaveText*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:709:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:859:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:895:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:979:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:980:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:995:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:997:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:1150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:1276:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:1425:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:1861:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:1862:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2021:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2022:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2073:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2078:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2237:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2274:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2312:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2340:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2350:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2358:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.cxx:2420:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/qa/GPUQA.cxx`
+#### `GPU/GPUUtilities/qa/GPUQA.h`
 
 ```text
-GPU/GPUTracking/qa/GPUQA.cxx:38:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:46:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:207:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:208:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:209:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:400:  Using C-style cast.  Use reinterpret_cast<TPaveText*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:709:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:859:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:895:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:979:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:980:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:995:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:997:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:1150:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:1276:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:1425:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:1861:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:1862:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2021:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2022:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2073:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2078:  Using C-style cast.  Use reinterpret_cast<char*>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2237:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2274:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2312:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2340:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2350:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2358:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/GPUQA.cxx:2420:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/GPUQA.h:42:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/GPUQA.h:103:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/GPUQA.h:198:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/qa/GPUQA.h`
+#### `GPU/GPUUtilities/qa/GPUQAHelper.h`
 
 ```text
-GPU/GPUTracking/qa/GPUQA.h:42:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/qa/GPUQA.h:103:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/qa/GPUQA.h:198:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:42:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:42:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:117:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:117:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:119:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:119:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:122:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/qa/GPUQAHelper.h:122:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/qa/GPUQAHelper.h`
+#### `GPU/GPUUtilities/qa/genEvents.cxx`
 
 ```text
-GPU/GPUTracking/qa/GPUQAHelper.h:42:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:42:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:117:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:117:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:119:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:119:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:122:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/qa/GPUQAHelper.h:122:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:27:  "iostream" already included at ./GPU/GPUUtilities/qa/genEvents.cxx:15  [build/include] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:36:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:64:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:297:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:341:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:293:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:351:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUUtilities/qa/genEvents.cxx:353:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/qa/genEvents.cxx`
+#### `GPU/GPUUtilities/qa/genEvents.h`
 
 ```text
-GPU/GPUTracking/qa/genEvents.cxx:27:  "iostream" already included at ./GPU/GPUTracking/qa/genEvents.cxx:15  [build/include] [4]
-GPU/GPUTracking/qa/genEvents.cxx:36:  Do not include .inc files from other packages  [build/include] [4]
-GPU/GPUTracking/qa/genEvents.cxx:64:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/genEvents.cxx:297:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/genEvents.cxx:341:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/qa/genEvents.cxx:293:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
-GPU/GPUTracking/qa/genEvents.cxx:351:  Add #include <string> for string  [build/include_what_you_use] [4]
-GPU/GPUTracking/qa/genEvents.cxx:353:  Add #include <memory> for unique_ptr<>  [build/include_what_you_use] [4]
+GPU/GPUUtilities/qa/genEvents.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/qa/genEvents.h:36:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/qa/genEvents.h:44:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/qa/genEvents.h`
+#### `GPU/GPUUtilities/utils/VcShim.h`
 
 ```text
-GPU/GPUTracking/qa/genEvents.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/qa/genEvents.h:36:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/qa/genEvents.h:44:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/VcShim.h:151:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/utils/VcShim.h`
+#### `GPU/GPUUtilities/utils/bitfield.h`
 
 ```text
-GPU/GPUTracking/utils/VcShim.h:151:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/bitfield.h:22:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/bitfield.h:23:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/utils/bitfield.h`
+#### `GPU/GPUUtilities/utils/pthread_mutex_win32_wrapper.h`
 
 ```text
-GPU/GPUTracking/utils/bitfield.h:22:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
-GPU/GPUTracking/utils/bitfield.h:23:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/pthread_mutex_win32_wrapper.h:68:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/pthread_mutex_win32_wrapper.h:77:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 ```
 
-#### `GPU/GPUTracking/utils/pthread_mutex_win32_wrapper.h`
+#### `GPU/GPUUtilities/utils/qconfig.cxx`
 
 ```text
-GPU/GPUTracking/utils/pthread_mutex_win32_wrapper.h:68:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/pthread_mutex_win32_wrapper.h:77:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:27:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:29:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:30:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:31:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:32:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:37:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:144:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:199:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:208:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:231:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:238:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.cxx:238:  "qconfig_internal.h" already included at ./GPU/GPUUtilities/utils/qconfig.cxx:37  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig.cxx`
+#### `GPU/GPUUtilities/utils/qconfig.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig.cxx:27:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:29:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:30:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:31:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:32:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:37:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:144:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/qconfig.cxx:199:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/qconfig.cxx:208:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/qconfig.cxx:231:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/qconfig.cxx:238:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.cxx:238:  "qconfig_internal.h" already included at ./GPU/GPUTracking/utils/qconfig.cxx:37  [build/include] [4]
+GPU/GPUUtilities/utils/qconfig.h:15:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig.h:66:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig.h`
+#### `GPU/GPUUtilities/utils/qconfig_cxx_helpers.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig.h:15:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig.h:66:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_cxx_helpers.h:109:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/GPUUtilities/utils/qconfig_cxx_helpers.h:95:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_cxx_helpers.h`
+#### `GPU/GPUUtilities/utils/qconfig_help.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_cxx_helpers.h:109:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
-GPU/GPUTracking/utils/qconfig_cxx_helpers.h:95:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUUtilities/utils/qconfig_help.cxx:24:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_help.cxx:26:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_help.cxx:27:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_help.cxx:28:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_help.cxx:64:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_help.cxx`
+#### `GPU/GPUUtilities/utils/qconfig_internal.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig_help.cxx:24:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_help.cxx:26:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_help.cxx:27:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_help.cxx:28:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_help.cxx:64:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_internal.h:310:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_internal.h:110:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+GPU/GPUUtilities/utils/qconfig_internal.h:162:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
+GPU/GPUUtilities/utils/qconfig_internal.h:229:  Add #include <string> for string  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_internal.h`
+#### `GPU/GPUUtilities/utils/qconfig_internal_helpers.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig_internal.h:310:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_internal.h:110:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
-GPU/GPUTracking/utils/qconfig_internal.h:162:  Add #include <iostream> for cout  [build/include_what_you_use] [4]
-GPU/GPUTracking/utils/qconfig_internal.h:229:  Add #include <string> for string  [build/include_what_you_use] [4]
+GPU/GPUUtilities/utils/qconfig_internal_helpers.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_internal_helpers.h:28:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/utils/qconfig_internal_helpers.h:36:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/utils/qconfig_internal_helpers.h:60:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_internal_helpers.h`
+#### `GPU/GPUUtilities/utils/qconfig_print.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:28:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:36:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/utils/qconfig_internal_helpers.h:60:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/qconfig_print.cxx:31:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_print.cxx:33:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_print.cxx:34:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_print.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_print.cxx:44:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_print.cxx`
+#### `GPU/GPUUtilities/utils/qconfig_rtc.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig_print.cxx:31:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_print.cxx:33:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_print.cxx:34:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_print.cxx:38:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_print.cxx:44:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/utils/qconfig_rtc.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtc.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtc.h:31:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtc.h:35:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtc.h:35:  "qconfig_internal.h" already included at ./GPU/GPUUtilities/utils/qconfig_rtc.h:31  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_rtc.h`
+#### `GPU/GPUUtilities/utils/qconfig_rtti.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_rtc.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtc.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtc.h:31:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtc.h:35:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtc.h:35:  "qconfig_internal.h" already included at ./GPU/GPUTracking/utils/qconfig_rtc.h:31  [build/include] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.cxx:37:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.cxx:39:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.cxx:40:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.cxx:41:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.cxx:45:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.cxx:57:  Do not include .inc files from other packages  [build/include] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_rtti.cxx`
+#### `GPU/GPUUtilities/utils/qconfig_rtti.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig_rtti.cxx:37:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtti.cxx:39:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtti.cxx:40:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtti.cxx:41:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtti.cxx:45:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtti.cxx:57:  Do not include .inc files from other packages  [build/include] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_rtti.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_rtti.h`
+#### `GPU/GPUUtilities/utils/qconfig_wrapinclude.h`
 
 ```text
-GPU/GPUTracking/utils/qconfig_rtti.h:18:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qconfig_rtti.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qconfig_wrapinclude.h:63:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qconfig_wrapinclude.h`
+#### `GPU/GPUUtilities/utils/qsem.cxx`
 
 ```text
-GPU/GPUTracking/utils/qconfig_wrapinclude.h:63:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qsem.cxx:18:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qsem.cxx`
+#### `GPU/GPUUtilities/utils/qsem.h`
 
 ```text
-GPU/GPUTracking/utils/qsem.cxx:18:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qsem.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/qsem.h:27:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/utils/qsem.h`
+#### `GPU/GPUUtilities/utils/stdfilelock.h`
 
 ```text
-GPU/GPUTracking/utils/qsem.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/qsem.h:27:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/stdfilelock.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/utils/stdfilelock.h`
+#### `GPU/GPUUtilities/utils/stdspinlock.h`
 
 ```text
-GPU/GPUTracking/utils/stdfilelock.h:31:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/stdspinlock.h:23:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
-#### `GPU/GPUTracking/utils/stdspinlock.h`
+#### `GPU/GPUUtilities/utils/threadserver.cxx`
 
 ```text
-GPU/GPUTracking/utils/stdspinlock.h:23:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/threadserver.cxx:21:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/threadserver.cxx`
+#### `GPU/GPUUtilities/utils/threadserver.h`
 
 ```text
-GPU/GPUTracking/utils/threadserver.cxx:21:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/threadserver.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/threadserver.h:20:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/threadserver.h:25:  Include the directory when naming header files  [build/include_subdir] [4]
+GPU/GPUUtilities/utils/threadserver.h:89:  You don't need a ; after a }  [readability/braces] [4]
+GPU/GPUUtilities/utils/threadserver.h:180:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
 ```
 
-#### `GPU/GPUTracking/utils/threadserver.h`
+#### `GPU/GPUUtilities/utils/timer.cxx`
 
 ```text
-GPU/GPUTracking/utils/threadserver.h:19:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/threadserver.h:20:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/threadserver.h:25:  Include the directory when naming header files  [build/include_subdir] [4]
-GPU/GPUTracking/utils/threadserver.h:89:  You don't need a ; after a }  [readability/braces] [4]
-GPU/GPUTracking/utils/threadserver.h:180:  Add #include <cstdio> for fprintf  [build/include_what_you_use] [4]
+GPU/GPUUtilities/utils/timer.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
 ```
 
-#### `GPU/GPUTracking/utils/timer.cxx`
+#### `GPU/GPUUtilities/utils/timer.h`
 
 ```text
-GPU/GPUTracking/utils/timer.cxx:15:  Include the directory when naming header files  [build/include_subdir] [4]
-```
-
-#### `GPU/GPUTracking/utils/timer.h`
-
-```text
-GPU/GPUTracking/utils/timer.h:24:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/GPUUtilities/utils/timer.h:24:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
 ```
 
 #### `GPU/GPUbenchmark/Shared/Utils.h`
@@ -45254,6 +45103,246 @@ GPU/GPUbenchmark/Shared/Utils.h:239:  Using C-style cast.  Use static_cast<doubl
 ```text
 GPU/GPUbenchmark/macro/showBenchmarks.C:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
 GPU/GPUbenchmark/macro/showBenchmarks.C:131:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+```
+
+#### `GPU/TPCClusterFinder/CfUtils.h`
+
+```text
+GPU/TPCClusterFinder/CfUtils.h:160:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:61:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:85:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:88:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:94:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:107:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:108:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:235:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:424:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:652:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:653:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:654:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:655:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:656:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:721:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:722:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:723:  Using deprecated casting style.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:724:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:725:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:770:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:780:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:847:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:853:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:879:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx:36:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFClusterizer.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFClusterizer.cxx:28:  Do not include .inc files from other packages  [build/include] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:115:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:130:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:172:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:228:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:309:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:550:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:655:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.cxx:603:  Add #include <cstdio> for fclose  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFDecodeZS.h`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFDecodeZS.h:128:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFDeconvolution.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFDeconvolution.cxx:109:  Using deprecated casting style.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFNoiseSuppression.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFNoiseSuppression.cxx:159:  Using deprecated casting style.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCCFNoiseSuppression.cxx:217:  Using C-style cast.  Use reinterpret_cast<uint8_t*>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCCFPeakFinder.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCCFPeakFinder.cxx:45:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCClusterFinder.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCClusterFinder.cxx:123:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCClusterFinder.cxx:124:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCClusterFinder.cxx:128:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCClusterFinder.cxx:194:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCClusterFinderDump.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCClusterFinderDump.cxx:53:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:71:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:74:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:75:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:76:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:77:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:78:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:79:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:80:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:81:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:82:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:83:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:132:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizer.cxx:145:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:141:  Using C-style cast.  Use static_cast<bool>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:145:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:228:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:309:  Using C-style cast.  Use reinterpret_cast<OrtMemoryInfo*>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:311:  Using C-style cast.  Use reinterpret_cast<OrtEnv*>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:313:  Using C-style cast.  Use reinterpret_cast<OrtEnv*>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.cxx:388:  Add #include <unordered_map> for unordered_map<>  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.h`
+
+```text
+GPU/TPCClusterFinder/GPUTPCNNClusterizerHost.h:49:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+```
+
+#### `GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx`
+
+```text
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:35:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:51:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:58:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:59:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:61:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:63:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:65:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:119:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:130:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:138:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:203:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:219:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:293:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:297:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:309:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:316:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:339:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:475:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:481:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:517:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/GPUTPCNNClusterizerKernels.cxx:546:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/MCLabelAccumulator.cxx`
+
+```text
+GPU/TPCClusterFinder/MCLabelAccumulator.cxx:43:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCClusterFinder/MCLabelAccumulator.cxx:73:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCClusterFinder/MCLabelAccumulator.h`
+
+```text
+GPU/TPCClusterFinder/MCLabelAccumulator.h:45:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCClusterStatistics.cxx`
+
+```text
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:43:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:139:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:140:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:191:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:199:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:205:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:217:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:223:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:288:  Using C-style cast.  Use static_cast<double>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:311:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:324:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:341:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCClusterStatistics.cxx:271:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCCompression.cxx`
+
+```text
+GPU/TPCCompression/GPUTPCCompression.cxx:164:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompression.cxx:174:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompression.cxx:182:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompression.cxx:184:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCCompressionKernels.cxx`
+
+```text
+GPU/TPCCompression/GPUTPCCompressionKernels.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCCompression/GPUTPCCompressionKernels.cxx:126:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompressionKernels.cxx:250:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompressionKernels.cxx:281:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompressionKernels.cxx:341:  Using deprecated casting style.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/GPUTPCCompressionKernels.cxx:417:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCCompressionKernels.h`
+
+```text
+GPU/TPCCompression/GPUTPCCompressionKernels.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCCompressionTrackModel.cxx`
+
+```text
+GPU/TPCCompression/GPUTPCCompressionTrackModel.cxx:17:  Do not include .inc files from other packages  [build/include] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCDecompression.cxx`
+
+```text
+GPU/TPCCompression/GPUTPCDecompression.cxx:85:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCCompression/GPUTPCDecompressionKernels.cxx`
+
+```text
+GPU/TPCCompression/GPUTPCDecompressionKernels.cxx:20:  Do not include .inc files from other packages  [build/include] [4]
+```
+
+#### `GPU/TPCCompression/TPCClusterDecompressor.cxx`
+
+```text
+GPU/TPCCompression/TPCClusterDecompressor.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCCompression/TPCClusterDecompressor.cxx:72:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCCompression/TPCClusterDecompressor.cxx:80:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
 ```
 
 #### `GPU/TPCFastTransformation/TPCFastSpaceChargeCorrection.cxx`
@@ -45437,6 +45526,385 @@ GPU/TPCFastTransformation/macro/fastTransformQA.C:25:  Add #include <cstdio> for
 
 ```text
 GPU/TPCFastTransformation/test/testMultivarPolynomials.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMMerger.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGMMerger.cxx:116:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:118:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:138:  Did you mean "else if"? If not, start a new line for "if".  [readability/braces] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:231:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:286:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:413:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:413:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:417:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:417:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:427:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:427:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:430:  Using C-style cast.  Use static_cast<size_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:430:  Using C-style cast.  Use reinterpret_cast<void*>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:443:  Using C-style cast.  Use static_cast<uint64_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:584:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:784:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:989:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1117:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1288:  Using deprecated casting style.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1454:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1491:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1613:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1621:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1762:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1807:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1939:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1954:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:1964:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:2150:  You don't need a ; after a }  [readability/braces] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:2194:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:2196:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:2351:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:2352:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.cxx:2420:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMMerger.h`
+
+```text
+GPU/TPCMerger/GPUTPCGMMerger.h:72:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:73:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:74:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:75:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:76:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:77:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:78:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:79:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:80:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:81:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:83:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:84:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:166:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:173:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:178:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:281:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:313:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:314:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:315:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:316:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:317:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:318:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:319:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:320:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:321:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:336:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMerger.h:350:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMMergerDump.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:33:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:89:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:94:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:200:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:243:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:255:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:302:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:324:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:390:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:391:  Using C-style cast.  Use reinterpret_cast<GPUConstantMem*>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerDump.cxx:423:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMMergerRebuildInternal.h`
+
+```text
+GPU/TPCMerger/GPUTPCGMMergerRebuildInternal.h:28:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerRebuildInternal.h:41:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMMergerRebuildInternal.h:197:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMMergerTypes.h`
+
+```text
+GPU/TPCMerger/GPUTPCGMMergerTypes.h:55:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMO2Output.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGMO2Output.cxx:82:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMPropagator.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGMPropagator.cxx:16:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCMerger/GPUTPCGMPropagator.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCMerger/GPUTPCGMPropagator.cxx:564:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMSectorTrack.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGMSectorTrack.cxx:21:  Do not include .inc files from other packages  [build/include] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMTrackParam.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:36:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:116:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:147:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:160:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:178:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:179:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:184:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:352:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:355:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:366:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:368:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:377:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:379:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:406:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:491:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:511:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:524:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:525:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:572:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:573:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:587:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:588:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:589:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:590:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:591:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:592:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:605:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:606:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:823:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:825:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:843:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:844:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:845:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:846:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:933:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:951:  If/else bodies with multiple statements require braces  [readability/braces] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:951:  Using C-style cast.  Use static_cast<int>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:957:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:962:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1218:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1234:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1248:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1301:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1313:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1372:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1477:  Using C-style cast.  Use static_cast<int16_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1602:  Consider using strtok_r(...) instead of strtok(...) for improved thread safety.  [runtime/threadsafe_fn] [2]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1614:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1633:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCMerger/GPUTPCGMTrackParam.cxx:1633:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGMTrackParam.h`
+
+```text
+GPU/TPCMerger/GPUTPCGMTrackParam.h:122:  Using deprecated casting style.  Use static_cast<float>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/GPUTPCGlobalDebugSortKernels.cxx`
+
+```text
+GPU/TPCMerger/GPUTPCGlobalDebugSortKernels.cxx:27:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCMerger/macros/checkPropagation.C`
+
+```text
+GPU/TPCMerger/macros/checkPropagation.C:83:  If you can, use sizeof(name) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+GPU/TPCMerger/macros/checkPropagation.C:84:  If you can, use sizeof(title) instead of 1024 as the 2nd arg to snprintf.  [runtime/printf] [3]
+GPU/TPCMerger/macros/checkPropagation.C:84:  Add #include <cstdio> for snprintf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCRefit/GPUTrackingRefit.cxx`
+
+```text
+GPU/TPCRefit/GPUTrackingRefit.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCRefit/GPUTrackingRefit.cxx:259:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCRefit/GPUTrackingRefit.cxx:270:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCRefit/GPUTrackingRefit.cxx:292:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCRefit/GPUTrackingRefit.cxx:356:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCDef.h`
+
+```text
+GPU/TPCSectorTracker/GPUTPCDef.h:29:  Namespace should be terminated with "// namespace o2::gpu"  [readability/namespace] [5]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCExtrapolationCandidate.h`
+
+```text
+GPU/TPCSectorTracker/GPUTPCExtrapolationCandidate.h:27:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCExtrapolationCandidate.h:31:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCExtrapolationCandidate.h:35:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.cxx:53:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.cxx:74:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCGrid.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCGrid.cxx:92:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCGrid.cxx:93:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCGrid.cxx:95:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCGrid.cxx:96:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCNeighboursFinder.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCNeighboursFinder.cxx:35:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCNeighboursFinder.cxx:272:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCStartHitsFinder.h`
+
+```text
+GPU/TPCSectorTracker/GPUTPCStartHitsFinder.h:37:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTracker.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTracker.cxx:22:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.cxx:92:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.cxx:95:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.cxx:97:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTracker.h`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTracker.h:63:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:64:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:65:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:66:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:68:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:70:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:71:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:173:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:180:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:181:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:182:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:192:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:194:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:196:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:197:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:222:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:232:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:233:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:234:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:235:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:236:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:237:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTracker.h:238:  Using C-style cast.  Use static_cast<uint16_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTrackingData.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTrackingData.cxx:162:  Using C-style cast.  Use reinterpret_cast<float2*>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackingData.cxx:163:  Using C-style cast.  Use reinterpret_cast<calink*>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackingData.cxx:284:  Using C-style cast.  Use static_cast<int64_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackingData.cxx:331:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTrackingData.h`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTrackingData.h:113:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackingData.h:144:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTracklet.h`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTracklet.h:33:  You don't need a ; after a }  [readability/braces] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:27:  Do not include .inc files from other packages  [build/include] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:60:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:114:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:130:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:136:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:168:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:239:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:290:  Using C-style cast.  Use reinterpret_cast<GPUTPCTrackParam*>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:346:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:413:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:474:  Using C-style cast.  Use static_cast<int32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx:447:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx`
+
+```text
+GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx:33:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx:93:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx:112:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx:132:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TRDTracking/GPUTRDGeometry.h`
+
+```text
+GPU/TRDTracking/GPUTRDGeometry.h:68:  Using C-style cast.  Use reinterpret_cast<GPUTRDpadPlane*>(...) instead  [readability/casting] [4]
+GPU/TRDTracking/GPUTRDGeometry.h:69:  Using C-style cast.  Use reinterpret_cast<GPUTRDpadPlane*>(...) instead  [readability/casting] [4]
+```
+
+#### `GPU/TRDTracking/GPUTRDInterfaces.h`
+
+```text
+GPU/TRDTracking/GPUTRDInterfaces.h:51:  You don't need a ; after a }  [readability/braces] [4]
+```
+
+#### `GPU/TRDTracking/GPUTRDTracker.cxx`
+
+```text
+GPU/TRDTracking/GPUTRDTracker.cxx:1059:  Using C-style cast.  Use static_cast<uint32_t>(...) instead  [readability/casting] [4]
+GPU/TRDTracking/GPUTRDTracker.cxx:1069:  Using C-style cast.  Use static_cast<float>(...) instead  [readability/casting] [4]
+GPU/TRDTracking/GPUTRDTracker.cxx:995:  Add #include <stack> for stack<>  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TRDTracking/GPUTRDTrackletWord.h`
+
+```text
+GPU/TRDTracking/GPUTRDTrackletWord.h:39:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/TRDTracking/GPUTRDTrackletWord.h:40:  Single-parameter constructors should be marked explicit.  [runtime/explicit] [4]
+GPU/TRDTracking/GPUTRDTrackletWord.h:85:  You don't need a ; after a }  [readability/braces] [4]
+```
+
+#### `GPU/TRDTracking/macros/checkDbgOutput.C`
+
+```text
+GPU/TRDTracking/macros/checkDbgOutput.C:771:  Do not use variable-length arrays.  Use an appropriately named ('k' followed by CamelCase) compile-time constant for the size.  [runtime/arrays] [1]
+GPU/TRDTracking/macros/checkDbgOutput.C:1331:  If an else has a brace on one side, it should have it on both  [readability/braces] [5]
+GPU/TRDTracking/macros/checkDbgOutput.C:1803:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
+```
+
+#### `GPU/TRDTracking/macros/run_trd_tracker.C`
+
+```text
+GPU/TRDTracking/macros/run_trd_tracker.C:170:  Add #include <cstdio> for printf  [build/include_what_you_use] [4]
 ```
 
 #### `GPU/Utils/FlatObject.h`
@@ -46410,11 +46878,11 @@ Steer/DigitizerWorkflow/src/TPCSectorDigitization.cxx:131:  Add #include <vector
 #### `Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx`
 
 ```text
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:88:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:141:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:314:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:375:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
-Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:414:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:89:  Constructors callable with one argument should be marked explicit.  [runtime/explicit] [4]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:144:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:325:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:386:  Use int16_t/int64_t/etc, rather than the C type long  [runtime/int] [4]
+Steer/DigitizerWorkflow/src/TRKDigitizerSpec.cxx:426:  Add #include <vector> for vector<>  [build/include_what_you_use] [4]
 ```
 
 #### `Steer/DigitizerWorkflow/src/ZDCDigitizerSpec.cxx`
